@@ -1,6 +1,6 @@
 # Desert Luxury Pools | Pool Contractor in Indio, CA | License #1060185
 
-> CSLB license record for Desert Luxury Pools, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Desert Luxury Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/desert-luxury-pools-indio/
 
@@ -25,7 +25,8 @@ Phone on file| (760) 289-7844
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Angel Nichole Anderson** : Officer
+  * **Peter Craig Anderson** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -81,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1060185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1060185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

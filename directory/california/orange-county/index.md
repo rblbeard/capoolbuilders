@@ -1,4 +1,4 @@
-# Pool Builders in Orange County (315 Licensed) | CA Pool Builders
+# Pool Builders in Orange County (318 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Orange County, California, by city, from CSLB records.
 
@@ -8,47 +8,47 @@ Source: https://capoolbuilders.com/directory/california/orange-county/
 
 # Pool Builders in Orange County
 
-315 contractors with a C-53 Swimming Pool license list a Orange County business address. 14 are suspended right now.
+318 contractors with a C-53 Swimming Pool license list a Orange County business address. 16 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**315** licensed pool contractors
+**318** licensed pool contractors
 
-**301** active
+**302** active
 
-**14** suspended
+**16** suspended
 
 **28** city pages
 
 ## Cities
 
-  * [Anaheim30 builders](https://capoolbuilders.com/directory/california/anaheim/)
+  * [Anaheim29 builders](https://capoolbuilders.com/directory/california/anaheim/)
   * [Santa Ana28 builders](https://capoolbuilders.com/directory/california/santa-ana/)
-  * [Huntington Beach24 builders](https://capoolbuilders.com/directory/california/huntington-beach/)
-  * [Orange22 builders](https://capoolbuilders.com/directory/california/orange/)
-  * [Irvine18 builders](https://capoolbuilders.com/directory/california/irvine/)
+  * [Orange23 builders](https://capoolbuilders.com/directory/california/orange/)
+  * [Huntington Beach23 builders](https://capoolbuilders.com/directory/california/huntington-beach/)
+  * [Irvine17 builders](https://capoolbuilders.com/directory/california/irvine/)
   * [Yorba Linda17 builders](https://capoolbuilders.com/directory/california/yorba-linda/)
-  * [Mission Viejo16 builders](https://capoolbuilders.com/directory/california/mission-viejo/)
-  * [Lake Forest12 builders](https://capoolbuilders.com/directory/california/lake-forest/)
+  * [Mission Viejo17 builders](https://capoolbuilders.com/directory/california/mission-viejo/)
+  * [Lake Forest13 builders](https://capoolbuilders.com/directory/california/lake-forest/)
   * [Garden Grove11 builders](https://capoolbuilders.com/directory/california/garden-grove/)
   * [Costa Mesa11 builders](https://capoolbuilders.com/directory/california/costa-mesa/)
   * [La Habra10 builders](https://capoolbuilders.com/directory/california/la-habra/)
+  * [San Clemente10 builders](https://capoolbuilders.com/directory/california/san-clemente/)
   * [Newport Beach10 builders](https://capoolbuilders.com/directory/california/newport-beach/)
   * [Tustin10 builders](https://capoolbuilders.com/directory/california/tustin/)
   * [San Juan Capistrano9 builders](https://capoolbuilders.com/directory/california/san-juan-capistrano/)
-  * [San Clemente9 builders](https://capoolbuilders.com/directory/california/san-clemente/)
   * [Laguna Niguel8 builders](https://capoolbuilders.com/directory/california/laguna-niguel/)
+  * [Rancho Santa Margarita8 builders](https://capoolbuilders.com/directory/california/rancho-santa-margarita/)
   * [Buena Park7 builders](https://capoolbuilders.com/directory/california/buena-park/)
   * [Dana Point7 builders](https://capoolbuilders.com/directory/california/dana-point/)
-  * [Rancho Santa Margarita6 builders](https://capoolbuilders.com/directory/california/rancho-santa-margarita/)
   * [Brea5 builders](https://capoolbuilders.com/directory/california/brea/)
   * [Fountain Valley5 builders](https://capoolbuilders.com/directory/california/fountain-valley/)
   * [Aliso Viejo4 builders](https://capoolbuilders.com/directory/california/aliso-viejo/)
   * [Fullerton4 builders](https://capoolbuilders.com/directory/california/fullerton/)
   * [Villa Park3 builders](https://capoolbuilders.com/directory/california/villa-park/)
   * [Rancho Mission Viejo3 builders](https://capoolbuilders.com/directory/california/rancho-mission-viejo/)
-  * [Laguna Hills3 builders](https://capoolbuilders.com/directory/california/laguna-hills/)
   * [Cypress3 builders](https://capoolbuilders.com/directory/california/cypress/)
+  * [Laguna Hills3 builders](https://capoolbuilders.com/directory/california/laguna-hills/)
   * [Ladera Ranch3 builders](https://capoolbuilders.com/directory/california/ladera-ranch/)
 
 

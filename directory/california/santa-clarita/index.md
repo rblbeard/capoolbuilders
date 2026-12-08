@@ -1,6 +1,6 @@
-# Pool Builders in Santa Clarita, CA (13 Licensed) | CA Pool Builders
+# Pool Builders in Santa Clarita, CA (12 Licensed) | CA Pool Builders
 
-> 13 licensed C-53 pool contractors in Santa Clarita, California, with license status, bond and workers' comp from CSLB records.
+> 12 licensed C-53 pool contractors in Santa Clarita, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/santa-clarita/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/santa-clarita/
 
 # Pool Builders in Santa Clarita, CA
 
-13 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Clarita (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Clarita (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Clarita at a glance.** 5 of 13 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 8 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Clarita at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Alex B Pool Service](https://capoolbuilders.com/company/california/santa-clarita/alex-b-pool-service-santa-clarita/)Active
 
@@ -21,10 +21,6 @@ License #1043643 · C-53, D-35 · licensed since 2018 · Sole Owner
   * ### [Blue Ocean Pool Construction](https://capoolbuilders.com/company/california/santa-clarita/blue-ocean-pool-construction-santa-clarita/)Active
 
 License #1081285 · C-53, D-35 · licensed since 2021 · Corporation
-
-  * ### [Brian's Pool Service](https://capoolbuilders.com/company/california/santa-clarita/brian-s-pool-service-santa-clarita/)Active
-
-License #823951 · C-53, D-35 · licensed since 2003 · Sole Owner
 
   * ### [H2o Construction Inc](https://capoolbuilders.com/company/california/santa-clarita/h2o-construction-inc-santa-clarita/)Active
 
@@ -87,4 +83,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

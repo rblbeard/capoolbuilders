@@ -1,6 +1,6 @@
 # Bouton Concrete | Pool Contractor in Campbell, CA | License #844051
 
-> CSLB license record for Bouton Concrete, Campbell: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bouton Concrete, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/campbell/bouton-concrete-campbell/
 
@@ -19,7 +19,7 @@ Business type| Corporation
 Licenses held| C-8, C-27 Landscaping, C-53 Swimming Pool, D-06 Concrete Related Services  
 First licensed| August 3, 2004 (22 years)  
 License expires| November 30, 2028  
-Bond| $25,000 contractor's bond, North River Insurance Company (the)  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, National Casualty Company, through May 6, 2027  
 Phone on file| (408) 429-8708  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJYU3lXuM0joARwhUqQ1nV8Fo)  
@@ -72,4 +72,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #844051 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=844051). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #844051 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=844051). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

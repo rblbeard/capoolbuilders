@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/fresno/
 
 **Fresno at a glance.** 13 of 21 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 14 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Art's Pools & Spas](https://capoolbuilders.com/company/california/fresno/art-s-pools-spas-fresno/)Active
 
@@ -125,4 +125,4 @@ More builders nearby: [all of Fresno County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

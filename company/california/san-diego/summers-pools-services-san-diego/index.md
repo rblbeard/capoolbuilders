@@ -1,6 +1,6 @@
 # Summers Pools Services | Pool Contractor in San Diego, CA | License #772331
 
-> CSLB license record for Summers Pools Services, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Summers Pools Services, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/summers-pools-services-san-diego/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 7, 1999 (26 years)  
+First licensed| December 7, 1999 (27 years)  
 License expires| February 29, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #772331 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772331). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #772331 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772331). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

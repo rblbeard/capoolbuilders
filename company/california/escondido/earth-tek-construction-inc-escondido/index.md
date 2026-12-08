@@ -1,6 +1,6 @@
 # Earth Tek Construction Inc | Pool Contractor in Escondido, CA | License #1001306
 
-> CSLB license record for Earth Tek Construction Inc, Escondido: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Earth Tek Construction Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/escondido/earth-tek-construction-inc-escondido/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/escondido/earth-tek-constr
 
 Pool contractor in Escondido, San Diego County · CSLB license #1001306 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1001306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1001306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

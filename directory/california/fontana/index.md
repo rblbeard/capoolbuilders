@@ -8,19 +8,21 @@ Source: https://capoolbuilders.com/directory/california/fontana/
 
 # Pool Builders in Fontana, CA
 
-19 contractors with a CSLB C-53 Swimming Pool license list a business address in Fontana (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+19 contractors with a CSLB C-53 Swimming Pool license list a business address in Fontana (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Fontana at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Fontana at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 7 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aaction Pools](https://capoolbuilders.com/company/california/fontana/aaction-pools-fontana/)Active
 
 License #1121784 · C-53 · licensed since 2024 · Sole Owner
 
-  * ### [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/)Active
+  * ### [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/)Suspended
 
 License #1059467 · C-53 · licensed since 2019 · Corporation
+
+License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Custom Built Pools & Spas](https://capoolbuilders.com/company/california/fontana/custom-built-pools-spas-fontana/)Active
 
@@ -111,4 +113,4 @@ More builders nearby: [all of San Bernardino County](https://capoolbuilders.com/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

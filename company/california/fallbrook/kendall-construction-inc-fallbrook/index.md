@@ -1,6 +1,6 @@
 # Kendall Construction Inc | Pool Contractor in Fallbrook, CA | License #466740
 
-> CSLB license record for Kendall Construction Inc, Fallbrook: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kendall Construction Inc, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fallbrook/kendall-construction-inc-fallbrook/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 5, 1984 (41 years)  
+First licensed| December 5, 1984 (42 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Great American Alliance Insurance Company, through November 18, 2026  
@@ -51,8 +51,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Pool Protectors Inc](https://capoolbuilders.com/company/california/fallbrook/pool-protectors-inc-fallbrook/) · license #1124420
   * [Rapidpro Pools](https://capoolbuilders.com/company/california/fallbrook/rapidpro-pools-fallbrook/) · license #1082643
-  * [Sunshine Pools Inc](https://capoolbuilders.com/company/california/fallbrook/sunshine-pools-inc-fallbrook/) · license #391958
   * [BP Water Concepts Inc](https://capoolbuilders.com/company/california/fallbrook/bp-water-concepts-inc-fallbrook/) · license #927017
+  * [Cerulli Constuction](https://capoolbuilders.com/company/california/fallbrook/cerulli-constuction-fallbrook/) · license #977929
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #466740 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=466740). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #466740 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=466740). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

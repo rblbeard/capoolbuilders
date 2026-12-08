@@ -1,6 +1,6 @@
 # G 6 Designs Pools | Pool Contractor in Eastvale, CA | License #1045583
 
-> CSLB license record for G 6 Designs Pools, Eastvale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for G 6 Designs Pools, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/eastvale/g-6-designs-pools-eastvale/
 
@@ -25,7 +25,7 @@ Phone on file| (626) 705-5770
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Victor Manuel Garcia** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1045583 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1045583). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1045583 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1045583). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

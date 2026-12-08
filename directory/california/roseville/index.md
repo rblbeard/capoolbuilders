@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/roseville/
 
 # Pool Builders in Roseville, CA
 
-21 contractors with a CSLB C-53 Swimming Pool license list a business address in Roseville (Placer County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+21 contractors with a CSLB C-53 Swimming Pool license list a business address in Roseville (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Roseville at a glance.** 12 of 21 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Roseville at a glance.** 11 of 21 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Alta Sierra Pools Inc](https://capoolbuilders.com/company/california/roseville/alta-sierra-pools-inc-roseville/)Active
 
@@ -26,11 +26,9 @@ License #1051649 · C-53 · licensed since 2019 · Sole Owner
 
 License #828320 · C-35, C-53 · licensed since 2003 · Corporation
 
-  * ### [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/)Suspended
+  * ### [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/)Active
 
 License #1133189 · C-53 · licensed since 2025 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [D C Pool Service](https://capoolbuilders.com/company/california/roseville/d-c-pool-service-roseville/)Active
 
@@ -121,4 +119,4 @@ More builders nearby: [all of Placer County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

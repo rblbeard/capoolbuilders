@@ -1,6 +1,6 @@
 # Valenzuela Lee Michael | Pool Contractor in Clovis, CA | License #1133293
 
-> CSLB license record for Valenzuela Lee Michael, Clovis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Valenzuela Lee Michael, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/clovis/valenzuela-lee-michael-clovis/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/clovis/valenzuela-lee-mich
 # Valenzuela Lee Michael
 
 Pool contractor in Clovis, Fresno County · CSLB license #1133293 Active
+
+License renewal is due February 28, 2027.
 
 License first issued February 19, 2025, less than two years ago.
 
@@ -29,7 +31,7 @@ Phone on file| (559) 974-9690
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lee Michael Valenzuela** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1133293 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133293). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1133293 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133293). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

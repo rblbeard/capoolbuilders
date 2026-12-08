@@ -1,6 +1,6 @@
 # Urban Landscape Maintenance Inc | Pool Contractor in Newport Beach, CA | License #962251
 
-> CSLB license record for Urban Landscape Maintenance Inc, Newport Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Urban Landscape Maintenance Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newport-beach/urban-landscape-maintenance-inc-newport-beach/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #962251 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=962251). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #962251 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=962251). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

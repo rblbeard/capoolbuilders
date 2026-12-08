@@ -1,6 +1,6 @@
 # G D'S Tile and Pool Plastering Inc | Pool Contractor in Lockeford, CA | License #907458
 
-> CSLB license record for G D'S Tile and Pool Plastering Inc, Lockeford: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for G D'S Tile and Pool Plastering Inc, Lockeford: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lockeford/g-d-s-tile-and-pool-plastering-inc-lockeford/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, C-54 Tile  
-First licensed| December 5, 2007 (18 years)  
+First licensed| December 5, 2007 (19 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Benchmark Insurance Company, through March 1, 2027  
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #907458 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907458). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #907458 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907458). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

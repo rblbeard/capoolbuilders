@@ -1,6 +1,6 @@
 # Alder Pool & Landscape Co | Pool Contractor in Walnut Creek, CA | License #492439
 
-> CSLB license record for Alder Pool & Landscape Co, Walnut Creek: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Alder Pool & Landscape Co, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/walnut-creek/alder-pool-landscape-co-walnut-creek/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #492439 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=492439). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #492439 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=492439). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

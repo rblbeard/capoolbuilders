@@ -1,6 +1,6 @@
 # Blueridge Custom Pools | Pool Contractor in Vacaville, CA | License #582330
 
-> CSLB license record for Blueridge Custom Pools, Vacaville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blueridge Custom Pools, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/vacaville/blueridge-custom-pools-vacaville/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 6, 1989 (36 years)  
+First licensed| December 6, 1989 (37 years)  
 License expires| June 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #582330 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=582330). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #582330 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=582330). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

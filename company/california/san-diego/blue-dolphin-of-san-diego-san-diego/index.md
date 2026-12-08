@@ -1,6 +1,6 @@
 # Blue Dolphin of San Diego | Pool Contractor in San Diego, CA | License #727969
 
-> CSLB license record for Blue Dolphin of San Diego, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Dolphin of San Diego, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/blue-dolphin-of-san-diego-san-diego/
 
@@ -34,7 +34,7 @@ Phone on file| (858) 569-7198
 
   * [Blue Haven Pools & Spa](https://capoolbuilders.com/company/california/san-diego/blue-haven-pools-spa-san-diego/) · license #1011748
   * [C E Pools Inc](https://capoolbuilders.com/company/california/san-diego/c-e-pools-inc-san-diego/) · license #1106707
-  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904
+  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904 · suspended
   * [Cascade Pool's & Spa's](https://capoolbuilders.com/company/california/san-diego/cascade-pool-s-spa-s-san-diego/) · license #774207
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #727969 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=727969). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #727969 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=727969). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

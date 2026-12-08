@@ -1,6 +1,6 @@
 # Green Paradise Creation Inc | Pool Contractor in Encino, CA | License #1017683
 
-> CSLB license record for Green Paradise Creation Inc, Encino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Green Paradise Creation Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/encino/green-paradise-creation-inc-encino/
 
@@ -48,10 +48,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Encino
 
-  * [Leak Locators Inc](https://capoolbuilders.com/company/california/encino/leak-locators-inc-encino/) · license #606211
   * [Poolamedics](https://capoolbuilders.com/company/california/encino/poolamedics-encino/) · license #907618
   * [Schulte Jeff A](https://capoolbuilders.com/company/california/encino/schulte-jeff-a-encino/) · license #566080
   * [Sheetrit David](https://capoolbuilders.com/company/california/encino/sheetrit-david-encino/) · license #585195 · suspended
+  * [Val - Aire Pools Inc](https://capoolbuilders.com/company/california/encino/val-aire-pools-inc-encino/) · license #526117
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1017683 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1017683). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1017683 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1017683). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

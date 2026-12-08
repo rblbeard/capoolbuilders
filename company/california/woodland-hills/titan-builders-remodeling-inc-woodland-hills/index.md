@@ -1,6 +1,6 @@
 # Titan Builders & Remodeling Inc | Pool Contractor in Woodland Hills, CA | License #1002561
 
-> CSLB license record for Titan Builders & Remodeling Inc, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Titan Builders & Remodeling Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/titan-builders-remodeling-inc-woodland-hills/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| April 1, 2015 (11 years)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 25, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 25, 2027  
 Phone on file| (800) 991-2674  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJAbSRdLmewoARwLALtE_XV1g)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Y&M Brothers Design and Build](https://capoolbuilders.com/company/california/woodland-hills/y-m-brothers-design-and-build-woodland-hills/) · license #1147656
   * [Appealing Pools](https://capoolbuilders.com/company/california/woodland-hills/appealing-pools-woodland-hills/) · license #402998
   * [Blue Line Water Designs Inc](https://capoolbuilders.com/company/california/woodland-hills/blue-line-water-designs-inc-woodland-hills/) · license #946348
-  * [Crossroads Builders & Developers Inc](https://capoolbuilders.com/company/california/woodland-hills/crossroads-builders-developers-inc-woodland-hills/) · license #1125888
+  * [Craftworks Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/craftworks-builders-inc-woodland-hills/) · license #1128391
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1002561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1002561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1002561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1002561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

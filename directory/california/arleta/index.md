@@ -8,19 +8,21 @@ Source: https://capoolbuilders.com/directory/california/arleta/
 
 # Pool Builders in Arleta, CA
 
-3 contractors with a CSLB C-53 Swimming Pool license list a business address in Arleta (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+3 contractors with a CSLB C-53 Swimming Pool license list a business address in Arleta (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Arleta at a glance.** 1 of 3 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Arleta at a glance.** 1 of 3 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Berger Pool Plumbing Inc](https://capoolbuilders.com/company/california/arleta/berger-pool-plumbing-inc-arleta/)Active
 
 License #752692 · B, C-27, C-36, C-46, C-53 · licensed since 1998 · Corporation
 
-  * ### [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/)Active
+  * ### [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/)Suspended
 
 License #1009004 · C-53 · licensed since 2015 · Corporation
+
+License suspended: an unpaid judgment. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Merlin Pools](https://capoolbuilders.com/company/california/arleta/merlin-pools-arleta/)Active
 
@@ -47,4 +49,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Linkpro Builders | Pool Contractor in Dana Point, CA | License #1108495
 
-> CSLB license record for Linkpro Builders, Dana Point: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Linkpro Builders, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/dana-point/linkpro-builders-dana-point/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Nicholas Wayne Dedmon** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Ronald Wayne Dedmon** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-15 Flooring)
 
 
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1108495 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1108495). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1108495 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1108495). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

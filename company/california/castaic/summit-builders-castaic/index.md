@@ -1,6 +1,6 @@
 # Summit Builders | Pool Contractor in Castaic, CA | License #469846
 
-> CSLB license record for Summit Builders, Castaic: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Summit Builders, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/castaic/summit-builders-castaic/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/castaic/summit-builders-ca
 # Summit Builders
 
 Pool contractor in Castaic, Los Angeles County · CSLB license #469846 Active
+
+License renewal is due February 28, 2027.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #469846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=469846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #469846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=469846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

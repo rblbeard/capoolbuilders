@@ -1,6 +1,6 @@
 # Waterline Technologies Inc | Pool Contractor in Santa Ana, CA | License #263844
 
-> CSLB license record for Waterline Technologies Inc, Santa Ana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Waterline Technologies Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-ana/waterline-technologies-inc-santa-ana/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/santa-ana/waterline-techno
 
 Pool contractor in Santa Ana, Orange County · CSLB license #263844 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
 First licensed| July 2, 1970 (56 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Federated Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through July 1, 2027  
 Phone on file| (714) 564-9100  
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #263844 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=263844). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #263844 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=263844). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
-# Pool Builders in Mission Viejo, CA (16 Licensed) | CA Pool Builders
+# Pool Builders in Mission Viejo, CA (17 Licensed) | CA Pool Builders
 
-> 16 licensed C-53 pool contractors in Mission Viejo, California, with license status, bond and workers' comp from CSLB records.
+> 17 licensed C-53 pool contractors in Mission Viejo, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/mission-viejo/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/mission-viejo/
 
 # Pool Builders in Mission Viejo, CA
 
-16 contractors with a CSLB C-53 Swimming Pool license list a business address in Mission Viejo (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+17 contractors with a CSLB C-53 Swimming Pool license list a business address in Mission Viejo (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Mission Viejo at a glance.** 6 of 16 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 11 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Mission Viejo at a glance.** 6 of 17 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 11 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Blue Pacific Pools](https://capoolbuilders.com/company/california/mission-viejo/blue-pacific-pools-mission-viejo/)Active
 
@@ -72,6 +72,10 @@ License #553699 · C-27, C-53 · licensed since 1989 · Limited Liability
 
 License #1056393 · C-53, D-35 · licensed since 2019 · Limited Liability
 
+  * ### [Trueline Shotcrete Inc](https://capoolbuilders.com/company/california/mission-viejo/trueline-shotcrete-inc-mission-viejo/)Active
+
+License #1164338 · C-53 · licensed since 2026 · Corporation
+
   * ### [V I P Construction](https://capoolbuilders.com/company/california/mission-viejo/v-i-p-construction-mission-viejo/)Active
 
 License #664861 · B, C-53 · licensed since 1993 · Sole Owner
@@ -101,4 +105,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

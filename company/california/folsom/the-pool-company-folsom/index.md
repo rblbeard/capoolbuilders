@@ -1,6 +1,6 @@
 # The Pool Company | Pool Contractor in Folsom, CA | License #833275
 
-> CSLB license record for The Pool Company, Folsom: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for The Pool Company, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/folsom/the-pool-company-folsom/
 
@@ -20,7 +20,7 @@ Licenses held| C-8, C-53 Swimming Pool
 First licensed| March 2, 2004 (22 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through November 29, 2026  
+Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through November 29, 2027  
 Phone on file| (916) 882-0669  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #833275 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=833275). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #833275 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=833275). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

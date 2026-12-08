@@ -1,6 +1,6 @@
 # NXT Gen Pools Builds and Mods Inc | Pool Contractor in Indio, CA | License #1094102
 
-> CSLB license record for NXT Gen Pools Builds and Mods Inc, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for NXT Gen Pools Builds and Mods Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/nxt-gen-pools-builds-and-mods-inc-indio/
 
@@ -25,7 +25,8 @@ Phone on file| (760) 574-2400
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rene Leon** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Omar Alejandro Rodriguez** : Chief Executive Officer/President
 
 
 
@@ -33,8 +34,8 @@ Phone on file| (760) 574-2400
 
   * [Ojeda Gerardo](https://capoolbuilders.com/company/california/indio/ojeda-gerardo-indio/) · license #1128501
   * [Outdoor Pool & Spa Repairs](https://capoolbuilders.com/company/california/indio/outdoor-pool-spa-repairs-indio/) · license #1050546
+  * [Paradym Pools](https://capoolbuilders.com/company/california/indio/paradym-pools-indio/) · license #1165008
   * [Premium Pool Plaster Inc](https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/) · license #925614
-  * [Qian Kewen](https://capoolbuilders.com/company/california/indio/qian-kewen-indio/) · license #1088477
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1094102 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1094102). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1094102 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1094102). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

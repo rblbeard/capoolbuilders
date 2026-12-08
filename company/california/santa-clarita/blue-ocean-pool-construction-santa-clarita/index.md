@@ -1,6 +1,6 @@
 # Blue Ocean Pool Construction | Pool Contractor in Santa Clarita, CA | License #1081285
 
-> CSLB license record for Blue Ocean Pool Construction, Santa Clarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Ocean Pool Construction, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clarita/blue-ocean-pool-construction-santa-clarita/
 
@@ -25,16 +25,17 @@ Phone on file| (661) 542-7000
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Luis Miguel Garcia** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Yadira Garcia** : Officer
 
 
 
 ## Other pool builders in Santa Clarita
 
-  * [Brian's Pool Service](https://capoolbuilders.com/company/california/santa-clarita/brian-s-pool-service-santa-clarita/) · license #823951
   * [H2o Construction Inc](https://capoolbuilders.com/company/california/santa-clarita/h2o-construction-inc-santa-clarita/) · license #839228
   * [J D Construction](https://capoolbuilders.com/company/california/santa-clarita/j-d-construction-santa-clarita/) · license #883526
   * [Jerry Sanchez](https://capoolbuilders.com/company/california/santa-clarita/jerry-sanchez-santa-clarita/) · license #648508
+  * [M A Custom Pools Inc](https://capoolbuilders.com/company/california/santa-clarita/m-a-custom-pools-inc-santa-clarita/) · license #1067000
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1081285 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081285). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1081285 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081285). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

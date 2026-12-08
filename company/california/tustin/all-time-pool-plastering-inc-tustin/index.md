@@ -1,6 +1,6 @@
 # All Time Pool Plastering Inc | Pool Contractor in Tustin, CA | License #519783
 
-> CSLB license record for All Time Pool Plastering Inc, Tustin: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All Time Pool Plastering Inc, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tustin/all-time-pool-plastering-inc-tustin/
 
@@ -19,7 +19,7 @@ Business type| Corporation
 Licenses held| C-33 Painting, C-53 Swimming Pool  
 First licensed| October 23, 1987 (39 years)  
 License expires| January 31, 2028  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through August 1, 2027  
 Phone on file| (714) 590-2261  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJKRvenrMfSkMRWZGPpZb-uVA)  
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #519783 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=519783). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #519783 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=519783). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

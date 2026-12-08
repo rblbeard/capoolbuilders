@@ -1,6 +1,6 @@
 # Garys Pool Supplies LLC | Pool Contractor in Carlsbad, CA | License #1150639
 
-> CSLB license record for Garys Pool Supplies LLC, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Garys Pool Supplies LLC, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/garys-pool-supplies-llc-carlsbad/
 
@@ -31,7 +31,9 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kyle Richard Porterfield** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Samuel Jeffrey Bullock** : Officer
+  * **Pools SK** : LLC Member
 
 
 
@@ -53,7 +55,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Green Land Co](https://capoolbuilders.com/company/california/carlsbad/green-land-co-carlsbad/) · license #616929
   * [Hakenson Todd](https://capoolbuilders.com/company/california/carlsbad/hakenson-todd-carlsbad/) · license #921381
   * [KP Pools LLC](https://capoolbuilders.com/company/california/carlsbad/kp-pools-llc-carlsbad/) · license #1063945
-  * [Outdoor Living Landscape](https://capoolbuilders.com/company/california/carlsbad/outdoor-living-landscape-carlsbad/) · license #1141187
+  * [Kyzer Pools](https://capoolbuilders.com/company/california/carlsbad/kyzer-pools-carlsbad/) · license #1165563
 
 
 
@@ -77,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1150639 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1150639). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1150639 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1150639). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

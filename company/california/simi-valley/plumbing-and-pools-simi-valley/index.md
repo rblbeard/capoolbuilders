@@ -1,6 +1,6 @@
 # Plumbing and Pools | Pool Contractor in Simi Valley, CA | License #1111841
 
-> CSLB license record for Plumbing and Pools, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Plumbing and Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/plumbing-and-pools-simi-valley/
 
@@ -25,7 +25,8 @@ Phone on file| (805) 807-4521
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Seth Adam Lewis Morgan** : Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (C-36 Plumbing); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Jennifer Irene Morgan** : Officer
 
 
 
@@ -33,7 +34,7 @@ Phone on file| (805) 807-4521
 
   * [Pool and Spa Builder](https://capoolbuilders.com/company/california/simi-valley/pool-and-spa-builder-simi-valley/) · license #1140914
   * [Prime Builders and Landscaping](https://capoolbuilders.com/company/california/simi-valley/prime-builders-and-landscaping-simi-valley/) · license #756813
-  * [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/) · license #610398
+  * [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/) · license #610398 · suspended
   * [Ryan Salinas Pools](https://capoolbuilders.com/company/california/simi-valley/ryan-salinas-pools-simi-valley/) · license #1052614
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1111841 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111841). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1111841 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111841). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

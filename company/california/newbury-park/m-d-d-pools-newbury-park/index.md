@@ -1,6 +1,6 @@
 # M D & D Pools | Pool Contractor in Newbury Park, CA | License #1009289
 
-> CSLB license record for M D & D Pools, Newbury Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M D & D Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newbury-park/m-d-d-pools-newbury-park/
 
@@ -17,10 +17,10 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 1, 2015 (10 years)  
+First licensed| December 1, 2015 (11 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 1, 2027  
 Phone on file| (805) 857-0580  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1009289 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009289). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1009289 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009289). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

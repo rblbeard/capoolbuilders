@@ -1,6 +1,6 @@
 # Melo's Pools LLC | Pool Contractor in Bakersfield, CA | License #1163678
 
-> CSLB license record for Melo's Pools LLC, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Melo's Pools LLC, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/melo-s-pools-llc-bakersfield/
 
@@ -29,14 +29,14 @@ Phone on file| (661) 282-6077
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Brock Devin Melo** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Bakersfield
 
   * [Mitchell Kari Michele](https://capoolbuilders.com/company/california/bakersfield/mitchell-kari-michele-bakersfield/) · license #678342
-  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491
+  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491 · suspended
   * [Monji Landscape Companies](https://capoolbuilders.com/company/california/bakersfield/monji-landscape-companies-bakersfield/) · license #525512
   * [Nevergreen Pools and Construction Services](https://capoolbuilders.com/company/california/bakersfield/nevergreen-pools-and-construction-services-bakersfield/) · license #738063
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1163678 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163678). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1163678 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163678). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

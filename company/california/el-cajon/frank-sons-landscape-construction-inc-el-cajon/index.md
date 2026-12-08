@@ -1,6 +1,6 @@
 # Frank & Sons Landscape Construction Inc | Pool Contractor in El Cajon, CA | License #735014
 
-> CSLB license record for Frank & Sons Landscape Construction Inc, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Frank & Sons Landscape Construction Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/frank-sons-landscape-construction-inc-el-cajon/
 
@@ -37,7 +37,7 @@ Phone on file| (619) 843-3750
   * [GM Pools](https://capoolbuilders.com/company/california/el-cajon/gm-pools-el-cajon/) · license #1035577
   * [Gardner Outdoor and Pool Remodeling](https://capoolbuilders.com/company/california/el-cajon/gardner-outdoor-and-pool-remodeling-el-cajon/) · license #896061
   * [Gaxiola Pools Inc](https://capoolbuilders.com/company/california/el-cajon/gaxiola-pools-inc-el-cajon/) · license #1147658
-  * [Nish Landscaping Inc](https://capoolbuilders.com/company/california/el-cajon/nish-landscaping-inc-el-cajon/) · license #869233
+  * [Jpayan Pool Consultants](https://capoolbuilders.com/company/california/el-cajon/jpayan-pool-consultants-el-cajon/) · license #738950
 
 
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #735014 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=735014). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #735014 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=735014). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

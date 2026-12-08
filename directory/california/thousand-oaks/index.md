@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/thousand-oaks/
 
 16 contractors with a CSLB C-53 Swimming Pool license list a business address in Thousand Oaks (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Thousand Oaks at a glance.** 9 of 16 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 12 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Thousand Oaks at a glance.** 9 of 16 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 12 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Allstate Pools & Spas](https://capoolbuilders.com/company/california/thousand-oaks/allstate-pools-spas-thousand-oaks/)Active
 
@@ -99,4 +99,4 @@ More builders nearby: [all of Ventura County](https://capoolbuilders.com/directo
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

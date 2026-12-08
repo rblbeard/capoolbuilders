@@ -8,27 +8,31 @@ Source: https://capoolbuilders.com/directory/california/tracy/
 
 # Pool Builders in Tracy, CA
 
-11 contractors with a CSLB C-53 Swimming Pool license list a business address in Tracy (San Joaquin County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+11 contractors with a CSLB C-53 Swimming Pool license list a business address in Tracy (San Joaquin County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Tracy at a glance.** 3 of 11 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 1 for ten years or more, and 5 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Black Stone River Pools Inc](https://capoolbuilders.com/company/california/tracy/black-stone-river-pools-inc-tracy/)Active
 
 License #1100174 · C-53 · licensed since 2023 · Corporation
 
-  * ### [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/)Active
+  * ### [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/)Suspended
 
 License #1148675 · C-53 · licensed since 2026 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Est Pools](https://capoolbuilders.com/company/california/tracy/est-pools-tracy/)Active
 
 License #1154984 · C-53 · licensed since 2026 · Sole Owner
 
-  * ### [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/)Active
+  * ### [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/)Suspended
 
 License #1059044 · C-53 · licensed since 2019 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Jalisco Pool Plumbing](https://capoolbuilders.com/company/california/tracy/jalisco-pool-plumbing-tracy/)Active
 
@@ -79,4 +83,4 @@ More builders nearby: [all of San Joaquin County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Pool Brigade | Pool Contractor in Riverside, CA | License #721659
 
-> CSLB license record for Pool Brigade, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Brigade, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/pool-brigade-riverside/
 
@@ -33,7 +33,7 @@ Phone on file| (951) 268-9025
 
   * [Pro Rank Pools](https://capoolbuilders.com/company/california/riverside/pro-rank-pools-riverside/) · license #1084265
   * [QS Construction Inc](https://capoolbuilders.com/company/california/riverside/qs-construction-inc-riverside/) · license #1021012
-  * [Riverview Pools](https://capoolbuilders.com/company/california/riverside/riverview-pools-riverside/) · license #1124917 · suspended
+  * [Riverview Pools](https://capoolbuilders.com/company/california/riverside/riverview-pools-riverside/) · license #1124917
   * [S & E Re-bar Inc](https://capoolbuilders.com/company/california/riverside/s-e-re-bar-inc-riverside/) · license #1002337
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #721659 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721659). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #721659 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721659). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

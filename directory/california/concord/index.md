@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/concord/
 
 # Pool Builders in Concord, CA
 
-8 contractors with a CSLB C-53 Swimming Pool license list a business address in Concord (Contra Costa County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+8 contractors with a CSLB C-53 Swimming Pool license list a business address in Concord (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Concord at a glance.** 7 of 8 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 5 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Ace Pool Service Inc](https://capoolbuilders.com/company/california/concord/ace-pool-service-inc-concord/)Active
 
@@ -30,11 +30,9 @@ License #816824 · C-53 · licensed since 2003 · Limited Liability
 
 License #1121687 · C-53 · licensed since 2024 · Sole Owner
 
-  * ### [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/)Suspended
+  * ### [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/)Active
 
 License #681549 · C-36, C-53 · licensed since 1993 · Limited Liability
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [King's Pools](https://capoolbuilders.com/company/california/concord/king-s-pools-concord/)Active
 
@@ -69,4 +67,4 @@ More builders nearby: [all of Contra Costa County](https://capoolbuilders.com/di
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

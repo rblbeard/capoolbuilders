@@ -1,6 +1,6 @@
 # Synergy Pools Inc | Pool Contractor in Granite Bay, CA | License #1131871
 
-> CSLB license record for Synergy Pools Inc, Granite Bay: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Synergy Pools Inc, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/granite-bay/synergy-pools-inc-granite-bay/
 
@@ -31,7 +31,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jaime JR Chavez** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Brendan James Gecik** : Chief Executive Officer/President
 
 
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1131871 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1131871). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1131871 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1131871). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

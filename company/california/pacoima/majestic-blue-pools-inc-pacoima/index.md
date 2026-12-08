@@ -1,6 +1,6 @@
 # Majestic Blue Pools Inc | Pool Contractor in Pacoima, CA | License #1146515
 
-> CSLB license record for Majestic Blue Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Majestic Blue Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/majestic-blue-pools-inc-pacoima/
 
@@ -17,7 +17,7 @@ License first issued November 19, 2025, less than two years ago.
 Business type| Corporation  
 ---|---  
 Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool  
-First licensed| November 19, 2025 (less than 1 year)  
+First licensed| November 19, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through November 5, 2027  
@@ -27,7 +27,9 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Luis Antillon** : Qualifier (RMO) (C-35 Lathing and Plastering)
+  * **Mendoza Cristian Bencomo** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Escarcega Cristela E Mendoza** : Officer
 
 
 
@@ -36,7 +38,7 @@ Google listing matched to this license by the same name and city; check that it 
   * [PG Pools & Construction Corp](https://capoolbuilders.com/company/california/pacoima/pg-pools-construction-corp-pacoima/) · license #1147872
   * [Pedro Gonzalez Pools & Construction](https://capoolbuilders.com/company/california/pacoima/pedro-gonzalez-pools-construction-pacoima/) · license #1058560
   * [Plascencia Pools & Landscaping](https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/) · license #790546
-  * [R and D Pools](https://capoolbuilders.com/company/california/pacoima/r-and-d-pools-pacoima/) · license #1129186
+  * [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/) · license #1125769
 
 
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146515 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146515). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146515 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146515). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Emerald Pools | Pool Contractor in Chico, CA | License #940299
 
-> CSLB license record for Emerald Pools, Chico: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Emerald Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/chico/emerald-pools-chico/
 
@@ -19,7 +19,7 @@ CSLB record: a disciplinary bond was on this license from December 15, 2014 to J
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 23, 2009 (16 years)  
+First licensed| November 23, 2009 (17 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Omaha National Casualty Company, through May 1, 2027  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #940299 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940299). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #940299 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940299). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

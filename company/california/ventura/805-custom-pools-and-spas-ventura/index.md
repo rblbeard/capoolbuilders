@@ -1,6 +1,6 @@
 # 805 Custom Pools and Spas | Pool Contractor in Ventura, CA | License #1128900
 
-> CSLB license record for 805 Custom Pools and Spas, Ventura: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for 805 Custom Pools and Spas, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ventura/805-custom-pools-and-spas-ventura/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/ventura/805-custom-pools-a
 # 805 Custom Pools and Spas
 
 Pool contractor in Ventura, Ventura County · CSLB license #1128900 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,14 +20,14 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 8, 2024 (2 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 798-7507  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kai Stephen Fowler** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -37,8 +35,8 @@ Phone on file| (805) 798-7507
 
   * [Aqua Creations](https://capoolbuilders.com/company/california/ventura/aqua-creations-ventura/) · license #640625
   * [Azure Kai Pools Inc](https://capoolbuilders.com/company/california/ventura/azure-kai-pools-inc-ventura/) · license #405468
+  * [California Pools](https://capoolbuilders.com/company/california/ventura/california-pools-ventura/) · license #1097674
   * [Coastal Pools and Spas](https://capoolbuilders.com/company/california/ventura/coastal-pools-and-spas-ventura/) · license #544542
-  * [Epik Masonry & Concrete Inc](https://capoolbuilders.com/company/california/ventura/epik-masonry-concrete-inc-ventura/) · license #948281
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128900 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128900). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128900 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128900). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

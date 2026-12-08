@@ -1,6 +1,6 @@
 # Dream Pool Design | Pool Contractor in Valley Village, CA | License #1149510
 
-> CSLB license record for Dream Pool Design, Valley Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dream Pool Design, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-village/dream-pool-design-valley-village/
 
@@ -29,7 +29,7 @@ Phone on file| (310) 980-1212
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Samiei Ali Vadjed** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1149510 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149510). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1149510 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149510). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # All America's Pool Service and Repairs | Pool Contractor in Mecca, CA | License #1104692
 
-> CSLB license record for All America's Pool Service and Repairs, Mecca: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All America's Pool Service and Repairs, Mecca: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mecca/all-america-s-pool-service-and-repairs-mecca/
 
@@ -25,7 +25,7 @@ Phone on file| (760) 883-0964
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adrian Herrera** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -47,4 +47,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1104692 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1104692). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1104692 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1104692). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

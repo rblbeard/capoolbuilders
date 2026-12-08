@@ -1,6 +1,6 @@
 # Pacwest Construction and Engineering Inc | Pool Contractor in Lake Elsinore, CA | License #859034
 
-> CSLB license record for Pacwest Construction and Engineering Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacwest Construction and Engineering Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-elsinore/pacwest-construction-and-engineering-inc-lake-elsinore/
 
@@ -20,7 +20,7 @@ Licenses held| A General Engineering, B General Building, C-53 Swimming Pool
 First licensed| May 18, 2005 (21 years)  
 License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through February 1, 2027  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through February 1, 2028  
 Phone on file| (951) 694-1199  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #859034 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=859034). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #859034 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=859034). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

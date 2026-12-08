@@ -1,6 +1,6 @@
 # Pacific Outdoor Living | Pool Contractor in Sun Valley, CA | License #715731
 
-> CSLB license record for Pacific Outdoor Living, Sun Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific Outdoor Living, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sun-valley/pacific-outdoor-living-sun-valley/
 
@@ -17,10 +17,10 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool, D-06 Concrete Related Services  
-First licensed| November 29, 1995 (30 years)  
+First licensed| November 29, 1995 (31 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, Bitco General Insurance Corporation, through November 15, 2026  
+Workers' comp| Workers' Compensation Insurance, Bitco General Insurance Corporation, through November 15, 2027  
 Phone on file| (818) 244-4000  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJC_XGEBeUwoARX5R-V05FZ1A)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
@@ -57,7 +57,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [R A Y ' S Pool Plastering Inc](https://capoolbuilders.com/company/california/sun-valley/r-a-y-s-pool-plastering-inc-sun-valley/) · license #916889
   * [S B W Pools Inc](https://capoolbuilders.com/company/california/sun-valley/s-b-w-pools-inc-sun-valley/) · license #960525
   * [S B W Semco Inc](https://capoolbuilders.com/company/california/sun-valley/s-b-w-semco-inc-sun-valley/) · license #1027701
-  * [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/) · license #1146928
+  * [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/) · license #1146928 · suspended
 
 
 
@@ -81,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #715731 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=715731). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #715731 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=715731). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

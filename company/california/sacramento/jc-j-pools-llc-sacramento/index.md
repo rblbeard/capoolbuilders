@@ -1,6 +1,6 @@
 # JC&J Pools LLC | Pool Contractor in Sacramento, CA | License #1125964
 
-> CSLB license record for JC&J Pools LLC, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JC&J Pools LLC, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/jc-j-pools-llc-sacramento/
 
@@ -25,16 +25,17 @@ Phone on file| (916) 730-7973
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Sotelo Victor Manuel Contreras** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Sotelo Hector Ivan Contreras** : LLC Member
 
 
 
 ## Other pool builders in Sacramento
 
   * [Legacy Pool & Spa Repair](https://capoolbuilders.com/company/california/sacramento/legacy-pool-spa-repair-sacramento/) · license #1087743
+  * [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/) · license #814159
   * [Pato Steel Pools Construction Inc](https://capoolbuilders.com/company/california/sacramento/pato-steel-pools-construction-inc-sacramento/) · license #1092435
   * [Proscapes Design Pool Landscape](https://capoolbuilders.com/company/california/sacramento/proscapes-design-pool-landscape-sacramento/) · license #852590
-  * [Rushford Pools Concrete and Landscape Construction](https://capoolbuilders.com/company/california/sacramento/rushford-pools-concrete-and-landscape-construction-sacramento/) · license #1003834
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1125964 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1125964). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1125964 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1125964). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

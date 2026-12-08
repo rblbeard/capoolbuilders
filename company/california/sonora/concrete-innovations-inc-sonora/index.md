@@ -1,6 +1,6 @@
 # Concrete Innovations Inc | Pool Contractor in Sonora, CA | License #606674
 
-> CSLB license record for Concrete Innovations Inc, Sonora: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Concrete Innovations Inc, Sonora: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sonora/concrete-innovations-inc-sonora/
 
@@ -17,7 +17,7 @@ CSLB record: a disciplinary bond was on this license from October 16, 2020 to No
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool  
-First licensed| November 19, 1990 (35 years)  
+First licensed| November 19, 1990 (36 years)  
 License expires| May 31, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through March 4, 2027  
@@ -51,4 +51,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #606674 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=606674). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #606674 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=606674). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

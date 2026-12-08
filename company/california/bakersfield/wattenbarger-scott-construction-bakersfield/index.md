@@ -1,6 +1,6 @@
 # Wattenbarger Scott Construction | Pool Contractor in Bakersfield, CA | License #663886
 
-> CSLB license record for Wattenbarger Scott Construction, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Wattenbarger Scott Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/wattenbarger-scott-construction-bakersfield/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/bakersfield/wattenbarger-s
 # Wattenbarger Scott Construction
 
 Pool contractor in Bakersfield, Kern County · CSLB license #663886 Active
+
+License renewal is due February 28, 2027.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #663886 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=663886). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #663886 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=663886). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

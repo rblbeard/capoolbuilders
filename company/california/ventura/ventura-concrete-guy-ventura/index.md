@@ -1,6 +1,6 @@
 # Ventura Concrete Guy | Pool Contractor in Ventura, CA | License #746751
 
-> CSLB license record for Ventura Concrete Guy, Ventura: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ventura Concrete Guy, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ventura/ventura-concrete-guy-ventura/
 
@@ -36,7 +36,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [805 Custom Pools and Spas](https://capoolbuilders.com/company/california/ventura/805-custom-pools-and-spas-ventura/) · license #1128900
   * [Aqua Creations](https://capoolbuilders.com/company/california/ventura/aqua-creations-ventura/) · license #640625
   * [Azure Kai Pools Inc](https://capoolbuilders.com/company/california/ventura/azure-kai-pools-inc-ventura/) · license #405468
-  * [Coastal Pools and Spas](https://capoolbuilders.com/company/california/ventura/coastal-pools-and-spas-ventura/) · license #544542
+  * [California Pools](https://capoolbuilders.com/company/california/ventura/california-pools-ventura/) · license #1097674
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #746751 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=746751). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #746751 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=746751). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

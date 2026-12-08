@@ -1,6 +1,6 @@
 # Piedrasanta Pools | Pool Contractor in Cathedral City, CA | License #1074996
 
-> CSLB license record for Piedrasanta Pools, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Piedrasanta Pools, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/piedrasanta-pools-cathedral-city/
 
@@ -27,7 +27,7 @@ Phone on file| (760) 880-7403
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Piedrasanta Eymi Paola Hernandez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -35,8 +35,8 @@ Phone on file| (760) 880-7403
 
   * [Pinnacle Pool Scapes](https://capoolbuilders.com/company/california/cathedral-city/pinnacle-pool-scapes-cathedral-city/) · license #1133477
   * [Poolco](https://capoolbuilders.com/company/california/cathedral-city/poolco-cathedral-city/) · license #1126915
-  * [Xpress Pool Plaster - A Partnership](https://capoolbuilders.com/company/california/cathedral-city/xpress-pool-plaster-a-partnership-cathedral-city/) · license #1128845
   * [Abel's Pools](https://capoolbuilders.com/company/california/cathedral-city/abel-s-pools-cathedral-city/) · license #1042608
+  * [Alvarez Arturo](https://capoolbuilders.com/company/california/cathedral-city/alvarez-arturo-cathedral-city/) · license #1132707
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1074996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1074996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

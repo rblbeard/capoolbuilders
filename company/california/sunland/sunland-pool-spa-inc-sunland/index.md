@@ -1,6 +1,6 @@
 # Sunland Pool & Spa Inc | Pool Contractor in Sunland, CA | License #1128852
 
-> CSLB license record for Sunland Pool & Spa Inc, Sunland: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sunland Pool & Spa Inc, Sunland: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sunland/sunland-pool-spa-inc-sunland/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/sunland/sunland-pool-spa-i
 # Sunland Pool & Spa Inc
 
 Pool contractor in Sunland, Los Angeles County · CSLB license #1128852 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,14 +20,15 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 7, 2024 (2 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (818) 814-0209  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Torres Jonathan Antonio Alvarado** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Yenilay Alvarado** : Officer
 
 
 
@@ -59,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128852 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128852). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128852 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128852). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

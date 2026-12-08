@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/rancho-cordova/
 
 # Pool Builders in Rancho Cordova, CA
 
-13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cordova (Sacramento County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cordova (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Rancho Cordova at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 11 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [B&M Civil LLC](https://capoolbuilders.com/company/california/rancho-cordova/b-m-civil-llc-rancho-cordova/)Active
 
@@ -30,11 +30,9 @@ License #622527 · C-53, D-35 · licensed since 1991 · Corporation
 
 License #932283 · C-53 · licensed since 2009 · Limited Liability
 
-  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Suspended
+  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Active
 
 License #1052415 · C-53 · licensed since 2019 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Premier Pools Sacramento LLC](https://capoolbuilders.com/company/california/rancho-cordova/premier-pools-sacramento-llc-rancho-cordova/)Active
 
@@ -91,4 +89,4 @@ More builders nearby: [all of Sacramento County](https://capoolbuilders.com/dire
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,4 +1,4 @@
-# Pool Builders in Ventura County (133 Licensed) | CA Pool Builders
+# Pool Builders in Ventura County (134 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Ventura County, California, by city, from CSLB records.
 
@@ -8,13 +8,13 @@ Source: https://capoolbuilders.com/directory/california/ventura-county/
 
 # Pool Builders in Ventura County
 
-133 contractors with a C-53 Swimming Pool license list a Ventura County business address. 3 are suspended right now.
+134 contractors with a C-53 Swimming Pool license list a Ventura County business address. 3 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**133** licensed pool contractors
+**134** licensed pool contractors
 
-**130** active
+**131** active
 
 **3** suspended
 
@@ -22,13 +22,13 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
 
 ## Cities
 
-  * [Simi Valley40 builders](https://capoolbuilders.com/directory/california/simi-valley/)
+  * [Simi Valley41 builders](https://capoolbuilders.com/directory/california/simi-valley/)
   * [Newbury Park17 builders](https://capoolbuilders.com/directory/california/newbury-park/)
   * [Thousand Oaks16 builders](https://capoolbuilders.com/directory/california/thousand-oaks/)
   * [Westlake Village14 builders](https://capoolbuilders.com/directory/california/westlake-village/)
+  * [Ventura12 builders](https://capoolbuilders.com/directory/california/ventura/)
   * [Camarillo12 builders](https://capoolbuilders.com/directory/california/camarillo/)
-  * [Ventura11 builders](https://capoolbuilders.com/directory/california/ventura/)
-  * [Moorpark10 builders](https://capoolbuilders.com/directory/california/moorpark/)
+  * [Moorpark9 builders](https://capoolbuilders.com/directory/california/moorpark/)
   * [Santa Paula4 builders](https://capoolbuilders.com/directory/california/santa-paula/)
   * [Oxnard3 builders](https://capoolbuilders.com/directory/california/oxnard/)
 

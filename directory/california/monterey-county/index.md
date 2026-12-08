@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/monterey-county/
 
 6 contractors with a C-53 Swimming Pool license list a Monterey County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **6** licensed pool contractors
 

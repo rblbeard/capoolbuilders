@@ -1,6 +1,6 @@
 # Tuscany Construction Co | Pool Contractor in Costa Mesa, CA | License #494601
 
-> CSLB license record for Tuscany Construction Co, Costa Mesa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tuscany Construction Co, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/costa-mesa/tuscany-construction-co-costa-mesa/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Costa Mesa
 
   * [Artisan Outdoor and Solena Landscape Co](https://capoolbuilders.com/company/california/costa-mesa/artisan-outdoor-and-solena-landscape-co-costa-mesa/) · license #623523
-  * [Berge Pools](https://capoolbuilders.com/company/california/costa-mesa/berge-pools-costa-mesa/) · license #717017
+  * [Backbay Custom Pools](https://capoolbuilders.com/company/california/costa-mesa/backbay-custom-pools-costa-mesa/) · license #813938
   * [Casa Building Corp](https://capoolbuilders.com/company/california/costa-mesa/casa-building-corp-costa-mesa/) · license #1132534
   * [Coastline Pools](https://capoolbuilders.com/company/california/costa-mesa/coastline-pools-costa-mesa/) · license #1082075
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #494601 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=494601). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #494601 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=494601). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

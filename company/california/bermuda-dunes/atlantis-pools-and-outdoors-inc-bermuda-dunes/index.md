@@ -1,6 +1,6 @@
 # Atlantis Pools and Outdoors Inc | Pool Contractor in Bermuda Dunes, CA | License #1098611
 
-> CSLB license record for Atlantis Pools and Outdoors Inc, Bermuda Dunes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Atlantis Pools and Outdoors Inc, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bermuda-dunes/atlantis-pools-and-outdoors-inc-bermuda-dunes/
 
@@ -10,11 +10,9 @@ Source: https://capoolbuilders.com/company/california/bermuda-dunes/atlantis-poo
 
 Pool contractor in Bermuda Dunes, Riverside County · CSLB license #1098611 Active
 
-License renewal is due November 30, 2026.
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
-
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
 
@@ -22,16 +20,16 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 8, 2022 (4 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, Sequoia Insurance Company, through November 19, 2027  
 Phone on file| (760) 870-8468  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJzx1rXBvuTyYR2qQlcjcVguI)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jesus Torres** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -56,7 +54,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Bermuda Dunes
 
-  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341
+  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341 · suspended
   * [C & M Pools Inc](https://capoolbuilders.com/company/california/bermuda-dunes/c-m-pools-inc-bermuda-dunes/) · license #838188
   * [Desert Pool and Turf](https://capoolbuilders.com/company/california/bermuda-dunes/desert-pool-and-turf-bermuda-dunes/) · license #1045465
   * [G J M Pools](https://capoolbuilders.com/company/california/bermuda-dunes/g-j-m-pools-bermuda-dunes/) · license #1045787
@@ -83,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1098611 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098611). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1098611 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098611). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

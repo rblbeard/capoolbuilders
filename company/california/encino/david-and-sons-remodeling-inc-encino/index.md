@@ -1,6 +1,6 @@
 # David and Sons Remodeling Inc | Pool Contractor in Encino, CA | License #1035864
 
-> CSLB license record for David and Sons Remodeling Inc, Encino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for David and Sons Remodeling Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/encino/david-and-sons-remodeling-inc-encino/
 
@@ -29,16 +29,18 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Etamar Israel Sheetrit** : Officer
+  * **Joseph Ma Sheetrit** : Officer
+  * **David Sheetrit** : Qualifier (RMO) (A General Engineering); Qualifier (RMO) (B General Building); Qualifier (RMO) (C-10 Electrical); Qualifier (RMO) (C-16 Fire Protection); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Encino
 
   * [Green Paradise Creation Inc](https://capoolbuilders.com/company/california/encino/green-paradise-creation-inc-encino/) · license #1017683
-  * [Leak Locators Inc](https://capoolbuilders.com/company/california/encino/leak-locators-inc-encino/) · license #606211
   * [Poolamedics](https://capoolbuilders.com/company/california/encino/poolamedics-encino/) · license #907618
   * [Schulte Jeff A](https://capoolbuilders.com/company/california/encino/schulte-jeff-a-encino/) · license #566080
+  * [Sheetrit David](https://capoolbuilders.com/company/california/encino/sheetrit-david-encino/) · license #585195 · suspended
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1035864 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1035864). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1035864 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1035864). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Kurts Pools | Pool Contractor in Poway, CA | License #1068115
 
-> CSLB license record for Kurts Pools, Poway: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kurts Pools, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/poway/kurts-pools-poway/
 
@@ -27,7 +27,7 @@ Phone on file| (858) 922-6113
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kurt Douglas Vitrano** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1068115 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068115). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1068115 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068115). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

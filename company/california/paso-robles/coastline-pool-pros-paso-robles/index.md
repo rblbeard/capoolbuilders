@@ -1,6 +1,6 @@
 # Coastline Pool Pros | Pool Contractor in Paso Robles, CA | License #700555
 
-> CSLB license record for Coastline Pool Pros, Paso Robles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coastline Pool Pros, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paso-robles/coastline-pool-pros-paso-robles/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/paso-robles/coastline-pool
 
 Pool contractor in Paso Robles, San Luis Obispo County · CSLB license #700555 Active
 
-License renewal is due December 31, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 21, 1994 (31 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pacific Compensation Insurance Company, through August 20, 2027  
 Phone on file| (805) 239-8230  
@@ -77,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #700555 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=700555). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #700555 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=700555). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Clear Choice Pool Company Inc | Pool Contractor in Palmdale, CA | License #1086270
 
-> CSLB license record for Clear Choice Pool Company Inc, Palmdale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Clear Choice Pool Company Inc, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palmdale/clear-choice-pool-company-inc-palmdale/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kyle Garrett Fowzer** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -55,7 +55,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Encore Pools and Waterscapes](https://capoolbuilders.com/company/california/palmdale/encore-pools-and-waterscapes-palmdale/) · license #963087
   * [Greencraft Creations Builders](https://capoolbuilders.com/company/california/palmdale/greencraft-creations-builders-palmdale/) · license #1146221
   * [Herrera Luis Rick](https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick-palmdale/) · license #892348
-  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523 · suspended
+  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523
 
 
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1086270 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1086270). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1086270 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1086270). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

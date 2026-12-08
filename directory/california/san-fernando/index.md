@@ -1,6 +1,6 @@
-# Pool Builders in San Fernando, CA (7 Licensed) | CA Pool Builders
+# Pool Builders in San Fernando, CA (6 Licensed) | CA Pool Builders
 
-> 7 licensed C-53 pool contractors in San Fernando, California, with license status, bond and workers' comp from CSLB records.
+> 6 licensed C-53 pool contractors in San Fernando, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/san-fernando/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/san-fernando/
 
 # Pool Builders in San Fernando, CA
 
-7 contractors with a CSLB C-53 Swimming Pool license list a business address in San Fernando (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in San Fernando (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**San Fernando at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**San Fernando at a glance.** 5 of 6 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 2 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [American Pool Plastering](https://capoolbuilders.com/company/california/san-fernando/american-pool-plastering-san-fernando/)Active
 
@@ -25,10 +25,6 @@ License #1036991 · C-27, C-53, D-35 · licensed since 2018 · Corporation
   * ### [DLS Pools Inc](https://capoolbuilders.com/company/california/san-fernando/dls-pools-inc-san-fernando/)Active
 
 License #1122016 · A, B, C-8, C-36, C-53 · licensed since 2024 · Corporation
-
-  * ### [Ice General Builder Inc](https://capoolbuilders.com/company/california/san-fernando/ice-general-builder-inc-san-fernando/)Active
-
-License #696333 · A, B, C-8, C-36, C-53 · licensed since 1994 · Corporation
 
   * ### [Inspiration Pool Plastering, Inc](https://capoolbuilders.com/company/california/san-fernando/inspiration-pool-plastering-inc-san-fernando/)Active
 
@@ -65,4 +61,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

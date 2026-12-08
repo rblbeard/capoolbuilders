@@ -1,6 +1,6 @@
 # Diaz Pools | Pool Contractor in Sylmar, CA | License #1081383
 
-> CSLB license record for Diaz Pools, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Diaz Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/diaz-pools-sylmar/
 
@@ -27,14 +27,14 @@ Phone on file| (818) 962-3069
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rogelio Ramos Diaz** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Sylmar
 
   * [Dynamic Construction Pools & Spas](https://capoolbuilders.com/company/california/sylmar/dynamic-construction-pools-spas-sylmar/) · license #652598
-  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638
+  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638 · suspended
   * [Empire Luxury Pools](https://capoolbuilders.com/company/california/sylmar/empire-luxury-pools-sylmar/) · license #1120596
   * [G M Gutierrez Construction Company Inc](https://capoolbuilders.com/company/california/sylmar/g-m-gutierrez-construction-company-inc-sylmar/) · license #945894
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1081383 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081383). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1081383 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081383). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

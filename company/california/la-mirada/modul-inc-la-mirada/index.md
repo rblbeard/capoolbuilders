@@ -1,6 +1,6 @@
 # Modul Inc | Pool Contractor in La Mirada, CA | License #1149959
 
-> CSLB license record for Modul Inc, La Mirada: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Modul Inc, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-mirada/modul-inc-la-mirada/
 
@@ -29,12 +29,13 @@ Phone on file| (949) 441-8225
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Malkiel Josue Nieves** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in La Mirada
 
+  * [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/la-mirada/pacific-breeze-building-solutions-inc-la-mirada/) · license #1019675
   * [A To Z Pools](https://capoolbuilders.com/company/california/la-mirada/a-to-z-pools-la-mirada/) · license #1067185
   * [Fonseca Pool Builders](https://capoolbuilders.com/company/california/la-mirada/fonseca-pool-builders-la-mirada/) · license #916008
   * [M J_the Pool Guy](https://capoolbuilders.com/company/california/la-mirada/m-j-the-pool-guy-la-mirada/) · license #1023178
@@ -61,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1149959 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149959). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1149959 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149959). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

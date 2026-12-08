@@ -1,6 +1,6 @@
 # Deed's Pools | Pool Contractor in North Hollywood, CA | License #1036304
 
-> CSLB license record for Deed's Pools, North Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Deed's Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/north-hollywood/deed-s-pools-north-hollywood/
 
@@ -27,7 +27,7 @@ Phone on file| (818) 535-8503
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Demesio Lopez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1036304 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1036304). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1036304 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1036304). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

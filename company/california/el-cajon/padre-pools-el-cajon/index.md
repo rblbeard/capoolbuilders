@@ -1,6 +1,6 @@
 # Padre Pools | Pool Contractor in El Cajon, CA | License #347179
 
-> CSLB license record for Padre Pools, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Padre Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/padre-pools-el-cajon/
 
@@ -33,10 +33,10 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in El Cajon
 
-  * [Payan Pool Service Inc](https://capoolbuilders.com/company/california/el-cajon/payan-pool-service-inc-el-cajon/) · license #738950
   * [Plunge Pools West Inc](https://capoolbuilders.com/company/california/el-cajon/plunge-pools-west-inc-el-cajon/) · license #1163050
   * [Quality Pools](https://capoolbuilders.com/company/california/el-cajon/quality-pools-el-cajon/) · license #1098164
   * [Reyes Waterfall Landscaping](https://capoolbuilders.com/company/california/el-cajon/reyes-waterfall-landscaping-el-cajon/) · license #1025438
+  * [SD Cali Pools](https://capoolbuilders.com/company/california/el-cajon/sd-cali-pools-el-cajon/) · license #1078209
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #347179 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=347179). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #347179 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=347179). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

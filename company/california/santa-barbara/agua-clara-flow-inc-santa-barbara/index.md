@@ -1,6 +1,6 @@
 # Agua Clara Flow Inc | Pool Contractor in Santa Barbara, CA | License #1068204
 
-> CSLB license record for Agua Clara Flow Inc, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Agua Clara Flow Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/agua-clara-flow-inc-santa-barbara/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ana Lilia Vera** : Officer
+  * **Alejandro Vera** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1068204 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068204). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1068204 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068204). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

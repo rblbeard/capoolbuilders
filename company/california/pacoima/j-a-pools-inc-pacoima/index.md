@@ -1,6 +1,6 @@
 # J & A Pools Inc | Pool Contractor in Pacoima, CA | License #1083573
 
-> CSLB license record for J & A Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J & A Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/j-a-pools-inc-pacoima/
 
@@ -20,12 +20,13 @@ Licenses held| C-53 Swimming Pool
 First licensed| November 9, 2021 (5 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through October 9, 2026  
+Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through October 9, 2027  
 Phone on file| (818) 291-3794  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Martinez Jose A Espindola** : Officer
+  * **Hernandez Esperanza Reynosa** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -33,7 +34,7 @@ Phone on file| (818) 291-3794
 
   * [Jimenez Javier](https://capoolbuilders.com/company/california/pacoima/jimenez-javier-pacoima/) · license #1072425
   * [L C Pools](https://capoolbuilders.com/company/california/pacoima/l-c-pools-pacoima/) · license #538317
-  * [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/) · license #898567
+  * [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/) · license #898567 · suspended
   * [Majestic Blue Pools Co](https://capoolbuilders.com/company/california/pacoima/majestic-blue-pools-co-pacoima/) · license #1129858 · suspended
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1083573 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083573). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1083573 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083573). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

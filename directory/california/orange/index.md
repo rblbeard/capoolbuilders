@@ -1,6 +1,6 @@
-# Pool Builders in Orange, CA (22 Licensed) | CA Pool Builders
+# Pool Builders in Orange, CA (23 Licensed) | CA Pool Builders
 
-> 22 licensed C-53 pool contractors in Orange, California, with license status, bond and workers' comp from CSLB records.
+> 23 licensed C-53 pool contractors in Orange, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/orange/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/orange/
 
 # Pool Builders in Orange, CA
 
-22 contractors with a CSLB C-53 Swimming Pool license list a business address in Orange (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+23 contractors with a CSLB C-53 Swimming Pool license list a business address in Orange (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Orange at a glance.** 15 of 22 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 13 for ten years or more, and 3 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Orange at a glance.** 16 of 23 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 14 for ten years or more, and 2 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Advanced Pool Specialists](https://capoolbuilders.com/company/california/orange/advanced-pool-specialists-orange/)Active
 
@@ -33,6 +33,10 @@ License #1092146 · B, C-53 · licensed since 2022 · Sole Owner
   * ### [Atg Poolscapes](https://capoolbuilders.com/company/california/orange/atg-poolscapes-orange/)Active
 
 License #1103741 · C-53 · licensed since 2023 · Corporation
+
+  * ### [B German Lopez Remodels Pools](https://capoolbuilders.com/company/california/orange/b-german-lopez-remodels-pools-orange/)Active
+
+License #992335 · C-53 · licensed since 2014 · Sole Owner
 
   * ### [Balderas Brother's Pool Builders](https://capoolbuilders.com/company/california/orange/balderas-brother-s-pool-builders-orange/)Suspended
 
@@ -125,4 +129,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

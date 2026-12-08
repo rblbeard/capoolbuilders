@@ -1,6 +1,6 @@
 # Greencraft Creations Builders | Pool Contractor in Palmdale, CA | License #1146221
 
-> CSLB license record for Greencraft Creations Builders, Palmdale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Greencraft Creations Builders, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palmdale/greencraft-creations-builders-palmdale/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| November 13, 2025 (less than 1 year)  
+First licensed| November 13, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Tony Pacheco** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Freddy Aguilar** : Qualifier (RMO), CEO/President (B General Building)
 
 
 
@@ -49,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Palmdale
 
   * [Herrera Luis Rick](https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick-palmdale/) · license #892348
-  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523 · suspended
+  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523
   * [Marc Nagel](https://capoolbuilders.com/company/california/palmdale/marc-nagel-palmdale/) · license #1153136
   * [Murphy Pools & Spas](https://capoolbuilders.com/company/california/palmdale/murphy-pools-spas-palmdale/) · license #732007
 
@@ -75,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146221 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146221). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146221 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146221). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

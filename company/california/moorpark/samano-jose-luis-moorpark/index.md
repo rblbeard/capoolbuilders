@@ -1,6 +1,6 @@
 # Samano Jose Luis | Pool Contractor in Moorpark, CA | License #969807
 
-> CSLB license record for Samano Jose Luis, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Samano Jose Luis, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/samano-jose-luis-moorpark/
 
@@ -36,7 +36,7 @@ Phone on file| (805) 387-0407
   * [Southwest Pool N' Spa Inc](https://capoolbuilders.com/company/california/moorpark/southwest-pool-n-spa-inc-moorpark/) · license #352008
   * [Walker Pools Incorporated](https://capoolbuilders.com/company/california/moorpark/walker-pools-incorporated-moorpark/) · license #300051
   * [Waterline Pool Services Inc](https://capoolbuilders.com/company/california/moorpark/waterline-pool-services-inc-moorpark/) · license #848691
-  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029
+  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #969807 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=969807). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #969807 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=969807). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

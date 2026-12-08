@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/national-city/
 
 # Pool Builders in National City, CA
 
-6 contractors with a CSLB C-53 Swimming Pool license list a business address in National City (San Diego County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in National City (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**National City at a glance.** 4 of 6 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**National City at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Catalina Pools Inc](https://capoolbuilders.com/company/california/national-city/catalina-pools-inc-national-city/)Active
 
@@ -36,11 +36,9 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1118545 · C-53 · licensed since 2024 · Corporation
 
-  * ### [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/)Suspended
+  * ### [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/)Active
 
 License #828519 · C-27, C-53 · licensed since 2003 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -63,4 +61,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

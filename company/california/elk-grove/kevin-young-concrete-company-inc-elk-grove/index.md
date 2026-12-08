@@ -1,6 +1,6 @@
 # Kevin Young Concrete Company Inc | Pool Contractor in Elk Grove, CA | License #699627
 
-> CSLB license record for Kevin Young Concrete Company Inc, Elk Grove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kevin Young Concrete Company Inc, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/elk-grove/kevin-young-concrete-company-inc-elk-grove/
 
@@ -10,14 +10,14 @@ Source: https://capoolbuilders.com/company/california/elk-grove/kevin-young-conc
 
 Pool contractor in Elk Grove, Sacramento County · CSLB license #699627 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, C-8, C-53 Swimming Pool  
-First licensed| December 1, 1994 (31 years)  
+First licensed| December 1, 1994 (32 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through January 1, 2027  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #699627 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=699627). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #699627 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=699627). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

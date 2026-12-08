@@ -1,6 +1,6 @@
 # Val - Aire Pools Inc | Pool Contractor in Encino, CA | License #526117
 
-> CSLB license record for Val - Aire Pools Inc, Encino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Val - Aire Pools Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/encino/val-aire-pools-inc-encino/
 
@@ -37,9 +37,9 @@ Google listing matched to this license by the same phone number; check that it i
 ## Other pool builders in Encino
 
   * [Xyz Sunrise Inc](https://capoolbuilders.com/company/california/encino/xyz-sunrise-inc-encino/) · license #1125539
+  * [Adept Builders Inc](https://capoolbuilders.com/company/california/encino/adept-builders-inc-encino/) · license #1143531
   * [Blue Dream Builder](https://capoolbuilders.com/company/california/encino/blue-dream-builder-encino/) · license #1004912
   * [David and Sons Remodeling Inc](https://capoolbuilders.com/company/california/encino/david-and-sons-remodeling-inc-encino/) · license #1035864 · suspended
-  * [Green Paradise Creation Inc](https://capoolbuilders.com/company/california/encino/green-paradise-creation-inc-encino/) · license #1017683
 
 
 
@@ -63,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #526117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=526117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #526117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=526117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

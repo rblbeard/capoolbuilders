@@ -1,6 +1,6 @@
 # Yessmann David Pool and Spa | Pool Contractor in Torrance, CA | License #935516
 
-> CSLB license record for Yessmann David Pool and Spa, Torrance: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Yessmann David Pool and Spa, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/torrance/yessmann-david-pool-and-spa-torrance/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/torrance/yessmann-david-po
 # Yessmann David Pool and Spa
 
 Pool contractor in Torrance, Los Angeles County · CSLB license #935516 Active
-
-Contractor's bond is set to cancel November 14, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-53 Swimming Pool  
 First licensed| July 16, 2009 (17 years)  
 License expires| July 31, 2027  
-Bond| $25,000 contractor's bond, Jet Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through June 18, 2027  
 Phone on file| (310) 308-2467  
   
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #935516 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=935516). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #935516 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=935516). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

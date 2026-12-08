@@ -1,6 +1,6 @@
 # Aquatic Service Inc | Pool Contractor in San Juan Capistrano, CA | License #808306
 
-> CSLB license record for Aquatic Service Inc, San Juan Capistrano: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquatic Service Inc, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-juan-capistrano/aquatic-service-inc-san-juan-capistrano/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Calsouth Pool & Spa Services](https://capoolbuilders.com/company/california/san-juan-capistrano/calsouth-pool-spa-services-san-juan-capistrano/) · license #995618
   * [Cross David L Co](https://capoolbuilders.com/company/california/san-juan-capistrano/cross-david-l-co-san-juan-capistrano/) · license #1030023
   * [De Vore Pools & Spas](https://capoolbuilders.com/company/california/san-juan-capistrano/de-vore-pools-spas-san-juan-capistrano/) · license #401549
-  * [MC Laughlin Landscape Construction](https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/) · license #670691
+  * [MC Laughlin Landscape Construction](https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/) · license #670691 · suspended
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #808306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=808306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #808306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=808306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

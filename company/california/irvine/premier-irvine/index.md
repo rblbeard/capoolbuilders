@@ -1,6 +1,6 @@
 # Premier | Pool Contractor in Irvine, CA | License #366752
 
-> CSLB license record for Premier, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Premier, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/premier-irvine/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-36 Plumbing, C-53 Swimming Pool  
-First licensed| November 27, 1978 (47 years)  
+First licensed| November 27, 1978 (48 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #366752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=366752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #366752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=366752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

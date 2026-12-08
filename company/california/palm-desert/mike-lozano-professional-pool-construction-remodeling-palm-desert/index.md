@@ -1,6 +1,6 @@
 # Mike Lozano Professional Pool Construction & Remodeling | Pool Contractor in Palm Desert, CA | License #840397
 
-> CSLB license record for Mike Lozano Professional Pool Construction & Remodeling, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mike Lozano Professional Pool Construction & Remodeling, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/mike-lozano-professional-pool-construction-remodeling-palm-desert/
 
@@ -35,7 +35,7 @@ Phone on file| (760) 275-4647
 
   * [Monaco Concepts](https://capoolbuilders.com/company/california/palm-desert/monaco-concepts-palm-desert/) · license #879317
   * [Perez Raygada Javier Arturo](https://capoolbuilders.com/company/california/palm-desert/perez-raygada-javier-arturo-palm-desert/) · license #940021
-  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248
+  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248 · suspended
   * [RB Pools](https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-desert/) · license #1101573
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #840397 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=840397). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #840397 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=840397). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

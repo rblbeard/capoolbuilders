@@ -1,6 +1,6 @@
 # Serendipity Pools LLC | Pool Contractor in Livermore, CA | License #1138264
 
-> CSLB license record for Serendipity Pools LLC, Livermore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Serendipity Pools LLC, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/livermore/serendipity-pools-llc-livermore/
 
@@ -29,7 +29,8 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lawrence William Saari** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Kristen Michele Saari** : Officer
 
 
 
@@ -38,7 +39,7 @@ Google listing matched to this license by the same name and city; check that it 
   * [Smart Pool Service Group Inc](https://capoolbuilders.com/company/california/livermore/smart-pool-service-group-inc-livermore/) · license #991590
   * [Sun Pointe Pool & Spa Services](https://capoolbuilders.com/company/california/livermore/sun-pointe-pool-spa-services-livermore/) · license #1033996
   * [Terra-con Inc](https://capoolbuilders.com/company/california/livermore/terra-con-inc-livermore/) · license #692499
-  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617
+  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617 · suspended
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1138264 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1138264). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1138264 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1138264). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

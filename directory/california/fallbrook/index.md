@@ -1,6 +1,6 @@
-# Pool Builders in Fallbrook, CA (7 Licensed) | CA Pool Builders
+# Pool Builders in Fallbrook, CA (6 Licensed) | CA Pool Builders
 
-> 7 licensed C-53 pool contractors in Fallbrook, California, with license status, bond and workers' comp from CSLB records.
+> 6 licensed C-53 pool contractors in Fallbrook, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/fallbrook/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/fallbrook/
 
 # Pool Builders in Fallbrook, CA
 
-7 contractors with a CSLB C-53 Swimming Pool license list a business address in Fallbrook (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in Fallbrook (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Fallbrook at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Fallbrook at a glance.** 5 of 6 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 3 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [BP Water Concepts Inc](https://capoolbuilders.com/company/california/fallbrook/bp-water-concepts-inc-fallbrook/)Active
 
@@ -38,10 +38,6 @@ License #1124420 · C-53 · licensed since 2024 · Corporation
 
 License #1082643 · C-53 · licensed since 2021 · Corporation
 
-  * ### [Sunshine Pools Inc](https://capoolbuilders.com/company/california/fallbrook/sunshine-pools-inc-fallbrook/)Active
-
-License #391958 · C-53 · licensed since 1980 · Corporation
-
 
 
 
@@ -63,4 +59,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

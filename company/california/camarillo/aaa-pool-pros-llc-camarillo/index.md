@@ -1,6 +1,6 @@
 # Aaa Pool Pros LLC | Pool Contractor in Camarillo, CA | License #1057339
 
-> CSLB license record for Aaa Pool Pros LLC, Camarillo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aaa Pool Pros LLC, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/
 
@@ -8,9 +8,7 @@ Source: https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-ll
 
 # Aaa Pool Pros LLC
 
-Pool contractor in Camarillo, Ventura County · CSLB license #1057339 Suspended
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+Pool contractor in Camarillo, Ventura County · CSLB license #1057339 Active
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -27,7 +25,8 @@ Phone on file| (805) 987-0975
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Nicolas Albanese** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (D-35 Pool and Spa Maintenance)
+  * **Pool Pros LLC Aaa** : LLC Member
 
 
 
@@ -60,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1057339 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1057339). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1057339 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1057339). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

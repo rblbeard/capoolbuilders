@@ -1,6 +1,6 @@
 # Pool and Spa Builder | Pool Contractor in Simi Valley, CA | License #1140914
 
-> CSLB license record for Pool and Spa Builder, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool and Spa Builder, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/pool-and-spa-builder-simi-valley/
 
@@ -29,14 +29,14 @@ Phone on file| (805) 791-0785
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Charles Raymond Wilder** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Simi Valley
 
   * [Prime Builders and Landscaping](https://capoolbuilders.com/company/california/simi-valley/prime-builders-and-landscaping-simi-valley/) · license #756813
-  * [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/) · license #610398
+  * [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/) · license #610398 · suspended
   * [Ryan Salinas Pools](https://capoolbuilders.com/company/california/simi-valley/ryan-salinas-pools-simi-valley/) · license #1052614
   * [S R Consulting](https://capoolbuilders.com/company/california/simi-valley/s-r-consulting-simi-valley/) · license #983801
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1140914 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1140914). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1140914 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1140914). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

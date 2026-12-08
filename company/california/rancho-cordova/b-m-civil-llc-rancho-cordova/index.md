@@ -1,6 +1,6 @@
 # B&M Civil LLC | Pool Contractor in Rancho Cordova, CA | License #861848
 
-> CSLB license record for B&M Civil LLC, Rancho Cordova: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for B&M Civil LLC, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cordova/b-m-civil-llc-rancho-cordova/
 
@@ -36,7 +36,7 @@ Phone on file| (916) 638-8626
   * [Cypress Point Enterprise Inc](https://capoolbuilders.com/company/california/rancho-cordova/cypress-point-enterprise-inc-rancho-cordova/) · license #880260
   * [Enjoyable Pools & Spas Service & Repairs Inc](https://capoolbuilders.com/company/california/rancho-cordova/enjoyable-pools-spas-service-repairs-inc-rancho-cordova/) · license #622527
   * [Hammerhead Pools LLC](https://capoolbuilders.com/company/california/rancho-cordova/hammerhead-pools-llc-rancho-cordova/) · license #932283
-  * [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/) · license #1052415 · suspended
+  * [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/) · license #1052415
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #861848 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=861848). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #861848 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=861848). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

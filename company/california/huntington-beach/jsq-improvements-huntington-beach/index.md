@@ -1,6 +1,6 @@
 # JSQ Improvements | Pool Contractor in Huntington Beach, CA | License #1010088
 
-> CSLB license record for JSQ Improvements, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JSQ Improvements, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/jsq-improvements-huntington-beach/
 
@@ -35,7 +35,7 @@ Phone on file| (714) 356-1251
   * [Mako Pool & Spa Service](https://capoolbuilders.com/company/california/huntington-beach/mako-pool-spa-service-huntington-beach/) · license #864876
   * [Mark Caballero Pools and Spas Inc](https://capoolbuilders.com/company/california/huntington-beach/mark-caballero-pools-and-spas-inc-huntington-beach/) · license #923171
   * [P B P S Inc](https://capoolbuilders.com/company/california/huntington-beach/p-b-p-s-inc-huntington-beach/) · license #733007
-  * [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/huntington-beach/pacific-breeze-building-solutions-inc-huntington-beach/) · license #1019675
+  * [Pacific Paradise Pools](https://capoolbuilders.com/company/california/huntington-beach/pacific-paradise-pools-huntington-beach/) · license #522119
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1010088 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1010088). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1010088 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1010088). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

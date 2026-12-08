@@ -1,6 +1,6 @@
 # Eg Construction | Pool Contractor in Lomita, CA | License #611186
 
-> CSLB license record for Eg Construction, Lomita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Eg Construction, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lomita/eg-construction-lomita/
 
@@ -32,9 +32,9 @@ Phone on file| (310) 325-6873
 ## Other pool builders in Lomita
 
   * [George's Pool & Spa](https://capoolbuilders.com/company/california/lomita/george-s-pool-spa-lomita/) · license #978904
+  * [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/lomita/ipools-service-repairs-llc-lomita/) · license #989150
   * [P D Development Inc](https://capoolbuilders.com/company/california/lomita/p-d-development-inc-lomita/) · license #1032570
-  * [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/) · license #1030660 · suspended
-  * [At Last Pool and Spa Services Inc](https://capoolbuilders.com/company/california/lomita/at-last-pool-and-spa-services-inc-lomita/) · license #1150002
+  * [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/) · license #1030660
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #611186 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=611186). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #611186 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=611186). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

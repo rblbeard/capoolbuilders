@@ -1,6 +1,6 @@
 # Armstrong Pools | Pool Contractor in Carlsbad, CA | License #1136268
 
-> CSLB license record for Armstrong Pools, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Armstrong Pools, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/armstrong-pools-carlsbad/
 
@@ -29,7 +29,7 @@ Phone on file| (760) 583-4948
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jeremy Eric Armstrong** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -37,8 +37,8 @@ Phone on file| (760) 583-4948
 
   * [Coastal Pool and Spa Services](https://capoolbuilders.com/company/california/carlsbad/coastal-pool-and-spa-services-carlsbad/) · license #1129239
   * [DCW Engineering](https://capoolbuilders.com/company/california/carlsbad/dcw-engineering-carlsbad/) · license #1039351
-  * [De Maria Landtech](https://capoolbuilders.com/company/california/carlsbad/de-maria-landtech-carlsbad/) · license #709362
   * [Demaria Pool Plastering Inc](https://capoolbuilders.com/company/california/carlsbad/demaria-pool-plastering-inc-carlsbad/) · license #1065777
+  * [Gary Jenkins Pool Service](https://capoolbuilders.com/company/california/carlsbad/gary-jenkins-pool-service-carlsbad/) · license #775074
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1136268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1136268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1136268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1136268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

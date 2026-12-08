@@ -10,9 +10,13 @@ Source: https://capoolbuilders.com/directory/california/encino/
 
 9 contractors with a CSLB C-53 Swimming Pool license list a business address in Encino (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Encino at a glance.** 2 of 9 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 7 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Encino at a glance.** 2 of 9 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 6 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+
+  * ### [Adept Builders Inc](https://capoolbuilders.com/company/california/encino/adept-builders-inc-encino/)Active
+
+License #1143531 · B, C-53 · licensed since 2025 · Corporation
 
   * ### [Blue Dream Builder](https://capoolbuilders.com/company/california/encino/blue-dream-builder-encino/)Active
 
@@ -27,10 +31,6 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
   * ### [Green Paradise Creation Inc](https://capoolbuilders.com/company/california/encino/green-paradise-creation-inc-encino/)Active
 
 License #1017683 · B, C-10, C-12, C-21, C-53 · licensed since 2016 · Corporation
-
-  * ### [Leak Locators Inc](https://capoolbuilders.com/company/california/encino/leak-locators-inc-encino/)Active
-
-License #606211 · C-36, C-53 · licensed since 1990 · Corporation
 
   * ### [Poolamedics](https://capoolbuilders.com/company/california/encino/poolamedics-encino/)Active
 
@@ -75,4 +75,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

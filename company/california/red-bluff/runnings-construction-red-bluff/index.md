@@ -1,6 +1,6 @@
 # Runnings Construction | Pool Contractor in Red Bluff, CA | License #829089
 
-> CSLB license record for Runnings Construction, Red Bluff: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Runnings Construction, Red Bluff: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/red-bluff/runnings-construction-red-bluff/
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #829089 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=829089). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #829089 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=829089). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

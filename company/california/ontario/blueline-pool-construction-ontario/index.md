@@ -1,6 +1,6 @@
 # Blueline Pool Construction | Pool Contractor in Ontario, CA | License #1080691
 
-> CSLB license record for Blueline Pool Construction, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blueline Pool Construction, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/blueline-pool-construction-ontario/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Juan JR Villalpando** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1080691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1080691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1080691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1080691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

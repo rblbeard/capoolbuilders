@@ -1,6 +1,6 @@
 # Conrad Pool & Spa | Pool Contractor in Los Angeles, CA | License #589488
 
-> CSLB license record for Conrad Pool & Spa, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Conrad Pool & Spa, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/conrad-pool-spa-los-angeles/
 
@@ -34,9 +34,9 @@ Phone on file| (310) 569-3873
 ## Other pool builders in Los Angeles
 
   * [Ecopools Inc](https://capoolbuilders.com/company/california/los-angeles/ecopools-inc-los-angeles/) · license #971962
-  * [FC Pool Construction & Hardscaping](https://capoolbuilders.com/company/california/los-angeles/fc-pool-construction-hardscaping-los-angeles/) · license #1129324
   * [Gamerberg Ruben](https://capoolbuilders.com/company/california/los-angeles/gamerberg-ruben-los-angeles/) · license #868230
   * [Island Pools & Waterscapes](https://capoolbuilders.com/company/california/los-angeles/island-pools-waterscapes-los-angeles/) · license #584288
+  * [Landscape Conservation Design Inc](https://capoolbuilders.com/company/california/los-angeles/landscape-conservation-design-inc-los-angeles/) · license #974083
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #589488 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=589488). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #589488 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=589488). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

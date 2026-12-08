@@ -1,6 +1,6 @@
 # Modern Builder Inc | Pool Contractor in Sherman Oaks, CA | License #1127445
 
-> CSLB license record for Modern Builder Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Modern Builder Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/modern-builder-inc-sherman-oaks/
 
@@ -25,7 +25,8 @@ Phone on file| (424) 331-1818
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alejandro Ortiz Torres** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Vahagn Tadevosyan** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1127445 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1127445). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1127445 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1127445). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

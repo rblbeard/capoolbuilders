@@ -1,6 +1,6 @@
 # Cal Neva Pool & Spa Inc | Pool Contractor in Incline Village, NV | License #1090770
 
-> CSLB license record for Cal Neva Pool & Spa Inc, Incline Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cal Neva Pool & Spa Inc, Incline Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/incline-village/cal-neva-pool-spa-inc-incline-village/
 
@@ -25,7 +25,8 @@ Phone on file| (925) 899-2415
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **John Gregory Deffebach** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Alicia Marie Deffebach** : Officer
 
 
 
@@ -47,4 +48,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1090770 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1090770). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1090770 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1090770). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

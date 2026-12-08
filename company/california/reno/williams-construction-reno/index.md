@@ -1,6 +1,6 @@
 # Williams Construction | Pool Contractor in Reno, NV | License #915179
 
-> CSLB license record for Williams Construction, Reno: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Williams Construction, Reno: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/reno/williams-construction-reno/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/reno/williams-construction
 # Williams Construction
 
 Pool contractor in Reno, Based outside California · CSLB license #915179 Active
+
+Contractor's bond is set to cancel December 22, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -57,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #915179 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=915179). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #915179 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=915179). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

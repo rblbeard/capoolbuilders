@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/palm-desert/
 
 # Pool Builders in Palm Desert, CA
 
-27 contractors with a CSLB C-53 Swimming Pool license list a business address in Palm Desert (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+27 contractors with a CSLB C-53 Swimming Pool license list a business address in Palm Desert (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palm Desert at a glance.** 17 of 27 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 22 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Palm Desert at a glance.** 18 of 27 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 22 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [1ST Atrium Inc](https://capoolbuilders.com/company/california/palm-desert/1st-atrium-inc-palm-desert/)Active
 
@@ -104,9 +104,11 @@ License #879317 · C-53, D-06 · licensed since 2006 · Sole Owner
 
 License #940021 · C-53 · licensed since 2009 · Sole Owner
 
-  * ### [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/)Active
+  * ### [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/)Suspended
 
 License #1153248 · C-53 · licensed since 2026 · Limited Liability
+
+License suspended: an employee worker bond issue. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [RB Pools](https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-desert/)Active
 
@@ -145,4 +147,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

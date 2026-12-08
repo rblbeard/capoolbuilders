@@ -1,6 +1,6 @@
 # International Swim Center-2026 LLC | Pool Contractor in Pleasanton, CA | License #1146215
 
-> CSLB license record for International Swim Center-2026 LLC, Pleasanton: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for International Swim Center-2026 LLC, Pleasanton: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pleasanton/international-swim-center-2026-llc-pleasanton/
 
@@ -17,7 +17,7 @@ License first issued November 13, 2025, less than two years ago.
 Business type| JointVenture  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
-First licensed| November 13, 2025 (less than 1 year)  
+First licensed| November 13, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Ohio Casualty Insurance Company (the)  
 Workers' comp| Workers' Compensation Insurance, Berkshire Hathaway Homestate Insurance Company, through May 1, 2027  
@@ -25,7 +25,8 @@ Phone on file| (925) 828-3100
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mark Construction Inc Scott** : Entity (JV) (B General Building); Entity (JV) (A General Engineering)
+  * **Earl Tile-coping & Plastering Inc Adams**: Entity (JV) (C-53 Swimming Pool)
 
 
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146215 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146215). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146215 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146215). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

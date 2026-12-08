@@ -1,6 +1,6 @@
 # Laborde Adolfo E | Pool Contractor in Palmdale, CA | License #1074523
 
-> CSLB license record for Laborde Adolfo E, Palmdale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Laborde Adolfo E, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-
 
 # Laborde Adolfo E
 
-Pool contractor in Palmdale, Los Angeles County · CSLB license #1074523 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled August 16, 2026.
+Pool contractor in Palmdale, Los Angeles County · CSLB license #1074523 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -25,13 +21,13 @@ Business type| Sole Owner
 Licenses held| C-53 Swimming Pool  
 First licensed| April 5, 2021 (5 years)  
 License expires| April 30, 2027  
-Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
+Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (661) 268-2324  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adolfo Eugenio Laborde** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -64,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1074523 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074523). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1074523 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074523). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

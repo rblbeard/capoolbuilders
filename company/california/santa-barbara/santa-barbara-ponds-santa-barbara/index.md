@@ -1,6 +1,6 @@
 # Santa Barbara Ponds | Pool Contractor in Santa Barbara, CA | License #574976
 
-> CSLB license record for Santa Barbara Ponds, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Santa Barbara Ponds, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-ponds-santa-barbara/
 
@@ -36,7 +36,7 @@ Phone on file| (805) 570-2725
   * [Santa Barbara Pool Service](https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-pool-service-santa-barbara/) · license #973190
   * [Santa Barbara Pools Design Build](https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-pools-design-build-santa-barbara/) · license #1129965
   * [Sparkling Pools](https://capoolbuilders.com/company/california/santa-barbara/sparkling-pools-santa-barbara/) · license #988917
-  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745 · suspended
+  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #574976 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=574976). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #574976 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=574976). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

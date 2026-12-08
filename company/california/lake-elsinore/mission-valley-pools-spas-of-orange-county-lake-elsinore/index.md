@@ -1,6 +1,6 @@
 # Mission Valley Pools & Spas of Orange County | Pool Contractor in Lake Elsinore, CA | License #971047
 
-> CSLB license record for Mission Valley Pools & Spas of Orange County, Lake Elsinore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mission Valley Pools & Spas of Orange County, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-elsinore/mission-valley-pools-spas-of-orange-county-lake-elsinore/
 
@@ -27,9 +27,9 @@ Phone on file| (714) 304-4514
   
 ## People on the license
 
+  * **Amber Alvarez Garcia** : Officer
   * **Timothy Roy Draper** : Qualifier (RMO) (C-53 Swimming Pool)
   * **Frank Garcia** : Chief Executive Officer/President
-  * **Amber Alvarez Garcia** : Officer
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #971047 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=971047). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #971047 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=971047). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

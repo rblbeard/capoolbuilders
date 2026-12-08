@@ -1,6 +1,6 @@
-# Pool Builders in Ventura, CA (11 Licensed) | CA Pool Builders
+# Pool Builders in Ventura, CA (12 Licensed) | CA Pool Builders
 
-> 11 licensed C-53 pool contractors in Ventura, California, with license status, bond and workers' comp from CSLB records.
+> 12 licensed C-53 pool contractors in Ventura, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/ventura/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/ventura/
 
 # Pool Builders in Ventura, CA
 
-11 contractors with a CSLB C-53 Swimming Pool license list a business address in Ventura (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Ventura (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Ventura at a glance.** 6 of 11 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 8 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Ventura at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 8 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [805 Custom Pools and Spas](https://capoolbuilders.com/company/california/ventura/805-custom-pools-and-spas-ventura/)Active
 
@@ -25,6 +25,10 @@ License #640625 · C-53 · licensed since 1992 · Corporation
   * ### [Azure Kai Pools Inc](https://capoolbuilders.com/company/california/ventura/azure-kai-pools-inc-ventura/)Active
 
 License #405468 · C-53, D-35 · licensed since 1981 · Corporation
+
+  * ### [California Pools](https://capoolbuilders.com/company/california/ventura/california-pools-ventura/)Active
+
+License #1097674 · C-53 · licensed since 2022 · Corporation
 
   * ### [Coastal Pools and Spas](https://capoolbuilders.com/company/california/ventura/coastal-pools-and-spas-ventura/)Active
 
@@ -79,4 +83,4 @@ More builders nearby: [all of Ventura County](https://capoolbuilders.com/directo
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

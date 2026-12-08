@@ -1,6 +1,6 @@
 # Dynamic Construction Pools & Spas | Pool Contractor in Sylmar, CA | License #652598
 
-> CSLB license record for Dynamic Construction Pools & Spas, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dynamic Construction Pools & Spas, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/dynamic-construction-pools-spas-sylmar/
 
@@ -31,7 +31,7 @@ Phone on file| (661) 212-8500
 
 ## Other pool builders in Sylmar
 
-  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638
+  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638 · suspended
   * [Empire Luxury Pools](https://capoolbuilders.com/company/california/sylmar/empire-luxury-pools-sylmar/) · license #1120596
   * [G M Gutierrez Construction Company Inc](https://capoolbuilders.com/company/california/sylmar/g-m-gutierrez-construction-company-inc-sylmar/) · license #945894
   * [Genesis Stoneworks](https://capoolbuilders.com/company/california/sylmar/genesis-stoneworks-sylmar/) · license #758056
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #652598 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=652598). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #652598 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=652598). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

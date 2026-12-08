@@ -1,6 +1,6 @@
-# Pool Builders in Sacramento, CA (29 Licensed) | CA Pool Builders
+# Pool Builders in Sacramento, CA (30 Licensed) | CA Pool Builders
 
-> 29 licensed C-53 pool contractors in Sacramento, California, with license status, bond and workers' comp from CSLB records.
+> 30 licensed C-53 pool contractors in Sacramento, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/sacramento/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/sacramento/
 
 # Pool Builders in Sacramento, CA
 
-29 contractors with a CSLB C-53 Swimming Pool license list a business address in Sacramento (Sacramento County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+30 contractors with a CSLB C-53 Swimming Pool license list a business address in Sacramento (Sacramento County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sacramento at a glance.** 23 of 29 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 17 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Sacramento at a glance.** 24 of 30 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 18 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Adams Pool Specialties](https://capoolbuilders.com/company/california/sacramento/adams-pool-specialties-sacramento/)Active
 
@@ -75,6 +75,10 @@ License #1125964 · C-53 · licensed since 2024 · Limited Liability
   * ### [Legacy Pool & Spa Repair](https://capoolbuilders.com/company/california/sacramento/legacy-pool-spa-repair-sacramento/)Active
 
 License #1087743 · C-53, D-35 · licensed since 2022 · Sole Owner
+
+  * ### [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/)Active
+
+License #814159 · C-27, C-53 · licensed since 2002 · Sole Owner
 
   * ### [Pato Steel Pools Construction Inc](https://capoolbuilders.com/company/california/sacramento/pato-steel-pools-construction-inc-sacramento/)Active
 
@@ -153,4 +157,4 @@ More builders nearby: [all of Sacramento County](https://capoolbuilders.com/dire
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Americas Finest Pools | Pool Contractor in Lakeside, CA | License #890752
 
-> CSLB license record for Americas Finest Pools, Lakeside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Americas Finest Pools, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lakeside/americas-finest-pools-lakeside/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/lakeside/americas-finest-p
 # Americas Finest Pools
 
 Pool contractor in Lakeside, San Diego County · CSLB license #890752 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -20,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 7, 2007 (19 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2027  
 Phone on file| (619) 520-2567  
   
 ## People on the license
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #890752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=890752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #890752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=890752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

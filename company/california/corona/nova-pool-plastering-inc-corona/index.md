@@ -1,6 +1,6 @@
 # Nova Pool Plastering Inc | Pool Contractor in Corona, CA | License #1042006
 
-> CSLB license record for Nova Pool Plastering Inc, Corona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Nova Pool Plastering Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/corona/nova-pool-plastering-inc-corona/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/corona/nova-pool-plasterin
 # Nova Pool Plastering Inc
 
 Pool contractor in Corona, Riverside County · CSLB license #1042006 Active
+
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -27,7 +29,8 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Dario Lopez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Patricia Lopez-romo** : Officer
 
 
 
@@ -60,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1042006 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042006). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1042006 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042006). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

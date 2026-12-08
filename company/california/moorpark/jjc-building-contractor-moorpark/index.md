@@ -1,6 +1,6 @@
 # JJC Building Contractor | Pool Contractor in Moorpark, CA | License #1085619
 
-> CSLB license record for JJC Building Contractor, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JJC Building Contractor, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/jjc-building-contractor-moorpark/
 
@@ -25,7 +25,8 @@ Phone on file| (805) 910-9713
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jonathan Isaiah Johnson** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-10 Electrical); Qualifier (RMO) (C-36 Plumbing); Qualifier (RMO) (C-39 Roofing); Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (C-21 Demolition); Qualifier (RMO) (C-8)
+  * **Jessica Irene Johnson** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1085619 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085619). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1085619 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085619). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

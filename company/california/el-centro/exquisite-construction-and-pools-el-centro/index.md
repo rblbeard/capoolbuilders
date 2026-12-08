@@ -1,6 +1,6 @@
 # Exquisite Construction and Pools | Pool Contractor in El Centro, CA | License #883067
 
-> CSLB license record for Exquisite Construction and Pools, El Centro: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Exquisite Construction and Pools, El Centro: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-centro/exquisite-construction-and-pools-el-centro/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/el-centro/exquisite-constr
 
 Pool contractor in El Centro, Imperial County · CSLB license #883067 Active
 
-Contractor's bond is set to cancel November 25, 2026. Check the license again before you sign.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -70,4 +70,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #883067 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=883067). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #883067 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=883067). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

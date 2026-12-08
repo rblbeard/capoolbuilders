@@ -1,6 +1,6 @@
 # United Water Pool & Spa | Pool Contractor in Winnetka, CA | License #1023464
 
-> CSLB license record for United Water Pool & Spa, Winnetka: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for United Water Pool & Spa, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/winnetka/united-water-pool-spa-winnetka/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/winnetka/united-water-pool
 # United Water Pool & Spa
 
 Pool contractor in Winnetka, Los Angeles County · CSLB license #1023464 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1023464 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023464). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1023464 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023464). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

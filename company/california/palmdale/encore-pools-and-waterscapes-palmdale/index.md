@@ -1,6 +1,6 @@
 # Encore Pools and Waterscapes | Pool Contractor in Palmdale, CA | License #963087
 
-> CSLB license record for Encore Pools and Waterscapes, Palmdale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Encore Pools and Waterscapes, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palmdale/encore-pools-and-waterscapes-palmdale/
 
@@ -49,7 +49,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Greencraft Creations Builders](https://capoolbuilders.com/company/california/palmdale/greencraft-creations-builders-palmdale/) · license #1146221
   * [Herrera Luis Rick](https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick-palmdale/) · license #892348
-  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523 · suspended
+  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523
   * [Marc Nagel](https://capoolbuilders.com/company/california/palmdale/marc-nagel-palmdale/) · license #1153136
 
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #963087 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=963087). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #963087 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=963087). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

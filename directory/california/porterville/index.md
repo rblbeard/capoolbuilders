@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/porterville/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Porterville (Tulare County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Porterville at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Porterville at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 4 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Black Diamond Pools & Concrete Inc](https://capoolbuilders.com/company/california/porterville/black-diamond-pools-concrete-inc-porterville/)Active
 
@@ -55,4 +55,4 @@ More builders nearby: [all of Tulare County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

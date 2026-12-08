@@ -1,6 +1,6 @@
 # American Swimming Pool | Pool Contractor in Anaheim, CA | License #955323
 
-> CSLB license record for American Swimming Pool, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for American Swimming Pool, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/american-swimming-pool-anaheim/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/anaheim/american-swimming-
 # American Swimming Pool
 
 Pool contractor in Anaheim, Orange County · CSLB license #955323 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,9 +19,9 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 7, 2010 (15 years)  
-License expires| December 31, 2026  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+First licensed| December 7, 2010 (16 years)  
+License expires| December 31, 2028  
+Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (714) 388-4324  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJm_H6DkAp3YARb7osPpfIml4)  
@@ -64,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #955323 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955323). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #955323 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955323). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

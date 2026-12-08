@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/los-angeles/
 
 # Pool Builders in Los Angeles, CA
 
-35 contractors with a CSLB C-53 Swimming Pool license list a business address in Los Angeles (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+35 contractors with a CSLB C-53 Swimming Pool license list a business address in Los Angeles (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Los Angeles at a glance.** 23 of 35 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 24 for ten years or more, and 5 for less than two. 15 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Los Angeles at a glance.** 23 of 35 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 25 for ten years or more, and 4 for less than two. 14 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Advanced Construction Methods LLC](https://capoolbuilders.com/company/california/los-angeles/advanced-construction-methods-llc-los-angeles/)Active
 
@@ -52,9 +52,11 @@ License #1104107 · C-53 · licensed since 2023 · Corporation
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
-  * ### [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/)Active
+  * ### [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/)Suspended
 
 License #725052 · A, B, C-10, C-17, C-36, C-51, C-53 · licensed since 1996 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Cohen Development Incorporated](https://capoolbuilders.com/company/california/los-angeles/cohen-development-incorporated-los-angeles/)Active
 
@@ -67,10 +69,6 @@ License #589488 · C-53 · licensed since 1990 · Sole Owner
   * ### [Ecopools Inc](https://capoolbuilders.com/company/california/los-angeles/ecopools-inc-los-angeles/)Active
 
 License #971962 · C-53 · licensed since 2012 · Corporation
-
-  * ### [FC Pool Construction & Hardscaping](https://capoolbuilders.com/company/california/los-angeles/fc-pool-construction-hardscaping-los-angeles/)Active
-
-License #1129324 · B, C-53 · licensed since 2024 · Corporation
 
   * ### [Gamerberg Ruben](https://capoolbuilders.com/company/california/los-angeles/gamerberg-ruben-los-angeles/)Active
 
@@ -85,6 +83,12 @@ CSLB record: a disciplinary bond is on this license since April 14, 2022 (CSLB c
   * ### [Landscape Conservation Design Inc](https://capoolbuilders.com/company/california/los-angeles/landscape-conservation-design-inc-los-angeles/)Active
 
 License #974083 · C-27, C-53 · licensed since 2012 · Corporation
+
+  * ### [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/los-angeles/los-angeles-pool-builders-inc-los-angeles/)Active
+
+License #857866 · C-53 · licensed since 2005 · Corporation
+
+Contractor's bond cancelled August 16, 2007.
 
   * ### [Marmol Radziner An Architectural Corporation](https://capoolbuilders.com/company/california/los-angeles/marmol-radziner-an-architectural-corporation-los-angeles/)Active
 
@@ -179,4 +183,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Landscape Artistry Incorporated | Pool Contractor in Del Mar, CA | License #669156
 
-> CSLB license record for Landscape Artistry Incorporated, Del Mar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Landscape Artistry Incorporated, Del Mar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/del-mar/landscape-artistry-incorporated-del-mar/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/del-mar/landscape-artistry
 
 Pool contractor in Del Mar, San Diego County · CSLB license #669156 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-46 Solar, C-53 Swimming Pool  
 First licensed| April 13, 1993 (33 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through March 1, 2027  
 Phone on file| (858) 483-5030  
@@ -72,4 +72,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #669156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=669156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #669156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=669156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

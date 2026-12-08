@@ -1,6 +1,6 @@
 # Perfect Pool & Spa Inc | Pool Contractor in Redding, CA | License #863117
 
-> CSLB license record for Perfect Pool & Spa Inc, Redding: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Perfect Pool & Spa Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redding/perfect-pool-spa-inc-redding/
 
@@ -20,7 +20,7 @@ Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance
 First licensed| August 19, 2005 (21 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 13, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 13, 2027  
 Phone on file| (530) 515-1285  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJc7QIeaLr0lQR0Of93evsaVc)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -81,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #863117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=863117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #863117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=863117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

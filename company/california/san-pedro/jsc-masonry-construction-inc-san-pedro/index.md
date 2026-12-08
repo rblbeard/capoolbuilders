@@ -1,6 +1,6 @@
 # JSC Masonry Construction Inc | Pool Contractor in San Pedro, CA | License #1009324
 
-> CSLB license record for JSC Masonry Construction Inc, San Pedro: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JSC Masonry Construction Inc, San Pedro: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-pedro/jsc-masonry-construction-inc-san-pedro/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-29 Masonry, C-53 Swimming Pool  
-First licensed| December 2, 2015 (10 years)  
+First licensed| December 2, 2015 (11 years)  
 License expires| February 29, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Endurance Assurance Corporation, through March 30, 2027  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1009324 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009324). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1009324 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009324). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

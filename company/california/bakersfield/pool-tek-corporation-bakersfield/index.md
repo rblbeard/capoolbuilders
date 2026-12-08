@@ -1,6 +1,6 @@
 # Pool Tek Corporation | Pool Contractor in Bakersfield, CA | License #1007752
 
-> CSLB license record for Pool Tek Corporation, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Tek Corporation, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/pool-tek-corporation-bakersfield/
 
@@ -55,10 +55,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Bakersfield
 
+  * [Primetime Pool Building](https://capoolbuilders.com/company/california/bakersfield/primetime-pool-building-bakersfield/) · license #1165233
   * [Prism Pools](https://capoolbuilders.com/company/california/bakersfield/prism-pools-bakersfield/) · license #658185
   * [Pyrenees Pool and Spa](https://capoolbuilders.com/company/california/bakersfield/pyrenees-pool-and-spa-bakersfield/) · license #943908
   * [Rock Bottom Inc](https://capoolbuilders.com/company/california/bakersfield/rock-bottom-inc-bakersfield/) · license #646895
-  * [Skinny Dippers Corporation](https://capoolbuilders.com/company/california/bakersfield/skinny-dippers-corporation-bakersfield/) · license #1126122
 
 
 
@@ -82,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1007752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1007752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1007752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1007752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

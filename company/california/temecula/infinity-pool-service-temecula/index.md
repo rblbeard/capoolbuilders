@@ -1,6 +1,6 @@
 # Infinity Pool Service | Pool Contractor in Temecula, CA | License #891370
 
-> CSLB license record for Infinity Pool Service, Temecula: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Infinity Pool Service, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/temecula/infinity-pool-service-temecula/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/temecula/infinity-pool-ser
 
 Pool contractor in Temecula, Riverside County · CSLB license #891370 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #891370 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=891370). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #891370 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=891370). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

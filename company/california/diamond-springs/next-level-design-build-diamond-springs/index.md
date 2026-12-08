@@ -1,6 +1,6 @@
 # Next Level Design Build | Pool Contractor in Diamond Springs, CA | License #775687
 
-> CSLB license record for Next Level Design Build, Diamond Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Next Level Design Build, Diamond Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/diamond-springs/next-level-design-build-diamond-springs/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/diamond-springs/next-level
 
 Pool contractor in Diamond Springs, El Dorado County · CSLB license #775687 Active
 
-Contractor's bond is set to cancel November 22, 2026. Check the license again before you sign.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #775687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=775687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #775687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=775687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

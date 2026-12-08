@@ -1,6 +1,6 @@
 # Prism Pools | Pool Contractor in Bakersfield, CA | License #658185
 
-> CSLB license record for Prism Pools, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Prism Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/prism-pools-bakersfield/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #658185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=658185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #658185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=658185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

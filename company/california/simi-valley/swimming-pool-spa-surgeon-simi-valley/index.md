@@ -1,6 +1,6 @@
 # Swimming Pool & Spa Surgeon | Pool Contractor in Simi Valley, CA | License #466383
 
-> CSLB license record for Swimming Pool & Spa Surgeon, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Swimming Pool & Spa Surgeon, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/swimming-pool-spa-surgeon-simi-valley/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool  
-First licensed| December 4, 1984 (41 years)  
+First licensed| December 4, 1984 (42 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through July 1, 2027  
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #466383 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=466383). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #466383 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=466383). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

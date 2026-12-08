@@ -1,6 +1,6 @@
 # Black Stallion Pools | Pool Contractor in Pacoima, CA | License #999576
 
-> CSLB license record for Black Stallion Pools, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Black Stallion Pools, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/black-stallion-pools-pacoima/
 
@@ -35,7 +35,7 @@ Phone on file| (818) 335-6179
 
 ## Other pool builders in Pacoima
 
-  * [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/) · license #1053050 · suspended
+  * [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/) · license #1053050
   * [Champion Pools Inc](https://capoolbuilders.com/company/california/pacoima/champion-pools-inc-pacoima/) · license #1105426
   * [Cruz Swimmimg Pool Plastering](https://capoolbuilders.com/company/california/pacoima/cruz-swimmimg-pool-plastering-pacoima/) · license #805327
   * [Custom Pools By J&J Inc](https://capoolbuilders.com/company/california/pacoima/custom-pools-by-j-j-inc-pacoima/) · license #1096772
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #999576 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=999576). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #999576 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=999576). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

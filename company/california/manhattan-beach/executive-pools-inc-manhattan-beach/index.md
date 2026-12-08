@@ -1,6 +1,6 @@
 # Executive Pools Inc | Pool Contractor in Manhattan Beach, CA | License #1047519
 
-> CSLB license record for Executive Pools Inc, Manhattan Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Executive Pools Inc, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/manhattan-beach/executive-pools-inc-manhattan-beach/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 5, 2018 (7 years)  
+First licensed| December 5, 2018 (8 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through May 5, 2027  
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jacob Michael Adams** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **April Kristen Adams** : Officer
 
 
 
@@ -74,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1047519 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047519). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1047519 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047519). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

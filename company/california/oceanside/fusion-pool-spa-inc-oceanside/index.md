@@ -1,6 +1,6 @@
 # Fusion Pool & Spa Inc | Pool Contractor in Oceanside, CA | License #1072927
 
-> CSLB license record for Fusion Pool & Spa Inc, Oceanside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Fusion Pool & Spa Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/oceanside/fusion-pool-spa-inc-oceanside/
 
@@ -27,14 +27,14 @@ Phone on file| (760) 519-0135
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Eric Boyce Godsey** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Oceanside
 
   * [Leak Technologies Inc](https://capoolbuilders.com/company/california/oceanside/leak-technologies-inc-oceanside/) · license #943043
-  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289 · suspended
+  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289
   * [Proscapes By R H C Inc](https://capoolbuilders.com/company/california/oceanside/proscapes-by-r-h-c-inc-oceanside/) · license #895836
   * [Sun Up Pools](https://capoolbuilders.com/company/california/oceanside/sun-up-pools-oceanside/) · license #1155252
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1072927 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1072927). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1072927 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1072927). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

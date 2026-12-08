@@ -1,6 +1,6 @@
-# Pool Builders in Lomita, CA (6 Licensed) | CA Pool Builders
+# Pool Builders in Lomita, CA (7 Licensed) | CA Pool Builders
 
-> 6 licensed C-53 pool contractors in Lomita, California, with license status, bond and workers' comp from CSLB records.
+> 7 licensed C-53 pool contractors in Lomita, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/lomita/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/lomita/
 
 # Pool Builders in Lomita, CA
 
-6 contractors with a CSLB C-53 Swimming Pool license list a business address in Lomita (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+7 contractors with a CSLB C-53 Swimming Pool license list a business address in Lomita (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lomita at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 3 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lomita at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [At Last Pool and Spa Services Inc](https://capoolbuilders.com/company/california/lomita/at-last-pool-and-spa-services-inc-lomita/)Active
 
@@ -32,15 +32,17 @@ License #611186 · B, C-27, C-53 · licensed since 1991 · Sole Owner
 
 License #978904 · C-53 · licensed since 2012 · Sole Owner
 
+  * ### [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/lomita/ipools-service-repairs-llc-lomita/)Active
+
+License #989150 · C-53, D-35 · licensed since 2013 · Limited Liability
+
   * ### [P D Development Inc](https://capoolbuilders.com/company/california/lomita/p-d-development-inc-lomita/)Active
 
 License #1032570 · B, C-8, C-53 · licensed since 2017 · Corporation
 
-  * ### [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/)Suspended
+  * ### [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/)Active
 
 License #1030660 · C-53 · licensed since 2017 · Limited Liability
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -63,4 +65,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

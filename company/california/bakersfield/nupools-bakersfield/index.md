@@ -1,6 +1,6 @@
 # Nupools | Pool Contractor in Bakersfield, CA | License #749872
 
-> CSLB license record for Nupools, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Nupools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/nupools-bakersfield/
 
@@ -34,7 +34,7 @@ Phone on file| (661) 333-6560
   * [Ogden Steve Concrete Inc](https://capoolbuilders.com/company/california/bakersfield/ogden-steve-concrete-inc-bakersfield/) · license #480632
   * [Paradise Pools & Spas](https://capoolbuilders.com/company/california/bakersfield/paradise-pools-spas-bakersfield/) · license #767549
   * [Pool Tek Corporation](https://capoolbuilders.com/company/california/bakersfield/pool-tek-corporation-bakersfield/) · license #1007752
-  * [Prism Pools](https://capoolbuilders.com/company/california/bakersfield/prism-pools-bakersfield/) · license #658185
+  * [Primetime Pool Building](https://capoolbuilders.com/company/california/bakersfield/primetime-pool-building-bakersfield/) · license #1165233
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #749872 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=749872). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #749872 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=749872). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

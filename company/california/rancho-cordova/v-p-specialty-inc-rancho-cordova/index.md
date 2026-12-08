@@ -1,6 +1,6 @@
 # V P Specialty Inc | Pool Contractor in Rancho Cordova, CA | License #347534
 
-> CSLB license record for V P Specialty Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for V P Specialty Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cordova/v-p-specialty-inc-rancho-cordova/
 
@@ -17,10 +17,10 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-9, C-27 Landscaping, C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| November 28, 1977 (48 years)  
+First licensed| November 28, 1977 (49 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2027  
 Phone on file| (916) 631-0114  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #347534 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=347534). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #347534 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=347534). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

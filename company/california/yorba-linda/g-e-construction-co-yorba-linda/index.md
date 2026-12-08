@@ -1,6 +1,6 @@
 # G E Construction Co | Pool Contractor in Yorba Linda, CA | License #630149
 
-> CSLB license record for G E Construction Co, Yorba Linda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for G E Construction Co, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yorba-linda/g-e-construction-co-yorba-linda/
 
@@ -20,7 +20,7 @@ Licenses held| A General Engineering, B General Building, C-53 Swimming Pool
 First licensed| October 7, 1991 (35 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 1, 2027  
 Phone on file| (714) 282-0300  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJnT24WdjR3IARiyBZGRCrlBY)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #630149 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=630149). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #630149 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=630149). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

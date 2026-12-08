@@ -1,6 +1,6 @@
 # Bubble Springs | Pool Contractor in Rancho Mirage, CA | License #728796
 
-> CSLB license record for Bubble Springs, Rancho Mirage: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bubble Springs, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-mirage/bubble-springs-rancho-mirage/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/rancho-mirage/bubble-sprin
 
 Pool contractor in Rancho Mirage, Riverside County · CSLB license #728796 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
 First licensed| October 21, 1996 (30 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Leasing Firm, Temp Agency, etc, Ace American Insurance Company, through April 1, 2027  
 Phone on file| (760) 341-2336  
@@ -36,7 +36,6 @@ Phone on file| (760) 341-2336
   * [Buena Vista Pools and Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/buena-vista-pools-and-spas-inc-rancho-mirage/) · license #934332
   * [Common Ground Swimming Pools](https://capoolbuilders.com/company/california/rancho-mirage/common-ground-swimming-pools-rancho-mirage/) · license #745278
   * [Foley James Pools & Spas](https://capoolbuilders.com/company/california/rancho-mirage/foley-james-pools-spas-rancho-mirage/) · license #1106695
-  * [Stonecreek Pools & Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/stonecreek-pools-spas-inc-rancho-mirage/) · license #365900
 
 
 
@@ -60,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #728796 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=728796). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #728796 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=728796). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

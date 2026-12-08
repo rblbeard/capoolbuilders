@@ -1,6 +1,6 @@
 # Leak Technologies Inc | Pool Contractor in Oceanside, CA | License #943043
 
-> CSLB license record for Leak Technologies Inc, Oceanside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Leak Technologies Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/oceanside/leak-technologies-inc-oceanside/
 
@@ -48,7 +48,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Oceanside
 
-  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289 · suspended
+  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289
   * [Proscapes By R H C Inc](https://capoolbuilders.com/company/california/oceanside/proscapes-by-r-h-c-inc-oceanside/) · license #895836
   * [Sun Up Pools](https://capoolbuilders.com/company/california/oceanside/sun-up-pools-oceanside/) · license #1155252
   * [Waterworks Pool Concepts](https://capoolbuilders.com/company/california/oceanside/waterworks-pool-concepts-oceanside/) · license #726487
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #943043 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943043). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #943043 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943043). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

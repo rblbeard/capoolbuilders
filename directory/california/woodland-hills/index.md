@@ -1,6 +1,6 @@
-# Pool Builders in Woodland Hills, CA (19 Licensed) | CA Pool Builders
+# Pool Builders in Woodland Hills, CA (20 Licensed) | CA Pool Builders
 
-> 19 licensed C-53 pool contractors in Woodland Hills, California, with license status, bond and workers' comp from CSLB records.
+> 20 licensed C-53 pool contractors in Woodland Hills, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/woodland-hills/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/woodland-hills/
 
 # Pool Builders in Woodland Hills, CA
 
-19 contractors with a CSLB C-53 Swimming Pool license list a business address in Woodland Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+20 contractors with a CSLB C-53 Swimming Pool license list a business address in Woodland Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Woodland Hills at a glance.** 9 of 19 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 3 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Woodland Hills at a glance.** 9 of 20 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 3 for less than two. 13 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Appealing Pools](https://capoolbuilders.com/company/california/woodland-hills/appealing-pools-woodland-hills/)Active
 
@@ -21,6 +21,10 @@ License #402998 · C-53 · licensed since 1981 · Sole Owner
   * ### [Blue Line Water Designs Inc](https://capoolbuilders.com/company/california/woodland-hills/blue-line-water-designs-inc-woodland-hills/)Active
 
 License #946348 · B, C-53 · licensed since 2010 · Corporation
+
+  * ### [Craftworks Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/craftworks-builders-inc-woodland-hills/)Active
+
+License #1128391 · B, C-53 · licensed since 2024 · Corporation
 
   * ### [Crossroads Builders & Developers Inc](https://capoolbuilders.com/company/california/woodland-hills/crossroads-builders-developers-inc-woodland-hills/)Active
 
@@ -113,4 +117,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/san-diego/
 
 # Pool Builders in San Diego, CA
 
-50 contractors with a CSLB C-53 Swimming Pool license list a business address in San Diego (San Diego County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+50 contractors with a CSLB C-53 Swimming Pool license list a business address in San Diego (San Diego County). 4 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **San Diego at a glance.** 23 of 50 carry workers' compensation insurance; the other 27 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 30 for ten years or more, and 7 for less than two. 10 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Addison Construction](https://capoolbuilders.com/company/california/san-diego/addison-construction-san-diego/)Active
 
@@ -38,9 +38,11 @@ License #1011748 · C-53 · licensed since 2016 · Corporation
 
 License #1106707 · C-53, D-35 · licensed since 2023 · Corporation
 
-  * ### [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/)Active
+  * ### [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/)Suspended
 
 License #1146904 · C-53 · licensed since 2025 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Cascade Pool's & Spa's](https://capoolbuilders.com/company/california/san-diego/cascade-pool-s-spa-s-san-diego/)Active
 
@@ -241,4 +243,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

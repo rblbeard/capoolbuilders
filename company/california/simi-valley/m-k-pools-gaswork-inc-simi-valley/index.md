@@ -1,6 +1,6 @@
 # M K Pools & Gaswork Inc | Pool Contractor in Simi Valley, CA | License #1024181
 
-> CSLB license record for M K Pools & Gaswork Inc, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M K Pools & Gaswork Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/m-k-pools-gaswork-inc-simi-valley/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1024181 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1024181). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1024181 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1024181). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

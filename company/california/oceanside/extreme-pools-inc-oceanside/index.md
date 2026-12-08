@@ -1,6 +1,6 @@
 # Extreme Pools Inc | Pool Contractor in Oceanside, CA | License #920336
 
-> CSLB license record for Extreme Pools Inc, Oceanside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Extreme Pools Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/oceanside/extreme-pools-inc-oceanside/
 
@@ -56,7 +56,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Fusion Pool & Spa](https://capoolbuilders.com/company/california/oceanside/fusion-pool-spa-oceanside/) · license #842383
   * [Fusion Pool & Spa Inc](https://capoolbuilders.com/company/california/oceanside/fusion-pool-spa-inc-oceanside/) · license #1072927
   * [Leak Technologies Inc](https://capoolbuilders.com/company/california/oceanside/leak-technologies-inc-oceanside/) · license #943043
-  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289 · suspended
+  * [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/) · license #1144289
 
 
 
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #920336 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=920336). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #920336 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=920336). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

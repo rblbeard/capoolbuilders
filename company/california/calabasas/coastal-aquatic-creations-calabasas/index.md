@@ -1,6 +1,6 @@
 # Coastal Aquatic Creations | Pool Contractor in Calabasas, CA | License #697943
 
-> CSLB license record for Coastal Aquatic Creations, Calabasas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coastal Aquatic Creations, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/calabasas/coastal-aquatic-creations-calabasas/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| October 27, 1994 (32 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 28, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 28, 2027  
 Phone on file| (310) 393-3831  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJPcPSoby8woAR2sAf42jBx9M)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #697943 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=697943). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #697943 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=697943). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

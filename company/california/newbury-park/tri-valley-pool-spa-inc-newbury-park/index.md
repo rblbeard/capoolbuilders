@@ -1,6 +1,6 @@
 # Tri-valley Pool & Spa Inc | Pool Contractor in Newbury Park, CA | License #867796
 
-> CSLB license record for Tri-valley Pool & Spa Inc, Newbury Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tri-valley Pool & Spa Inc, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newbury-park/tri-valley-pool-spa-inc-newbury-park/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 16, 2005 (20 years)  
+First licensed| November 16, 2005 (21 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #867796 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=867796). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #867796 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=867796). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

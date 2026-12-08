@@ -1,6 +1,6 @@
 # Joe's Construction Company LLC | Pool Contractor in West Hollywood, CA | License #907687
 
-> CSLB license record for Joe's Construction Company LLC, West Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Joe's Construction Company LLC, West Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-hollywood/joe-s-construction-company-llc-west-hollywood/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Limited Liability  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 8, 2007 (18 years)  
+First licensed| December 8, 2007 (19 years)  
 License expires| June 30, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 17, 2027  
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #907687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #907687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

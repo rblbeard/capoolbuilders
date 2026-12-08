@@ -1,6 +1,6 @@
 # Sparkling Pools | Pool Contractor in Santa Barbara, CA | License #988917
 
-> CSLB license record for Sparkling Pools, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sparkling Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/sparkling-pools-santa-barbara/
 
@@ -17,10 +17,10 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 5, 2013 (12 years)  
+First licensed| December 5, 2013 (13 years)  
 License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Norguard Insurance Company, through October 29, 2026  
+Workers' comp| Workers' Compensation Insurance, Norguard Insurance Company, through October 29, 2027  
 Phone on file| (805) 964-9743  
   
 ## People on the license
@@ -32,7 +32,7 @@ Phone on file| (805) 964-9743
 
 ## Other pool builders in Santa Barbara
 
-  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745 · suspended
+  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745
   * [VB Construction](https://capoolbuilders.com/company/california/santa-barbara/vb-construction-santa-barbara/) · license #968368
   * [Village Pool Supply Inc](https://capoolbuilders.com/company/california/santa-barbara/village-pool-supply-inc-santa-barbara/) · license #342321
   * [Agua Clara Flow Inc](https://capoolbuilders.com/company/california/santa-barbara/agua-clara-flow-inc-santa-barbara/) · license #1068204
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #988917 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=988917). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #988917 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=988917). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

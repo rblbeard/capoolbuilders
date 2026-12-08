@@ -1,6 +1,6 @@
 # Manzera Pools Inc | Pool Contractor in Patterson, CA | License #1132951
 
-> CSLB license record for Manzera Pools Inc, Patterson: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Manzera Pools Inc, Patterson: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/patterson/manzera-pools-inc-patterson/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/patterson/manzera-pools-in
 # Manzera Pools Inc
 
 Pool contractor in Patterson, Stanislaus County · CSLB license #1132951 Active
+
+License renewal is due February 28, 2027.
 
 License first issued February 11, 2025, less than two years ago.
 
@@ -29,7 +31,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Susana Zuniga** : Officer
+  * **Zuniga Armando Santiago Mancera** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -77,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1132951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1132951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

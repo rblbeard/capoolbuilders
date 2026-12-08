@@ -1,6 +1,6 @@
 # Advantage Pools Bay Area | Pool Contractor in Brentwood, CA | License #900620
 
-> CSLB license record for Advantage Pools Bay Area, Brentwood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Advantage Pools Bay Area, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/brentwood/advantage-pools-bay-area-brentwood/
 
@@ -19,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-8, C-27 Landscaping, C-53 Swimming Pool  
 First licensed| July 20, 2007 (19 years)  
 License expires| July 31, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through April 6, 2027  
 Phone on file| (925) 628-0594  
   
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #900620 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900620). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #900620 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900620). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

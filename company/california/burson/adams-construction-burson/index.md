@@ -1,6 +1,6 @@
 # Adams Construction | Pool Contractor in Burson, CA | License #1077880
 
-> CSLB license record for Adams Construction, Burson: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Adams Construction, Burson: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/burson/adams-construction-burson/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/burson/adams-construction-
 
 Pool contractor in Burson, Calaveras County · CSLB license #1077880 Active
 
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -20,14 +20,14 @@ Licenses held| A General Engineering, B General Building, C-47 Manufactured Hous
 First licensed| July 7, 2021 (5 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 10, 2027  
 Phone on file| (209) 217-6315  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJDXWOTBi-c6IRDJpv33Zgr2I)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Richard Cecil Adams** : Sole Owner (B General Building); Sole Owner (A General Engineering); Sole Owner (C-53 Swimming Pool); Sole Owner (C-47 Manufactured Housing)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1077880 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077880). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1077880 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077880). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

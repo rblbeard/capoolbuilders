@@ -1,6 +1,6 @@
 # Aurora Pool & Spa Inc | Pool Contractor in Sun Valley, CA | License #1147340
 
-> CSLB license record for Aurora Pool & Spa Inc, Sun Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aurora Pool & Spa Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sun-valley/aurora-pool-spa-inc-sun-valley/
 
@@ -23,7 +23,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 8, 2025 (less than 1 year)  
+First licensed| December 8, 2025 (1 year)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through February 9, 2027  
@@ -31,7 +31,10 @@ Phone on file| None on file
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Charles Claudio Marino** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Guzman Lidia Anette Zuniga** : Chief Executive Officer/President
+  * **Daissy Zuniga** : Officer
+  * **Gomez Maria Angela Guzman** : LLC Director
 
 
 
@@ -64,4 +67,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1147340 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147340). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1147340 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147340). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

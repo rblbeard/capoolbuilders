@@ -1,6 +1,6 @@
 # Stoker Construction Inc | Pool Contractor in Yucca Valley, CA | License #435033
 
-> CSLB license record for Stoker Construction Inc, Yucca Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Stoker Construction Inc, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yucca-valley/stoker-construction-inc-yucca-valley/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/yucca-valley/stoker-constr
 
 Pool contractor in Yucca Valley, San Bernardino County · CSLB license #435033 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #435033 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=435033). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #435033 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=435033). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

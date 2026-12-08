@@ -1,6 +1,6 @@
 # L A Pool and Patio | Pool Contractor in Woodland Hills, CA | License #731159
 
-> CSLB license record for L A Pool and Patio, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for L A Pool and Patio, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/l-a-pool-and-patio-woodland-hills/
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #731159 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=731159). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #731159 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=731159). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

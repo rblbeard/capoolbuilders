@@ -1,10 +1,10 @@
 # Pro Tech Pool and Spa | Pool Contractor in Sunnyvale, CA | License #810417
 
-> CSLB license record for Pro Tech Pool and Spa, Sunnyvale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pro Tech Pool and Spa, Sunnyvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sunnyvale/pro-tech-pool-and-spa-sunnyvale/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Santa Clara County](https://capoolbuilders.com/directory/california/santa-clara-county/) / [Sunnyvale](https://capoolbuilders.com/directory/california/santa-clara-county/) / Pro Tech Pool and Spa
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Santa Clara County](https://capoolbuilders.com/directory/california/santa-clara-county/) / [Sunnyvale](https://capoolbuilders.com/directory/california/sunnyvale/) / Pro Tech Pool and Spa
 
 # Pro Tech Pool and Spa
 
@@ -33,10 +33,11 @@ Phone on file| (408) 735-7665
 ## Other pool builders in Sunnyvale
 
   * [R & R Custom Pools Inc](https://capoolbuilders.com/company/california/sunnyvale/r-r-custom-pools-inc-sunnyvale/) · license #1093857
+  * [Optimum Pools Inc](https://capoolbuilders.com/company/california/sunnyvale/optimum-pools-inc-sunnyvale/) · license #1164881
 
 
 
-[All pool builders in Sunnyvale](https://capoolbuilders.com/directory/california/santa-clara-county/)
+[All pool builders in Sunnyvale](https://capoolbuilders.com/directory/california/sunnyvale/)
 
 ## What a pool contractor checks here
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #810417 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=810417). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #810417 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=810417). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

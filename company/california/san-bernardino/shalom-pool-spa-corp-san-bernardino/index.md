@@ -1,6 +1,6 @@
 # Shalom Pool & Spa Corp | Pool Contractor in San Bernardino, CA | License #1144271
 
-> CSLB license record for Shalom Pool & Spa Corp, San Bernardino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Shalom Pool & Spa Corp, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-bernardino/shalom-pool-spa-corp-san-bernardino/
 
@@ -29,7 +29,8 @@ Phone on file| (323) 345-7192
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Fuentes Michael Edgardo Alberto** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Molina Jose Alexander Alberto** : Officer
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1144271 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144271). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1144271 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144271). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

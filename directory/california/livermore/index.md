@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/livermore/
 
 # Pool Builders in Livermore, CA
 
-17 contractors with a CSLB C-53 Swimming Pool license list a business address in Livermore (Alameda County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+17 contractors with a CSLB C-53 Swimming Pool license list a business address in Livermore (Alameda County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Livermore at a glance.** 14 of 17 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [California Pool Construction Inc](https://capoolbuilders.com/company/california/livermore/california-pool-construction-inc-livermore/)Active
 
@@ -80,9 +80,11 @@ License #1033996 · C-53, D-35 · licensed since 2017 · Limited Liability
 
 License #692499 · C-8, C-53 · licensed since 1994 · Corporation
 
-  * ### [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/)Active
+  * ### [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/)Suspended
 
 License #639617 · C-27, C-53 · licensed since 1992 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -105,4 +107,4 @@ More builders nearby: [all of Alameda County](https://capoolbuilders.com/directo
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

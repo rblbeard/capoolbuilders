@@ -1,6 +1,6 @@
 # Innovation High Swimming Pools Inc | Pool Contractor in San Bernardino, CA | License #1146317
 
-> CSLB license record for Innovation High Swimming Pools Inc, San Bernardino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Innovation High Swimming Pools Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-bernardino/innovation-high-swimming-pools-inc-san-bernardino/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/san-bernardino/innovation-
 
 # Innovation High Swimming Pools Inc
 
-Pool contractor in San Bernardino, San Bernardino County · CSLB license #1146317 Active
+Pool contractor in San Bernardino, San Bernardino County · CSLB license #1146317 Suspended
 
-Contractor's bond is set to cancel December 5, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled December 5, 2026.
 
 License first issued November 14, 2025, less than two years ago.
 
@@ -23,7 +25,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 14, 2025 (less than 1 year)  
+First licensed| November 14, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -31,7 +33,8 @@ Phone on file| (909) 578-3810
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Brian Ordaz** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Avila Luis Oscar Perez** : Officer
 
 
 
@@ -64,4 +67,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146317 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146317). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146317 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146317). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

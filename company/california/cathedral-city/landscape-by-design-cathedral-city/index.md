@@ -1,6 +1,6 @@
 # Landscape By Design | Pool Contractor in Cathedral City, CA | License #1006109
 
-> CSLB license record for Landscape By Design, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Landscape By Design, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/cathedral-city/landscape-b
 
 # Landscape By Design
 
-Pool contractor in Cathedral City, Riverside County · CSLB license #1006109 Suspended
+Pool contractor in Cathedral City, Riverside County · CSLB license #1006109 Active
 
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool
 First licensed| August 4, 2015 (11 years)  
 License expires| August 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| License does not have current W/C, Hartford Casualty Insurance Company, through September 16, 2026  
+Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 660-2722  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1006109 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1006109). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1006109 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1006109). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

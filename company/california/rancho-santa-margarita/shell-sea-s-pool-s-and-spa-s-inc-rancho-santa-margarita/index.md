@@ -1,6 +1,6 @@
 # Shell Sea's Pool's and Spa's Inc | Pool Contractor in Rancho Santa Margarita, CA | License #767612
 
-> CSLB license record for Shell Sea's Pool's and Spa's Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Shell Sea's Pool's and Spa's Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-santa-margarita/shell-sea-s-pool-s-and-spa-s-inc-rancho-santa-margarita/
 
@@ -52,8 +52,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Aqualine Pool Service Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/aqualine-pool-service-inc-rancho-santa-margarita/) · license #515862
   * [Ember Shield USA](https://capoolbuilders.com/company/california/rancho-santa-margarita/ember-shield-usa-rancho-santa-margarita/) · license #1114925 · suspended
+  * [Fifth Element Ecco Design Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/fifth-element-ecco-design-inc-rancho-santa-margarita/) · license #976587
   * [Hernandez Vincente Lopez JR](https://capoolbuilders.com/company/california/rancho-santa-margarita/hernandez-vincente-lopez-jr-rancho-santa-margarita/) · license #609106 · suspended
-  * [Martinez Piril Marvin Manolo](https://capoolbuilders.com/company/california/rancho-santa-margarita/martinez-piril-marvin-manolo-rancho-santa-margarita/) · license #1111928
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #767612 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767612). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #767612 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767612). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

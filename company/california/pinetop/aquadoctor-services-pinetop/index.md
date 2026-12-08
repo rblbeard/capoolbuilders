@@ -1,6 +1,6 @@
 # Aquadoctor Services | Pool Contractor in Pinetop, AZ | License #1081835
 
-> CSLB license record for Aquadoctor Services, Pinetop: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquadoctor Services, Pinetop: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pinetop/aquadoctor-services-pinetop/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/pinetop/aquadoctor-service
 # Aquadoctor Services
 
 Pool contractor in Pinetop, Based outside California · CSLB license #1081835 Active
+
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -25,7 +27,7 @@ Phone on file| (957) 880-7564
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Timothy Kevin Organ** : Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building)
 
 
 
@@ -47,4 +49,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1081835 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081835). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1081835 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081835). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

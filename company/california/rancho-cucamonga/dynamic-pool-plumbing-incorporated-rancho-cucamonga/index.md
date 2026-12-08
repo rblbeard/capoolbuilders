@@ -1,6 +1,6 @@
 # Dynamic Pool Plumbing Incorporated | Pool Contractor in Rancho Cucamonga, CA | License #1040310
 
-> CSLB license record for Dynamic Pool Plumbing Incorporated, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dynamic Pool Plumbing Incorporated, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/dynamic-pool-plumbing-incorporated-rancho-cucamonga/
 
@@ -25,7 +25,9 @@ Phone on file| (909) 456-0409
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Omar Herrera** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Vicente Carrillo** : Officer
+  * **Edgar Leonardo Portiria** : Officer
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1040310 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040310). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1040310 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040310). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

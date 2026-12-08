@@ -1,6 +1,6 @@
 # Smart Pool Service Group Inc | Pool Contractor in Livermore, CA | License #991590
 
-> CSLB license record for Smart Pool Service Group Inc, Livermore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Smart Pool Service Group Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/livermore/smart-pool-service-group-inc-livermore/
 
@@ -33,7 +33,7 @@ Phone on file| (925) 292-8916
 
   * [Sun Pointe Pool & Spa Services](https://capoolbuilders.com/company/california/livermore/sun-pointe-pool-spa-services-livermore/) · license #1033996
   * [Terra-con Inc](https://capoolbuilders.com/company/california/livermore/terra-con-inc-livermore/) · license #692499
-  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617
+  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617 · suspended
   * [California Pool Construction Inc](https://capoolbuilders.com/company/california/livermore/california-pool-construction-inc-livermore/) · license #831556
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #991590 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=991590). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #991590 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=991590). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

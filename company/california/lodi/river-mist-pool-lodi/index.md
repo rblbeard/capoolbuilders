@@ -1,6 +1,6 @@
 # River Mist Pool | Pool Contractor in Lodi, CA | License #921034
 
-> CSLB license record for River Mist Pool, Lodi: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for River Mist Pool, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lodi/river-mist-pool-lodi/
 
@@ -36,7 +36,7 @@ Phone on file| (209) 601-1991
   * [Rocca Bella Pools](https://capoolbuilders.com/company/california/lodi/rocca-bella-pools-lodi/) · license #1092637
   * [Summer Breeze Pool & Spa Inc](https://capoolbuilders.com/company/california/lodi/summer-breeze-pool-spa-inc-lodi/) · license #777905
   * [Total Site Maintenance](https://capoolbuilders.com/company/california/lodi/total-site-maintenance-lodi/) · license #843101
-  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213
+  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #921034 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=921034). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #921034 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=921034). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

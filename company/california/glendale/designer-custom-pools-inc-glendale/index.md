@@ -1,6 +1,6 @@
 # Designer Custom Pools Inc | Pool Contractor in Glendale, CA | License #1086707
 
-> CSLB license record for Designer Custom Pools Inc, Glendale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Designer Custom Pools Inc, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/glendale/designer-custom-pools-inc-glendale/
 
@@ -20,14 +20,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| January 28, 2022 (4 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 11, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 11, 2027  
 Phone on file| (626) 529-3030  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJVVVl_3vbwoARGtcocTiuuyE)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Farhad Farhadian** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Farhadian Michele Tran** : Officer
 
 
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1086707 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1086707). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1086707 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1086707). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

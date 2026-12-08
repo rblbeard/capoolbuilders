@@ -1,6 +1,6 @@
 # Enriquez Pools LLC | Pool Contractor in Corona, CA | License #1085880
 
-> CSLB license record for Enriquez Pools LLC, Corona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Enriquez Pools LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/corona/enriquez-pools-llc-corona/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/corona/enriquez-pools-llc-
 
 Pool contractor in Corona, Riverside County · CSLB license #1085880 Active
 
-No flags in the CSLB record as of this date.
+Contractor's bond is set to cancel December 16, 2026. Check the license again before you sign.
 
 ## License record
 
@@ -25,7 +25,8 @@ Phone on file| (949) 615-4610
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Cynthia Enriquez** : LLC Member
+  * **Ronald Anthony Enriquez** : Qualifier (RMM) (C-53 Swimming Pool); Qualifier (RMM) (C-27 Landscaping)
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1085880 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085880). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1085880 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085880). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

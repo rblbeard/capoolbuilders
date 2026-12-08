@@ -1,6 +1,6 @@
 # American Pool and Spa | Pool Contractor in Bakersfield, CA | License #1033382
 
-> CSLB license record for American Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for American Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/american-pool-and-spa-bakersfield/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 29, 2017 (8 years)  
+First licensed| November 29, 2017 (9 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through August 21, 2027  
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jeffrey Glenn Mcnutt** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1033382 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033382). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1033382 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033382). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

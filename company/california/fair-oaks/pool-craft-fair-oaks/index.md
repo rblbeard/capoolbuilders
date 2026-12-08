@@ -1,6 +1,6 @@
 # Pool Craft | Pool Contractor in Fair Oaks, CA | License #1061544
 
-> CSLB license record for Pool Craft, Fair Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Craft, Fair Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fair-oaks/pool-craft-fair-oaks/
 
@@ -27,7 +27,7 @@ Phone on file| (916) 873-3434
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jade Emanuelle Bieker** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1061544 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061544). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1061544 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061544). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

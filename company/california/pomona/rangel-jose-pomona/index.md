@@ -1,6 +1,6 @@
 # Rangel Jose | Pool Contractor in Pomona, CA | License #1019846
 
-> CSLB license record for Rangel Jose, Pomona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rangel Jose, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pomona/rangel-jose-pomona/
 
@@ -19,8 +19,8 @@ Business type| Sole Owner
 Licenses held| B General Building, C-8, C-53 Swimming Pool  
 First licensed| October 26, 2016 (10 years)  
 License expires| October 31, 2028  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through November 15, 2026  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
+Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through November 15, 2027  
 Phone on file| (909) 720-3919  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1019846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1019846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1019846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1019846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Gold Coast Pool Inc | Pool Contractor in Northridge, CA | License #817094
 
-> CSLB license record for Gold Coast Pool Inc, Northridge: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gold Coast Pool Inc, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/northridge/gold-coast-pool-inc-northridge/
 
@@ -52,10 +52,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Northridge
 
-  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/northridge/los-angeles-pool-builders-inc-northridge/) · license #857866
   * [Pool Tune](https://capoolbuilders.com/company/california/northridge/pool-tune-northridge/) · license #585992
   * [Proline Pool & Spas](https://capoolbuilders.com/company/california/northridge/proline-pool-spas-northridge/) · license #507962
   * [Smart Swim Pool Construction Inc](https://capoolbuilders.com/company/california/northridge/smart-swim-pool-construction-inc-northridge/) · license #1089412
+  * [Southern California Pools](https://capoolbuilders.com/company/california/northridge/southern-california-pools-northridge/) · license #618217
 
 
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #817094 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=817094). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #817094 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=817094). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

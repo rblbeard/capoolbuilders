@@ -1,6 +1,6 @@
 # Onsite Concrete Solutions | Pool Contractor in Thousand Palms, CA | License #1063442
 
-> CSLB license record for Onsite Concrete Solutions, Thousand Palms: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Onsite Concrete Solutions, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/thousand-palms/onsite-concrete-solutions-thousand-palms/
 
@@ -25,7 +25,9 @@ Phone on file| (760) 442-3737
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Laura Belinda Barcenas** : Officer
+  * **Karla Yudith Figueroa** : Chief Executive Officer/President
+  * **Romero Octavio Roberto Barcenas** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-8); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1063442 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1063442). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1063442 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1063442). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

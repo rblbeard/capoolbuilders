@@ -1,6 +1,6 @@
 # So Cal Pool & Spa Inc | Pool Contractor in West Hills, CA | License #983733
 
-> CSLB license record for So Cal Pool & Spa Inc, West Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for So Cal Pool & Spa Inc, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-hills/so-cal-pool-spa-inc-west-hills/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #983733 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=983733). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #983733 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=983733). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

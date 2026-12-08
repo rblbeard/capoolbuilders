@@ -1,6 +1,6 @@
 # Torres Nick | Pool Contractor in Shafter, CA | License #721504
 
-> CSLB license record for Torres Nick, Shafter: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Torres Nick, Shafter: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/shafter/torres-nick-shafter/
 
@@ -47,4 +47,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #721504 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721504). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #721504 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721504). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

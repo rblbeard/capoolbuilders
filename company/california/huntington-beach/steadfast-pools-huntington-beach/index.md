@@ -1,6 +1,6 @@
 # Steadfast Pools | Pool Contractor in Huntington Beach, CA | License #1123444
 
-> CSLB license record for Steadfast Pools, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Steadfast Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/steadfast-pools-huntington-beach/
 
@@ -25,7 +25,7 @@ Phone on file| (714) 655-8304
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Neil Dean Wylie** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1123444 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123444). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1123444 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123444). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

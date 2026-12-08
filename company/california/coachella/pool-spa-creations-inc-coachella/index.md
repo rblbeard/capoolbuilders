@@ -1,6 +1,6 @@
 # Pool & Spa Creations Inc | Pool Contractor in Coachella, CA | License #1151266
 
-> CSLB license record for Pool & Spa Creations Inc, Coachella: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool & Spa Creations Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/coachella/pool-spa-creations-inc-coachella/
 
@@ -29,16 +29,16 @@ Phone on file| (760) 501-6311
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gerardo Manuel Contreras** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Coachella
 
-  * [Rostrata Outdoors Pools & Spas](https://capoolbuilders.com/company/california/coachella/rostrata-outdoors-pools-spas-coachella/) · license #1160155
   * [Torres Landscape](https://capoolbuilders.com/company/california/coachella/torres-landscape-coachella/) · license #1065618
   * [Valley Pool Pros Excavation Inc](https://capoolbuilders.com/company/california/coachella/valley-pool-pros-excavation-inc-coachella/) · license #1046827
   * [Aguilar Jeffrey](https://capoolbuilders.com/company/california/coachella/aguilar-jeffrey-coachella/) · license #1076188
+  * [Care Pools & Spas Maintenance](https://capoolbuilders.com/company/california/coachella/care-pools-spas-maintenance-coachella/) · license #1042021
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1151266 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1151266). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1151266 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1151266). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

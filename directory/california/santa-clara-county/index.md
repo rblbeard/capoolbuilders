@@ -1,4 +1,4 @@
-# Pool Builders in Santa Clara County (80 Licensed) | CA Pool Builders
+# Pool Builders in Santa Clara County (82 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Santa Clara County, California, by city, from CSLB records.
 
@@ -8,28 +8,29 @@ Source: https://capoolbuilders.com/directory/california/santa-clara-county/
 
 # Pool Builders in Santa Clara County
 
-80 contractors with a C-53 Swimming Pool license list a Santa Clara County business address. 3 are suspended right now.
+82 contractors with a C-53 Swimming Pool license list a Santa Clara County business address. 2 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**80** licensed pool contractors
+**82** licensed pool contractors
 
-**77** active
+**80** active
 
-**3** suspended
+**2** suspended
 
-**9** city pages
+**10** city pages
 
 ## Cities
 
   * [San Jose40 builders](https://capoolbuilders.com/directory/california/san-jose/)
+  * [Gilroy6 builders](https://capoolbuilders.com/directory/california/gilroy/)
   * [Campbell6 builders](https://capoolbuilders.com/directory/california/campbell/)
   * [Mountain View5 builders](https://capoolbuilders.com/directory/california/mountain-view/)
-  * [Gilroy5 builders](https://capoolbuilders.com/directory/california/gilroy/)
   * [Morgan Hill4 builders](https://capoolbuilders.com/directory/california/morgan-hill/)
   * [Los Gatos4 builders](https://capoolbuilders.com/directory/california/los-gatos/)
   * [Los Altos3 builders](https://capoolbuilders.com/directory/california/los-altos/)
   * [San Martin3 builders](https://capoolbuilders.com/directory/california/san-martin/)
+  * [Sunnyvale3 builders](https://capoolbuilders.com/directory/california/sunnyvale/)
   * [Santa Clara3 builders](https://capoolbuilders.com/directory/california/santa-clara/)
 
 
@@ -72,19 +73,6 @@ License #690545 · C-53 · licensed since 1994 · Corporation
   * ### [Pools By Artisan](https://capoolbuilders.com/company/california/saratoga/pools-by-artisan-saratoga/)Active
 
 License #874890 · C-53 · licensed since 2006 · Corporation
-
-
-
-
-### Sunnyvale
-
-  * ### [Pro Tech Pool and Spa](https://capoolbuilders.com/company/california/sunnyvale/pro-tech-pool-and-spa-sunnyvale/)Active
-
-License #810417 · C-53, D-35 · licensed since 2002 · Corporation
-
-  * ### [R & R Custom Pools Inc](https://capoolbuilders.com/company/california/sunnyvale/r-r-custom-pools-inc-sunnyvale/)Active
-
-License #1093857 · C-8, C-53 · licensed since 2022 · Corporation
 
 
 

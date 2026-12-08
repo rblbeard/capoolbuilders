@@ -1,6 +1,6 @@
 # Bill's Pool Supply & Service | Pool Contractor in San Clemente, CA | License #982985
 
-> CSLB license record for Bill's Pool Supply & Service, San Clemente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bill's Pool Supply & Service, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-clemente/bill-s-pool-supply-service-san-clemente/
 
@@ -34,9 +34,9 @@ Google listing matched to this license by the same phone number; check that it i
 ## Other pool builders in San Clemente
 
   * [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente/) · license #1054738
+  * [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente-1165324/) · license #1165324
   * [Living Waters Designs](https://capoolbuilders.com/company/california/san-clemente/living-waters-designs-san-clemente/) · license #809789
   * [Monaco Luxury Pools](https://capoolbuilders.com/company/california/san-clemente/monaco-luxury-pools-san-clemente/) · license #922992
-  * [Oakbrook Landscape and Pool Construction Inc](https://capoolbuilders.com/company/california/san-clemente/oakbrook-landscape-and-pool-construction-inc-san-clemente/) · license #899481
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #982985 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=982985). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #982985 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=982985). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

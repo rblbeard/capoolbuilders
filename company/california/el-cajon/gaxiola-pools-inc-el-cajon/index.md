@@ -1,6 +1,6 @@
 # Gaxiola Pools Inc | Pool Contractor in El Cajon, CA | License #1147658
 
-> CSLB license record for Gaxiola Pools Inc, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gaxiola Pools Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/gaxiola-pools-inc-el-cajon/
 
@@ -31,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Arenas Francisco Javier Gaxiola** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -50,9 +50,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in El Cajon
 
+  * [Jpayan Pool Consultants](https://capoolbuilders.com/company/california/el-cajon/jpayan-pool-consultants-el-cajon/) · license #738950
   * [Nish Landscaping Inc](https://capoolbuilders.com/company/california/el-cajon/nish-landscaping-inc-el-cajon/) · license #869233
   * [Padre Pools](https://capoolbuilders.com/company/california/el-cajon/padre-pools-el-cajon/) · license #347179
-  * [Payan Pool Service Inc](https://capoolbuilders.com/company/california/el-cajon/payan-pool-service-inc-el-cajon/) · license #738950
   * [Plunge Pools West Inc](https://capoolbuilders.com/company/california/el-cajon/plunge-pools-west-inc-el-cajon/) · license #1163050
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1147658 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147658). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1147658 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147658). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

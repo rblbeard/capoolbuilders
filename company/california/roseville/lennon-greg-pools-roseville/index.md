@@ -1,6 +1,6 @@
 # Lennon Greg Pools | Pool Contractor in Roseville, CA | License #925382
 
-> CSLB license record for Lennon Greg Pools, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lennon Greg Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/lennon-greg-pools-roseville/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/roseville/lennon-greg-pool
 # Lennon Greg Pools
 
 Pool contractor in Roseville, Placer County · CSLB license #925382 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,8 +19,8 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 25, 2008 (17 years)  
-License expires| November 30, 2026  
+First licensed| November 25, 2008 (18 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (916) 786-3044  
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #925382 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925382). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #925382 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925382). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

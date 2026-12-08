@@ -1,6 +1,6 @@
 # Ray's Concrete Systems | Pool Contractor in Orange, CA | License #899286
 
-> CSLB license record for Ray's Concrete Systems, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ray's Concrete Systems, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/ray-s-concrete-systems-orange/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #899286 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=899286). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #899286 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=899286). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

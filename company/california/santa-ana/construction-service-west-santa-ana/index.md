@@ -1,6 +1,6 @@
 # Construction Service West | Pool Contractor in Santa Ana, CA | License #849439
 
-> CSLB license record for Construction Service West, Santa Ana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Construction Service West, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-ana/construction-service-west-santa-ana/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/santa-ana/construction-ser
 
 Pool contractor in Santa Ana, Orange County · CSLB license #849439 Active
 
-License renewal is due November 30, 2026.
-
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
 First licensed| November 6, 2004 (22 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (714) 788-6642  
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #849439 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=849439). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #849439 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=849439). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

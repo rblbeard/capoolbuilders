@@ -1,6 +1,6 @@
 # Gold Coast Shotcrete | Pool Contractor in Fountain Hills, AZ | License #551511
 
-> CSLB license record for Gold Coast Shotcrete, Fountain Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gold Coast Shotcrete, Fountain Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fountain-hills/gold-coast-shotcrete-fountain-hills/
 
@@ -10,14 +10,14 @@ Source: https://capoolbuilders.com/company/california/fountain-hills/gold-coast-
 
 Pool contractor in Fountain Hills, Based outside California · CSLB license #551511 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool  
-First licensed| December 16, 1988 (37 years)  
+First licensed| December 16, 1988 (38 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Service American Indemnity Company, through October 1, 2027  
@@ -48,4 +48,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #551511 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=551511). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #551511 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=551511). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

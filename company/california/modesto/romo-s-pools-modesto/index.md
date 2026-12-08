@@ -1,6 +1,6 @@
 # Romo's Pools | Pool Contractor in Modesto, CA | License #1076115
 
-> CSLB license record for Romo's Pools, Modesto: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Romo's Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/modesto/romo-s-pools-modesto/
 
@@ -27,13 +27,15 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Maria Guadalupe Romo** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Arturo Chavez** : Officer
+  * **Jose De Jesus Romo** : Officer
 
 
 
 ## Other pool builders in Modesto
 
-  * [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/) · license #1101803
+  * [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/) · license #1101803 · suspended
   * [Signature Swimming & Spa](https://capoolbuilders.com/company/california/modesto/signature-swimming-spa-modesto/) · license #1164206
   * [Skyway Pools & Spas Landscape Contractor](https://capoolbuilders.com/company/california/modesto/skyway-pools-spas-landscape-contractor-modesto/) · license #774617
   * [Tropical Pools LLC](https://capoolbuilders.com/company/california/modesto/tropical-pools-llc-modesto/) · license #706168
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1076115 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076115). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1076115 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076115). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

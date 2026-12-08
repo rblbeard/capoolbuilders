@@ -1,6 +1,6 @@
 # Oakbrook Landscape and Pool Construction Inc | Pool Contractor in San Clemente, CA | License #899481
 
-> CSLB license record for Oakbrook Landscape and Pool Construction Inc, San Clemente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Oakbrook Landscape and Pool Construction Inc, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-clemente/oakbrook-landscape-and-pool-construction-inc-san-clemente/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #899481 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=899481). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #899481 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=899481). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

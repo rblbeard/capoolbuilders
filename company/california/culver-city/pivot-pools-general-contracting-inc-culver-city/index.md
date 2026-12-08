@@ -1,6 +1,6 @@
 # Pivot Pools & General Contracting Inc | Pool Contractor in Culver City, CA | License #1016248
 
-> CSLB license record for Pivot Pools & General Contracting Inc, Culver City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pivot Pools & General Contracting Inc, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/culver-city/pivot-pools-general-contracting-inc-culver-city/
 
@@ -32,7 +32,7 @@ Phone on file| (650) 333-6588
 ## Other pool builders in Culver City
 
   * [R D Pools Spas and Fountains LLC](https://capoolbuilders.com/company/california/culver-city/r-d-pools-spas-and-fountains-llc-culver-city/) · license #1125019
-  * [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/) · license #845535
+  * [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/) · license #845535 · suspended
   * [Beverly West Pool Co Inc](https://capoolbuilders.com/company/california/culver-city/beverly-west-pool-co-inc-culver-city/) · license #518782
   * [Padilla Pools Inc](https://capoolbuilders.com/company/california/culver-city/padilla-pools-inc-culver-city/) · license #927457
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1016248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1016248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1016248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1016248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

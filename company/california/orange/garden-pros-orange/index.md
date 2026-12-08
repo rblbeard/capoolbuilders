@@ -1,6 +1,6 @@
 # Garden Pros | Pool Contractor in Orange, CA | License #997386
 
-> CSLB license record for Garden Pros, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Garden Pros, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/garden-pros-orange/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool
 First licensed| October 6, 2014 (12 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through November 21, 2026  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through November 21, 2027  
 Phone on file| (714) 243-5100  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #997386 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=997386). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #997386 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=997386). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

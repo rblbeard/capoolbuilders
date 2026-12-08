@@ -1,6 +1,6 @@
 # R & D Pool Service A Partnership | Pool Contractor in Desert Hot Springs, CA | License #1116116
 
-> CSLB license record for R & D Pool Service A Partnership, Desert Hot Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for R & D Pool Service A Partnership, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/desert-hot-springs/r-d-pool-service-a-partnership-desert-hot-springs/
 
@@ -27,14 +27,16 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Chaidez Isaias Soto** : Qualifying Partner (C-53 Swimming Pool)
+  * **Cruz Rosendo Velasquez** : General Partner
+  * **Villa Demi Velasquez** : General Partner
 
 
 
 ## Other pool builders in Desert Hot Springs
 
-  * [Sand Castle Pools and Spa](https://capoolbuilders.com/company/california/desert-hot-springs/sand-castle-pools-and-spa-desert-hot-springs/) · license #954919 · suspended
   * [Blue Laguna Pools & Spas](https://capoolbuilders.com/company/california/desert-hot-springs/blue-laguna-pools-spas-desert-hot-springs/) · license #1149393
+  * [Boyle David](https://capoolbuilders.com/company/california/desert-hot-springs/boyle-david-desert-hot-springs/) · license #997307
   * [Creative Ocean Blue Pool & Spa Inc](https://capoolbuilders.com/company/california/desert-hot-springs/creative-ocean-blue-pool-spa-inc-desert-hot-springs/) · license #1053509
   * [Desert Sunrise Pools Inc](https://capoolbuilders.com/company/california/desert-hot-springs/desert-sunrise-pools-inc-desert-hot-springs/) · license #1089719
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1116116 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1116116). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1116116 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1116116). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

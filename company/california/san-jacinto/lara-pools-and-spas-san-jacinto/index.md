@@ -1,6 +1,6 @@
 # Lara Pools and Spas | Pool Contractor in San Jacinto, CA | License #568991
 
-> CSLB license record for Lara Pools and Spas, San Jacinto: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lara Pools and Spas, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jacinto/lara-pools-and-spas-san-jacinto/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/san-jacinto/lara-pools-and
 
 Pool contractor in San Jacinto, Riverside County · CSLB license #568991 Active
 
-No flags in the CSLB record as of this date.
+Contractor's bond is set to cancel December 16, 2026. Check the license again before you sign.
 
 ## License record
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #568991 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=568991). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #568991 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=568991). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

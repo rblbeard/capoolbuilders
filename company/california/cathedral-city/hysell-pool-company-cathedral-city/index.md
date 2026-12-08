@@ -1,6 +1,6 @@
 # Hysell Pool Company | Pool Contractor in Cathedral City, CA | License #841120
 
-> CSLB license record for Hysell Pool Company, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hysell Pool Company, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/hysell-pool-company-cathedral-city/
 
@@ -36,7 +36,7 @@ Phone on file| (760) 322-0834
   * [Islas Pools Inc](https://capoolbuilders.com/company/california/cathedral-city/islas-pools-inc-cathedral-city/) · license #1114078
   * [Julio's Pool Service LLC](https://capoolbuilders.com/company/california/cathedral-city/julio-s-pool-service-llc-cathedral-city/) · license #1142244
   * [Kindel Eric Pools](https://capoolbuilders.com/company/california/cathedral-city/kindel-eric-pools-cathedral-city/) · license #1045374
-  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109 · suspended
+  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #841120 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=841120). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #841120 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=841120). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

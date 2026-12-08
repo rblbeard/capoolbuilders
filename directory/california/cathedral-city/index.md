@@ -1,6 +1,6 @@
-# Pool Builders in Cathedral City, CA (26 Licensed) | CA Pool Builders
+# Pool Builders in Cathedral City, CA (25 Licensed) | CA Pool Builders
 
-> 26 licensed C-53 pool contractors in Cathedral City, California, with license status, bond and workers' comp from CSLB records.
+> 25 licensed C-53 pool contractors in Cathedral City, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/cathedral-city/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/cathedral-city/
 
 # Pool Builders in Cathedral City, CA
 
-26 contractors with a CSLB C-53 Swimming Pool license list a business address in Cathedral City (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+25 contractors with a CSLB C-53 Swimming Pool license list a business address in Cathedral City (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Cathedral City at a glance.** 10 of 26 carry workers' compensation insurance; the other 16 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 8 for ten years or more, and 4 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Cathedral City at a glance.** 9 of 25 carry workers' compensation insurance; the other 16 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 8 for ten years or more, and 4 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Abel's Pools](https://capoolbuilders.com/company/california/cathedral-city/abel-s-pools-cathedral-city/)Active
 
@@ -70,11 +70,9 @@ License #1142244 · C-53 · licensed since 2025 · Limited Liability
 
 License #1045374 · C-53 · licensed since 2018 · Sole Owner
 
-  * ### [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/)Suspended
+  * ### [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/)Active
 
 License #1006109 · B, C-27, C-53 · licensed since 2015 · Corporation
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Living Water Pool Care Inc](https://capoolbuilders.com/company/california/cathedral-city/living-water-pool-care-inc-cathedral-city/)Active
 
@@ -116,10 +114,6 @@ License #1133477 · C-53 · licensed since 2025 · Sole Owner
 
 License #1126915 · C-53 · licensed since 2024 · Sole Owner
 
-  * ### [Xpress Pool Plaster - A Partnership](https://capoolbuilders.com/company/california/cathedral-city/xpress-pool-plaster-a-partnership-cathedral-city/)Active
-
-License #1128845 · C-53 · licensed since 2024 · Partnership
-
 
 
 
@@ -141,4 +135,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -16,52 +16,52 @@ Photo: a pool built by Randy Beard.
 _How the bid review works →_](https://capoolbuilders.com/contract-review/)[**Free California Pool Bid Kit** A 7-page PDF: a line-item sheet to compare three builders, 25 questions to ask, and what a California pool contract must contain.  
 _Get the free kit →_](https://capoolbuilders.com/free-pool-bid-kit/)
 
-**2,897** licensed pool contractors
+**2,892** licensed pool contractors
 
-**125** suspended right now
+**130** suspended right now
 
 **48** counties
 
-**November 6, 2026** data as of
+**December 8, 2026** data as of
 
 **Every builder on this site holds a California C-53 Swimming Pool license, checked against the state's records.** Directories built from map listings and reviews include businesses with no pool license at all.
 
 ## Find builders by county
 
-  * [Los Angeles County665 builders](https://capoolbuilders.com/directory/california/los-angeles-county/)
-  * [Riverside County427 builders](https://capoolbuilders.com/directory/california/riverside-county/)
-  * [Orange County315 builders](https://capoolbuilders.com/directory/california/orange-county/)
-  * [San Diego County250 builders](https://capoolbuilders.com/directory/california/san-diego-county/)
+  * [Los Angeles County660 builders](https://capoolbuilders.com/directory/california/los-angeles-county/)
+  * [Riverside County424 builders](https://capoolbuilders.com/directory/california/riverside-county/)
+  * [Orange County318 builders](https://capoolbuilders.com/directory/california/orange-county/)
+  * [San Diego County247 builders](https://capoolbuilders.com/directory/california/san-diego-county/)
   * [San Bernardino County175 builders](https://capoolbuilders.com/directory/california/san-bernardino-county/)
-  * [Ventura County133 builders](https://capoolbuilders.com/directory/california/ventura-county/)
-  * [Sacramento County93 builders](https://capoolbuilders.com/directory/california/sacramento-county/)
-  * [Santa Clara County80 builders](https://capoolbuilders.com/directory/california/santa-clara-county/)
-  * [Contra Costa County71 builders](https://capoolbuilders.com/directory/california/contra-costa-county/)
-  * [Kern County67 builders](https://capoolbuilders.com/directory/california/kern-county/)
-  * [Placer County59 builders](https://capoolbuilders.com/directory/california/placer-county/)
-  * [Stanislaus County58 builders](https://capoolbuilders.com/directory/california/stanislaus-county/)
+  * [Ventura County134 builders](https://capoolbuilders.com/directory/california/ventura-county/)
+  * [Sacramento County94 builders](https://capoolbuilders.com/directory/california/sacramento-county/)
+  * [Santa Clara County82 builders](https://capoolbuilders.com/directory/california/santa-clara-county/)
+  * [Contra Costa County70 builders](https://capoolbuilders.com/directory/california/contra-costa-county/)
+  * [Kern County69 builders](https://capoolbuilders.com/directory/california/kern-county/)
+  * [Placer County60 builders](https://capoolbuilders.com/directory/california/placer-county/)
+  * [Stanislaus County57 builders](https://capoolbuilders.com/directory/california/stanislaus-county/)
   * [All countiesevery county A to Z](https://capoolbuilders.com/directory/california/)
 
 
 
 ## Largest cities
 
-  * [Bakersfield57 builders](https://capoolbuilders.com/directory/california/bakersfield/)
-  * [Indio50 builders](https://capoolbuilders.com/directory/california/indio/)
+  * [Bakersfield59 builders](https://capoolbuilders.com/directory/california/bakersfield/)
+  * [Indio52 builders](https://capoolbuilders.com/directory/california/indio/)
   * [San Diego50 builders](https://capoolbuilders.com/directory/california/san-diego/)
   * [Sylmar46 builders](https://capoolbuilders.com/directory/california/sylmar/)
-  * [Simi Valley40 builders](https://capoolbuilders.com/directory/california/simi-valley/)
+  * [Simi Valley41 builders](https://capoolbuilders.com/directory/california/simi-valley/)
   * [San Jose40 builders](https://capoolbuilders.com/directory/california/san-jose/)
   * [Riverside38 builders](https://capoolbuilders.com/directory/california/riverside/)
   * [Los Angeles35 builders](https://capoolbuilders.com/directory/california/los-angeles/)
   * [Temecula33 builders](https://capoolbuilders.com/directory/california/temecula/)
+  * [Sacramento30 builders](https://capoolbuilders.com/directory/california/sacramento/)
   * [Corona30 builders](https://capoolbuilders.com/directory/california/corona/)
-  * [Anaheim30 builders](https://capoolbuilders.com/directory/california/anaheim/)
-  * [Sacramento29 builders](https://capoolbuilders.com/directory/california/sacramento/)
+  * [Anaheim29 builders](https://capoolbuilders.com/directory/california/anaheim/)
   * [Santa Ana28 builders](https://capoolbuilders.com/directory/california/santa-ana/)
   * [Palm Desert27 builders](https://capoolbuilders.com/directory/california/palm-desert/)
-  * [El Cajon26 builders](https://capoolbuilders.com/directory/california/el-cajon/)
-  * [Cathedral City26 builders](https://capoolbuilders.com/directory/california/cathedral-city/)
+  * [Escondido25 builders](https://capoolbuilders.com/directory/california/escondido/)
+  * [Santa Barbara25 builders](https://capoolbuilders.com/directory/california/santa-barbara/)
 
 
 

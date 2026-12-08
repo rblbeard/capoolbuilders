@@ -1,6 +1,6 @@
 # C & R Pool Plastering Inc | Pool Contractor in Roseville, CA | License #828320
 
-> CSLB license record for C & R Pool Plastering Inc, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for C & R Pool Plastering Inc, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/c-r-pool-plastering-inc-roseville/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool  
-First licensed| December 11, 2003 (22 years)  
+First licensed| December 11, 2003 (23 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, WCF National Insurance Company, through January 1, 2027  
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Roseville
 
-  * [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/) · license #1133189 · suspended
+  * [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/) · license #1133189
   * [D C Pool Service](https://capoolbuilders.com/company/california/roseville/d-c-pool-service-roseville/) · license #864557
   * [Diamond Pools](https://capoolbuilders.com/company/california/roseville/diamond-pools-roseville/) · license #1066190
   * [Diamond Pools](https://capoolbuilders.com/company/california/roseville/diamond-pools-roseville-884458/) · license #884458
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #828320 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=828320). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #828320 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=828320). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

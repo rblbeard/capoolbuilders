@@ -1,6 +1,6 @@
 # Balt Services Inc | Pool Contractor in Poway, CA | License #1085103
 
-> CSLB license record for Balt Services Inc, Poway: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Balt Services Inc, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/poway/balt-services-inc-poway/
 
@@ -25,7 +25,7 @@ Phone on file| (619) 981-3435
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Virgil Ponce Enriquez** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (A General Engineering); Qualifier (RMO), CEO/President (C-27 Landscaping); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1085103 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085103). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1085103 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085103). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

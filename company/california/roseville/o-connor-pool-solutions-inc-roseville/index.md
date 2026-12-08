@@ -1,6 +1,6 @@
 # O'connor Pool Solutions Inc | Pool Contractor in Roseville, CA | License #1071914
 
-> CSLB license record for O'connor Pool Solutions Inc, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for O'connor Pool Solutions Inc, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/o-connor-pool-solutions-inc-roseville/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/roseville/o-connor-pool-so
 # O'connor Pool Solutions Inc
 
 Pool contractor in Roseville, Placer County · CSLB license #1071914 Active
+
+Contractor's bond is set to cancel January 1, 2027. Check the license again before you sign.
 
 License renewal is due December 31, 2026.
 
@@ -27,7 +29,9 @@ Phone on file| (916) 871-5097
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kevin James O 'connor**: Qualifier (RMO) (C-53 Swimming Pool)
+  * **James Kevin Oconnor** : Chief Executive Officer/President
+  * **Misty Lea Oconnor** : Officer
 
 
 
@@ -60,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1071914 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071914). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1071914 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071914). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

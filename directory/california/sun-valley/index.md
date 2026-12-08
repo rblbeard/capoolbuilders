@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/sun-valley/
 
 # Pool Builders in Sun Valley, CA
 
-8 contractors with a CSLB C-53 Swimming Pool license list a business address in Sun Valley (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+8 contractors with a CSLB C-53 Swimming Pool license list a business address in Sun Valley (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Sun Valley at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aurora Pool & Spa Inc](https://capoolbuilders.com/company/california/sun-valley/aurora-pool-spa-inc-sun-valley/)Suspended
 
@@ -44,9 +44,11 @@ License #960525 · C-53, D-35 · licensed since 2011 · Corporation
 
 License #1027701 · C-53, D-35 · licensed since 2017 · Corporation
 
-  * ### [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/)Active
+  * ### [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/)Suspended
 
 License #1146928 · C-53 · licensed since 2025 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -69,4 +71,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

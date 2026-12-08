@@ -1,6 +1,6 @@
 # Javi's Pool and Spa | Pool Contractor in Panorama City, CA | License #1101820
 
-> CSLB license record for Javi's Pool and Spa, Panorama City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Javi's Pool and Spa, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/
 
@@ -8,7 +8,11 @@ Source: https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-
 
 # Javi's Pool and Spa
 
-Pool contractor in Panorama City, Los Angeles County · CSLB license #1101820 Active
+Pool contractor in Panorama City, Los Angeles County · CSLB license #1101820 Suspended
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -20,14 +24,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 24, 2023 (3 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 7, 2026  
+Workers' comp| License does not have current W/C, State Compensation Insurance Fund, through October 7, 2026  
 Phone on file| (818) 799-8337  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJQenEQMfmgQ0RZKwvrHXSBTE)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Javier Mario Navarro** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -75,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1101820 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1101820). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1101820 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1101820). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

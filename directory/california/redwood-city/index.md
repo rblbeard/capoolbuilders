@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/redwood-city/
 
 # Pool Builders in Redwood City, CA
 
-4 contractors with a CSLB C-53 Swimming Pool license list a business address in Redwood City (San Mateo County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+4 contractors with a CSLB C-53 Swimming Pool license list a business address in Redwood City (San Mateo County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Redwood City at a glance.** 4 of 4 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 2 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquatech Swimming Pools Inc](https://capoolbuilders.com/company/california/redwood-city/aquatech-swimming-pools-inc-redwood-city/)Active
 
@@ -22,9 +22,11 @@ License #1051260 · C-53 · licensed since 2019 · Corporation
 
 License #1071483 · C-53 · licensed since 2020 · Corporation
 
-  * ### [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/)Active
+  * ### [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/)Suspended
 
 License #869849 · C-27, C-53 · licensed since 2005 · Sole Owner
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Parker's Pool and Spa Service](https://capoolbuilders.com/company/california/redwood-city/parker-s-pool-and-spa-service-redwood-city/)Active
 
@@ -51,4 +53,4 @@ More builders nearby: [all of San Mateo County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

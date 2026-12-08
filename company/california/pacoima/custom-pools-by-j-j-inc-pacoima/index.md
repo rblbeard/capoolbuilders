@@ -1,6 +1,6 @@
 # Custom Pools By J&J Inc | Pool Contractor in Pacoima, CA | License #1096772
 
-> CSLB license record for Custom Pools By J&J Inc, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Custom Pools By J&J Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/custom-pools-by-j-j-inc-pacoima/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 770-1958
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rodolfo Galan** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Chavez Ernesto Reyes** : Chief Executive Officer/President
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1096772 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1096772). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1096772 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1096772). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

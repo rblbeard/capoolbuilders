@@ -1,6 +1,6 @@
 # Blue Line Water Designs Inc | Pool Contractor in Woodland Hills, CA | License #946348
 
-> CSLB license record for Blue Line Water Designs Inc, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Line Water Designs Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/blue-line-water-designs-inc-woodland-hills/
 
@@ -31,10 +31,10 @@ Phone on file| (818) 968-0255
 
 ## Other pool builders in Woodland Hills
 
+  * [Craftworks Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/craftworks-builders-inc-woodland-hills/) · license #1128391
   * [Crossroads Builders & Developers Inc](https://capoolbuilders.com/company/california/woodland-hills/crossroads-builders-developers-inc-woodland-hills/) · license #1125888
   * [Encore Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/encore-builders-inc-woodland-hills/) · license #1054239
   * [Fivestars Landscaping](https://capoolbuilders.com/company/california/woodland-hills/fivestars-landscaping-woodland-hills/) · license #1103138
-  * [Goldin Pools Inc](https://capoolbuilders.com/company/california/woodland-hills/goldin-pools-inc-woodland-hills/) · license #833013
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #946348 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=946348). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #946348 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=946348). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

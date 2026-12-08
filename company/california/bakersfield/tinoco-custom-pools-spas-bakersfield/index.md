@@ -1,6 +1,6 @@
 # Tinoco Custom Pools & Spas | Pool Contractor in Bakersfield, CA | License #1082217
 
-> CSLB license record for Tinoco Custom Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tinoco Custom Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/tinoco-custom-pools-spas-bakersfield/
 
@@ -27,13 +27,13 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Tinoco Anabel Pantoja** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Bakersfield
 
-  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778
+  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778 · suspended
   * [Trujillo Masonery & Pools](https://capoolbuilders.com/company/california/bakersfield/trujillo-masonery-pools-bakersfield/) · license #1038800
   * [Venable's Tree Service](https://capoolbuilders.com/company/california/bakersfield/venable-s-tree-service-bakersfield/) · license #786687
   * [Verdugo's & Sons Custom Pools and Spas](https://capoolbuilders.com/company/california/bakersfield/verdugo-s-sons-custom-pools-and-spas-bakersfield/) · license #1098035
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1082217 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1082217). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1082217 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1082217). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

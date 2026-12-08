@@ -1,6 +1,6 @@
 # Bowen Pools and Renovations Inc | Pool Contractor in Chico, CA | License #929978
 
-> CSLB license record for Bowen Pools and Renovations Inc, Chico: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bowen Pools and Renovations Inc, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/chico/bowen-pools-and-renovations-inc-chico/
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #929978 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=929978). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #929978 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=929978). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

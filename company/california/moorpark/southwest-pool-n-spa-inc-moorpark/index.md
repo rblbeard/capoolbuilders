@@ -1,6 +1,6 @@
 # Southwest Pool N' Spa Inc | Pool Contractor in Moorpark, CA | License #352008
 
-> CSLB license record for Southwest Pool N' Spa Inc, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Southwest Pool N' Spa Inc, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/southwest-pool-n-spa-inc-moorpark/
 
@@ -34,8 +34,8 @@ Phone on file| (805) 402-1316
 
   * [Walker Pools Incorporated](https://capoolbuilders.com/company/california/moorpark/walker-pools-incorporated-moorpark/) · license #300051
   * [Waterline Pool Services Inc](https://capoolbuilders.com/company/california/moorpark/waterline-pool-services-inc-moorpark/) · license #848691
-  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029
-  * [Enbody Custom Pool Construction](https://capoolbuilders.com/company/california/moorpark/enbody-custom-pool-construction-moorpark/) · license #501825 · suspended
+  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029 · suspended
+  * [Hansen Waterscapes Inc](https://capoolbuilders.com/company/california/moorpark/hansen-waterscapes-inc-moorpark/) · license #958067
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #352008 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=352008). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #352008 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=352008). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

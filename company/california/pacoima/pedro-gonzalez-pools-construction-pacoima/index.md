@@ -1,6 +1,6 @@
 # Pedro Gonzalez Pools & Construction | Pool Contractor in Pacoima, CA | License #1058560
 
-> CSLB license record for Pedro Gonzalez Pools & Construction, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pedro Gonzalez Pools & Construction, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/pedro-gonzalez-pools-construction-pacoima/
 
@@ -25,16 +25,16 @@ Phone on file| (818) 400-4590
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Pedro Gonzalez** : Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (B General Building)
 
 
 
 ## Other pool builders in Pacoima
 
   * [Plascencia Pools & Landscaping](https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/) · license #790546
-  * [R and D Pools](https://capoolbuilders.com/company/california/pacoima/r-and-d-pools-pacoima/) · license #1129186
   * [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/) · license #1125769
   * [S C Pool Plastering](https://capoolbuilders.com/company/california/pacoima/s-c-pool-plastering-pacoima/) · license #1056854
+  * [Black Stallion Pools](https://capoolbuilders.com/company/california/pacoima/black-stallion-pools-pacoima/) · license #999576
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1058560 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1058560). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1058560 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1058560). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Preciado M Pool Plastering Inc | Pool Contractor in Sylmar, CA | License #373908
 
-> CSLB license record for Preciado M Pool Plastering Inc, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Preciado M Pool Plastering Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-pla
 
 # Preciado M Pool Plastering Inc
 
-Pool contractor in Sylmar, Los Angeles County · CSLB license #373908 Active
+Pool contractor in Sylmar, Los Angeles County · CSLB license #373908 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool
 First licensed| April 6, 1979 (47 years)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
-Workers' comp| Workers' Compensation Insurance, Service American Indemnity Company, through October 1, 2026  
+Workers' comp| License does not have current W/C, Service American Indemnity Company, through October 1, 2026  
 Phone on file| (818) 361-1600  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJIRuHk5SRwoARFeMlSexzT30)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #373908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=373908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #373908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=373908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

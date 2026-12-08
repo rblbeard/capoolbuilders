@@ -1,6 +1,6 @@
 # Intensity Pools & Spas Inc | Pool Contractor in Sacramento, CA | License #1111438
 
-> CSLB license record for Intensity Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Intensity Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/intensity-pools-spas-inc-sacramento/
 
@@ -27,7 +27,7 @@ Phone on file| (916) 389-4014
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Reyes Oscar Salvador Salazar** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (916) 389-4014
   * [J Palace Construction Inc](https://capoolbuilders.com/company/california/sacramento/j-palace-construction-inc-sacramento/) · license #980004
   * [JC&J Pools LLC](https://capoolbuilders.com/company/california/sacramento/jc-j-pools-llc-sacramento/) · license #1125964
   * [Legacy Pool & Spa Repair](https://capoolbuilders.com/company/california/sacramento/legacy-pool-spa-repair-sacramento/) · license #1087743
-  * [Pato Steel Pools Construction Inc](https://capoolbuilders.com/company/california/sacramento/pato-steel-pools-construction-inc-sacramento/) · license #1092435
+  * [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/) · license #814159
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1111438 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111438). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1111438 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111438). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

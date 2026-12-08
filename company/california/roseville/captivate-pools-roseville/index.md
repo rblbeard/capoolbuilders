@@ -1,6 +1,6 @@
 # Captivate Pools | Pool Contractor in Roseville, CA | License #1133189
 
-> CSLB license record for Captivate Pools, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Captivate Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/
 
@@ -8,13 +8,15 @@ Source: https://capoolbuilders.com/company/california/roseville/captivate-pools-
 
 # Captivate Pools
 
-Pool contractor in Roseville, Placer County · CSLB license #1133189 Suspended
+Pool contractor in Roseville, Placer County · CSLB license #1133189 Active
 
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+License renewal is due February 28, 2027.
 
 License first issued February 14, 2025, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
+
+Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
 
@@ -24,12 +26,12 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 14, 2025 (1 year)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| License does not have current W/C, Wellfleet New York Insurance Company, through August 15, 2026  
+Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (916) 521-2751  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ryan Keith Devriend** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1133189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1133189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

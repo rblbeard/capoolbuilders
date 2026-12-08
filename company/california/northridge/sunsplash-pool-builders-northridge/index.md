@@ -1,6 +1,6 @@
 # Sunsplash Pool Builders | Pool Contractor in Northridge, CA | License #1120725
 
-> CSLB license record for Sunsplash Pool Builders, Northridge: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sunsplash Pool Builders, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/northridge/sunsplash-pool-builders-northridge/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 600-1280
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Manuel De Jesus Sandoval** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Ricardo Sandoval** : Chief Executive Officer/President
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1120725 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1120725). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1120725 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1120725). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

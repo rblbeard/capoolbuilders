@@ -1,6 +1,6 @@
 # Legendary Pool Plastering | Pool Contractor in Victor, CA | License #1117105
 
-> CSLB license record for Legendary Pool Plastering, Victor: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Legendary Pool Plastering, Victor: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/victor/legendary-pool-plastering-victor/
 
@@ -20,12 +20,12 @@ Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool
 First licensed| February 26, 2024 (2 years)  
 License expires| February 29, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Markel Insurance Company, through October 8, 2026  
+Workers' comp| Workers' Compensation Insurance, Markel Insurance Company, through October 8, 2027  
 Phone on file| (209) 400-1709  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Manuel Marquez** : Sole Owner (C-35 Lathing and Plastering); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -47,4 +47,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1117105 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117105). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1117105 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117105). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

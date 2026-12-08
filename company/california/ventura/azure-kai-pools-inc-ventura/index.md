@@ -1,6 +1,6 @@
 # Azure Kai Pools Inc | Pool Contractor in Ventura, CA | License #405468
 
-> CSLB license record for Azure Kai Pools Inc, Ventura: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Azure Kai Pools Inc, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ventura/azure-kai-pools-inc-ventura/
 
@@ -32,10 +32,10 @@ Phone on file| (310) 261-9050
 
 ## Other pool builders in Ventura
 
+  * [California Pools](https://capoolbuilders.com/company/california/ventura/california-pools-ventura/) · license #1097674
   * [Coastal Pools and Spas](https://capoolbuilders.com/company/california/ventura/coastal-pools-and-spas-ventura/) · license #544542
   * [Epik Masonry & Concrete Inc](https://capoolbuilders.com/company/california/ventura/epik-masonry-concrete-inc-ventura/) · license #948281
   * [Giles Pool & Spa Inc](https://capoolbuilders.com/company/california/ventura/giles-pool-spa-inc-ventura/) · license #1001658
-  * [Premier Pool Pro's](https://capoolbuilders.com/company/california/ventura/premier-pool-pro-s-ventura/) · license #968487
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #405468 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=405468). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #405468 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=405468). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

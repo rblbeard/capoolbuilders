@@ -1,6 +1,6 @@
 # Goca Pools and Spa | Pool Contractor in Moreno Valley, CA | License #1049347
 
-> CSLB license record for Goca Pools and Spa, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Goca Pools and Spa, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/goca-pools-and-spa-moreno-valley/
 
@@ -27,16 +27,16 @@ Phone on file| (562) 552-7100
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Castillo Jose Leroy Gonzalez** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Moreno Valley
 
   * [Martinez Alberto](https://capoolbuilders.com/company/california/moreno-valley/martinez-alberto-moreno-valley/) · license #1132189
-  * [Olma's Pool Plastering](https://capoolbuilders.com/company/california/moreno-valley/olma-s-pool-plastering-moreno-valley/) · license #892615 · suspended
   * [S & S Luxury Pools and Spas Repair](https://capoolbuilders.com/company/california/moreno-valley/s-s-luxury-pools-and-spas-repair-moreno-valley/) · license #1017752
   * [Sublimis Pool Visions](https://capoolbuilders.com/company/california/moreno-valley/sublimis-pool-visions-moreno-valley/) · license #1153848
+  * [Tropical Breeze Pools](https://capoolbuilders.com/company/california/moreno-valley/tropical-breeze-pools-moreno-valley/) · license #830303
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1049347 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1049347). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1049347 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1049347). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

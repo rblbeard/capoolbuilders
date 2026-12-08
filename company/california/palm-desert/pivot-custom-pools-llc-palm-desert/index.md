@@ -1,6 +1,6 @@
 # Pivot Custom Pools LLC | Pool Contractor in Palm Desert, CA | License #1153248
 
-> CSLB license record for Pivot Custom Pools LLC, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pivot Custom Pools LLC, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/
 
@@ -8,13 +8,13 @@ Source: https://capoolbuilders.com/company/california/palm-desert/pivot-custom-p
 
 # Pivot Custom Pools LLC
 
-Pool contractor in Palm Desert, Riverside County · CSLB license #1153248 Active
+Pool contractor in Palm Desert, Riverside County · CSLB license #1153248 Suspended
+
+License suspended: an employee worker bond issue. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 License first issued April 8, 2026, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
-
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
 
@@ -24,14 +24,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| April 8, 2026 (less than 1 year)  
 License expires| April 30, 2028  
 Bond| $25,000 contractor's bond, Rli Insurance Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through October 19, 2027  
 Phone on file| (760) 606-5138  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJEXvhlAT_2oARjtHBizqW2sc)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Preston Richard Wood** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Christopher James Haynes** : LLC Member
 
 
 
@@ -78,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1153248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1153248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

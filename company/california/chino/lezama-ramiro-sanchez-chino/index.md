@@ -1,6 +1,6 @@
 # Lezama Ramiro Sanchez | Pool Contractor in Chino, CA | License #985108
 
-> CSLB license record for Lezama Ramiro Sanchez, Chino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lezama Ramiro Sanchez, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/chino/lezama-ramiro-sanchez-chino/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-20 HVAC, C-53 Swimming Pool
 First licensed| July 10, 2013 (13 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
-Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through May 27, 2027  
+Workers' comp| Workers' Compensation Insurance, Valley Forge Insurance Company, through October 27, 2027  
 Phone on file| (714) 395-9579  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #985108 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=985108). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #985108 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=985108). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

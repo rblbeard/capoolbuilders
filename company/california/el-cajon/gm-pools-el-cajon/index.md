@@ -1,6 +1,6 @@
 # GM Pools | Pool Contractor in El Cajon, CA | License #1035577
 
-> CSLB license record for GM Pools, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for GM Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/gm-pools-el-cajon/
 
@@ -27,7 +27,7 @@ Phone on file| (619) 861-2497
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **George William Iv Medlin** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -35,8 +35,8 @@ Phone on file| (619) 861-2497
 
   * [Gardner Outdoor and Pool Remodeling](https://capoolbuilders.com/company/california/el-cajon/gardner-outdoor-and-pool-remodeling-el-cajon/) · license #896061
   * [Gaxiola Pools Inc](https://capoolbuilders.com/company/california/el-cajon/gaxiola-pools-inc-el-cajon/) · license #1147658
+  * [Jpayan Pool Consultants](https://capoolbuilders.com/company/california/el-cajon/jpayan-pool-consultants-el-cajon/) · license #738950
   * [Nish Landscaping Inc](https://capoolbuilders.com/company/california/el-cajon/nish-landscaping-inc-el-cajon/) · license #869233
-  * [Padre Pools](https://capoolbuilders.com/company/california/el-cajon/padre-pools-el-cajon/) · license #347179
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1035577 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1035577). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1035577 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1035577). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

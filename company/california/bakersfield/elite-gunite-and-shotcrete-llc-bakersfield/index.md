@@ -1,6 +1,6 @@
 # Elite Gunite and Shotcrete LLC | Pool Contractor in Bakersfield, CA | License #1026311
 
-> CSLB license record for Elite Gunite and Shotcrete LLC, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elite Gunite and Shotcrete LLC, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/elite-gunite-and-shotcrete-llc-bakersfield/
 
@@ -33,10 +33,10 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in Bakersfield
 
+  * [Estrada Valentine](https://capoolbuilders.com/company/california/bakersfield/estrada-valentine-bakersfield/) · license #948738
   * [Floriano](https://capoolbuilders.com/company/california/bakersfield/floriano-bakersfield/) · license #791426
   * [Golden Empire Pool Construction](https://capoolbuilders.com/company/california/bakersfield/golden-empire-pool-construction-bakersfield/) · license #1153807
   * [Golden Valley Builder](https://capoolbuilders.com/company/california/bakersfield/golden-valley-builder-bakersfield/) · license #441809
-  * [Greecian Pools](https://capoolbuilders.com/company/california/bakersfield/greecian-pools-bakersfield/) · license #871523
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1026311 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1026311). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1026311 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1026311). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

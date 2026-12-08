@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/palmdale/
 
 # Pool Builders in Palmdale, CA
 
-13 contractors with a CSLB C-53 Swimming Pool license list a business address in Palmdale (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+13 contractors with a CSLB C-53 Swimming Pool license list a business address in Palmdale (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [American Pool Construction Inc](https://capoolbuilders.com/company/california/palmdale/american-pool-construction-inc-palmdale/)Active
 
@@ -46,11 +46,9 @@ License #1146221 · B, C-53 · licensed since 2025 · Corporation
 
 License #892348 · C-53 · licensed since 2007 · Sole Owner
 
-  * ### [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/)Suspended
+  * ### [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/)Active
 
 License #1074523 · C-53 · licensed since 2021 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Marc Nagel](https://capoolbuilders.com/company/california/palmdale/marc-nagel-palmdale/)Active
 
@@ -91,4 +89,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

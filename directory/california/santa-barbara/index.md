@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/santa-barbara/
 
 # Pool Builders in Santa Barbara, CA
 
-25 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Barbara (Santa Barbara County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+25 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Barbara (Santa Barbara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 20 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 20 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Agua Clara Flow Inc](https://capoolbuilders.com/company/california/santa-barbara/agua-clara-flow-inc-santa-barbara/)Active
 
@@ -104,11 +104,9 @@ License #1129965 · C-53 · licensed since 2024 · Limited Liability
 
 License #988917 · C-53 · licensed since 2013 · Corporation
 
-  * ### [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/)Suspended
+  * ### [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/)Active
 
 License #849745 · C-53, D-35 · licensed since 2004 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [VB Construction](https://capoolbuilders.com/company/california/santa-barbara/vb-construction-santa-barbara/)Active
 
@@ -139,4 +137,4 @@ More builders nearby: [all of Santa Barbara County](https://capoolbuilders.com/d
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Water Formations LLC | Pool Contractor in Henderson, NV | License #1146189
 
-> CSLB license record for Water Formations LLC, Henderson: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Water Formations LLC, Henderson: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/henderson/water-formations-llc-henderson/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 13, 2025 (less than 1 year)  
+First licensed| November 13, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 1, 2026  
@@ -27,7 +27,10 @@ Phone on file| (702) 717-5995
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rex Benjamin Howell** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Marvin Hinckley Howell** : LLC Manager
+  * **Ryan Brent Brunson** : LLC Manager
+  * **Kevin Leslie Gray** : LLC Manager
 
 
 
@@ -49,4 +52,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

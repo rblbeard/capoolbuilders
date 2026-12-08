@@ -1,6 +1,6 @@
 # Central Cal Pools | Pool Contractor in Bakersfield, CA | License #1088857
 
-> CSLB license record for Central Cal Pools, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Central Cal Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/central-cal-pools-bakersfield/
 
@@ -27,7 +27,7 @@ Phone on file| (661) 487-8066
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kevin Allen Butler** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (661) 487-8066
   * [Crystal Pools](https://capoolbuilders.com/company/california/bakersfield/crystal-pools-bakersfield/) · license #295378
   * [Dependable Pools](https://capoolbuilders.com/company/california/bakersfield/dependable-pools-bakersfield/) · license #1089671
   * [Elite Gunite and Shotcrete LLC](https://capoolbuilders.com/company/california/bakersfield/elite-gunite-and-shotcrete-llc-bakersfield/) · license #1026311
-  * [Floriano](https://capoolbuilders.com/company/california/bakersfield/floriano-bakersfield/) · license #791426
+  * [Estrada Valentine](https://capoolbuilders.com/company/california/bakersfield/estrada-valentine-bakersfield/) · license #948738
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1088857 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088857). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1088857 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088857). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

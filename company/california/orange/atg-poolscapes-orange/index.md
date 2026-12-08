@@ -1,6 +1,6 @@
 # Atg Poolscapes | Pool Contractor in Orange, CA | License #1103741
 
-> CSLB license record for Atg Poolscapes, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Atg Poolscapes, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/atg-poolscapes-orange/
 
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Robert Thomas Smith** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Brian Isaac Leyva** : Officer
 
 
 
@@ -52,10 +53,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Orange
 
+  * [B German Lopez Remodels Pools](https://capoolbuilders.com/company/california/orange/b-german-lopez-remodels-pools-orange/) · license #992335
   * [Balderas Brother's Pool Builders](https://capoolbuilders.com/company/california/orange/balderas-brother-s-pool-builders-orange/) · license #1130776 · suspended
   * [California Smartscape - Pacific Paradise Pools](https://capoolbuilders.com/company/california/orange/california-smartscape-pacific-paradise-pools-orange/) · license #1033262
   * [California Smartscape Pacific Paradise Pools & Landscape](https://capoolbuilders.com/company/california/orange/california-smartscape-pacific-paradise-pools-landscape-orange/) · license #1100519
-  * [Garden Pros](https://capoolbuilders.com/company/california/orange/garden-pros-orange/) · license #997386
 
 
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1103741 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1103741). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1103741 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1103741). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

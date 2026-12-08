@@ -1,6 +1,6 @@
 # Bravo Building Co Inc | Pool Contractor in Clayton, CA | License #716268
 
-> CSLB license record for Bravo Building Co Inc, Clayton: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bravo Building Co Inc, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/clayton/bravo-building-co-inc-clayton/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
-First licensed| December 12, 1995 (30 years)  
+First licensed| December 12, 1995 (31 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, Endurance Assurance Corporation, through June 1, 2027  
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #716268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=716268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #716268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=716268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,10 +1,10 @@
 # Generation Pool Plastering Inc | Pool Contractor in West Sacramento, CA | License #778539
 
-> CSLB license record for Generation Pool Plastering Inc, West Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Generation Pool Plastering Inc, West Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-sacramento/generation-pool-plastering-inc-west-sacramento/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Yolo County](https://capoolbuilders.com/directory/california/yolo-county/) / [West Sacramento](https://capoolbuilders.com/directory/california/yolo-county/) / Generation Pool Plastering Inc
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Yolo County](https://capoolbuilders.com/directory/california/yolo-county/) / [West Sacramento](https://capoolbuilders.com/directory/california/west-sacramento/) / Generation Pool Plastering Inc
 
 # Generation Pool Plastering Inc
 
@@ -20,7 +20,7 @@ Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool
 First licensed| May 9, 2000 (26 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through December 1, 2027  
 Phone on file| (916) 439-0672  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJn3a7TEzRmoAR-3gVhVJ5uJ0)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -35,11 +35,12 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in West Sacramento
 
+  * [Rodriguez Swimming Pool Specialties](https://capoolbuilders.com/company/california/west-sacramento/rodriguez-swimming-pool-specialties-west-sacramento/) · license #1121371
   * [Tropical Island Fiberglass Pools](https://capoolbuilders.com/company/california/west-sacramento/tropical-island-fiberglass-pools-west-sacramento/) · license #933158
 
 
 
-[All pool builders in West Sacramento](https://capoolbuilders.com/directory/california/yolo-county/)
+[All pool builders in West Sacramento](https://capoolbuilders.com/directory/california/west-sacramento/)
 
 ## What a pool contractor checks here
 
@@ -59,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #778539 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=778539). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #778539 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=778539). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

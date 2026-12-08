@@ -1,6 +1,6 @@
 # Subic Bay LLC | Pool Contractor in Murrieta, CA | License #1106539
 
-> CSLB license record for Subic Bay LLC, Murrieta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Subic Bay LLC, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/murrieta/subic-bay-llc-murrieta/
 
@@ -25,7 +25,8 @@ Phone on file| (951) 323-8417
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Elmer Mista Agana** : Qualifier (RMM) (C-27 Landscaping); Qualifier (RMM) (C-53 Swimming Pool)
+  * **Barbra Hutchison Abriam** : LLC Member
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1106539 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106539). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1106539 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106539). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

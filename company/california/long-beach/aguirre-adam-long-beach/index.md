@@ -1,6 +1,6 @@
 # Aguirre Adam | Pool Contractor in Long Beach, CA | License #1077901
 
-> CSLB license record for Aguirre Adam, Long Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aguirre Adam, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/long-beach/aguirre-adam-long-beach/
 
@@ -25,13 +25,13 @@ Phone on file| (562) 676-2747
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adam James Ross Aguirre** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Long Beach
 
-  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455 · suspended
+  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455
   * [Blue Coral Pool Service](https://capoolbuilders.com/company/california/long-beach/blue-coral-pool-service-long-beach/) · license #918344
   * [Defender Pool Service](https://capoolbuilders.com/company/california/long-beach/defender-pool-service-long-beach/) · license #775982
   * [East Long Beach Pool and Spa Inc](https://capoolbuilders.com/company/california/long-beach/east-long-beach-pool-and-spa-inc-long-beach/) · license #895770
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1077901 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077901). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1077901 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077901). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

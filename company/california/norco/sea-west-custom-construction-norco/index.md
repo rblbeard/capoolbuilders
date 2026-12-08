@@ -1,6 +1,6 @@
 # Sea West Custom Construction | Pool Contractor in Norco, CA | License #710897
 
-> CSLB license record for Sea West Custom Construction, Norco: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sea West Custom Construction, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norco/sea-west-custom-construction-norco/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Socal Commercial Pool and Spa](https://capoolbuilders.com/company/california/norco/socal-commercial-pool-and-spa-norco/) · license #1064575
   * [Aquawolf Pools](https://capoolbuilders.com/company/california/norco/aquawolf-pools-norco/) · license #1123195
   * [Orange County Pools Inc](https://capoolbuilders.com/company/california/norco/orange-county-pools-inc-norco/) · license #839719
-  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414 · suspended
+  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #710897 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=710897). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #710897 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=710897). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

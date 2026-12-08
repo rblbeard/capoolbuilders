@@ -1,6 +1,6 @@
 # Outdoor Pool & Spa Repairs | Pool Contractor in Indio, CA | License #1050546
 
-> CSLB license record for Outdoor Pool & Spa Repairs, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Outdoor Pool & Spa Repairs, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/outdoor-pool-spa-repairs-indio/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/indio/outdoor-pool-spa-rep
 
 Pool contractor in Indio, Riverside County · CSLB license #1050546 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -27,16 +27,16 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Antonio Huer Vallin** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Indio
 
+  * [Paradym Pools](https://capoolbuilders.com/company/california/indio/paradym-pools-indio/) · license #1165008
   * [Premium Pool Plaster Inc](https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/) · license #925614
   * [Qian Kewen](https://capoolbuilders.com/company/california/indio/qian-kewen-indio/) · license #1088477
   * [RS Pools Inc](https://capoolbuilders.com/company/california/indio/rs-pools-inc-indio/) · license #1106939
-  * [Regalado Victor Pools](https://capoolbuilders.com/company/california/indio/regalado-victor-pools-indio/) · license #1094939 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1050546 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050546). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1050546 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050546). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

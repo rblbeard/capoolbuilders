@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/santa-rosa/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Rosa (Sonoma County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Rosa at a glance.** 8 of 14 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 26 years; 12 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Rosa at a glance.** 8 of 14 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 27 years; 12 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [A Plus Pool & Spa Inc](https://capoolbuilders.com/company/california/santa-rosa/a-plus-pool-spa-inc-santa-rosa/)Active
 
@@ -91,4 +91,4 @@ More builders nearby: [all of Sonoma County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

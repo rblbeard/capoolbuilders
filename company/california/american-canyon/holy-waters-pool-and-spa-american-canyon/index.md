@@ -1,6 +1,6 @@
 # Holy Waters Pool and Spa | Pool Contractor in American Canyon, CA | License #953888
 
-> CSLB license record for Holy Waters Pool and Spa, American Canyon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Holy Waters Pool and Spa, American Canyon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/american-canyon/holy-waters-pool-and-spa-american-canyon/
 
@@ -20,7 +20,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| October 26, 2010 (16 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through October 4, 2026  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through October 4, 2027  
 Phone on file| (707) 342-2945  
   
 ## People on the license
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #953888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=953888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #953888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=953888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

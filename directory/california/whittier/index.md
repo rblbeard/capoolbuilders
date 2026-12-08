@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/whittier/
 
 # Pool Builders in Whittier, CA
 
-17 contractors with a CSLB C-53 Swimming Pool license list a business address in Whittier (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+17 contractors with a CSLB C-53 Swimming Pool license list a business address in Whittier (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Whittier at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 11 for ten years or more. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Allmark Pool & Spa Construction](https://capoolbuilders.com/company/california/whittier/allmark-pool-spa-construction-whittier/)Active
 
@@ -60,9 +60,11 @@ License #614124 · C-10, C-53 · licensed since 1991 · Sole Owner
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
-  * ### [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/)Active
+  * ### [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/)Suspended
 
 License #1029381 · B, C-27, C-53 · licensed since 2017 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Sal Gallo MSN Pool Services Corp](https://capoolbuilders.com/company/california/whittier/sal-gallo-msn-pool-services-corp-whittier/)Active
 
@@ -105,4 +107,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

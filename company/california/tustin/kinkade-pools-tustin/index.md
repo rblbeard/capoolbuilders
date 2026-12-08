@@ -1,6 +1,6 @@
 # Kinkade Pools | Pool Contractor in Tustin, CA | License #837206
 
-> CSLB license record for Kinkade Pools, Tustin: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kinkade Pools, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tustin/kinkade-pools-tustin/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/tustin/kinkade-pools-tusti
 # Kinkade Pools
 
 Pool contractor in Tustin, Orange County · CSLB license #837206 Active
+
+Contractor's bond is set to cancel December 16, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #837206 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=837206). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #837206 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=837206). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

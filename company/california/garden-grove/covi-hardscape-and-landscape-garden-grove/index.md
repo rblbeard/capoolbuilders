@@ -1,6 +1,6 @@
 # Covi Hardscape and Landscape | Pool Contractor in Garden Grove, CA | License #1021035
 
-> CSLB license record for Covi Hardscape and Landscape, Garden Grove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Covi Hardscape and Landscape, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/garden-grove/covi-hardscape-and-landscape-garden-grove/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 21, 2016 (9 years)  
+First licensed| November 21, 2016 (10 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through July 12, 2027  
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1021035 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1021035). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1021035 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1021035). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Gomez Pools & Spas Corp | Pool Contractor in Santa Rosa, CA | License #1099204
 
-> CSLB license record for Gomez Pools & Spas Corp, Santa Rosa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gomez Pools & Spas Corp, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-rosa/gomez-pools-spas-corp-santa-rosa/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 1, 2022 (3 years)  
+First licensed| December 1, 2022 (4 years)  
 License expires| September 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -27,7 +27,7 @@ Phone on file| (707) 541-8418
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Osorno Pedro Gomez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1099204 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099204). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1099204 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099204). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

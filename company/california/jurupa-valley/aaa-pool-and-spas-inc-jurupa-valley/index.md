@@ -1,6 +1,6 @@
 # Aaa Pool and Spas Inc | Pool Contractor in Jurupa Valley, CA | License #1152488
 
-> CSLB license record for Aaa Pool and Spas Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aaa Pool and Spas Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/jurupa-valley/aaa-pool-and-spas-inc-jurupa-valley/
 
@@ -29,7 +29,7 @@ Phone on file| (909) 609-8918
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Argelia Alfaro** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1152488 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1152488). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1152488 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1152488). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

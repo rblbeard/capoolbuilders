@@ -1,6 +1,6 @@
 # Sierra Pool Company | Pool Contractor in Kingsburg, CA | License #1076888
 
-> CSLB license record for Sierra Pool Company, Kingsburg: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sierra Pool Company, Kingsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/kingsburg/sierra-pool-company-kingsburg/
 
@@ -25,7 +25,7 @@ Phone on file| (714) 715-4884
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Matthew Richard Rhoades** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -47,4 +47,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1076888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1076888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

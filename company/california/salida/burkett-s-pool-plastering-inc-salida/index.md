@@ -1,6 +1,6 @@
 # Burkett's Pool Plastering Inc | Pool Contractor in Salida, CA | License #608182
 
-> CSLB license record for Burkett's Pool Plastering Inc, Salida: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Burkett's Pool Plastering Inc, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/salida/burkett-s-pool-plastering-inc-salida/
 
@@ -12,15 +12,13 @@ Pool contractor in Salida, Stanislaus County · CSLB license #608182 Active
 
 Contractor's bond cancelled May 18, 2008.
 
-License renewal is due December 31, 2026.
-
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-35 Lathing and Plastering, C-53 Swimming Pool  
 First licensed| December 18, 1990 (35 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $12,500 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Self-Insured, Department of Industrial Relations  
 Phone on file| (209) 599-3317  
@@ -61,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #608182 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=608182). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #608182 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=608182). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

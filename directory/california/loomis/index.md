@@ -1,6 +1,6 @@
-# Pool Builders in Loomis, CA (9 Licensed) | CA Pool Builders
+# Pool Builders in Loomis, CA (10 Licensed) | CA Pool Builders
 
-> 9 licensed C-53 pool contractors in Loomis, California, with license status, bond and workers' comp from CSLB records.
+> 10 licensed C-53 pool contractors in Loomis, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/loomis/
 
@@ -8,11 +8,15 @@ Source: https://capoolbuilders.com/directory/california/loomis/
 
 # Pool Builders in Loomis, CA
 
-9 contractors with a CSLB C-53 Swimming Pool license list a business address in Loomis (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+10 contractors with a CSLB C-53 Swimming Pool license list a business address in Loomis (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Loomis at a glance.** 8 of 9 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 5 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Loomis at a glance.** 9 of 10 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 5 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+
+  * ### [CJR Concrete & Landscape Construction](https://capoolbuilders.com/company/california/loomis/cjr-concrete-landscape-construction-loomis/)Active
+
+License #1082237 · C-8, C-27, C-53, D56 · licensed since 2021 · Corporation
 
   * ### [Cosgrove Custom Pools Inc](https://capoolbuilders.com/company/california/loomis/cosgrove-custom-pools-inc-loomis/)Active
 
@@ -71,4 +75,4 @@ More builders nearby: [all of Placer County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

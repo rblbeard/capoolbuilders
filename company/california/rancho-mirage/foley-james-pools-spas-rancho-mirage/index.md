@@ -1,6 +1,6 @@
 # Foley James Pools & Spas | Pool Contractor in Rancho Mirage, CA | License #1106695
 
-> CSLB license record for Foley James Pools & Spas, Rancho Mirage: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Foley James Pools & Spas, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-mirage/foley-james-pools-spas-rancho-mirage/
 
@@ -25,13 +25,12 @@ Phone on file| (760) 601-6003
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **James Patrick Foley** : Sole Owner (C-53 Swimming Pool); Sole Owner (C-27 Landscaping)
 
 
 
 ## Other pool builders in Rancho Mirage
 
-  * [Stonecreek Pools & Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/stonecreek-pools-spas-inc-rancho-mirage/) · license #365900
   * [Bubble Springs](https://capoolbuilders.com/company/california/rancho-mirage/bubble-springs-rancho-mirage/) · license #728796
   * [Buena Vista Pools and Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/buena-vista-pools-and-spas-inc-rancho-mirage/) · license #934332
   * [Common Ground Swimming Pools](https://capoolbuilders.com/company/california/rancho-mirage/common-ground-swimming-pools-rancho-mirage/) · license #745278
@@ -58,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1106695 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106695). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1106695 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106695). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

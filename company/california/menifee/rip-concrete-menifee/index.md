@@ -1,6 +1,6 @@
 # Rip Concrete | Pool Contractor in Menifee, CA | License #1068268
 
-> CSLB license record for Rip Concrete, Menifee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rip Concrete, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menifee/rip-concrete-menifee/
 
@@ -25,13 +25,15 @@ Phone on file| (951) 579-8203
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Evan Morgan Schutz** : Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Jacob Allen Annis** : Officer
+  * **Kim Dianne Schutz** : Officer
 
 
 
 ## Other pool builders in Menifee
 
-  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314 · suspended
+  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314
   * [Taylor Made Pools Inc](https://capoolbuilders.com/company/california/menifee/taylor-made-pools-inc-menifee/) · license #795053
   * [4K Pools](https://capoolbuilders.com/company/california/menifee/4k-pools-menifee/) · license #1080191
   * [A Cut Above Construction Pools & Landscape Inc](https://capoolbuilders.com/company/california/menifee/a-cut-above-construction-pools-landscape-inc-menifee/) · license #672202
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1068268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1068268 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1068268). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
-# Pool Builders in Beverly Hills, CA (7 Licensed) | CA Pool Builders
+# Pool Builders in Beverly Hills, CA (8 Licensed) | CA Pool Builders
 
-> 7 licensed C-53 pool contractors in Beverly Hills, California, with license status, bond and workers' comp from CSLB records.
+> 8 licensed C-53 pool contractors in Beverly Hills, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/beverly-hills/
 
@@ -8,11 +8,15 @@ Source: https://capoolbuilders.com/directory/california/beverly-hills/
 
 # Pool Builders in Beverly Hills, CA
 
-7 contractors with a CSLB C-53 Swimming Pool license list a business address in Beverly Hills (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+8 contractors with a CSLB C-53 Swimming Pool license list a business address in Beverly Hills (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Beverly Hills at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Beverly Hills at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 1 for less than two. 8 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+
+  * ### [Babcock Designs & Development International Inc](https://capoolbuilders.com/company/california/beverly-hills/babcock-designs-development-international-inc-beverly-hills/)Active
+
+License #1164747 · B, C-53 · licensed since 2026 · Corporation
 
   * ### [Castle Rock Designs Inc](https://capoolbuilders.com/company/california/beverly-hills/castle-rock-designs-inc-beverly-hills/)Active
 
@@ -65,4 +69,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

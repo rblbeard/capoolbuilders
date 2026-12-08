@@ -1,6 +1,6 @@
 # All Phase Pools | Pool Contractor in North Hollywood, CA | License #1122329
 
-> CSLB license record for All Phase Pools, North Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All Phase Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/north-hollywood/all-phase-pools-north-hollywood/
 
@@ -29,14 +29,14 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Felipe De Jesus Cortes** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in North Hollywood
 
   * [Aqua Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/north-hollywood/aqua-pool-spa-construction-inc-north-hollywood/) · license #1046115
-  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766
+  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766 · suspended
   * [Deed's Pools](https://capoolbuilders.com/company/california/north-hollywood/deed-s-pools-north-hollywood/) · license #1036304
   * [JR Pool & Spa Services](https://capoolbuilders.com/company/california/north-hollywood/jr-pool-spa-services-north-hollywood/) · license #771197
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1122329 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1122329). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1122329 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1122329). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

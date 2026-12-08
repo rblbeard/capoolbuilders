@@ -1,6 +1,6 @@
 # Creating Ideas Construction & Landscape | Pool Contractor in Murrieta, CA | License #907637
 
-> CSLB license record for Creating Ideas Construction & Landscape, Murrieta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Creating Ideas Construction & Landscape, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/murrieta/creating-ideas-construction-landscape-murrieta/
 
@@ -17,7 +17,7 @@ CSLB record: a disciplinary bond was on this license from January 23, 2018 to Fe
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 7, 2007 (18 years)  
+First licensed| December 7, 2007 (19 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, Employers Preferred Insurance Company, through February 14, 2027  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #907637 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907637). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #907637 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907637). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Ojeda Gerardo | Pool Contractor in Indio, CA | License #1128501
 
-> CSLB license record for Ojeda Gerardo, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ojeda Gerardo, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/ojeda-gerardo-indio/
 
@@ -27,16 +27,16 @@ Phone on file| (760) 569-3095
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gerardo Ojeda** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Indio
 
   * [Outdoor Pool & Spa Repairs](https://capoolbuilders.com/company/california/indio/outdoor-pool-spa-repairs-indio/) · license #1050546
+  * [Paradym Pools](https://capoolbuilders.com/company/california/indio/paradym-pools-indio/) · license #1165008
   * [Premium Pool Plaster Inc](https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/) · license #925614
   * [Qian Kewen](https://capoolbuilders.com/company/california/indio/qian-kewen-indio/) · license #1088477
-  * [RS Pools Inc](https://capoolbuilders.com/company/california/indio/rs-pools-inc-indio/) · license #1106939
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128501 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128501). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128501 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128501). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

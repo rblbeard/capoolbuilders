@@ -1,6 +1,6 @@
 # Royal Pools By Adams | Pool Contractor in San Jose, CA | License #278052
 
-> CSLB license record for Royal Pools By Adams, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Royal Pools By Adams, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/royal-pools-by-adams-san-jose/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/san-jose/royal-pools-by-ad
 # Royal Pools By Adams
 
 Pool contractor in San Jose, Santa Clara County · CSLB license #278052 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| August 8, 1972 (54 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, Berkshire Hathaway Homestate Insurance Company, through May 1, 2027  
 Phone on file| (408) 371-8000  
@@ -64,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #278052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=278052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #278052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=278052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

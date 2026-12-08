@@ -1,6 +1,6 @@
 # Pacific Waterscapes | Pool Contractor in Rancho Santa Margarita, CA | License #836541
 
-> CSLB license record for Pacific Waterscapes, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific Waterscapes, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-santa-margarita/pacific-waterscapes-rancho-santa-margarita/
 
@@ -36,7 +36,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [Shell Sea's Pool's and Spa's Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/shell-sea-s-pool-s-and-spa-s-inc-rancho-santa-margarita/) · license #767612
   * [Aqualine Pool Service Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/aqualine-pool-service-inc-rancho-santa-margarita/) · license #515862
   * [Ember Shield USA](https://capoolbuilders.com/company/california/rancho-santa-margarita/ember-shield-usa-rancho-santa-margarita/) · license #1114925 · suspended
-  * [Hernandez Vincente Lopez JR](https://capoolbuilders.com/company/california/rancho-santa-margarita/hernandez-vincente-lopez-jr-rancho-santa-margarita/) · license #609106 · suspended
+  * [Fifth Element Ecco Design Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/fifth-element-ecco-design-inc-rancho-santa-margarita/) · license #976587
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #836541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=836541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #836541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=836541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

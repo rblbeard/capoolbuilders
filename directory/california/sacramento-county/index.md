@@ -1,4 +1,4 @@
-# Pool Builders in Sacramento County (93 Licensed) | CA Pool Builders
+# Pool Builders in Sacramento County (94 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Sacramento County, California, by city, from CSLB records.
 
@@ -8,21 +8,21 @@ Source: https://capoolbuilders.com/directory/california/sacramento-county/
 
 # Pool Builders in Sacramento County
 
-93 contractors with a C-53 Swimming Pool license list a Sacramento County business address. 3 are suspended right now.
+94 contractors with a C-53 Swimming Pool license list a Sacramento County business address. 2 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**93** licensed pool contractors
+**94** licensed pool contractors
 
-**90** active
+**92** active
 
-**3** suspended
+**2** suspended
 
 **9** city pages
 
 ## Cities
 
-  * [Sacramento29 builders](https://capoolbuilders.com/directory/california/sacramento/)
+  * [Sacramento30 builders](https://capoolbuilders.com/directory/california/sacramento/)
   * [Rancho Cordova13 builders](https://capoolbuilders.com/directory/california/rancho-cordova/)
   * [Orangevale10 builders](https://capoolbuilders.com/directory/california/orangevale/)
   * [Folsom7 builders](https://capoolbuilders.com/directory/california/folsom/)

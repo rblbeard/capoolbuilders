@@ -1,6 +1,6 @@
 # Innovative Coatings Central Coast Inc | Pool Contractor in Paso Robles, CA | License #1083978
 
-> CSLB license record for Innovative Coatings Central Coast Inc, Paso Robles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Innovative Coatings Central Coast Inc, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paso-robles/innovative-coatings-central-coast-inc-paso-robles/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, C-8, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 22, 2021 (4 years)  
+First licensed| November 22, 2021 (5 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through January 21, 2027  
@@ -25,7 +25,8 @@ Phone on file| (805) 462-2485
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ian Michael Charnley** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (A General Engineering); Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (C-27 Landscaping)
+  * **Tamra Lynnette Charnley** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1083978 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083978). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1083978 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083978). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

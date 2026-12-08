@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/san-juan-capistrano/
 
 # Pool Builders in San Juan Capistrano, CA
 
-9 contractors with a CSLB C-53 Swimming Pool license list a business address in San Juan Capistrano (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+9 contractors with a CSLB C-53 Swimming Pool license list a business address in San Juan Capistrano (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**San Juan Capistrano at a glance.** 7 of 9 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**San Juan Capistrano at a glance.** 6 of 9 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquatic Service Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/aquatic-service-inc-san-juan-capistrano/)Active
 
@@ -30,9 +30,11 @@ License #1030023 · B, C-27, C-53 · licensed since 2017 · Sole Owner
 
 License #401549 · C-53 · licensed since 1981 · Sole Owner
 
-  * ### [MC Laughlin Landscape Construction](https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/)Active
+  * ### [MC Laughlin Landscape Construction](https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/)Suspended
 
 License #670691 · C-27, C-53 · licensed since 1993 · Partnership
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [New West Landscapes](https://capoolbuilders.com/company/california/san-juan-capistrano/new-west-landscapes-san-juan-capistrano/)Active
 
@@ -46,9 +48,11 @@ License #1023064 · C-53 · licensed since 2017 · Corporation
 
 License #1131052 · C-27, C-53 · licensed since 2024 · Corporation
 
-  * ### [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/)Active
+  * ### [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/)Suspended
 
 License #515337 · C-53 · licensed since 1987 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -71,4 +75,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

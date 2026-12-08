@@ -1,6 +1,6 @@
 # Otto Landscapes | Pool Contractor in Redwood City, CA | License #869849
 
-> CSLB license record for Otto Landscapes, Redwood City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Otto Landscapes, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/redwood-city/otto-landscap
 
 # Otto Landscapes
 
-Pool contractor in Redwood City, San Mateo County · CSLB license #869849 Active
+Pool contractor in Redwood City, San Mateo County · CSLB license #869849 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-27 Landscaping, C-53 Swimming Pool
 First licensed| December 21, 2005 (20 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through September 26, 2026  
+Workers' comp| License does not have current W/C, Pie Insurance Company (the), through September 26, 2026  
 Phone on file| (650) 642-7114  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJb5ys2QOij4ARTj2lWnbVzHg)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -70,4 +70,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #869849 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869849). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #869849 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869849). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

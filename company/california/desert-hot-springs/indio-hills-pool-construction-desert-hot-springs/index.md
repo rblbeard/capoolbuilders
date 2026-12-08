@@ -1,6 +1,6 @@
 # Indio Hills Pool Construction | Pool Contractor in Desert Hot Springs, CA | License #816170
 
-> CSLB license record for Indio Hills Pool Construction, Desert Hot Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Indio Hills Pool Construction, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/desert-hot-springs/indio-hills-pool-construction-desert-hot-springs/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/desert-hot-springs/indio-h
 
 Pool contractor in Desert Hot Springs, Riverside County · CSLB license #816170 Active
 
-License renewal is due December 31, 2026.
-
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-27 Landscaping, C-29 Masonry, C-53 Swimming Pool  
 First licensed| December 31, 2002 (23 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 393-6720  
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #816170 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=816170). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #816170 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=816170). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

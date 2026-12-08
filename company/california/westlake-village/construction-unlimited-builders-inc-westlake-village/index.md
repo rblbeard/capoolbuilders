@@ -1,6 +1,6 @@
 # Construction Unlimited Builders Inc | Pool Contractor in Westlake Village, CA | License #1028070
 
-> CSLB license record for Construction Unlimited Builders Inc, Westlake Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Construction Unlimited Builders Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/westlake-village/construction-unlimited-builders-inc-westlake-village/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1028070 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1028070). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1028070 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1028070). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

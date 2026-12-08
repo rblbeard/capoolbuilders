@@ -1,6 +1,6 @@
 # Estrada's Pools | Pool Contractor in National City, CA | License #1026427
 
-> CSLB license record for Estrada's Pools, National City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Estrada's Pools, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/national-city/estrada-s-pools-national-city/
 
@@ -12,6 +12,8 @@ Pool contractor in National City, San Diego County · CSLB license #1026427 Acti
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
+Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+
 ## License record
 
 Business type| Sole Owner  
@@ -20,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| May 3, 2017 (9 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 15, 2027  
+Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (619) 964-1540  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJo1uYM2Hdp0QR3cHQXeokSus)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -51,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Guaranteed Pool Plastering](https://capoolbuilders.com/company/california/national-city/guaranteed-pool-plastering-national-city/) · license #803368
   * [JWB Pools](https://capoolbuilders.com/company/california/national-city/jwb-pools-national-city/) · license #932235 · suspended
   * [La Jolla Pools Inc](https://capoolbuilders.com/company/california/national-city/la-jolla-pools-inc-national-city/) · license #1118545
-  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519 · suspended
+  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519
 
 
 
@@ -75,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1026427 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1026427). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1026427 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1026427). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

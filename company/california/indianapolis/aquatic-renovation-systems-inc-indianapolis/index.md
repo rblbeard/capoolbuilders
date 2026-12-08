@@ -1,6 +1,6 @@
 # Aquatic Renovation Systems Inc | Pool Contractor in Indianapolis, IN | License #868053
 
-> CSLB license record for Aquatic Renovation Systems Inc, Indianapolis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquatic Renovation Systems Inc, Indianapolis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indianapolis/aquatic-renovation-systems-inc-indianapolis/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 21, 2005 (20 years)  
+First licensed| November 21, 2005 (21 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Amerisure Mutual Insurance Company, through July 1, 2027  
@@ -56,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #868053 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868053). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #868053 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868053). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

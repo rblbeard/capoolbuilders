@@ -1,6 +1,6 @@
 # Reliable Home Improvement Inc | Pool Contractor in Citrus Heights, CA | License #990854
 
-> CSLB license record for Reliable Home Improvement Inc, Citrus Heights: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Reliable Home Improvement Inc, Citrus Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/citrus-heights/reliable-home-improvement-inc-citrus-heights/
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #990854 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=990854). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #990854 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=990854). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

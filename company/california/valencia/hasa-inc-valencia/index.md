@@ -1,6 +1,6 @@
 # Hasa Inc | Pool Contractor in Valencia, CA | License #1099878
 
-> CSLB license record for Hasa Inc, Valencia: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hasa Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valencia/hasa-inc-valencia/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/valencia/hasa-inc-valencia
 
 Pool contractor in Valencia, Los Angeles County · CSLB license #1099878 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,16 +18,18 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
 First licensed| December 20, 2022 (3 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Hartford Fire Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through May 8, 2027  
-Phone on file| (661) 259-5848  
+Phone on file| (661) 259-5464  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ6cVpQw-HwoARTWQlb-KXAHM)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Shawn Arthur Vega** : Qualifier (RME) (C-53 Swimming Pool); Qualifier (RME) (D-35 Pool and Spa Maintenance)
+  * **Kenneth Wayne Ward** : Officer
+  * **Christopher James Brink** : Chief Executive Officer/President
 
 
 
@@ -73,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1099878 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099878). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1099878 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099878). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

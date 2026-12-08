@@ -1,4 +1,4 @@
-# Pool Remodeling and Replastering in California (648 Licensed) | CA Pool Builders
+# Pool Remodeling and Replastering in California (643 Licensed) | CA Pool Builders
 
 > Licensed C-53 pool contractors in California whose own websites say they offer: pool remodeling and replastering. From CSLB records.
 
@@ -8,7 +8,7 @@ Source: https://capoolbuilders.com/services/pool-remodeling/
 
 # Pool Remodeling and Replastering in California
 
-648 licensed C-53 pool contractors whose own websites say they offer this. Every one is checked against CSLB records. Builders whose websites don't mention it may still do the work; ask.
+643 licensed C-53 pool contractors whose own websites say they offer this. Every one is checked against CSLB records. Builders whose websites don't mention it may still do the work; ask.
 
 ## Your next steps
 
@@ -72,9 +72,11 @@ License #924191 · B, C-10, C-20, C-27, C-29, C-53 · licensed since 2008 · Cor
 
 License #1125019 · C-53 · licensed since 2024 · Limited Liability
 
-  * ### [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/)Active
+  * ### [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/)Suspended
 
 License #845535 · C-53 · licensed since 2004 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Meier Brothers Landscape](https://capoolbuilders.com/company/california/duarte/meier-brothers-landscape-duarte/)Active
 
@@ -136,6 +138,10 @@ License #315709 · C-53 · licensed since 1976 · Corporation
 
 License #1072732 · C-53 · licensed since 2021 · Partnership
 
+  * ### [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/la-mirada/pacific-breeze-building-solutions-inc-la-mirada/)Active
+
+License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
+
   * ### [Pool Concepts of California Inc](https://capoolbuilders.com/company/california/la-verne/pool-concepts-of-california-inc-la-verne/)Active
 
 License #763003 · B, C-53 · licensed since 1999 · Corporation
@@ -160,23 +166,23 @@ License #667184 · C-35, C-53 · licensed since 1993 · Corporation
 
 License #1100954 · B, C-27, C-53 · licensed since 2023 · Corporation
 
-  * ### [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/)Suspended
+  * ### [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/lomita/ipools-service-repairs-llc-lomita/)Active
+
+License #989150 · C-53, D-35 · licensed since 2013 · Limited Liability
+
+  * ### [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/)Active
 
 License #1030660 · C-53 · licensed since 2017 · Limited Liability
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [East Long Beach Pool and Spa Inc](https://capoolbuilders.com/company/california/long-beach/east-long-beach-pool-and-spa-inc-long-beach/)Active
 
 License #895770 · C-53 · licensed since 2007 · Corporation
 
-  * ### [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/)Active
+  * ### [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/)Suspended
 
 License #725052 · A, B, C-10, C-17, C-36, C-51, C-53 · licensed since 1996 · Corporation
 
-  * ### [FC Pool Construction & Hardscaping](https://capoolbuilders.com/company/california/los-angeles/fc-pool-construction-hardscaping-los-angeles/)Active
-
-License #1129324 · B, C-53 · licensed since 2024 · Corporation
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Olympic Swimming Pool & Spa Supply](https://capoolbuilders.com/company/california/los-angeles/olympic-swimming-pool-spa-supply-los-angeles/)Active
 
@@ -278,9 +284,11 @@ License #1146221 · B, C-53 · licensed since 2025 · Corporation
 
 License #985813 · B, C-8, C-53 · licensed since 2013 · Corporation
 
-  * ### [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/)Active
+  * ### [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/)Suspended
 
 License #1101820 · C-53 · licensed since 2023 · Sole Owner
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [C W S Systems Inc](https://capoolbuilders.com/company/california/pasadena/c-w-s-systems-inc-pasadena/)Active
 
@@ -317,10 +325,6 @@ License #767683 · B, C-53 · licensed since 1999 · Corporation
   * ### [Trinity Builders & Design Inc](https://capoolbuilders.com/company/california/reseda/trinity-builders-design-inc-reseda/)Active
 
 License #988119 · B, C-10, C-53 · licensed since 2013 · Corporation
-
-  * ### [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/rolling-hills-estates/ipools-service-repairs-llc-rolling-hills-estates/)Active
-
-License #989150 · C-53, D-35 · licensed since 2013 · Limited Liability
 
   * ### [T C'S Pool Service](https://capoolbuilders.com/company/california/rolling-hills-estates/t-c-s-pool-service-rolling-hills-estates/)Active
 
@@ -426,9 +430,11 @@ License #990772 · B, C-8, C-27, C-53 · licensed since 2014 · Corporation
 
 License #939545 · A, B, C-8, C-27, C-29, C-36, C-53 · licensed since 2009 · Corporation
 
-  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Active
+  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Suspended
 
 License #373908 · C-35, C-53 · licensed since 1979 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/)Active
 
@@ -493,10 +499,6 @@ License #677299 · B, C-53 · licensed since 1993 · Sole Owner
   * ### [Addison Pools Inc](https://capoolbuilders.com/company/california/valley-village/addison-pools-inc-valley-village/)Active
 
 License #753417 · B, C-53 · licensed since 1998 · Corporation
-
-  * ### [America Green Builders](https://capoolbuilders.com/company/california/valley-village/america-green-builders-valley-village/)Active
-
-License #1020657 · B, C-53 · licensed since 2016 · Corporation
 
   * ### [Apollo Pools Inc](https://capoolbuilders.com/company/california/valley-village/apollo-pools-inc-valley-village/)Active
 
@@ -727,9 +729,11 @@ License #1010403 · C-53 · licensed since 2016 · Corporation
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
-  * ### [Garza Concepts](https://capoolbuilders.com/company/california/la-quinta/garza-concepts-la-quinta/)Active
+  * ### [Garza Concepts](https://capoolbuilders.com/company/california/la-quinta/garza-concepts-la-quinta/)Suspended
 
 License #1050039 · C-27, C-53 · licensed since 2019 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Innovative Pool Management](https://capoolbuilders.com/company/california/la-quinta/innovative-pool-management-la-quinta/)Active
 
@@ -988,11 +992,9 @@ License #956568 · C-53 · licensed since 2011 · Corporation
 
 License #1032591 · C-53 · licensed since 2017 · Sole Owner
 
-  * ### [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/)Suspended
+  * ### [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/)Active
 
 License #1146158 · C-53 · licensed since 2025 · Limited Liability
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Pool Effects Inc](https://capoolbuilders.com/company/california/anaheim/pool-effects-inc-anaheim/)Active
 
@@ -1062,10 +1064,6 @@ License #509462 · C-27, C-53 · licensed since 1987 · Sole Owner
 
 License #864876 · C-53, D-35 · licensed since 2005 · Sole Owner
 
-  * ### [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/huntington-beach/pacific-breeze-building-solutions-inc-huntington-beach/)Active
-
-License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
-
   * ### [Quickshot Pool Construction](https://capoolbuilders.com/company/california/huntington-beach/quickshot-pool-construction-huntington-beach/)Active
 
 License #820869 · B, C-27, C-53 · licensed since 2003 · Sole Owner
@@ -1073,10 +1071,6 @@ License #820869 · B, C-27, C-53 · licensed since 2003 · Sole Owner
   * ### [Stout Design - Build Inc](https://capoolbuilders.com/company/california/huntington-beach/stout-design-build-inc-huntington-beach/)Active
 
 License #980007 · B, C-27, C-53 · licensed since 2013 · Corporation
-
-  * ### [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/irvine/aquaterra-landscape-inc-irvine/)Active
-
-License #1098622 · C-27, C-53 · licensed since 2022 · Corporation
 
   * ### [Builderwell](https://capoolbuilders.com/company/california/irvine/builderwell-irvine/)Active
 
@@ -1106,13 +1100,19 @@ License #694594 · C-53 · licensed since 1994 · Sole Owner
 
 License #883497 · C-27, C-53 · licensed since 2006 · Corporation
 
-  * ### [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/laguna-hills/like-nu-concrete-inc-laguna-hills/)Active
+  * ### [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/laguna-hills/aquaterra-landscape-inc-laguna-hills/)Suspended
 
-License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
+License #1098622 · C-27, C-53 · licensed since 2022 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Modern Element Pools](https://capoolbuilders.com/company/california/laguna-hills/modern-element-pools-laguna-hills/)Active
 
 License #1108332 · C-53 · licensed since 2023 · Corporation
+
+  * ### [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/)Active
+
+License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
 
   * ### [Abc Swimming Pool Products](https://capoolbuilders.com/company/california/los-alamitos/abc-swimming-pool-products-los-alamitos/)Active
 
@@ -1295,7 +1295,7 @@ License #1077355 · C-53 · licensed since 2021 · Sole Owner
 
 License #1147658 · C-53 · licensed since 2025 · Corporation
 
-  * ### [Payan Pool Service Inc](https://capoolbuilders.com/company/california/el-cajon/payan-pool-service-inc-el-cajon/)Active
+  * ### [Jpayan Pool Consultants](https://capoolbuilders.com/company/california/el-cajon/jpayan-pool-consultants-el-cajon/)Active
 
 License #738950 · C-53, D-35 · licensed since 1997 · Corporation
 
@@ -1483,11 +1483,9 @@ License #1106211 · C-53 · licensed since 2023 · Corporation
 
 License #890633 · B, C-8, C-53 · licensed since 2007 · Corporation
 
-  * ### [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/)Suspended
+  * ### [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/)Active
 
 License #1028468 · C-27, C-53 · licensed since 2017 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Oasis Pool Builders Inc](https://capoolbuilders.com/company/california/vista/oasis-pool-builders-inc-vista/)Active
 
@@ -1568,9 +1566,11 @@ License #1031699 · C-53 · licensed since 2017 · Corporation
 
 License #1090975 · C-53 · licensed since 2022 · Corporation
 
-  * ### [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/)Active
+  * ### [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/)Suspended
 
 License #1037030 · C-27, C-53 · licensed since 2018 · Sole Owner
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Blue Haven Pools](https://capoolbuilders.com/company/california/ontario/blue-haven-pools-ontario/)Active
 
@@ -1689,9 +1689,9 @@ License #1155937 · C-53, D-35 · licensed since 2026 · Limited Liability
 
 License #886776 · B, C-53, D-35 · licensed since 2006 · Corporation
 
-  * ### [All American Pool / Spa](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-simi-valley/)Active
+  * ### [All American Pool & Spa Inc](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-inc-simi-valley/)Active
 
-License #1001751 · C-53 · licensed since 2015 · Sole Owner
+License #1001751 · C-53 · licensed since 2015 · Corporation
 
   * ### [Anderson & Sons Pools Inc](https://capoolbuilders.com/company/california/simi-valley/anderson-sons-pools-inc-simi-valley/)Active
 
@@ -1764,6 +1764,109 @@ License #872089 · C-53 · licensed since 2006 · Corporation
   * ### [Warren Built Construction Landscape & Design](https://capoolbuilders.com/company/california/westlake-village/warren-built-construction-landscape-design-westlake-village/)Active
 
 License #795376 · B, C-27, C-53 · licensed since 2001 · Sole Owner
+
+
+
+
+## Sacramento County
+
+  * ### [M & M Pool Construction Inc](https://capoolbuilders.com/company/california/carmichael/m-m-pool-construction-inc-carmichael/)Active
+
+License #934321 · C-53 · licensed since 2009 · Corporation
+
+  * ### [Kevin Young Concrete Company Inc](https://capoolbuilders.com/company/california/elk-grove/kevin-young-concrete-company-inc-elk-grove/)Active
+
+License #699627 · A, C-8, C-53 · licensed since 1994 · Corporation
+
+  * ### [Marquez Pool Plastering](https://capoolbuilders.com/company/california/elk-grove/marquez-pool-plastering-elk-grove/)Active
+
+License #1097208 · C-53 · licensed since 2022 · Sole Owner
+
+  * ### [Pinnacle Pools & Landscape](https://capoolbuilders.com/company/california/elk-grove/pinnacle-pools-landscape-elk-grove/)Active
+
+License #892669 · C-8, C-27, C-53 · licensed since 2007 · Corporation
+
+  * ### [Greenland Pools & Landscape Inc](https://capoolbuilders.com/company/california/folsom/greenland-pools-landscape-inc-folsom/)Active
+
+License #1014992 · C-8, C-27, C-53 · licensed since 2016 · Corporation
+
+  * ### [Tim's Pool Service Inc](https://capoolbuilders.com/company/california/folsom/tim-s-pool-service-inc-folsom/)Active
+
+License #1055427 · C-53, D-35 · licensed since 2019 · Corporation
+
+  * ### [Aqua Source LLC](https://capoolbuilders.com/company/california/galt/aqua-source-llc-galt/)Active
+
+License #940786 · C-53, D-35 · licensed since 2009 · Limited Liability
+
+  * ### [Modern Pools](https://capoolbuilders.com/company/california/herald/modern-pools-herald/)Active
+
+License #1101004 · C-53 · licensed since 2023 · Sole Owner
+
+  * ### [Custom & Skillful Pools LLC](https://capoolbuilders.com/company/california/north-highlands/custom-skillful-pools-llc-north-highlands/)Active
+
+License #1117656 · C-53 · licensed since 2024 · Limited Liability
+
+  * ### [Rustic Pools Inc](https://capoolbuilders.com/company/california/orangevale/rustic-pools-inc-orangevale/)Active
+
+License #454666 · C-27, C-53 · licensed since 1984 · Corporation
+
+  * ### [Sac Valley Pool Service Inc](https://capoolbuilders.com/company/california/orangevale/sac-valley-pool-service-inc-orangevale/)Active
+
+License #936623 · C-53, D-35, D64 · licensed since 2009 · Corporation
+
+  * ### [Hammerhead Pools LLC](https://capoolbuilders.com/company/california/rancho-cordova/hammerhead-pools-llc-rancho-cordova/)Active
+
+License #932283 · C-53 · licensed since 2009 · Limited Liability
+
+  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Active
+
+License #1052415 · C-53 · licensed since 2019 · Sole Owner
+
+  * ### [Tricon Aquatics](https://capoolbuilders.com/company/california/rancho-cordova/tricon-aquatics-rancho-cordova/)Active
+
+License #754506 · A, B, C-8, C-10, C-53 · licensed since 1998 · Corporation
+
+CSLB record: a disciplinary bond is on this license since March 12, 2019 (CSLB case #2016000366). CSLB requires a disciplinary bond when it issues, reinstates or continues a license after disciplinary action involving the license or a person on it. This is a fact from the state record, not a judgment of the builder's current work. Ask the builder about it, and look up the case on the CSLB license page.
+
+  * ### [Wells Pools Inc](https://capoolbuilders.com/company/california/rancho-cordova/wells-pools-inc-rancho-cordova/)Active
+
+License #890910 · C-53 · licensed since 2007 · Corporation
+
+  * ### [Atlantic Pool and Spas](https://capoolbuilders.com/company/california/sacramento/atlantic-pool-and-spas-sacramento/)Active
+
+License #902051 · C-53 · licensed since 2007 · Sole Owner
+
+  * ### [Best Choice Pool Works](https://capoolbuilders.com/company/california/sacramento/best-choice-pool-works-sacramento/)Active
+
+License #861308 · C-53 · licensed since 2005 · Sole Owner
+
+  * ### [California Stairs Millworks](https://capoolbuilders.com/company/california/sacramento/california-stairs-millworks-sacramento/)Active
+
+License #817482 · B, C-27, C-53 · licensed since 2003 · Corporation
+
+  * ### [Carter William E Company](https://capoolbuilders.com/company/california/sacramento/carter-william-e-company-sacramento/)Active
+
+License #849080 · A, Asbestos, B, C-10, C-16, C-20, C-27, C-53, Hazardous · licensed since 2004 · Corporation
+
+  * ### [Geremia Pools](https://capoolbuilders.com/company/california/sacramento/geremia-pools-sacramento/)Active
+
+License #191966 · C-53, D-06 · licensed since 1960 · Corporation
+
+  * ### [J Palace Construction Inc](https://capoolbuilders.com/company/california/sacramento/j-palace-construction-inc-sacramento/)Active
+
+License #980004 · B, C-53 · licensed since 2013 · Corporation
+
+  * ### [Proscapes Design Pool Landscape](https://capoolbuilders.com/company/california/sacramento/proscapes-design-pool-landscape-sacramento/)Active
+
+License #852590 · C-27, C-53 · licensed since 2005 · Corporation
+
+  * ### [Rushford Pools Concrete and Landscape Construction](https://capoolbuilders.com/company/california/sacramento/rushford-pools-concrete-and-landscape-construction-sacramento/)Active
+
+License #1003834 · C-8, C-27, C-53 · licensed since 2015 · Corporation
+
+  * ### [Seashell Swimming Pools](https://capoolbuilders.com/company/california/sacramento/seashell-swimming-pools-sacramento/)Active
+
+License #1113552 · C-53 · licensed since 2023 · Sole Owner
 
 
 
@@ -1850,10 +1953,6 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1096971 · B, C-53 · licensed since 2022 · Corporation
 
-  * ### [Bay Area Koi Ponds LLC](https://capoolbuilders.com/company/california/richmond/bay-area-koi-ponds-llc-richmond/)Active
-
-License #1052682 · C-53 · licensed since 2019 · Limited Liability
-
   * ### [Paradise Pool Fiberglass](https://capoolbuilders.com/company/california/walnut-creek/paradise-pool-fiberglass-walnut-creek/)Active
 
 License #1102563 · C-53 · licensed since 2023 · Sole Owner
@@ -1873,111 +1972,6 @@ License #1013439 · C-53, D-35 · licensed since 2016 · Corporation
   * ### [Quality Pool and Construction Inc](https://capoolbuilders.com/company/california/walnut-creek/quality-pool-and-construction-inc-walnut-creek/)Active
 
 License #991318 · B, C-53 · licensed since 2014 · Corporation
-
-
-
-
-## Sacramento County
-
-  * ### [M & M Pool Construction Inc](https://capoolbuilders.com/company/california/carmichael/m-m-pool-construction-inc-carmichael/)Active
-
-License #934321 · C-53 · licensed since 2009 · Corporation
-
-  * ### [Kevin Young Concrete Company Inc](https://capoolbuilders.com/company/california/elk-grove/kevin-young-concrete-company-inc-elk-grove/)Active
-
-License #699627 · A, C-8, C-53 · licensed since 1994 · Corporation
-
-  * ### [Marquez Pool Plastering](https://capoolbuilders.com/company/california/elk-grove/marquez-pool-plastering-elk-grove/)Active
-
-License #1097208 · C-53 · licensed since 2022 · Sole Owner
-
-  * ### [Pinnacle Pools & Landscape](https://capoolbuilders.com/company/california/elk-grove/pinnacle-pools-landscape-elk-grove/)Active
-
-License #892669 · C-8, C-27, C-53 · licensed since 2007 · Corporation
-
-  * ### [Greenland Pools & Landscape Inc](https://capoolbuilders.com/company/california/folsom/greenland-pools-landscape-inc-folsom/)Active
-
-License #1014992 · C-8, C-27, C-53 · licensed since 2016 · Corporation
-
-  * ### [Tim's Pool Service Inc](https://capoolbuilders.com/company/california/folsom/tim-s-pool-service-inc-folsom/)Active
-
-License #1055427 · C-53, D-35 · licensed since 2019 · Corporation
-
-  * ### [Aqua Source LLC](https://capoolbuilders.com/company/california/galt/aqua-source-llc-galt/)Active
-
-License #940786 · C-53, D-35 · licensed since 2009 · Limited Liability
-
-  * ### [Modern Pools](https://capoolbuilders.com/company/california/herald/modern-pools-herald/)Active
-
-License #1101004 · C-53 · licensed since 2023 · Sole Owner
-
-  * ### [Custom & Skillful Pools LLC](https://capoolbuilders.com/company/california/north-highlands/custom-skillful-pools-llc-north-highlands/)Active
-
-License #1117656 · C-53 · licensed since 2024 · Limited Liability
-
-  * ### [Rustic Pools Inc](https://capoolbuilders.com/company/california/orangevale/rustic-pools-inc-orangevale/)Active
-
-License #454666 · C-27, C-53 · licensed since 1984 · Corporation
-
-  * ### [Sac Valley Pool Service Inc](https://capoolbuilders.com/company/california/orangevale/sac-valley-pool-service-inc-orangevale/)Active
-
-License #936623 · C-53, D-35, D64 · licensed since 2009 · Corporation
-
-  * ### [Hammerhead Pools LLC](https://capoolbuilders.com/company/california/rancho-cordova/hammerhead-pools-llc-rancho-cordova/)Active
-
-License #932283 · C-53 · licensed since 2009 · Limited Liability
-
-  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Suspended
-
-License #1052415 · C-53 · licensed since 2019 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-  * ### [Tricon Aquatics](https://capoolbuilders.com/company/california/rancho-cordova/tricon-aquatics-rancho-cordova/)Active
-
-License #754506 · A, B, C-8, C-10, C-53 · licensed since 1998 · Corporation
-
-CSLB record: a disciplinary bond is on this license since March 12, 2019 (CSLB case #2016000366). CSLB requires a disciplinary bond when it issues, reinstates or continues a license after disciplinary action involving the license or a person on it. This is a fact from the state record, not a judgment of the builder's current work. Ask the builder about it, and look up the case on the CSLB license page.
-
-  * ### [Wells Pools Inc](https://capoolbuilders.com/company/california/rancho-cordova/wells-pools-inc-rancho-cordova/)Active
-
-License #890910 · C-53 · licensed since 2007 · Corporation
-
-  * ### [Atlantic Pool and Spas](https://capoolbuilders.com/company/california/sacramento/atlantic-pool-and-spas-sacramento/)Active
-
-License #902051 · C-53 · licensed since 2007 · Sole Owner
-
-  * ### [Best Choice Pool Works](https://capoolbuilders.com/company/california/sacramento/best-choice-pool-works-sacramento/)Active
-
-License #861308 · C-53 · licensed since 2005 · Sole Owner
-
-  * ### [California Stairs Millworks](https://capoolbuilders.com/company/california/sacramento/california-stairs-millworks-sacramento/)Active
-
-License #817482 · B, C-27, C-53 · licensed since 2003 · Corporation
-
-  * ### [Carter William E Company](https://capoolbuilders.com/company/california/sacramento/carter-william-e-company-sacramento/)Active
-
-License #849080 · A, Asbestos, B, C-10, C-16, C-20, C-27, C-53, Hazardous · licensed since 2004 · Corporation
-
-  * ### [Geremia Pools](https://capoolbuilders.com/company/california/sacramento/geremia-pools-sacramento/)Active
-
-License #191966 · C-53, D-06 · licensed since 1960 · Corporation
-
-  * ### [J Palace Construction Inc](https://capoolbuilders.com/company/california/sacramento/j-palace-construction-inc-sacramento/)Active
-
-License #980004 · B, C-53 · licensed since 2013 · Corporation
-
-  * ### [Proscapes Design Pool Landscape](https://capoolbuilders.com/company/california/sacramento/proscapes-design-pool-landscape-sacramento/)Active
-
-License #852590 · C-27, C-53 · licensed since 2005 · Corporation
-
-  * ### [Rushford Pools Concrete and Landscape Construction](https://capoolbuilders.com/company/california/sacramento/rushford-pools-concrete-and-landscape-construction-sacramento/)Active
-
-License #1003834 · C-8, C-27, C-53 · licensed since 2015 · Corporation
-
-  * ### [Seashell Swimming Pools](https://capoolbuilders.com/company/california/sacramento/seashell-swimming-pools-sacramento/)Active
-
-License #1113552 · C-53 · licensed since 2023 · Sole Owner
 
 
 
@@ -2016,9 +2010,11 @@ License #987522 · A, B, C-27, C-53 · licensed since 2013 · Corporation
 
 License #1128395 · A, B, C-27, C-53 · licensed since 2024 · Corporation
 
-  * ### [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/)Active
+  * ### [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/)Suspended
 
 License #915109 · C-53 · licensed since 2008 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Blue Splash Pool Service & Repair](https://capoolbuilders.com/company/california/san-jose/blue-splash-pool-service-repair-san-jose/)Active
 
@@ -2031,10 +2027,6 @@ License #1055531 · C-53 · licensed since 2019 · Corporation
   * ### [JG Bay Area Pools Inc](https://capoolbuilders.com/company/california/san-jose/jg-bay-area-pools-inc-san-jose/)Active
 
 License #1089667 · C-53 · licensed since 2022 · Corporation
-
-  * ### [Loayza's Landscaping Pools & Spas Inc](https://capoolbuilders.com/company/california/san-jose/loayza-s-landscaping-pools-spas-inc-san-jose/)Active
-
-License #546014 · B, C-27, C-53 · licensed since 1988 · Corporation
 
   * ### [Norcal Pool Construction](https://capoolbuilders.com/company/california/san-jose/norcal-pool-construction-san-jose/)Active
 
@@ -2160,9 +2152,11 @@ License #913300 · C-53 · licensed since 2008 · Corporation
 
 License #1134161 · C-53 · licensed since 2025 · Limited Liability
 
-  * ### [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/)Active
+  * ### [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/)Suspended
 
 License #1101803 · C-53 · licensed since 2023 · Sole Owner
+
+License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Manzera Pools Inc](https://capoolbuilders.com/company/california/patterson/manzera-pools-inc-patterson/)Active
 
@@ -2235,7 +2229,7 @@ License #1035511 · B, C-10, C-53 · licensed since 2018 · Corporation
 
   * ### [Phenomenal Pool & Landscape](https://capoolbuilders.com/company/california/rocklin/phenomenal-pool-landscape-rocklin/)Active
 
-License #1109912 · C-27, C-35, C-53 · licensed since 2023 · Sole Owner
+License #1109912 · B, C-27, C-35, C-53 · licensed since 2023 · Sole Owner
 
   * ### [C & R Pool Plastering Inc](https://capoolbuilders.com/company/california/roseville/c-r-pool-plastering-inc-roseville/)Active
 
@@ -2331,11 +2325,9 @@ License #973190 · C-53 · licensed since 2012 · Sole Owner
 
 License #1129965 · C-53 · licensed since 2024 · Limited Liability
 
-  * ### [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/)Suspended
+  * ### [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/)Active
 
 License #849745 · C-53, D-35 · licensed since 2004 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Village Pool Supply Inc](https://capoolbuilders.com/company/california/santa-barbara/village-pool-supply-inc-santa-barbara/)Active
 
@@ -2475,9 +2467,11 @@ License #1052913 · C-53 · licensed since 2019 · Corporation
 
 License #403451 · C-8, C-53, D-06 · licensed since 1981 · Limited Liability
 
-  * ### [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/)Active
+  * ### [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/)Suspended
 
 License #1148675 · C-53 · licensed since 2026 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Mountain Pool and Spa Inc](https://capoolbuilders.com/company/california/tracy/mountain-pool-and-spa-inc-tracy/)Active
 
@@ -2515,35 +2509,6 @@ License #818102 · B, C-53 · licensed since 2003 · Corporation
 License #1052938 · C-53 · licensed since 2019 · Corporation
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-
-
-
-## Sonoma County
-
-  * ### [Pristine Pool & Spa](https://capoolbuilders.com/company/california/healdsburg/pristine-pool-spa-healdsburg/)Active
-
-License #408276 · B, C-53 · licensed since 1981 · Sole Owner
-
-  * ### [Manta Ray Pool Service](https://capoolbuilders.com/company/california/petaluma/manta-ray-pool-service-petaluma/)Active
-
-License #1070876 · C-53, D-35 · licensed since 2020 · Corporation
-
-  * ### [Howard Construction Inc](https://capoolbuilders.com/company/california/santa-rosa/howard-construction-inc-santa-rosa/)Active
-
-License #836369 · B, C-39, C-53 · licensed since 2004 · Corporation
-
-  * ### [Red Rock Pools](https://capoolbuilders.com/company/california/santa-rosa/red-rock-pools-santa-rosa/)Active
-
-License #480620 · B, C-36, C-53 · licensed since 1985 · Sole Owner
-
-  * ### [Geo's Pool Company](https://capoolbuilders.com/company/california/vineburg/geo-s-pool-company-vineburg/)Active
-
-License #751739 · C-35, C-53, D-35 · licensed since 1998 · Corporation
-
-  * ### [Johnson Pools Inc](https://capoolbuilders.com/company/california/windsor/johnson-pools-inc-windsor/)Active
-
-License #602946 · C-53 · licensed since 1990 · Corporation
 
 
 
@@ -2644,6 +2609,31 @@ License #1051260 · C-53 · licensed since 2019 · Corporation
   * ### [Serenity Pools Inc](https://capoolbuilders.com/company/california/san-carlos/serenity-pools-inc-san-carlos/)Active
 
 License #859925 · C-53, D-35 · licensed since 2005 · Corporation
+
+
+
+
+## Sonoma County
+
+  * ### [Pristine Pool & Spa](https://capoolbuilders.com/company/california/healdsburg/pristine-pool-spa-healdsburg/)Active
+
+License #408276 · B, C-53 · licensed since 1981 · Sole Owner
+
+  * ### [Manta Ray Pool Service](https://capoolbuilders.com/company/california/petaluma/manta-ray-pool-service-petaluma/)Active
+
+License #1070876 · C-53, D-35 · licensed since 2020 · Corporation
+
+  * ### [Howard Construction Inc](https://capoolbuilders.com/company/california/santa-rosa/howard-construction-inc-santa-rosa/)Active
+
+License #836369 · B, C-39, C-53 · licensed since 2004 · Corporation
+
+  * ### [Red Rock Pools](https://capoolbuilders.com/company/california/santa-rosa/red-rock-pools-santa-rosa/)Active
+
+License #480620 · B, C-36, C-53 · licensed since 1985 · Sole Owner
+
+  * ### [Johnson Pools Inc](https://capoolbuilders.com/company/california/windsor/johnson-pools-inc-windsor/)Active
+
+License #602946 · C-53 · licensed since 1990 · Corporation
 
 
 

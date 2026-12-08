@@ -1,6 +1,6 @@
 # Tropical Breeze Pools | Pool Contractor in Moreno Valley, CA | License #830303
 
-> CSLB license record for Tropical Breeze Pools, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tropical Breeze Pools, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/tropical-breeze-pools-moreno-valley/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Moreno Valley
 
-  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465
+  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465 · suspended
   * [3 Palms Pool and Spa](https://capoolbuilders.com/company/california/moreno-valley/3-palms-pool-and-spa-moreno-valley/) · license #1116194
   * [A G Concrete](https://capoolbuilders.com/company/california/moreno-valley/a-g-concrete-moreno-valley/) · license #944909 · suspended
   * [Ca's Finest & Quality Pool Plastering Inc](https://capoolbuilders.com/company/california/moreno-valley/ca-s-finest-quality-pool-plastering-inc-moreno-valley/) · license #1148412
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #830303 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=830303). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #830303 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=830303). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

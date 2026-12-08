@@ -1,6 +1,6 @@
 # Splash Pools Designs | Pool Contractor in La Quinta, CA | License #1134163
 
-> CSLB license record for Splash Pools Designs, La Quinta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Splash Pools Designs, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-quinta/splash-pools-designs-la-quinta/
 
@@ -27,7 +27,8 @@ Phone on file| (760) 230-3886
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Richard Edward Montigny** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Thomas Scott Montigny** : Officer
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1134163 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1134163). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1134163 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1134163). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Aqua Blue Pools | Pool Contractor in Newbury Park, CA | License #759633
 
-> CSLB license record for Aqua Blue Pools, Newbury Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Blue Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newbury-park/aqua-blue-pools-newbury-park/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/newbury-park/aqua-blue-poo
 # Aqua Blue Pools
 
 Pool contractor in Newbury Park, Ventura County · CSLB license #759633 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #759633 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=759633). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #759633 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=759633). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

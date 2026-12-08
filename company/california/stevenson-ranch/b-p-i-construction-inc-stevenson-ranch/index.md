@@ -1,6 +1,6 @@
 # B P I Construction Inc | Pool Contractor in Stevenson Ranch, CA | License #820280
 
-> CSLB license record for B P I Construction Inc, Stevenson Ranch: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for B P I Construction Inc, Stevenson Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/stevenson-ranch/b-p-i-construction-inc-stevenson-ranch/
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #820280 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=820280). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #820280 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=820280). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

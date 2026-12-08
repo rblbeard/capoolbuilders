@@ -1,6 +1,6 @@
 # Underwater Unlimited Inc | Pool Contractor in Encinitas, CA | License #734521
 
-> CSLB license record for Underwater Unlimited Inc, Encinitas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Underwater Unlimited Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/encinitas/underwater-unlimited-inc-encinitas/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/encinitas/underwater-unlim
 # Underwater Unlimited Inc
 
 Pool contractor in Encinitas, San Diego County · CSLB license #734521 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #734521 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=734521). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #734521 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=734521). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # P B P S Inc | Pool Contractor in Huntington Beach, CA | License #733007
 
-> CSLB license record for P B P S Inc, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for P B P S Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/p-b-p-s-inc-huntington-beach/
 
@@ -31,10 +31,10 @@ Phone on file| (714) 448-3657
 
 ## Other pool builders in Huntington Beach
 
-  * [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/huntington-beach/pacific-breeze-building-solutions-inc-huntington-beach/) · license #1019675
   * [Pacific Paradise Pools](https://capoolbuilders.com/company/california/huntington-beach/pacific-paradise-pools-huntington-beach/) · license #522119
   * [Pool & Spa Innovations](https://capoolbuilders.com/company/california/huntington-beach/pool-spa-innovations-huntington-beach/) · license #711255
   * [Poolside Creationz](https://capoolbuilders.com/company/california/huntington-beach/poolside-creationz-huntington-beach/) · license #1054757
+  * [Precision Pool Works](https://capoolbuilders.com/company/california/huntington-beach/precision-pool-works-huntington-beach/) · license #930979
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #733007 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=733007). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #733007 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=733007). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

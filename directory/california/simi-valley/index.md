@@ -1,6 +1,6 @@
-# Pool Builders in Simi Valley, CA (40 Licensed) | CA Pool Builders
+# Pool Builders in Simi Valley, CA (41 Licensed) | CA Pool Builders
 
-> 40 licensed C-53 pool contractors in Simi Valley, California, with license status, bond and workers' comp from CSLB records.
+> 41 licensed C-53 pool contractors in Simi Valley, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/simi-valley/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/simi-valley/
 
 # Pool Builders in Simi Valley, CA
 
-40 contractors with a CSLB C-53 Swimming Pool license list a business address in Simi Valley (Ventura County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+41 contractors with a CSLB C-53 Swimming Pool license list a business address in Simi Valley (Ventura County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Simi Valley at a glance.** 20 of 40 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 32 for ten years or more, and 1 for less than two. 11 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Simi Valley at a glance.** 21 of 41 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 33 for ten years or more, and 1 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aaron's Pool Service](https://capoolbuilders.com/company/california/simi-valley/aaron-s-pool-service-simi-valley/)Active
 
@@ -22,9 +22,9 @@ License #777889 · C-53 · licensed since 2000 · Corporation
 
 License #870973 · C-53, D-35 · licensed since 2006 · Corporation
 
-  * ### [All American Pool / Spa](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-simi-valley/)Active
+  * ### [All American Pool & Spa Inc](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-inc-simi-valley/)Active
 
-License #1001751 · C-53 · licensed since 2015 · Sole Owner
+License #1001751 · C-53 · licensed since 2015 · Corporation
 
   * ### [Anderson & Sons Pools Inc](https://capoolbuilders.com/company/california/simi-valley/anderson-sons-pools-inc-simi-valley/)Active
 
@@ -74,6 +74,10 @@ License #852730 · C-27, C-53 · licensed since 2005 · Sole Owner
 
 License #1013925 · C-27, C-53 · licensed since 2016 · Sole Owner
 
+  * ### [Fine Finish Builders Inc](https://capoolbuilders.com/company/california/simi-valley/fine-finish-builders-inc-simi-valley/)Active
+
+License #1019031 · B, C-53 · licensed since 2016 · Corporation
+
   * ### [JB Pools Inc](https://capoolbuilders.com/company/california/simi-valley/jb-pools-inc-simi-valley/)Active
 
 License #983126 · C-53, D-35 · licensed since 2013 · Corporation
@@ -114,9 +118,11 @@ License #1140914 · C-53 · licensed since 2025 · Limited Liability
 
 License #756813 · A, B, C-27, C-53 · licensed since 1998 · Sole Owner
 
-  * ### [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/)Active
+  * ### [Reu's Doug Poolworks](https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/)Suspended
 
 License #610398 · C-53 · licensed since 1991 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Ryan Salinas Pools](https://capoolbuilders.com/company/california/simi-valley/ryan-salinas-pools-simi-valley/)Active
 
@@ -197,4 +203,4 @@ More builders nearby: [all of Ventura County](https://capoolbuilders.com/directo
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

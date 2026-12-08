@@ -1,6 +1,6 @@
 # Zack's Custom Pools | Pool Contractor in Rescue, CA | License #975241
 
-> CSLB license record for Zack's Custom Pools, Rescue: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Zack's Custom Pools, Rescue: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rescue/zack-s-custom-pools-rescue/
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #975241 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=975241). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #975241 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=975241). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # CSP Aquaholic Pool & Spa Inc | Pool Contractor in Reseda, CA | License #1070161
 
-> CSLB license record for CSP Aquaholic Pool & Spa Inc, Reseda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for CSP Aquaholic Pool & Spa Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/reseda/csp-aquaholic-pool-spa-inc-reseda/
 
@@ -27,7 +27,7 @@ Phone on file| (818) 721-1372
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carlos Rene Sorto** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1070161 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1070161). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1070161 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1070161). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

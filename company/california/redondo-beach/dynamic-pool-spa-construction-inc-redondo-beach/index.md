@@ -1,6 +1,6 @@
 # Dynamic Pool & Spa Construction Inc | Pool Contractor in Redondo Beach, CA | License #877737
 
-> CSLB license record for Dynamic Pool & Spa Construction Inc, Redondo Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dynamic Pool & Spa Construction Inc, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redondo-beach/dynamic-pool-spa-construction-inc-redondo-beach/
 
@@ -47,6 +47,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Redondo Beach
 
+  * [MD Pool Rescue Inc](https://capoolbuilders.com/company/california/redondo-beach/md-pool-rescue-inc-redondo-beach/) · license #1164974
   * [Oceanside Pools Inc](https://capoolbuilders.com/company/california/redondo-beach/oceanside-pools-inc-redondo-beach/) · license #830499
   * [Socal Pools](https://capoolbuilders.com/company/california/redondo-beach/socal-pools-redondo-beach/) · license #850090
   * [Cross Pool Pond Spa Restoration](https://capoolbuilders.com/company/california/redondo-beach/cross-pool-pond-spa-restoration-redondo-beach/) · license #693782
@@ -73,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #877737 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=877737). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #877737 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=877737). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

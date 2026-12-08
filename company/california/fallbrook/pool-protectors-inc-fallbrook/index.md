@@ -1,6 +1,6 @@
 # Pool Protectors Inc | Pool Contractor in Fallbrook, CA | License #1124420
 
-> CSLB license record for Pool Protectors Inc, Fallbrook: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Protectors Inc, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fallbrook/pool-protectors-inc-fallbrook/
 
@@ -25,16 +25,17 @@ Phone on file| (760) 330-1830
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gilberto JR Diaz** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **John William Moss** : Chief Executive Officer/President
 
 
 
 ## Other pool builders in Fallbrook
 
   * [Rapidpro Pools](https://capoolbuilders.com/company/california/fallbrook/rapidpro-pools-fallbrook/) · license #1082643
-  * [Sunshine Pools Inc](https://capoolbuilders.com/company/california/fallbrook/sunshine-pools-inc-fallbrook/) · license #391958
   * [BP Water Concepts Inc](https://capoolbuilders.com/company/california/fallbrook/bp-water-concepts-inc-fallbrook/) · license #927017
   * [Cerulli Constuction](https://capoolbuilders.com/company/california/fallbrook/cerulli-constuction-fallbrook/) · license #977929
+  * [Giordano Pool Construction](https://capoolbuilders.com/company/california/fallbrook/giordano-pool-construction-fallbrook/) · license #1159101
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124420 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124420). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124420 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124420). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

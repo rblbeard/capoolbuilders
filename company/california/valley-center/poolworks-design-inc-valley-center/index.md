@@ -1,6 +1,6 @@
 # Poolworks Design Inc | Pool Contractor in Valley Center, CA | License #597631
 
-> CSLB license record for Poolworks Design Inc, Valley Center: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Poolworks Design Inc, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-center/poolworks-design-inc-valley-center/
 
@@ -32,8 +32,7 @@ Phone on file| (310) 749-9257
 ## Other pool builders in Valley Center
 
   * [Tropical Pools](https://capoolbuilders.com/company/california/valley-center/tropical-pools-valley-center/) · license #689730 · suspended
-  * [Valley Center Pools](https://capoolbuilders.com/company/california/valley-center/valley-center-pools-valley-center/) · license #788086 · suspended
-  * [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/) · license #1028468 · suspended
+  * [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/) · license #1028468
 
 
 
@@ -57,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #597631 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=597631). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #597631 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=597631). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

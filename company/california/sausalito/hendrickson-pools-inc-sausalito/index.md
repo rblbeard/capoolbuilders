@@ -1,6 +1,6 @@
 # Hendrickson Pools Inc | Pool Contractor in Sausalito, CA | License #536713
 
-> CSLB license record for Hendrickson Pools Inc, Sausalito: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hendrickson Pools Inc, Sausalito: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sausalito/hendrickson-pools-inc-sausalito/
 
@@ -63,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #536713 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=536713). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #536713 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=536713). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

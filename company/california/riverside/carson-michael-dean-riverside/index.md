@@ -1,6 +1,6 @@
 # Carson Michael Dean | Pool Contractor in Riverside, CA | License #1004935
 
-> CSLB license record for Carson Michael Dean, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Carson Michael Dean, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/carson-michael-dean-riverside/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1004935 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1004935). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1004935 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1004935). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

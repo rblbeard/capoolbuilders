@@ -1,6 +1,6 @@
 # Lake Forest Pool and Spa Supply | Pool Contractor in Lake Forest, CA | License #831942
 
-> CSLB license record for Lake Forest Pool and Spa Supply, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lake Forest Pool and Spa Supply, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/
 
@@ -46,10 +46,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Lake Forest
 
+  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/) · license #1021565
   * [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/) · license #441548
   * [Moli Custom Landscape](https://capoolbuilders.com/company/california/lake-forest/moli-custom-landscape-lake-forest/) · license #1098651
   * [Oceanscape Design Inc](https://capoolbuilders.com/company/california/lake-forest/oceanscape-design-inc-lake-forest/) · license #749315
-  * [RJR Water Features](https://capoolbuilders.com/company/california/lake-forest/rjr-water-features-lake-forest/) · license #1119246
 
 
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #831942 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=831942). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #831942 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=831942). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

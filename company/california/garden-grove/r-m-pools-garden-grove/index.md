@@ -1,6 +1,6 @@
 # R M Pools | Pool Contractor in Garden Grove, CA | License #1099482
 
-> CSLB license record for R M Pools, Garden Grove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for R M Pools, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/garden-grove/r-m-pools-garden-grove/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/garden-grove/r-m-pools-gar
 
 Pool contractor in Garden Grove, Orange County · CSLB license #1099482 Active
 
-License renewal is due December 31, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -19,15 +17,18 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 8, 2022 (3 years)  
-License expires| December 31, 2026  
+First licensed| December 8, 2022 (4 years)  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, Norguard Insurance Company, through January 1, 2027  
 Phone on file| (714) 290-3722  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Bret Allen Steele** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Silva Emilio Rutilo Reyes** : Officer
+  * **Silva Carlos Ivan Reyes** : Officer
+  * **Silva Miguel Angel Reyes** : Chief Executive Officer/President
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1099482 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099482). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1099482 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099482). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

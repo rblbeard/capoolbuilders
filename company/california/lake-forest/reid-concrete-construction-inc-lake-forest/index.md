@@ -1,6 +1,6 @@
 # Reid Concrete Construction Inc | Pool Contractor in Lake Forest, CA | License #904326
 
-> CSLB license record for Reid Concrete Construction Inc, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Reid Concrete Construction Inc, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/reid-concrete-construction-inc-lake-forest/
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #904326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=904326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #904326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=904326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

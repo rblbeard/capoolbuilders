@@ -1,6 +1,6 @@
 # Landmark Creative | Pool Contractor in Irvine, CA | License #1032732
 
-> CSLB license record for Landmark Creative, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Landmark Creative, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/landmark-creative-irvine/
 
@@ -29,7 +29,7 @@ Phone on file| (714) 319-1667
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Isaac Chung** : Sole Owner (C-27 Landscaping); Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1032732 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032732). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1032732 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032732). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

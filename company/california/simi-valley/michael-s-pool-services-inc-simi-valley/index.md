@@ -1,6 +1,6 @@
 # Michael's Pool Services Inc | Pool Contractor in Simi Valley, CA | License #679356
 
-> CSLB license record for Michael's Pool Services Inc, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Michael's Pool Services Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/michael-s-pool-services-inc-simi-valley/
 
@@ -21,7 +21,7 @@ Business type| Corporation
 Licenses held| C-53 Swimming Pool  
 First licensed| October 26, 1993 (33 years)  
 License expires| August 31, 2028  
-Bond| $25,000 contractor's bond, North River Insurance Company (the)  
+Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 432-6088  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJXyHarT4p6IARHbLkuKg-mJM)  
@@ -82,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #679356 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=679356). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #679356 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=679356). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

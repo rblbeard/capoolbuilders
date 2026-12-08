@@ -1,6 +1,6 @@
 # Moderno Pools Inc | Pool Contractor in Valencia, CA | License #862353
 
-> CSLB license record for Moderno Pools Inc, Valencia: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moderno Pools Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valencia/moderno-pools-inc-valencia/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/valencia/moderno-pools-inc
 # Moderno Pools Inc
 
 Pool contractor in Valencia, Los Angeles County · CSLB license #862353 Active
+
+Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -53,9 +55,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Valencia
 
   * [Pacific Maintenance Group](https://capoolbuilders.com/company/california/valencia/pacific-maintenance-group-valencia/) · license #947195
-  * [R S P P S Inc](https://capoolbuilders.com/company/california/valencia/r-s-p-p-s-inc-valencia/) · license #998562
   * [RC Pool Service](https://capoolbuilders.com/company/california/valencia/rc-pool-service-valencia/) · license #626236
   * [RJ Pools and Spas LLC](https://capoolbuilders.com/company/california/valencia/rj-pools-and-spas-llc-valencia/) · license #1097948
+  * [Advanced Design Construction Inc](https://capoolbuilders.com/company/california/valencia/advanced-design-construction-inc-valencia/) · license #651082
 
 
 
@@ -79,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #862353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=862353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #862353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=862353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

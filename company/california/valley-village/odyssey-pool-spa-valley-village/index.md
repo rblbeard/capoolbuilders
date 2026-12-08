@@ -1,6 +1,6 @@
 # Odyssey Pool & Spa | Pool Contractor in Valley Village, CA | License #1087988
 
-> CSLB license record for Odyssey Pool & Spa, Valley Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Odyssey Pool & Spa, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-village/odyssey-pool-spa-valley-village/
 
@@ -27,7 +27,7 @@ Phone on file| (818) 640-7277
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ian Edward Morgan** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (818) 640-7277
   * [Addison Pool Waters](https://capoolbuilders.com/company/california/valley-village/addison-pool-waters-valley-village/) · license #1079203
   * [Addison Pools](https://capoolbuilders.com/company/california/valley-village/addison-pools-valley-village/) · license #677299
   * [Addison Pools Inc](https://capoolbuilders.com/company/california/valley-village/addison-pools-inc-valley-village/) · license #753417
-  * [America Green Builders](https://capoolbuilders.com/company/california/valley-village/america-green-builders-valley-village/) · license #1020657
+  * [Apollo Pools Inc](https://capoolbuilders.com/company/california/valley-village/apollo-pools-inc-valley-village/) · license #984973
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1087988 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087988). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1087988 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087988). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Appealing Pools | Pool Contractor in Woodland Hills, CA | License #402998
 
-> CSLB license record for Appealing Pools, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Appealing Pools, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/appealing-pools-woodland-hills/
 
@@ -50,9 +50,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Woodland Hills
 
   * [Blue Line Water Designs Inc](https://capoolbuilders.com/company/california/woodland-hills/blue-line-water-designs-inc-woodland-hills/) · license #946348
+  * [Craftworks Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/craftworks-builders-inc-woodland-hills/) · license #1128391
   * [Crossroads Builders & Developers Inc](https://capoolbuilders.com/company/california/woodland-hills/crossroads-builders-developers-inc-woodland-hills/) · license #1125888
   * [Encore Builders Inc](https://capoolbuilders.com/company/california/woodland-hills/encore-builders-inc-woodland-hills/) · license #1054239
-  * [Fivestars Landscaping](https://capoolbuilders.com/company/california/woodland-hills/fivestars-landscaping-woodland-hills/) · license #1103138
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #402998 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=402998). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #402998 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=402998). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

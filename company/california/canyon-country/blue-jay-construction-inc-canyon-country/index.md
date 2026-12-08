@@ -1,6 +1,6 @@
 # Blue Jay Construction Inc | Pool Contractor in Canyon Country, CA | License #924191
 
-> CSLB license record for Blue Jay Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Jay Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/blue-jay-construction-inc-canyon-country/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/canyon-country/blue-jay-co
 
 Pool contractor in Canyon Country, Los Angeles County · CSLB license #924191 Active
 
-License renewal is due November 30, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| B General Building, C-10 Electrical, C-20 HVAC, C-27 Landscaping, C-29 Masonry, C-53 Swimming Pool  
 First licensed| October 27, 2008 (18 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through June 30, 2027  
 Phone on file| (661) 298-0568  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #924191 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=924191). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #924191 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=924191). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

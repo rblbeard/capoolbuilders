@@ -1,6 +1,6 @@
 # Handels Pool Service | Pool Contractor in Bermuda Dunes, CA | License #1039675
 
-> CSLB license record for Handels Pool Service, Bermuda Dunes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Handels Pool Service, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bermuda-dunes/handels-pool-service-bermuda-dunes/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Handel Boanerges Caballero** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -50,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Purrfect Pools & Construction Inc](https://capoolbuilders.com/company/california/bermuda-dunes/purrfect-pools-construction-inc-bermuda-dunes/) · license #483498
   * [Total Dynamics](https://capoolbuilders.com/company/california/bermuda-dunes/total-dynamics-bermuda-dunes/) · license #1059534
   * [Atlantis Pools and Outdoors Inc](https://capoolbuilders.com/company/california/bermuda-dunes/atlantis-pools-and-outdoors-inc-bermuda-dunes/) · license #1098611
-  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341
+  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341 · suspended
 
 
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1039675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1039675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

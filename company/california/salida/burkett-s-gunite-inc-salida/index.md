@@ -1,6 +1,6 @@
 # Burkett's Gunite Inc | Pool Contractor in Salida, CA | License #862306
 
-> CSLB license record for Burkett's Gunite Inc, Salida: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Burkett's Gunite Inc, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/salida/burkett-s-gunite-inc-salida/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #862306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=862306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #862306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=862306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

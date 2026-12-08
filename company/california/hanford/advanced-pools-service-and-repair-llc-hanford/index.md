@@ -1,6 +1,6 @@
 # Advanced Pools Service and Repair LLC | Pool Contractor in Hanford, CA | License #1146929
 
-> CSLB license record for Advanced Pools Service and Repair LLC, Hanford: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Advanced Pools Service and Repair LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hanford/advanced-pools-service-and-repair-llc-hanford/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 26, 2025 (less than 1 year)  
+First licensed| November 26, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Amtrust Insurance Company, through October 10, 2027  
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Brian David Perkins** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Nathan Allen Brumit** : LLC Member
 
 
 
@@ -54,7 +55,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [C R E 8 Custom Pool and Spa](https://capoolbuilders.com/company/california/hanford/c-r-e-8-custom-pool-and-spa-hanford/) · license #1095721
   * [Lago Del Sol LLC](https://capoolbuilders.com/company/california/hanford/lago-del-sol-llc-hanford/) · license #1159894
-  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527 · suspended
+  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527
   * [Advanced Pools Inc](https://capoolbuilders.com/company/california/hanford/advanced-pools-inc-hanford/) · license #793334
 
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146929 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146929). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146929 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146929). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

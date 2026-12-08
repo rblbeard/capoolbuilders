@@ -1,6 +1,6 @@
 # Island Pools & Waterscapes | Pool Contractor in Los Angeles, CA | License #584288
 
-> CSLB license record for Island Pools & Waterscapes, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Island Pools & Waterscapes, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/island-pools-waterscapes-los-angeles/
 
@@ -36,9 +36,9 @@ Google listing matched to this license by the same name and city; check that it 
 ## Other pool builders in Los Angeles
 
   * [Landscape Conservation Design Inc](https://capoolbuilders.com/company/california/los-angeles/landscape-conservation-design-inc-los-angeles/) · license #974083
+  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/los-angeles/los-angeles-pool-builders-inc-los-angeles/) · license #857866
   * [Marmol Radziner An Architectural Corporation](https://capoolbuilders.com/company/california/los-angeles/marmol-radziner-an-architectural-corporation-los-angeles/) · license #734381
   * [Martinez Pools and Spas](https://capoolbuilders.com/company/california/los-angeles/martinez-pools-and-spas-los-angeles/) · license #955334
-  * [Olympic Swimming Pool & Spa Supply](https://capoolbuilders.com/company/california/los-angeles/olympic-swimming-pool-spa-supply-los-angeles/) · license #362205
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #584288 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=584288). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #584288 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=584288). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

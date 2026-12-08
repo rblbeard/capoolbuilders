@@ -1,6 +1,6 @@
 # Kevin's Pool & Spa | Pool Contractor in Camarillo, CA | License #699103
 
-> CSLB license record for Kevin's Pool & Spa, Camarillo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kevin's Pool & Spa, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/camarillo/kevin-s-pool-spa-camarillo/
 
@@ -9,10 +9,6 @@ Source: https://capoolbuilders.com/company/california/camarillo/kevin-s-pool-spa
 # Kevin's Pool & Spa
 
 Pool contractor in Camarillo, Ventura County · CSLB license #699103 Active
-
-Contractor's bond is set to cancel December 4, 2026. Check the license again before you sign.
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -24,8 +20,8 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 16, 1994 (32 years)  
-License expires| November 30, 2026  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+License expires| November 30, 2028  
+Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 443-1923  
   
@@ -64,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #699103 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=699103). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #699103 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=699103). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

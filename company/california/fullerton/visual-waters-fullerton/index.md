@@ -1,6 +1,6 @@
 # Visual Waters | Pool Contractor in Fullerton, CA | License #1111306
 
-> CSLB license record for Visual Waters, Fullerton: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Visual Waters, Fullerton: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fullerton/visual-waters-fullerton/
 
@@ -27,7 +27,8 @@ Phone on file| (714) 442-2300
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Visuals Inc Tisherman 's**: Entity (JV)
+  * **Holdenwater** : Entity (JV) (C-53 Swimming Pool)
 
 
 
@@ -59,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1111306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1111306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1111306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

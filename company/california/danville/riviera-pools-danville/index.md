@@ -1,6 +1,6 @@
 # Riviera Pools | Pool Contractor in Danville, CA | License #449582
 
-> CSLB license record for Riviera Pools, Danville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Riviera Pools, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/danville/riviera-pools-danville/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 28, 1983 (42 years)  
+First licensed| November 28, 1983 (43 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Republic Indemnity Company of America, through June 21, 2027  
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #449582 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=449582). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #449582 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=449582). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

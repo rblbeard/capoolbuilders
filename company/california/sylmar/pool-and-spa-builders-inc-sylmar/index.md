@@ -1,6 +1,6 @@
 # Pool and Spa Builders Inc | Pool Contractor in Sylmar, CA | License #939545
 
-> CSLB license record for Pool and Spa Builders Inc, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool and Spa Builders Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/pool-and-spa-builders-inc-sylmar/
 
@@ -20,7 +20,7 @@ Licenses held| A General Engineering, B General Building, C-8, C-27 Landscaping,
 First licensed| October 28, 2009 (17 years)  
 License expires| January 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 10, 2026  
+Workers' comp| Workers' Compensation Insurance, Indemnity Insurance Company of North America, through October 1, 2027  
 Phone on file| (888) 234-7665  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJDYDsWPCIwoARezmDccdkjsQ)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -49,7 +49,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Sylmar
 
-  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908
+  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908 · suspended
   * [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/) · license #625132
   * [RG Pools Spa & General Construction Inc](https://capoolbuilders.com/company/california/sylmar/rg-pools-spa-general-construction-inc-sylmar/) · license #752775
   * [Remi Pool Remodeling Inc](https://capoolbuilders.com/company/california/sylmar/remi-pool-remodeling-inc-sylmar/) · license #1081926
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #939545 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=939545). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #939545 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=939545). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

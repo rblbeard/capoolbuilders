@@ -1,6 +1,6 @@
 # PVG Enterprises Inc | Pool Contractor in Menifee, CA | License #1154097
 
-> CSLB license record for PVG Enterprises Inc, Menifee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for PVG Enterprises Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menifee/pvg-enterprises-inc-menifee/
 
@@ -29,7 +29,10 @@ Phone on file| (951) 795-5493
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David John Foster** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Leon Matthew Sanchez** : Officer
+  * **Kristy Sanchez** : Officer
+  * **Alesia Lynn Foster** : Officer
 
 
 
@@ -37,7 +40,7 @@ Phone on file| (951) 795-5493
 
   * [Quality Custom Pools Inc](https://capoolbuilders.com/company/california/menifee/quality-custom-pools-inc-menifee/) · license #795820
   * [Rip Concrete](https://capoolbuilders.com/company/california/menifee/rip-concrete-menifee/) · license #1068268
-  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314 · suspended
+  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314
   * [Taylor Made Pools Inc](https://capoolbuilders.com/company/california/menifee/taylor-made-pools-inc-menifee/) · license #795053
 
 
@@ -62,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1154097 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154097). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1154097 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154097). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Lux Oasis Pool Construction | Pool Contractor in Cathedral City, CA | License #1149979
 
-> CSLB license record for Lux Oasis Pool Construction, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lux Oasis Pool Construction, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/lux-oasis-pool-construction-cathedral-city/
 
@@ -29,7 +29,7 @@ Phone on file| (760) 534-7474
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Godinez Jose Eduardo Rangel** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1149979 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149979). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1149979 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149979). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

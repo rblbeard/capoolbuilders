@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/rancho-cucamonga/
 
 # Pool Builders in Rancho Cucamonga, CA
 
-24 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cucamonga (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+24 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cucamonga (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Rancho Cucamonga at a glance.** 14 of 24 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 17 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Anderson Pool & Spa](https://capoolbuilders.com/company/california/rancho-cucamonga/anderson-pool-spa-rancho-cucamonga/)Active
 
@@ -62,11 +62,9 @@ License #918291 · C-53 · licensed since 2008 · Corporation
 
 License #997004 · C-35, C-53 · licensed since 2014 · Corporation
 
-  * ### [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/)Suspended
+  * ### [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/)Active
 
 License #1001269 · C-53 · licensed since 2015 · Corporation
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Modern Paving Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/modern-paving-inc-rancho-cucamonga/)Active
 
@@ -133,4 +131,4 @@ More builders nearby: [all of San Bernardino County](https://capoolbuilders.com/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

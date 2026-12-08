@@ -1,6 +1,6 @@
 # Picture Perfect Construction Inc | Pool Contractor in Glendora, CA | License #867699
 
-> CSLB license record for Picture Perfect Construction Inc, Glendora: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Picture Perfect Construction Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/glendora/picture-perfect-construction-inc-glendora/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 15, 2005 (20 years)  
+First licensed| November 15, 2005 (21 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Praetorian Insurance Company, through June 30, 2027  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #867699 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=867699). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #867699 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=867699). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

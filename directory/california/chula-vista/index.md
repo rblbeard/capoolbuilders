@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/chula-vista/
 
 **Chula Vista at a glance.** 5 of 10 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 5 years; 3 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Bay City Pools Inc](https://capoolbuilders.com/company/california/chula-vista/bay-city-pools-inc-chula-vista/)Active
 
@@ -75,4 +75,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

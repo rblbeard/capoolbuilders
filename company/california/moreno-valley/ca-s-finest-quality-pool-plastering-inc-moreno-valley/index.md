@@ -1,6 +1,6 @@
 # Ca's Finest & Quality Pool Plastering Inc | Pool Contractor in Moreno Valley, CA | License #1148412
 
-> CSLB license record for Ca's Finest & Quality Pool Plastering Inc, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ca's Finest & Quality Pool Plastering Inc, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/ca-s-finest-quality-pool-plastering-inc-moreno-valley/
 
@@ -29,7 +29,8 @@ Phone on file| (909) 520-9581
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Aragon Kevin Alexander Retana** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Lopez Oscar Retana** : Officer
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1148412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1148412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

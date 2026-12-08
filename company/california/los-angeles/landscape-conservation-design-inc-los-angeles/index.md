@@ -1,6 +1,6 @@
 # Landscape Conservation Design Inc | Pool Contractor in Los Angeles, CA | License #974083
 
-> CSLB license record for Landscape Conservation Design Inc, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Landscape Conservation Design Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/landscape-conservation-design-inc-los-angeles/
 
@@ -32,10 +32,10 @@ Phone on file| (323) 552-8222
 
 ## Other pool builders in Los Angeles
 
+  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/los-angeles/los-angeles-pool-builders-inc-los-angeles/) · license #857866
   * [Marmol Radziner An Architectural Corporation](https://capoolbuilders.com/company/california/los-angeles/marmol-radziner-an-architectural-corporation-los-angeles/) · license #734381
   * [Martinez Pools and Spas](https://capoolbuilders.com/company/california/los-angeles/martinez-pools-and-spas-los-angeles/) · license #955334
   * [Olympic Swimming Pool & Spa Supply](https://capoolbuilders.com/company/california/los-angeles/olympic-swimming-pool-spa-supply-los-angeles/) · license #362205
-  * [Palisades Poolscapes](https://capoolbuilders.com/company/california/los-angeles/palisades-poolscapes-los-angeles/) · license #1082255
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #974083 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=974083). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #974083 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=974083). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

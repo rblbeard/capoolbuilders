@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/san-mateo-county/
 
 # Pool Builders in San Mateo County
 
-14 contractors with a C-53 Swimming Pool license list a San Mateo County business address. 0 are suspended right now.
+14 contractors with a C-53 Swimming Pool license list a San Mateo County business address. 1 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **14** licensed pool contractors
 
-**14** active
+**13** active
 
-**0** suspended
+**1** suspended
 
 **3** city pages
 

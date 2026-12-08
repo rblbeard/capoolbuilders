@@ -1,6 +1,6 @@
 # Santa Barbara Pools Design Build | Pool Contractor in Santa Barbara, CA | License #1129965
 
-> CSLB license record for Santa Barbara Pools Design Build, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Santa Barbara Pools Design Build, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-pools-design-build-santa-barbara/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/santa-barbara/santa-barbar
 # Santa Barbara Pools Design Build
 
 Pool contractor in Santa Barbara, Santa Barbara County · CSLB license #1129965 Active
-
-License first issued December 4, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 4, 2024 (1 year)  
+First licensed| December 4, 2024 (2 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -31,7 +29,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ryan Eric Dargan** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -58,7 +56,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Santa Barbara
 
   * [Sparkling Pools](https://capoolbuilders.com/company/california/santa-barbara/sparkling-pools-santa-barbara/) · license #988917
-  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745 · suspended
+  * [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/) · license #849745
   * [VB Construction](https://capoolbuilders.com/company/california/santa-barbara/vb-construction-santa-barbara/) · license #968368
   * [Village Pool Supply Inc](https://capoolbuilders.com/company/california/santa-barbara/village-pool-supply-inc-santa-barbara/) · license #342321
 
@@ -84,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129965 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129965). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129965 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129965). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

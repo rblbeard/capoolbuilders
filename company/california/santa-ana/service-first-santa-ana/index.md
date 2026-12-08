@@ -1,6 +1,6 @@
 # Service First | Pool Contractor in Santa Ana, CA | License #556812
 
-> CSLB license record for Service First, Santa Ana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Service First, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-ana/service-first-santa-ana/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/santa-ana/service-first-sa
 
 Pool contractor in Santa Ana, Orange County · CSLB license #556812 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #556812 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=556812). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #556812 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=556812). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

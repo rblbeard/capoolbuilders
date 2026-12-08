@@ -1,6 +1,6 @@
 # West Coast Home Remodeling Inc | Pool Contractor in Fontana, CA | License #1119790
 
-> CSLB license record for West Coast Home Remodeling Inc, Fontana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for West Coast Home Remodeling Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fontana/west-coast-home-remodeling-inc-fontana/
 
@@ -27,7 +27,9 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Chong Lee** : Qualifier (RMO) (B General Building)
+  * **Shlomi Harroch** : Chief Executive Officer/President
+  * **Avishay Harary** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -49,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Fontana
 
   * [Aaction Pools](https://capoolbuilders.com/company/california/fontana/aaction-pools-fontana/) · license #1121784
-  * [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/) · license #1059467
+  * [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/) · license #1059467 · suspended
   * [Custom Built Pools & Spas](https://capoolbuilders.com/company/california/fontana/custom-built-pools-spas-fontana/) · license #408796
   * [Dig It Excavation](https://capoolbuilders.com/company/california/fontana/dig-it-excavation-fontana/) · license #961439
 
@@ -75,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1119790 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1119790). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1119790 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1119790). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

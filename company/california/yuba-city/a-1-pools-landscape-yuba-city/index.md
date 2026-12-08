@@ -1,6 +1,6 @@
 # A - 1 Pools & Landscape | Pool Contractor in Yuba City, CA | License #868297
 
-> CSLB license record for A - 1 Pools & Landscape, Yuba City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for A - 1 Pools & Landscape, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yuba-city/a-1-pools-landscape-yuba-city/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 28, 2005 (20 years)  
+First licensed| November 28, 2005 (21 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Allegheny Casualty Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #868297 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868297). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #868297 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868297). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

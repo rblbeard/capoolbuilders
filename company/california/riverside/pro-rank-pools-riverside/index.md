@@ -1,6 +1,6 @@
 # Pro Rank Pools | Pool Contractor in Riverside, CA | License #1084265
 
-> CSLB license record for Pro Rank Pools, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pro Rank Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/pro-rank-pools-riverside/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| November 30, 2021 (4 years)  
+First licensed| November 30, 2021 (5 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 28, 2027  
@@ -25,14 +25,17 @@ Phone on file| (951) 367-6221
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Karina Macias** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance)
+  * **De Leon Rudy Abimael Elias** : Officer
+  * **De Leon Erick Alexander Elias** : Officer
+  * **De Leon Nelson Geovani Elias** : Officer
 
 
 
 ## Other pool builders in Riverside
 
   * [QS Construction Inc](https://capoolbuilders.com/company/california/riverside/qs-construction-inc-riverside/) · license #1021012
-  * [Riverview Pools](https://capoolbuilders.com/company/california/riverside/riverview-pools-riverside/) · license #1124917 · suspended
+  * [Riverview Pools](https://capoolbuilders.com/company/california/riverside/riverview-pools-riverside/) · license #1124917
   * [S & E Re-bar Inc](https://capoolbuilders.com/company/california/riverside/s-e-re-bar-inc-riverside/) · license #1002337
   * [Samy's Pool Plastering Inc](https://capoolbuilders.com/company/california/riverside/samy-s-pool-plastering-inc-riverside/) · license #1107471
 
@@ -58,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1084265 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1084265). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1084265 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1084265). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

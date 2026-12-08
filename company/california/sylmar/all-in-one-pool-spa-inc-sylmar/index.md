@@ -1,6 +1,6 @@
 # All In One Pool & Spa Inc | Pool Contractor in Sylmar, CA | License #1163769
 
-> CSLB license record for All In One Pool & Spa Inc, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All In One Pool & Spa Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/all-in-one-pool-spa-inc-sylmar/
 
@@ -29,7 +29,7 @@ Phone on file| (818) 404-3397
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Montoya Victor Manuel Flores** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1163769 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163769). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1163769 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163769). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

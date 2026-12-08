@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/redlands/
 
 **Redlands at a glance.** 6 of 11 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 9 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Agua Azul Pools](https://capoolbuilders.com/company/california/redlands/agua-azul-pools-redlands/)Active
 
@@ -83,4 +83,4 @@ More builders nearby: [all of San Bernardino County](https://capoolbuilders.com/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

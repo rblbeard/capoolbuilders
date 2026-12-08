@@ -1,6 +1,6 @@
 # Dad's Pool and Landscaping Inc | Pool Contractor in Stockton, CA | License #1139980
 
-> CSLB license record for Dad's Pool and Landscaping Inc, Stockton: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dad's Pool and Landscaping Inc, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/stockton/dad-s-pool-and-landscaping-inc-stockton/
 
@@ -25,7 +25,8 @@ Phone on file| (209) 688-8593
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carlos Powell** : Chief Executive Officer/President
+  * **Annalisia Christiana Powell** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1139980 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139980). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1139980 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139980). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

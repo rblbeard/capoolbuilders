@@ -1,6 +1,6 @@
 # New Era Pools | Pool Contractor in Canyon Country, CA | License #1143412
 
-> CSLB license record for New Era Pools, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for New Era Pools, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/new-era-pools-canyon-country/
 
@@ -27,7 +27,7 @@ Phone on file| (818) 233-4247
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alfredo JR Mendoza** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1143412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1143412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1143412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1143412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Sun Up Pools | Pool Contractor in Oceanside, CA | License #1155252
 
-> CSLB license record for Sun Up Pools, Oceanside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sun Up Pools, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/oceanside/sun-up-pools-oceanside/
 
@@ -29,7 +29,9 @@ Phone on file| (760) 567-5512
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **James Merrill Roberts** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Jeanine Koetting Roberts** : Chief Executive Officer/President
+  * **Alika Christopher Mccauslin** : LLC Director
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1155252 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1155252). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1155252 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1155252). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Revive Los Angeles Builders | Pool Contractor in Porter Ranch, CA | License #1067952
 
-> CSLB license record for Revive Los Angeles Builders, Porter Ranch: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Revive Los Angeles Builders, Porter Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/porter-ranch/revive-los-angeles-builders-porter-ranch/
 
@@ -25,7 +25,8 @@ Phone on file| (310) 874-8293
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Castillon Salcedo** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Ricardo Landaverde** : Chief Executive Officer/President
 
 
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1067952 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1067952). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1067952 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1067952). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

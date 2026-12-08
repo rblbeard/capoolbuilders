@@ -1,6 +1,6 @@
 # Hydrology Design Studio Inc | Pool Contractor in Laguna Beach, CA | License #1117996
 
-> CSLB license record for Hydrology Design Studio Inc, Laguna Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hydrology Design Studio Inc, Laguna Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/laguna-beach/hydrology-design-studio-inc-laguna-beach/
 
@@ -25,7 +25,7 @@ Phone on file| (949) 291-7761
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Joshua Kyle Johnson** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-29 Masonry)
 
 
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1117996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1117996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Afshar Assl Mehdi Pool Construction | Pool Contractor in Irvine, CA | License #1090228
 
-> CSLB license record for Afshar Assl Mehdi Pool Construction, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Afshar Assl Mehdi Pool Construction, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/afshar-assl-mehdi-pool-construction-irvine/
 
@@ -27,7 +27,7 @@ Phone on file| (949) 395-6835
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Assl Mehdi Afshar** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -35,8 +35,8 @@ Phone on file| (949) 395-6835
 
   * [Aqua Pacific Pool Service & Repair Inc](https://capoolbuilders.com/company/california/irvine/aqua-pacific-pool-service-repair-inc-irvine/) · license #1078756
   * [Aquagreen Constructing](https://capoolbuilders.com/company/california/irvine/aquagreen-constructing-irvine/) · license #1050594
-  * [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/irvine/aquaterra-landscape-inc-irvine/) · license #1098622
   * [Artech Design & Construction Inc](https://capoolbuilders.com/company/california/irvine/artech-design-construction-inc-irvine/) · license #1093577
+  * [Builderwell](https://capoolbuilders.com/company/california/irvine/builderwell-irvine/) · license #1022234
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1090228 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1090228). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1090228 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1090228). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

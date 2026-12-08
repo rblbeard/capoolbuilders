@@ -1,6 +1,6 @@
 # Water Bending Pools | Pool Contractor in Vallejo, CA | License #1142454
 
-> CSLB license record for Water Bending Pools, Vallejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Water Bending Pools, Vallejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/vallejo/water-bending-pools-vallejo/
 
@@ -29,7 +29,7 @@ Phone on file| (707) 235-4761
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kevin Adrian Gallegos** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1142454 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142454). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1142454 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142454). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

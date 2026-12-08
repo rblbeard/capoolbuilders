@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/vacaville/
 
 **Vacaville at a glance.** 6 of 10 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 4 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [4 Seasons Pools Inc](https://capoolbuilders.com/company/california/vacaville/4-seasons-pools-inc-vacaville/)Active
 
@@ -75,4 +75,4 @@ More builders nearby: [all of Solano County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

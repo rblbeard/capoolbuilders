@@ -1,6 +1,6 @@
 # All Seasons Custom Pools | Pool Contractor in La Habra Heights, CA | License #1114754
 
-> CSLB license record for All Seasons Custom Pools, La Habra Heights: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All Seasons Custom Pools, La Habra Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-habra-heights/all-seasons-custom-pools-la-habra-heights/
 
@@ -27,7 +27,8 @@ Phone on file| (714) 329-3637
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Diane Renee Aguirre** : Chief Executive Officer/President
+  * **Adam Neil Aguirre** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -59,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1114754 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114754). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1114754 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114754). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

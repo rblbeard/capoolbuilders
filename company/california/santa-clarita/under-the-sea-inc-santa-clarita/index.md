@@ -1,6 +1,6 @@
 # Under the Sea Inc | Pool Contractor in Santa Clarita, CA | License #840713
 
-> CSLB license record for Under the Sea Inc, Santa Clarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Under the Sea Inc, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clarita/under-the-sea-inc-santa-clarita/
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #840713 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=840713). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #840713 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=840713). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

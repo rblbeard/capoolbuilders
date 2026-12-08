@@ -1,6 +1,6 @@
 # Dominguez Pool Plastering Corp | Pool Contractor in Lodi, CA | License #900213
 
-> CSLB license record for Dominguez Pool Plastering Corp, Lodi: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dominguez Pool Plastering Corp, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/lodi/dominguez-pool-plaste
 
 # Dominguez Pool Plastering Corp
 
-Pool contractor in Lodi, San Joaquin County · CSLB license #900213 Active
+Pool contractor in Lodi, San Joaquin County · CSLB license #900213 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-35 Lathing and Plastering, C-53 Swimming Pool
 First licensed| July 16, 2007 (19 years)  
 License expires| April 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Starstone National Insurance Company, through October 12, 2026  
+Workers' comp| License does not have current W/C, Starstone National Insurance Company, through October 12, 2026  
 Phone on file| (209) 639-1655  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJJR8syMoSkIARUNSpr2GUP20)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #900213 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900213). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #900213 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900213). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

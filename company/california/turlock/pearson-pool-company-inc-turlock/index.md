@@ -1,6 +1,6 @@
 # Pearson Pool Company Inc | Pool Contractor in Turlock, CA | License #851706
 
-> CSLB license record for Pearson Pool Company Inc, Turlock: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pearson Pool Company Inc, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/turlock/pearson-pool-company-inc-turlock/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/turlock/pearson-pool-compa
 
 Pool contractor in Turlock, Stanislaus County · CSLB license #851706 Active
 
-License renewal is due December 31, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 21, 2004 (21 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, North River Insurance Company (the)  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through July 1, 2027  
 Phone on file| (209) 632-6682  
@@ -79,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #851706 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=851706). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #851706 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=851706). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

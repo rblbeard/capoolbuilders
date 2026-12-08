@@ -1,6 +1,6 @@
 # JR Pools & Spas | Pool Contractor in Helendale, CA | License #1089052
 
-> CSLB license record for JR Pools & Spas, Helendale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JR Pools & Spas, Helendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/helendale/jr-pools-spas-helendale/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carmona Jorge Alberto Razura** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Helendale
 
-  * [Earthcraft Inc](https://capoolbuilders.com/company/california/helendale/earthcraft-inc-helendale/) · license #425442
+  * [Earthcraft Inc](https://capoolbuilders.com/company/california/helendale/earthcraft-inc-helendale/) · license #425442 · suspended
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1089052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1089052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1089052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1089052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

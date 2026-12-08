@@ -1,6 +1,6 @@
 # Around the Castle Landscape Design Inc | Pool Contractor in Yorba Linda, CA | License #1040059
 
-> CSLB license record for Around the Castle Landscape Design Inc, Yorba Linda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Around the Castle Landscape Design Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yorba-linda/around-the-castle-landscape-design-inc-yorba-linda/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ryan Alan Moat** : Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (D38); Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1040059 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040059). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1040059 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040059). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

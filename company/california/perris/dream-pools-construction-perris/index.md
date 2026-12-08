@@ -1,6 +1,6 @@
 # Dream Pools Construction | Pool Contractor in Perris, CA | License #791743
 
-> CSLB license record for Dream Pools Construction, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dream Pools Construction, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/dream-pools-construction-perris/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/perris/dream-pools-constru
 # Dream Pools Construction
 
 Pool contractor in Perris, Riverside County · CSLB license #791743 Active
+
+License renewal is due February 28, 2027.
 
 CSLB record: a disciplinary bond is on this license since June 26, 2023 (CSLB case #2021000195). CSLB requires a disciplinary bond when it issues, reinstates or continues a license after disciplinary action involving the license or a person on it. This is a fact from the state record, not a judgment of the builder's current work. Ask the builder about it, and look up the case on the CSLB license page.
 
@@ -79,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #791743 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=791743). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #791743 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=791743). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

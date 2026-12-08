@@ -1,6 +1,6 @@
 # On Golden Pond Inc | Pool Contractor in Santa Monica, CA | License #986600
 
-> CSLB license record for On Golden Pond Inc, Santa Monica: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for On Golden Pond Inc, Santa Monica: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-monica/on-golden-pond-inc-santa-monica/
 
@@ -52,7 +52,6 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Santa Monica
 
   * [Waterstone Pools Corp](https://capoolbuilders.com/company/california/santa-monica/waterstone-pools-corp-santa-monica/) · license #1095680
-  * [Westcoast Design Works Pools and Spas](https://capoolbuilders.com/company/california/santa-monica/westcoast-design-works-pools-and-spas-santa-monica/) · license #815179
   * [Biglar Pool Cleaning Services and Repair Inc](https://capoolbuilders.com/company/california/santa-monica/biglar-pool-cleaning-services-and-repair-inc-santa-monica/) · license #1137391
 
 
@@ -77,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #986600 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=986600). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #986600 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=986600). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

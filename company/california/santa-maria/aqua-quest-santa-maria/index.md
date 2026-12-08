@@ -1,6 +1,6 @@
 # Aqua Quest | Pool Contractor in Santa Maria, CA | License #316049
 
-> CSLB license record for Aqua Quest, Santa Maria: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Quest, Santa Maria: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-maria/aqua-quest-santa-maria/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/santa-maria/aqua-quest-san
 # Aqua Quest
 
 Pool contractor in Santa Maria, Santa Barbara County · CSLB license #316049 Active
-
-Contractor's bond is set to cancel November 13, 2026. Check the license again before you sign.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -21,7 +19,7 @@ Business type| Sole Owner
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| February 6, 1976 (50 years)  
 License expires| March 31, 2028  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 806-5607  
   
@@ -57,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #316049 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=316049). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #316049 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=316049). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -8,21 +8,19 @@ Source: https://capoolbuilders.com/directory/california/santa-clara/
 
 # Pool Builders in Santa Clara, CA
 
-3 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Clara (Santa Clara County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+3 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Clara (Santa Clara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Santa Clara at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Canderle Pools Inc](https://capoolbuilders.com/company/california/santa-clara/canderle-pools-inc-santa-clara/)Active
 
 License #575404 · C-53 · licensed since 1989 · Corporation
 
-  * ### [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/)Suspended
+  * ### [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/)Active
 
 License #900603 · C-53, D-35 · licensed since 2007 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Dane's Swimming Pools](https://capoolbuilders.com/company/california/santa-clara/dane-s-swimming-pools-santa-clara/)Active
 
@@ -49,4 +47,4 @@ More builders nearby: [all of Santa Clara County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

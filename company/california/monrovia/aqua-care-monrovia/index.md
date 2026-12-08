@@ -1,6 +1,6 @@
 # Aqua Care | Pool Contractor in Monrovia, CA | License #927181
 
-> CSLB license record for Aqua Care, Monrovia: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Care, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/monrovia/aqua-care-monrovia/
 
@@ -22,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| January 9, 2009 (17 years)  
 License expires| January 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 14, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 14, 2027  
 Phone on file| (626) 808-0310  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ47PauRzZwoAR8_9CPMbZnCg)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #927181 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927181). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #927181 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927181). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tulare-county/
 
 25 contractors with a C-53 Swimming Pool license list a Tulare County business address. 2 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **25** licensed pool contractors
 

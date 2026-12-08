@@ -1,6 +1,6 @@
 # Yaku Pools Inc | Pool Contractor in Mission Hills, CA | License #1065151
 
-> CSLB license record for Yaku Pools Inc, Mission Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Yaku Pools Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-hills/yaku-pools-inc-mission-hills/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alomia Ewald Ilich Quezada** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -49,10 +49,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Mission Hills
 
-  * [Carrillo Fabian Pools](https://capoolbuilders.com/company/california/mission-hills/carrillo-fabian-pools-mission-hills/) · license #1046370 · suspended
   * [H & H Pool Plastering Inc](https://capoolbuilders.com/company/california/mission-hills/h-h-pool-plastering-inc-mission-hills/) · license #1081424
   * [H & H Pools and Spa Inc](https://capoolbuilders.com/company/california/mission-hills/h-h-pools-and-spa-inc-mission-hills/) · license #1056975
   * [M C Pools and Spa Service Inc](https://capoolbuilders.com/company/california/mission-hills/m-c-pools-and-spa-service-inc-mission-hills/) · license #976944
+  * [Prestige Builders](https://capoolbuilders.com/company/california/mission-hills/prestige-builders-mission-hills/) · license #849683
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1065151 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1065151). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1065151 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1065151). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

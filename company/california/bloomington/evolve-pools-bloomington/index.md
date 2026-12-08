@@ -1,6 +1,6 @@
 # Evolve Pools | Pool Contractor in Bloomington, CA | License #1123307
 
-> CSLB license record for Evolve Pools, Bloomington: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Evolve Pools, Bloomington: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bloomington/evolve-pools-bloomington/
 
@@ -25,7 +25,7 @@ Phone on file| (909) 459-9757
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Delgado Juan Alberto Murillo** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-27 Landscaping)
 
 
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1123307 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123307). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1123307 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123307). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

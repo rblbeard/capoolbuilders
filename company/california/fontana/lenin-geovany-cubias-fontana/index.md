@@ -1,6 +1,6 @@
 # Lenin Geovany Cubias | Pool Contractor in Fontana, CA | License #1143810
 
-> CSLB license record for Lenin Geovany Cubias, Fontana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lenin Geovany Cubias, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fontana/lenin-geovany-cubias-fontana/
 
@@ -29,7 +29,7 @@ Phone on file| (714) 482-8524
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lenin Geovani Cubias** : Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building); Sole Owner (C-29 Masonry)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1143810 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1143810). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1143810 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1143810). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

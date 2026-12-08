@@ -1,6 +1,6 @@
 # The Pool Clinic | Pool Contractor in Newbury Park, CA | License #1071633
 
-> CSLB license record for The Pool Clinic, Newbury Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for The Pool Clinic, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newbury-park/the-pool-clinic-newbury-park/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/newbury-park/the-pool-clin
 # The Pool Clinic
 
 Pool contractor in Newbury Park, Ventura County · CSLB license #1071633 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,15 +19,15 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 4, 2020 (5 years)  
-License expires| December 31, 2026  
+First licensed| December 4, 2020 (6 years)  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 558-2164  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Matthew Richard Mercer** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1071633 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071633). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1071633 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071633). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

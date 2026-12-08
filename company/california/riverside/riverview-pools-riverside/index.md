@@ -1,6 +1,6 @@
 # Riverview Pools | Pool Contractor in Riverside, CA | License #1124917
 
-> CSLB license record for Riverview Pools, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Riverview Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/riverview-pools-riverside/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/riverside/riverview-pools-
 
 # Riverview Pools
 
-Pool contractor in Riverside, Riverside County · CSLB license #1124917 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled October 3, 2026.
+Pool contractor in Riverside, Riverside County · CSLB license #1124917 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -31,7 +27,7 @@ Phone on file| (951) 427-7963
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gregorio Rodriguez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -64,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124917 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124917). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124917 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124917). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

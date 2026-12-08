@@ -1,6 +1,6 @@
 # J J Pools | Pool Contractor in Manteca, CA | License #1093758
 
-> CSLB license record for J J Pools, Manteca: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J J Pools, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/
 
@@ -8,9 +8,7 @@ Source: https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/
 
 # J J Pools
 
-Pool contractor in Manteca, San Joaquin County · CSLB license #1093758 Suspended
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+Pool contractor in Manteca, San Joaquin County · CSLB license #1093758 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,14 +20,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| July 11, 2022 (4 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
-Workers' comp| License does not have current W/C, Starstone National Insurance Company, through September 19, 2026  
+Workers' comp| Workers' Compensation Insurance, Starstone National Insurance Company, through September 19, 2027  
 Phone on file| (209) 647-2967  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJRa42EBVBkIARn0PP65V4Srw)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jesse Rocha Galvan** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1093758 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093758). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1093758 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093758). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

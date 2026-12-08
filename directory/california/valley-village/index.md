@@ -1,6 +1,6 @@
-# Pool Builders in Valley Village, CA (8 Licensed) | CA Pool Builders
+# Pool Builders in Valley Village, CA (7 Licensed) | CA Pool Builders
 
-> 8 licensed C-53 pool contractors in Valley Village, California, with license status, bond and workers' comp from CSLB records.
+> 7 licensed C-53 pool contractors in Valley Village, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/valley-village/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/valley-village/
 
 # Pool Builders in Valley Village, CA
 
-8 contractors with a CSLB C-53 Swimming Pool license list a business address in Valley Village (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+7 contractors with a CSLB C-53 Swimming Pool license list a business address in Valley Village (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Valley Village at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 4 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Valley Village at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 3 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Addison Pool Waters](https://capoolbuilders.com/company/california/valley-village/addison-pool-waters-valley-village/)Active
 
@@ -25,10 +25,6 @@ License #677299 · B, C-53 · licensed since 1993 · Sole Owner
   * ### [Addison Pools Inc](https://capoolbuilders.com/company/california/valley-village/addison-pools-inc-valley-village/)Active
 
 License #753417 · B, C-53 · licensed since 1998 · Corporation
-
-  * ### [America Green Builders](https://capoolbuilders.com/company/california/valley-village/america-green-builders-valley-village/)Active
-
-License #1020657 · B, C-53 · licensed since 2016 · Corporation
 
   * ### [Apollo Pools Inc](https://capoolbuilders.com/company/california/valley-village/apollo-pools-inc-valley-village/)Active
 
@@ -67,4 +63,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

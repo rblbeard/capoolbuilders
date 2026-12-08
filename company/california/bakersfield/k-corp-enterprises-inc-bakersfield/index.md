@@ -1,6 +1,6 @@
 # K Corp Enterprises Inc | Pool Contractor in Bakersfield, CA | License #967670
 
-> CSLB license record for K Corp Enterprises Inc, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for K Corp Enterprises Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/k-corp-enterprises-inc-bakersfield/
 
@@ -10,17 +10,17 @@ Source: https://capoolbuilders.com/company/california/bakersfield/k-corp-enterpr
 
 Pool contractor in Bakersfield, Kern County · CSLB license #967670 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
-First licensed| November 15, 2011 (14 years)  
-License expires| December 31, 2026  
+First licensed| November 15, 2011 (15 years)  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Znat Insurance Company, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Znat Insurance Company, through December 1, 2027  
 Phone on file| (661) 864-1701  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #967670 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=967670). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #967670 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=967670). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

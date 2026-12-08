@@ -1,6 +1,6 @@
 # USA Tech Electric | Pool Contractor in Castaic, CA | License #1061065
 
-> CSLB license record for USA Tech Electric, Castaic: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for USA Tech Electric, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/castaic/usa-tech-electric-castaic/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-10 Electrical, C-53 Swimming Pool  
-First licensed| December 5, 2019 (6 years)  
+First licensed| December 5, 2019 (7 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Hartford Casualty Insurance Company, through January 25, 2027  
@@ -25,7 +25,7 @@ Phone on file| (818) 221-7688
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **William Frank Rasche** : Qualifier (RMO), CEO/President (C-10 Electrical); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1061065 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061065). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1061065 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061065). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Pool Service By Kevin | Pool Contractor in Rancho Cucamonga, CA | License #892460
 
-> CSLB license record for Pool Service By Kevin, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Service By Kevin, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/pool-service-by-kevin-rancho-cucamonga/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #892460 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=892460). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #892460 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=892460). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

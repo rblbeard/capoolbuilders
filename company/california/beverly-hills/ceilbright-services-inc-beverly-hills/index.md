@@ -1,6 +1,6 @@
 # Ceilbright Services Inc | Pool Contractor in Beverly Hills, CA | License #957706
 
-> CSLB license record for Ceilbright Services Inc, Beverly Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ceilbright Services Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/beverly-hills/ceilbright-services-inc-beverly-hills/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/beverly-hills/ceilbright-s
 
 Pool contractor in Beverly Hills, Los Angeles County · CSLB license #957706 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -72,4 +72,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #957706 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=957706). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #957706 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=957706). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

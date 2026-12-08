@@ -1,6 +1,6 @@
 # Lopiccolo Pools | Pool Contractor in Yorba Linda, CA | License #1139513
 
-> CSLB license record for Lopiccolo Pools, Yorba Linda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lopiccolo Pools, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yorba-linda/lopiccolo-pools-yorba-linda/
 
@@ -29,7 +29,7 @@ Phone on file| (714) 488-4954
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Anthony Paul Lopiccolo** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1139513 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139513). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1139513 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139513). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

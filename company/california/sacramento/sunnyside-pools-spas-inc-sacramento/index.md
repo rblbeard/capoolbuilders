@@ -1,6 +1,6 @@
 # Sunnyside Pools & Spas Inc | Pool Contractor in Sacramento, CA | License #776416
 
-> CSLB license record for Sunnyside Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sunnyside Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/sunnyside-pools-spas-inc-sacramento/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #776416 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=776416). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #776416 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=776416). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

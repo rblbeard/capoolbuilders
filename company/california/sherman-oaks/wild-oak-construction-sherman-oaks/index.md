@@ -1,6 +1,6 @@
 # Wild Oak Construction | Pool Contractor in Sherman Oaks, CA | License #1146494
 
-> CSLB license record for Wild Oak Construction, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Wild Oak Construction, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/wild-oak-construction-sherman-oaks/
 
@@ -17,7 +17,7 @@ License first issued November 19, 2025, less than two years ago.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-10 Electrical, C-39 Roofing, C-53 Swimming Pool  
-First licensed| November 19, 2025 (less than 1 year)  
+First licensed| November 19, 2025 (1 year)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through January 1, 2027  
@@ -27,7 +27,9 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Vic Mickayel** : Qualifier (RMO) (C-10 Electrical)
+  * **Raffi Balyan** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Raffi Jerry Stepanian** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-39 Roofing)
 
 
 
@@ -78,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1146494 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146494). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1146494 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1146494). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

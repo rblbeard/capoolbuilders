@@ -1,6 +1,6 @@
 # RC Custom Pools | Pool Contractor in Escondido, CA | License #1120208
 
-> CSLB license record for RC Custom Pools, Escondido: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for RC Custom Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/escondido/rc-custom-pools-escondido/
 
@@ -12,8 +12,6 @@ Pool contractor in Escondido, San Diego County · CSLB license #1120208 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
-
 ## License record
 
 Business type| Sole Owner  
@@ -22,14 +20,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| May 2, 2024 (2 years)  
 License expires| May 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through November 20, 2027  
 Phone on file| (760) 655-5259  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJrZPs45Dy0yIRvj--PNfskhU)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Roberto Carlos Bautista** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1120208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1120208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1120208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1120208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

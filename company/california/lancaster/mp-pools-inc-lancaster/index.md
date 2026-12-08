@@ -1,6 +1,6 @@
 # MP Pools Inc | Pool Contractor in Lancaster, CA | License #1091298
 
-> CSLB license record for MP Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for MP Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lancaster/mp-pools-inc-lancaster/
 
@@ -29,7 +29,7 @@ Phone on file| (818) 809-8326
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mario Panduro** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1091298 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1091298). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1091298 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1091298). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

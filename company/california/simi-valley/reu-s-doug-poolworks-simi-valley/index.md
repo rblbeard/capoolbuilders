@@ -1,6 +1,6 @@
 # Reu's Doug Poolworks | Pool Contractor in Simi Valley, CA | License #610398
 
-> CSLB license record for Reu's Doug Poolworks, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Reu's Doug Poolworks, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poolworks-simi-valley/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/simi-valley/reu-s-doug-poo
 
 # Reu's Doug Poolworks
 
-Pool contractor in Simi Valley, Ventura County · CSLB license #610398 Active
+Pool contractor in Simi Valley, Ventura County · CSLB license #610398 Suspended
 
-Contractor's bond is set to cancel December 3, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled December 3, 2026.
 
 License renewal is due January 31, 2027.
 
@@ -77,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #610398 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=610398). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #610398 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=610398). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

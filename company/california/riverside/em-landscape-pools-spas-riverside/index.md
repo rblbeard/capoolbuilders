@@ -1,6 +1,6 @@
 # Em Landscape Pools & Spas | Pool Contractor in Riverside, CA | License #848437
 
-> CSLB license record for Em Landscape Pools & Spas, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Em Landscape Pools & Spas, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/em-landscape-pools-spas-riverside/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/riverside/em-landscape-poo
 
 Pool contractor in Riverside, Riverside County · CSLB license #848437 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #848437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #848437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

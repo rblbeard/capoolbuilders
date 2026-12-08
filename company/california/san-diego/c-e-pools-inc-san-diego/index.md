@@ -1,6 +1,6 @@
 # C E Pools Inc | Pool Contractor in San Diego, CA | License #1106707
 
-> CSLB license record for C E Pools Inc, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for C E Pools Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/c-e-pools-inc-san-diego/
 
@@ -25,13 +25,14 @@ Phone on file| (760) 539-2635
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Michael O 'shea West**: Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance)
+  * **Matthew Steven Vedenoff** : Officer
 
 
 
 ## Other pool builders in San Diego
 
-  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904
+  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904 · suspended
   * [Cascade Pool's & Spa's](https://capoolbuilders.com/company/california/san-diego/cascade-pool-s-spa-s-san-diego/) · license #774207
   * [Cherry Pool Services Inc](https://capoolbuilders.com/company/california/san-diego/cherry-pool-services-inc-san-diego/) · license #1054690
   * [Commercial Aquatics Inc](https://capoolbuilders.com/company/california/san-diego/commercial-aquatics-inc-san-diego/) · license #780226
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1106707 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106707). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1106707 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106707). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

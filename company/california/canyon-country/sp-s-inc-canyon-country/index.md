@@ -1,6 +1,6 @@
 # SP & S Inc | Pool Contractor in Canyon Country, CA | License #1142238
 
-> CSLB license record for SP & S Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for SP & S Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/sp-s-inc-canyon-country/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 331-6953
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Abran Sandoval** : Chief Executive Officer/President
+  * **Velez Ricardo Ortigoza** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1142238 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142238). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1142238 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142238). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

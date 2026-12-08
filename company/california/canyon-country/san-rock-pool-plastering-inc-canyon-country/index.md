@@ -1,6 +1,6 @@
 # San Rock Pool Plastering Inc | Pool Contractor in Canyon Country, CA | License #300252
 
-> CSLB license record for San Rock Pool Plastering Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for San Rock Pool Plastering Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/san-rock-pool-plastering-inc-canyon-country/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/canyon-country/san-rock-po
 # San Rock Pool Plastering Inc
 
 Pool contractor in Canyon Country, Los Angeles County · CSLB license #300252 Active
+
+Contractor's bond is set to cancel December 24, 2026. Check the license again before you sign.
 
 License renewal is due December 31, 2026.
 
@@ -73,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #300252 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=300252). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #300252 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=300252). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

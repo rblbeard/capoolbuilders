@@ -1,4 +1,4 @@
-# Pool Builders in Stanislaus County (58 Licensed) | CA Pool Builders
+# Pool Builders in Stanislaus County (57 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Stanislaus County, California, by city, from CSLB records.
 
@@ -8,13 +8,13 @@ Source: https://capoolbuilders.com/directory/california/stanislaus-county/
 
 # Pool Builders in Stanislaus County
 
-58 contractors with a C-53 Swimming Pool license list a Stanislaus County business address. 2 are suspended right now.
+57 contractors with a C-53 Swimming Pool license list a Stanislaus County business address. 2 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**58** licensed pool contractors
+**57** licensed pool contractors
 
-**56** active
+**55** active
 
 **2** suspended
 
@@ -22,7 +22,7 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
 
 ## Cities
 
-  * [Modesto23 builders](https://capoolbuilders.com/directory/california/modesto/)
+  * [Modesto22 builders](https://capoolbuilders.com/directory/california/modesto/)
   * [Turlock7 builders](https://capoolbuilders.com/directory/california/turlock/)
   * [Ceres7 builders](https://capoolbuilders.com/directory/california/ceres/)
   * [Salida6 builders](https://capoolbuilders.com/directory/california/salida/)

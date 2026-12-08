@@ -1,6 +1,6 @@
 # Advanced Construction Methods LLC | Pool Contractor in Los Angeles, CA | License #1144121
 
-> CSLB license record for Advanced Construction Methods LLC, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Advanced Construction Methods LLC, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/advanced-construction-methods-llc-los-angeles/
 
@@ -25,7 +25,7 @@ Phone on file| (213) 548-0331
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mohamed Samaha** : LLC Member
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1144121 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144121). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1144121 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144121). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

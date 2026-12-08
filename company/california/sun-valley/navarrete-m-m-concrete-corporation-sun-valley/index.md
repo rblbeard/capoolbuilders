@@ -1,6 +1,6 @@
 # Navarrete M & M Concrete Corporation | Pool Contractor in Sun Valley, CA | License #948063
 
-> CSLB license record for Navarrete M & M Concrete Corporation, Sun Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Navarrete M & M Concrete Corporation, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sun-valley/navarrete-m-m-concrete-corporation-sun-valley/
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #948063 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=948063). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #948063 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=948063). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

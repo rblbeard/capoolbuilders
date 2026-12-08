@@ -1,6 +1,6 @@
 # Ripple Effect Pools Inc | Pool Contractor in Fresno, CA | License #1060714
 
-> CSLB license record for Ripple Effect Pools Inc, Fresno: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ripple Effect Pools Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fresno/ripple-effect-pools-inc-fresno/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 25, 2019 (6 years)  
+First licensed| November 25, 2019 (7 years)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -27,7 +27,7 @@ Phone on file| (559) 709-8738
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Trevor Charles Stuart** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1060714 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060714). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1060714 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060714). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

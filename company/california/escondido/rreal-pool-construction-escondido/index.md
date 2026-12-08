@@ -1,6 +1,6 @@
 # Rreal Pool Construction | Pool Contractor in Escondido, CA | License #1097884
 
-> CSLB license record for Rreal Pool Construction, Escondido: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rreal Pool Construction, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/escondido/rreal-pool-construction-escondido/
 
@@ -31,7 +31,8 @@ Phone on file| (760) 847-0907
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Maria De Lourde Gonzalez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Raymundo JR Gonzalez** : Officer
 
 
 
@@ -64,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1097884 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1097884). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1097884 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1097884). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

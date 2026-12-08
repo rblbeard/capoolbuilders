@@ -1,6 +1,6 @@
 # Sun Pointe Pool & Spa Services | Pool Contractor in Livermore, CA | License #1033996
 
-> CSLB license record for Sun Pointe Pool & Spa Services, Livermore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sun Pointe Pool & Spa Services, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/livermore/sun-pointe-pool-spa-services-livermore/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Eric Andrew Yecny** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Phillip Thomas Yecny** : LLC Manager
 
 
 
@@ -53,7 +54,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Livermore
 
   * [Terra-con Inc](https://capoolbuilders.com/company/california/livermore/terra-con-inc-livermore/) · license #692499
-  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617
+  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617 · suspended
   * [California Pool Construction Inc](https://capoolbuilders.com/company/california/livermore/california-pool-construction-inc-livermore/) · license #831556
   * [California's Gunite & Pool Plastering Inc](https://capoolbuilders.com/company/california/livermore/california-s-gunite-pool-plastering-inc-livermore/) · license #724827
 
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1033996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1033996 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033996). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

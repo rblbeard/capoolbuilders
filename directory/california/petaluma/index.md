@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/petaluma/
 
 **Petaluma at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 7 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquascape](https://capoolbuilders.com/company/california/petaluma/aquascape-petaluma/)Active
 
@@ -67,4 +67,4 @@ More builders nearby: [all of Sonoma County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

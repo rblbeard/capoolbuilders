@@ -1,6 +1,6 @@
-# Pool Builders in El Cajon, CA (26 Licensed) | CA Pool Builders
+# Pool Builders in El Cajon, CA (25 Licensed) | CA Pool Builders
 
-> 26 licensed C-53 pool contractors in El Cajon, California, with license status, bond and workers' comp from CSLB records.
+> 25 licensed C-53 pool contractors in El Cajon, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/el-cajon/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/el-cajon/
 
 # Pool Builders in El Cajon, CA
 
-26 contractors with a CSLB C-53 Swimming Pool license list a business address in El Cajon (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+25 contractors with a CSLB C-53 Swimming Pool license list a business address in El Cajon (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**El Cajon at a glance.** 18 of 26 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 12 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**El Cajon at a glance.** 18 of 25 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 11 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [All Clear Pools](https://capoolbuilders.com/company/california/el-cajon/all-clear-pools-el-cajon/)Active
 
@@ -42,10 +42,6 @@ License #756254 · A, B, C-8, C-21, C-27, C-29, C-53, D-12 · licensed since 199
 
 License #1077355 · C-53 · licensed since 2021 · Sole Owner
 
-  * ### [Figueroa Inocencio](https://capoolbuilders.com/company/california/el-cajon/figueroa-inocencio-el-cajon/)Active
-
-License #925241 · C-53, C-54 · licensed since 2008 · Sole Owner
-
   * ### [Frank & Sons Landscape Construction Inc](https://capoolbuilders.com/company/california/el-cajon/frank-sons-landscape-construction-inc-el-cajon/)Active
 
 License #735014 · C-27, C-53 · licensed since 1997 · Corporation
@@ -62,6 +58,10 @@ License #896061 · C-8, C-27, C-53 · licensed since 2007 · Corporation
 
 License #1147658 · C-53 · licensed since 2025 · Corporation
 
+  * ### [Jpayan Pool Consultants](https://capoolbuilders.com/company/california/el-cajon/jpayan-pool-consultants-el-cajon/)Active
+
+License #738950 · C-53, D-35 · licensed since 1997 · Corporation
+
   * ### [Nish Landscaping Inc](https://capoolbuilders.com/company/california/el-cajon/nish-landscaping-inc-el-cajon/)Active
 
 License #869233 · C-27, C-53 · licensed since 2005 · Corporation
@@ -69,10 +69,6 @@ License #869233 · C-27, C-53 · licensed since 2005 · Corporation
   * ### [Padre Pools](https://capoolbuilders.com/company/california/el-cajon/padre-pools-el-cajon/)Active
 
 License #347179 · C-53 · licensed since 1977 · Corporation
-
-  * ### [Payan Pool Service Inc](https://capoolbuilders.com/company/california/el-cajon/payan-pool-service-inc-el-cajon/)Active
-
-License #738950 · C-53, D-35 · licensed since 1997 · Corporation
 
   * ### [Plunge Pools West Inc](https://capoolbuilders.com/company/california/el-cajon/plunge-pools-west-inc-el-cajon/)Active
 
@@ -94,9 +90,11 @@ License #1078209 · C-53 · licensed since 2021 · Sole Owner
 
 License #1003193 · C-53 · licensed since 2015 · Corporation
 
-  * ### [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/)Active
+  * ### [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/)Suspended
 
 License #1112503 · C-53 · licensed since 2023 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Summer Pools Inc](https://capoolbuilders.com/company/california/el-cajon/summer-pools-inc-el-cajon/)Active
 
@@ -139,4 +137,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

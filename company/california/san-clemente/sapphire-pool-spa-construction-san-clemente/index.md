@@ -1,6 +1,6 @@
 # Sapphire Pool & Spa Construction | Pool Contractor in San Clemente, CA | License #907319
 
-> CSLB license record for Sapphire Pool & Spa Construction, San Clemente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sapphire Pool & Spa Construction, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-clemente/sapphire-pool-spa-construction-san-clemente/
 
@@ -17,10 +17,10 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 3, 2007 (18 years)  
+First licensed| December 3, 2007 (19 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 14, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 14, 2027  
 Phone on file| (909) 342-7047  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJIeWOYtbv3IARtocDyWYAxik)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #907319 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907319). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #907319 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907319). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

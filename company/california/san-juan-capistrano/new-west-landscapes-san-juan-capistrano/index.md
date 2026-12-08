@@ -1,6 +1,6 @@
 # New West Landscapes | Pool Contractor in San Juan Capistrano, CA | License #653313
 
-> CSLB license record for New West Landscapes, San Juan Capistrano: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for New West Landscapes, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-juan-capistrano/new-west-landscapes-san-juan-capistrano/
 
@@ -50,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [South County Pool Builders Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/south-county-pool-builders-inc-san-juan-capistrano/) · license #1023064
   * [TBJ Landscaping](https://capoolbuilders.com/company/california/san-juan-capistrano/tbj-landscaping-san-juan-capistrano/) · license #1131052
-  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337
+  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337 · suspended
   * [Aquatic Service Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/aquatic-service-inc-san-juan-capistrano/) · license #808306
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #653313 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=653313). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #653313 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=653313). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

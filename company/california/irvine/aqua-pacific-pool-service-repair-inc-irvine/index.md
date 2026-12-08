@@ -1,6 +1,6 @@
 # Aqua Pacific Pool Service & Repair Inc | Pool Contractor in Irvine, CA | License #1078756
 
-> CSLB license record for Aqua Pacific Pool Service & Repair Inc, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Pacific Pool Service & Repair Inc, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/aqua-pacific-pool-service-repair-inc-irvine/
 
@@ -27,16 +27,16 @@ Phone on file| (714) 497-5055
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jeffrey Michael Mckahan** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Irvine
 
   * [Aquagreen Constructing](https://capoolbuilders.com/company/california/irvine/aquagreen-constructing-irvine/) · license #1050594
-  * [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/irvine/aquaterra-landscape-inc-irvine/) · license #1098622
   * [Artech Design & Construction Inc](https://capoolbuilders.com/company/california/irvine/artech-design-construction-inc-irvine/) · license #1093577
   * [Builderwell](https://capoolbuilders.com/company/california/irvine/builderwell-irvine/) · license #1022234
+  * [Dancoast Pools LLC](https://capoolbuilders.com/company/california/irvine/dancoast-pools-llc-irvine/) · license #1110376 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1078756 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078756). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1078756 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078756). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

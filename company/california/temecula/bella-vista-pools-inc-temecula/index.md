@@ -1,6 +1,6 @@
 # Bella Vista Pools Inc | Pool Contractor in Temecula, CA | License #309436
 
-> CSLB license record for Bella Vista Pools Inc, Temecula: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bella Vista Pools Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/temecula/bella-vista-pools-inc-temecula/
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #309436 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=309436). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #309436 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=309436). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

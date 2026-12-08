@@ -1,6 +1,6 @@
 # Merlin Pools | Pool Contractor in Arleta, CA | License #1162524
 
-> CSLB license record for Merlin Pools, Arleta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Merlin Pools, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/arleta/merlin-pools-arleta/
 
@@ -29,14 +29,14 @@ Phone on file| (818) 219-5679
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Merlin Ademir Morales** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Arleta
 
   * [Berger Pool Plumbing Inc](https://capoolbuilders.com/company/california/arleta/berger-pool-plumbing-inc-arleta/) · license #752692
-  * [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/) · license #1009004
+  * [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/) · license #1009004 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1162524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1162524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Total Dynamics | Pool Contractor in Bermuda Dunes, CA | License #1059534
 
-> CSLB license record for Total Dynamics, Bermuda Dunes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Total Dynamics, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bermuda-dunes/total-dynamics-bermuda-dunes/
 
@@ -25,14 +25,14 @@ Phone on file| (855) 760-7665
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Dawayne Joseph Cox** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Bermuda Dunes
 
   * [Atlantis Pools and Outdoors Inc](https://capoolbuilders.com/company/california/bermuda-dunes/atlantis-pools-and-outdoors-inc-bermuda-dunes/) · license #1098611
-  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341
+  * [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/) · license #977341 · suspended
   * [C & M Pools Inc](https://capoolbuilders.com/company/california/bermuda-dunes/c-m-pools-inc-bermuda-dunes/) · license #838188
   * [Desert Pool and Turf](https://capoolbuilders.com/company/california/bermuda-dunes/desert-pool-and-turf-bermuda-dunes/) · license #1045465
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1059534 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059534). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1059534 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059534). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

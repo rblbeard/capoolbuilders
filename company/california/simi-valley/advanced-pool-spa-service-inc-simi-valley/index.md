@@ -1,6 +1,6 @@
 # Advanced Pool & Spa Service Inc | Pool Contractor in Simi Valley, CA | License #870973
 
-> CSLB license record for Advanced Pool & Spa Service Inc, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Advanced Pool & Spa Service Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/advanced-pool-spa-service-inc-simi-valley/
 
@@ -48,7 +48,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Simi Valley
 
-  * [All American Pool / Spa](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-simi-valley/) · license #1001751
+  * [All American Pool & Spa Inc](https://capoolbuilders.com/company/california/simi-valley/all-american-pool-spa-inc-simi-valley/) · license #1001751
   * [Anderson & Sons Pools Inc](https://capoolbuilders.com/company/california/simi-valley/anderson-sons-pools-inc-simi-valley/) · license #524861
   * [B & M Contractors Inc](https://capoolbuilders.com/company/california/simi-valley/b-m-contractors-inc-simi-valley/) · license #803703
   * [Cal Coast Concrete & Construction](https://capoolbuilders.com/company/california/simi-valley/cal-coast-concrete-construction-simi-valley/) · license #463956
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #870973 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=870973). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #870973 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=870973). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

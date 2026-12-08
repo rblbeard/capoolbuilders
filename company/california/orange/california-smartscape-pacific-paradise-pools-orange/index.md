@@ -1,6 +1,6 @@
 # California Smartscape - Pacific Paradise Pools | Pool Contractor in Orange, CA | License #1033262
 
-> CSLB license record for California Smartscape - Pacific Paradise Pools, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for California Smartscape - Pacific Paradise Pools, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/california-smartscape-pacific-paradise-pools-orange/
 
@@ -10,14 +10,14 @@ Source: https://capoolbuilders.com/company/california/orange/california-smartsca
 
 Pool contractor in Orange, Orange County · CSLB license #1033262 Active
 
-No flags in the CSLB record as of this date.
+Contractor's bond is set to cancel January 1, 2027. Check the license again before you sign.
 
 ## License record
 
 Business type| Limited Liability  
 ---|---  
 Licenses held| B General Building, C-8, C-27 Landscaping, C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| November 22, 2017 (8 years)  
+First licensed| November 22, 2017 (9 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through March 7, 2027  
@@ -25,7 +25,7 @@ Phone on file| (949) 858-0686
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jonathan David Shapiro** : Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-27 Landscaping); Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (B General Building)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1033262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1033262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

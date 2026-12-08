@@ -1,6 +1,6 @@
 # Pool Time Pool Service Inc | Pool Contractor in Gold River, CA | License #701670
 
-> CSLB license record for Pool Time Pool Service Inc, Gold River: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Time Pool Service Inc, Gold River: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/gold-river/pool-time-pool-service-inc-gold-river/
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #701670 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=701670). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #701670 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=701670). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

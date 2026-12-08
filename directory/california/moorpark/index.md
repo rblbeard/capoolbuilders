@@ -1,6 +1,6 @@
-# Pool Builders in Moorpark, CA (10 Licensed) | CA Pool Builders
+# Pool Builders in Moorpark, CA (9 Licensed) | CA Pool Builders
 
-> 10 licensed C-53 pool contractors in Moorpark, California, with license status, bond and workers' comp from CSLB records.
+> 9 licensed C-53 pool contractors in Moorpark, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/moorpark/
 
@@ -8,19 +8,15 @@ Source: https://capoolbuilders.com/directory/california/moorpark/
 
 # Pool Builders in Moorpark, CA
 
-10 contractors with a CSLB C-53 Swimming Pool license list a business address in Moorpark (Ventura County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+9 contractors with a CSLB C-53 Swimming Pool license list a business address in Moorpark (Ventura County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Moorpark at a glance.** 5 of 10 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 8 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Moorpark at a glance.** 5 of 9 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 7 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-  * ### [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/)Active
+  * ### [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/)Suspended
 
 License #1040029 · C-53 · licensed since 2018 · Corporation
-
-  * ### [Enbody Custom Pool Construction](https://capoolbuilders.com/company/california/moorpark/enbody-custom-pool-construction-moorpark/)Suspended
-
-License #501825 · B, C-53 · licensed since 1986 · Sole Owner
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -77,4 +73,4 @@ More builders nearby: [all of Ventura County](https://capoolbuilders.com/directo
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

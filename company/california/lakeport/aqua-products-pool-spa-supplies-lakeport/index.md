@@ -1,6 +1,6 @@
 # Aqua Products Pool & Spa Supplies | Pool Contractor in Lakeport, CA | License #633649
 
-> CSLB license record for Aqua Products Pool & Spa Supplies, Lakeport: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Products Pool & Spa Supplies, Lakeport: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lakeport/aqua-products-pool-spa-supplies-lakeport/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 14, 1991 (34 years)  
+First licensed| December 14, 1991 (35 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through February 1, 2027  
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #633649 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=633649). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #633649 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=633649). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

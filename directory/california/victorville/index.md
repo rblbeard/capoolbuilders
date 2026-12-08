@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/victorville/
 
 # Pool Builders in Victorville, CA
 
-6 contractors with a CSLB C-53 Swimming Pool license list a business address in Victorville (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in Victorville (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Victorville at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Custom Mojave Pools Inc](https://capoolbuilders.com/company/california/victorville/custom-mojave-pools-inc-victorville/)Active
 
@@ -22,11 +22,9 @@ License #741360 · C-53 · licensed since 1997 · Corporation
 
 License #1094567 · C-53 · licensed since 2022 · Corporation
 
-  * ### [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/)Suspended
+  * ### [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/)Active
 
 License #1056611 · B, C-53 · licensed since 2019 · Corporation
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Rivas Curb 4 Less Landscaping](https://capoolbuilders.com/company/california/victorville/rivas-curb-4-less-landscaping-victorville/)Active
 
@@ -61,4 +59,4 @@ More builders nearby: [all of San Bernardino County](https://capoolbuilders.com/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

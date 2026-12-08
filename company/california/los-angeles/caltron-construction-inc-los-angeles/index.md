@@ -1,6 +1,6 @@
 # Caltron Construction Inc | Pool Contractor in Los Angeles, CA | License #725052
 
-> CSLB license record for Caltron Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Caltron Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/los-angeles/caltron-constr
 
 # Caltron Construction Inc
 
-Pool contractor in Los Angeles, Los Angeles County · CSLB license #725052 Active
+Pool contractor in Los Angeles, Los Angeles County · CSLB license #725052 Suspended
 
-Contractor's bond is set to cancel November 11, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 11, 2026.
 
 ## License record
 
@@ -50,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Cohen Development Incorporated](https://capoolbuilders.com/company/california/los-angeles/cohen-development-incorporated-los-angeles/) · license #856636
   * [Conrad Pool & Spa](https://capoolbuilders.com/company/california/los-angeles/conrad-pool-spa-los-angeles/) · license #589488
   * [Ecopools Inc](https://capoolbuilders.com/company/california/los-angeles/ecopools-inc-los-angeles/) · license #971962
-  * [FC Pool Construction & Hardscaping](https://capoolbuilders.com/company/california/los-angeles/fc-pool-construction-hardscaping-los-angeles/) · license #1129324
+  * [Gamerberg Ruben](https://capoolbuilders.com/company/california/los-angeles/gamerberg-ruben-los-angeles/) · license #868230
 
 
 
@@ -74,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #725052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=725052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #725052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=725052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Blue Laguna Pools & Spas | Pool Contractor in Desert Hot Springs, CA | License #1149393
 
-> CSLB license record for Blue Laguna Pools & Spas, Desert Hot Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Laguna Pools & Spas, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/desert-hot-springs/blue-laguna-pools-spas-desert-hot-springs/
 
@@ -29,16 +29,17 @@ Phone on file| (760) 660-7325
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **De Landa Juan Pedro Robles** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Rubi Robles** : Officer
 
 
 
 ## Other pool builders in Desert Hot Springs
 
+  * [Boyle David](https://capoolbuilders.com/company/california/desert-hot-springs/boyle-david-desert-hot-springs/) · license #997307
   * [Creative Ocean Blue Pool & Spa Inc](https://capoolbuilders.com/company/california/desert-hot-springs/creative-ocean-blue-pool-spa-inc-desert-hot-springs/) · license #1053509
   * [Desert Sunrise Pools Inc](https://capoolbuilders.com/company/california/desert-hot-springs/desert-sunrise-pools-inc-desert-hot-springs/) · license #1089719
   * [Gary & Son's Leak Detectors Inc](https://capoolbuilders.com/company/california/desert-hot-springs/gary-son-s-leak-detectors-inc-desert-hot-springs/) · license #866518
-  * [Indio Hills Pool Construction](https://capoolbuilders.com/company/california/desert-hot-springs/indio-hills-pool-construction-desert-hot-springs/) · license #816170
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1149393 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149393). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1149393 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1149393). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Foothill Orange Coast Chemical | Pool Contractor in Rancho Cucamonga, CA | License #927376
 
-> CSLB license record for Foothill Orange Coast Chemical, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Foothill Orange Coast Chemical, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/foothill-orange-coast-chemical-rancho-cucamonga/
 
@@ -38,7 +38,7 @@ Phone on file| (951) 377-3486
   * [H2o Pool & Spa Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/h2o-pool-spa-inc-rancho-cucamonga/) · license #1145615
   * [J & A Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/j-a-pool-spa-construction-inc-rancho-cucamonga/) · license #918291
   * [Macbet Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/macbet-pools-inc-rancho-cucamonga/) · license #997004
-  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269 · suspended
+  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #927376 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927376). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #927376 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927376). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

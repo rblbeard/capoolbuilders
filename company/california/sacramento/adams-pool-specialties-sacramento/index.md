@@ -1,6 +1,6 @@
 # Adams Pool Specialties | Pool Contractor in Sacramento, CA | License #767721
 
-> CSLB license record for Adams Pool Specialties, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Adams Pool Specialties, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/adams-pool-specialties-sacramento/
 
@@ -29,6 +29,7 @@ Phone on file| (916) 388-2000
   * **Donell Michael Joseph MC** : Qualifier (RMO) (C-53 Swimming Pool)
   * **David William Gross** : Chief Executive Officer/President
   * **Michael Clifford Butler** : Qualifier (RME) (C-27 Landscaping)
+  * **Alexander Paul Hanson** : Chief Executive Officer/President
 
 
 
@@ -61,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #767721 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767721). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #767721 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767721). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

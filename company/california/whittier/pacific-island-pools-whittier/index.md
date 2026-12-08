@@ -1,6 +1,6 @@
 # Pacific Island Pools | Pool Contractor in Whittier, CA | License #614124
 
-> CSLB license record for Pacific Island Pools, Whittier: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific Island Pools, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/whittier/pacific-island-pools-whittier/
 
@@ -35,7 +35,7 @@ Phone on file| (562) 524-8802
 
 ## Other pool builders in Whittier
 
-  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381
+  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381 · suspended
   * [Sal Gallo MSN Pool Services Corp](https://capoolbuilders.com/company/california/whittier/sal-gallo-msn-pool-services-corp-whittier/) · license #1046791
   * [South Coast Pool Construction](https://capoolbuilders.com/company/california/whittier/south-coast-pool-construction-whittier/) · license #970835
   * [Total Pool Care](https://capoolbuilders.com/company/california/whittier/total-pool-care-whittier/) · license #874953
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #614124 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=614124). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #614124 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=614124). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

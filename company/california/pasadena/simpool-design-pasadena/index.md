@@ -1,6 +1,6 @@
 # Simpool Design | Pool Contractor in Pasadena, CA | License #803300
 
-> CSLB license record for Simpool Design, Pasadena: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Simpool Design, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pasadena/simpool-design-pasadena/
 
@@ -12,6 +12,8 @@ Pool contractor in Pasadena, Los Angeles County · CSLB license #803300 Active
 
 Contractor's bond is set to cancel March 26, 2027. Check the license again before you sign.
 
+Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+
 ## License record
 
 Business type| Sole Owner  
@@ -20,7 +22,7 @@ Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance
 First licensed| January 17, 2002 (24 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through August 17, 2027  
+Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (818) 822-3224  
   
 ## People on the license
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #803300 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=803300). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #803300 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=803300). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

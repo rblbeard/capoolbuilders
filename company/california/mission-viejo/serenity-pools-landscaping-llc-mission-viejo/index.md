@@ -1,6 +1,6 @@
 # Serenity Pools & Landscaping LLC | Pool Contractor in Mission Viejo, CA | License #553699
 
-> CSLB license record for Serenity Pools & Landscaping LLC, Mission Viejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Serenity Pools & Landscaping LLC, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-viejo/serenity-pools-landscaping-llc-mission-viejo/
 
@@ -32,9 +32,9 @@ Phone on file| (949) 573-0990
 ## Other pool builders in Mission Viejo
 
   * [Swimming Pool Services & Repair LLC](https://capoolbuilders.com/company/california/mission-viejo/swimming-pool-services-repair-llc-mission-viejo/) · license #1056393
+  * [Trueline Shotcrete Inc](https://capoolbuilders.com/company/california/mission-viejo/trueline-shotcrete-inc-mission-viejo/) · license #1164338
   * [V I P Construction](https://capoolbuilders.com/company/california/mission-viejo/v-i-p-construction-mission-viejo/) · license #664861
   * [Vagi Development Inc](https://capoolbuilders.com/company/california/mission-viejo/vagi-development-inc-mission-viejo/) · license #712113
-  * [Blue Pacific Pools](https://capoolbuilders.com/company/california/mission-viejo/blue-pacific-pools-mission-viejo/) · license #923454
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #553699 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=553699). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #553699 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=553699). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

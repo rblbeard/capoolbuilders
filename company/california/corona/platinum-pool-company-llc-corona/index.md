@@ -1,6 +1,6 @@
 # Platinum Pool Company LLC | Pool Contractor in Corona, CA | License #1023429
 
-> CSLB license record for Platinum Pool Company LLC, Corona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Platinum Pool Company LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/corona/platinum-pool-company-llc-corona/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/corona/platinum-pool-compa
 # Platinum Pool Company LLC
 
 Pool contractor in Corona, Riverside County · CSLB license #1023429 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -61,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1023429 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023429). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1023429 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023429). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

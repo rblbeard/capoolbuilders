@@ -10,17 +10,17 @@ Source: https://capoolbuilders.com/directory/california/costa-mesa/
 
 11 contractors with a CSLB C-53 Swimming Pool license list a business address in Costa Mesa (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Costa Mesa at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 30 years; 8 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Costa Mesa at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 29 years; 8 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Artisan Outdoor and Solena Landscape Co](https://capoolbuilders.com/company/california/costa-mesa/artisan-outdoor-and-solena-landscape-co-costa-mesa/)Active
 
 License #623523 · B, C-27, C-53 · licensed since 1991 · Corporation
 
-  * ### [Berge Pools](https://capoolbuilders.com/company/california/costa-mesa/berge-pools-costa-mesa/)Active
+  * ### [Backbay Custom Pools](https://capoolbuilders.com/company/california/costa-mesa/backbay-custom-pools-costa-mesa/)Active
 
-License #717017 · C-53 · licensed since 1996 · Sole Owner
+License #813938 · C-53 · licensed since 2002 · Sole Owner
 
   * ### [Casa Building Corp](https://capoolbuilders.com/company/california/costa-mesa/casa-building-corp-costa-mesa/)Active
 
@@ -81,4 +81,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # M C Construction | Pool Contractor in Mira Loma, CA | License #771353
 
-> CSLB license record for M C Construction, Mira Loma: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M C Construction, Mira Loma: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mira-loma/m-c-construction-mira-loma/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/mira-loma/m-c-construction
 
 # M C Construction
 
-Pool contractor in Mira Loma, Riverside County · CSLB license #771353 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled November 4, 2026.
+Pool contractor in Mira Loma, Riverside County · CSLB license #771353 Active
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -23,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-29 Masonry, C-53 Swimming Pool  
 First licensed| November 12, 1999 (27 years)  
 License expires| November 30, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (951) 703-5097  
   
@@ -59,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #771353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=771353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #771353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=771353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

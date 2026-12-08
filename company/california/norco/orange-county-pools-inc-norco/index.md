@@ -1,6 +1,6 @@
 # Orange County Pools Inc | Pool Contractor in Norco, CA | License #839719
 
-> CSLB license record for Orange County Pools Inc, Norco: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Orange County Pools Inc, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norco/orange-county-pools-inc-norco/
 
@@ -34,7 +34,7 @@ Phone on file| (714) 225-2907
 
 ## Other pool builders in Norco
 
-  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414 · suspended
+  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414
   * [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/) · license #1087262
   * [Rumac Engineering & Designs](https://capoolbuilders.com/company/california/norco/rumac-engineering-designs-norco/) · license #948509 · suspended
   * [Sea West Custom Construction](https://capoolbuilders.com/company/california/norco/sea-west-custom-construction-norco/) · license #710897
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #839719 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=839719). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #839719 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=839719). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

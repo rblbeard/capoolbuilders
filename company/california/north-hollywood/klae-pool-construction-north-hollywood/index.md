@@ -1,6 +1,6 @@
 # Klae Pool Construction | Pool Contractor in North Hollywood, CA | License #1124675
 
-> CSLB license record for Klae Pool Construction, North Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Klae Pool Construction, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/north-hollywood/klae-pool-construction-north-hollywood/
 
@@ -27,7 +27,7 @@ Phone on file| (818) 942-4578
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Barahona Wilmer Javier Alvarez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # G & L Pools Inc | Pool Contractor in Tracy, CA | License #1059044
 
-> CSLB license record for G & L Pools Inc, Tracy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for G & L Pools Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/
 
 # G & L Pools Inc
 
-Pool contractor in Tracy, San Joaquin County · CSLB license #1059044 Active
+Pool contractor in Tracy, San Joaquin County · CSLB license #1059044 Suspended
 
-Contractor's bond is set to cancel November 18, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 18, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -29,7 +31,8 @@ Phone on file| (925) 413-4151
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Evelyn Garcia** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Leon Omar Lara** : Chief Executive Officer/President
 
 
 
@@ -62,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1059044 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059044). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1059044 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059044). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

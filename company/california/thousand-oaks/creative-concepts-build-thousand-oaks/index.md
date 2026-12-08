@@ -1,6 +1,6 @@
 # Creative Concepts Build | Pool Contractor in Thousand Oaks, CA | License #1059271
 
-> CSLB license record for Creative Concepts Build, Thousand Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Creative Concepts Build, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/thousand-oaks/creative-concepts-build-thousand-oaks/
 
@@ -25,7 +25,7 @@ Phone on file| (805) 807-3206
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Thomas Lee Lasater** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1059271 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059271). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1059271 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059271). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

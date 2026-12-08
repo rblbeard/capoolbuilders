@@ -1,6 +1,6 @@
 # Desert Isles Inc | Pool Contractor in Indio, CA | License #737763
 
-> CSLB license record for Desert Isles Inc, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Desert Isles Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/desert-isles-inc-indio/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool
 First licensed| July 3, 1997 (29 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 1, 2027  
 Phone on file| (760) 345-3585  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ7c1bA-D72oARHcr5cG8VnEw)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #737763 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=737763). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #737763 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=737763). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

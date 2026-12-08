@@ -1,6 +1,6 @@
-# Pool Builders in Gilroy, CA (5 Licensed) | CA Pool Builders
+# Pool Builders in Gilroy, CA (6 Licensed) | CA Pool Builders
 
-> 5 licensed C-53 pool contractors in Gilroy, California, with license status, bond and workers' comp from CSLB records.
+> 6 licensed C-53 pool contractors in Gilroy, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/gilroy/
 
@@ -8,15 +8,19 @@ Source: https://capoolbuilders.com/directory/california/gilroy/
 
 # Pool Builders in Gilroy, CA
 
-5 contractors with a CSLB C-53 Swimming Pool license list a business address in Gilroy (Santa Clara County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in Gilroy (Santa Clara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Gilroy at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Gilroy at a glance.** 5 of 6 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Atlas Pools of Gilroy](https://capoolbuilders.com/company/california/gilroy/atlas-pools-of-gilroy-gilroy/)Active
 
 License #373870 · C-53 · licensed since 1979 · Corporation
+
+  * ### [DR Pool and Spa LLC](https://capoolbuilders.com/company/california/gilroy/dr-pool-and-spa-llc-gilroy/)Active
+
+License #1099408 · C-53 · licensed since 2022 · Limited Liability
 
   * ### [FHL General Contractor Inc](https://capoolbuilders.com/company/california/gilroy/fhl-general-contractor-inc-gilroy/)Active
 
@@ -30,11 +34,9 @@ License #586628 · B, C-8, C-27, C-53 · licensed since 1990 · Corporation
 
 License #1105168 · C-53 · licensed since 2023 · Corporation
 
-  * ### [South Bay Pools Inc](https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/)Suspended
+  * ### [South Bay Pools Inc](https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/)Active
 
 License #1091433 · C-53 · licensed since 2022 · Corporation
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -57,4 +59,4 @@ More builders nearby: [all of Santa Clara County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

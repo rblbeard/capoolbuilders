@@ -1,6 +1,6 @@
 # Baron Pool Plastering of Southern California Inc | Pool Contractor in San Bernardino, CA | License #658461
 
-> CSLB license record for Baron Pool Plastering of Southern California Inc, San Bernardino: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Baron Pool Plastering of Southern California Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-bernardino/baron-pool-plastering-of-southern-california-inc-san-bernardino/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in San Bernardino
 
   * [Havasu Sand Bar Pools](https://capoolbuilders.com/company/california/san-bernardino/havasu-sand-bar-pools-san-bernardino/) · license #1091657
-  * [Innovation High Swimming Pools Inc](https://capoolbuilders.com/company/california/san-bernardino/innovation-high-swimming-pools-inc-san-bernardino/) · license #1146317
+  * [Innovation High Swimming Pools Inc](https://capoolbuilders.com/company/california/san-bernardino/innovation-high-swimming-pools-inc-san-bernardino/) · license #1146317 · suspended
   * [JR. Swimming Pools & Spas Inc](https://capoolbuilders.com/company/california/san-bernardino/jr-swimming-pools-spas-inc-san-bernardino/) · license #1115258
   * [KG Aquatic Design Corp](https://capoolbuilders.com/company/california/san-bernardino/kg-aquatic-design-corp-san-bernardino/) · license #1143039
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #658461 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=658461). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #658461 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=658461). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

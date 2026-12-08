@@ -1,6 +1,6 @@
 # S B W Semco Inc | Pool Contractor in Sun Valley, CA | License #1027701
 
-> CSLB license record for S B W Semco Inc, Sun Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for S B W Semco Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sun-valley/s-b-w-semco-inc-sun-valley/
 
@@ -50,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Sun Valley
 
-  * [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/) · license #1146928
+  * [Zuniga Cruz Jose L](https://capoolbuilders.com/company/california/sun-valley/zuniga-cruz-jose-l-sun-valley/) · license #1146928 · suspended
   * [Aurora Pool & Spa Inc](https://capoolbuilders.com/company/california/sun-valley/aurora-pool-spa-inc-sun-valley/) · license #1147340 · suspended
   * [Cascade Infinity Pool Plastering Inc](https://capoolbuilders.com/company/california/sun-valley/cascade-infinity-pool-plastering-inc-sun-valley/) · license #1148817
   * [Navarrete M & M Concrete Corporation](https://capoolbuilders.com/company/california/sun-valley/navarrete-m-m-concrete-corporation-sun-valley/) · license #948063
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1027701 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1027701). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1027701 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1027701). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

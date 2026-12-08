@@ -1,6 +1,6 @@
 # Orange County Pools and Spas LLC | Pool Contractor in Tustin, CA | License #423815
 
-> CSLB license record for Orange County Pools and Spas LLC, Tustin: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Orange County Pools and Spas LLC, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tustin/orange-county-pools-and-spas-llc-tustin/
 
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #423815 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=423815). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #423815 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=423815). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

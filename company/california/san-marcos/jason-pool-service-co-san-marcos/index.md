@@ -1,6 +1,6 @@
 # Jason Pool Service Co | Pool Contractor in San Marcos, CA | License #726256
 
-> CSLB license record for Jason Pool Service Co, San Marcos: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Jason Pool Service Co, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-marcos/jason-pool-service-co-san-marcos/
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #726256 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=726256). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #726256 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=726256). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

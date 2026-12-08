@@ -1,6 +1,6 @@
 # E P I C Landscape Construction | Pool Contractor in Jamul, CA | License #955524
 
-> CSLB license record for E P I C Landscape Construction, Jamul: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for E P I C Landscape Construction, Jamul: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/jamul/e-p-i-c-landscape-construction-jamul/
 
@@ -10,17 +10,17 @@ Source: https://capoolbuilders.com/company/california/jamul/e-p-i-c-landscape-co
 
 Pool contractor in Jamul, San Diego County · CSLB license #955524 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 10, 2010 (15 years)  
-License expires| December 31, 2026  
+First licensed| December 10, 2010 (16 years)  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 29, 2026  
+Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 29, 2027  
 Phone on file| (619) 342-6320  
   
 ## People on the license
@@ -56,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #955524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #955524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

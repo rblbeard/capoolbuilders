@@ -1,6 +1,6 @@
 # Clearflo Pools Construction | Pool Contractor in Agoura Hills, CA | License #833846
 
-> CSLB license record for Clearflo Pools Construction, Agoura Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Clearflo Pools Construction, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/agoura-hills/clearflo-pools-construction-agoura-hills/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #833846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=833846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #833846 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=833846). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

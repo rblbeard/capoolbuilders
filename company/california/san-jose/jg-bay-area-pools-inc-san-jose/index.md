@@ -1,6 +1,6 @@
 # JG Bay Area Pools Inc | Pool Contractor in San Jose, CA | License #1089667
 
-> CSLB license record for JG Bay Area Pools Inc, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JG Bay Area Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/jg-bay-area-pools-inc-san-jose/
 
@@ -27,7 +27,9 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ismael Hernandez-romero** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Ambriz Jaime Garcilazo** : Officer
+  * **Barrera Andrea Barrera** : Officer
 
 
 
@@ -54,9 +56,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in San Jose
 
   * [Legacy Pool Repair](https://capoolbuilders.com/company/california/san-jose/legacy-pool-repair-san-jose/) · license #1139135
-  * [Loayza's Landscaping Pools & Spas Inc](https://capoolbuilders.com/company/california/san-jose/loayza-s-landscaping-pools-spas-inc-san-jose/) · license #546014
   * [Norcal Pool Construction](https://capoolbuilders.com/company/california/san-jose/norcal-pool-construction-san-jose/) · license #294213
   * [Olivera Pool Services](https://capoolbuilders.com/company/california/san-jose/olivera-pool-services-san-jose/) · license #1046393
+  * [Padilla Pool Remodeling Inc](https://capoolbuilders.com/company/california/san-jose/padilla-pool-remodeling-inc-san-jose/) · license #1152408
 
 
 
@@ -80,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1089667 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1089667). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1089667 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1089667). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

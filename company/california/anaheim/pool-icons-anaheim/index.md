@@ -1,6 +1,6 @@
 # Pool Icons | Pool Contractor in Anaheim, CA | License #1077783
 
-> CSLB license record for Pool Icons, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Icons, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/pool-icons-anaheim/
 
@@ -20,14 +20,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| July 6, 2021 (5 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 10, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through November 10, 2027  
 Phone on file| (949) 401-0051  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJpf6bikrX3IARbT6xBSAR9DQ)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adrian Alejandro Manrique** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Damaris Liliana Manrique** : Officer
 
 
 
@@ -76,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1077783 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077783). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1077783 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1077783). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

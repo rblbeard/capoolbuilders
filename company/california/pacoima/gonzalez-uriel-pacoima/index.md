@@ -1,6 +1,6 @@
 # Gonzalez Uriel | Pool Contractor in Pacoima, CA | License #908419
 
-> CSLB license record for Gonzalez Uriel, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gonzalez Uriel, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/gonzalez-uriel-pacoima/
 
@@ -34,7 +34,7 @@ Phone on file| (818) 201-8292
   * [J & A Pools Inc](https://capoolbuilders.com/company/california/pacoima/j-a-pools-inc-pacoima/) · license #1083573
   * [Jimenez Javier](https://capoolbuilders.com/company/california/pacoima/jimenez-javier-pacoima/) · license #1072425
   * [L C Pools](https://capoolbuilders.com/company/california/pacoima/l-c-pools-pacoima/) · license #538317
-  * [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/) · license #898567
+  * [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/) · license #898567 · suspended
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #908419 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=908419). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #908419 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=908419). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

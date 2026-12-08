@@ -1,4 +1,4 @@
-# Pool Builders in Based outside California (43 Licensed) | CA Pool Builders
+# Pool Builders in Based outside California (42 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Based outside California, California, by city, from CSLB records.
 
@@ -8,13 +8,13 @@ Source: https://capoolbuilders.com/directory/california/based-outside-california
 
 # Pool Builders in California, Based Out of State
 
-43 contractors with a C-53 Swimming Pool license list a business address outside California but hold a California license. 3 are suspended right now.
+42 contractors with a C-53 Swimming Pool license list a business address outside California but hold a California license. 3 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**43** licensed pool contractors
+**42** licensed pool contractors
 
-**40** active
+**39** active
 
 **3** suspended
 
@@ -71,7 +71,7 @@ License #963512 · C-53 · licensed since 2011 · Sole Owner
 
 ### Chicago
 
-  * ### [Pool Services Acquisition LLC](https://capoolbuilders.com/company/california/chicago/pool-services-acquisition-llc-chicago/)Active
+  * ### [Poolserv](https://capoolbuilders.com/company/california/chicago/poolserv-chicago/)Active
 
 License #1163483 · C-53 · licensed since 2026 · Limited Liability
 
@@ -356,15 +356,6 @@ License #350469 · B, C-36, C-53 · licensed since 1978 · Sole Owner
   * ### [Best Commercial Pools Construction Inc](https://capoolbuilders.com/company/california/tacoma/best-commercial-pools-construction-inc-tacoma/)Active
 
 License #951462 · C-53 · licensed since 2010 · Corporation
-
-
-
-
-### Tempe
-
-  * ### [Hampton Design & Build](https://capoolbuilders.com/company/california/tempe/hampton-design-build-tempe/)Active
-
-License #1099074 · B, C-53 · licensed since 2022 · Corporation
 
 
 

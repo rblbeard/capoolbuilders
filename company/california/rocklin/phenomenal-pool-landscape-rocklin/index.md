@@ -1,6 +1,6 @@
 # Phenomenal Pool & Landscape | Pool Contractor in Rocklin, CA | License #1109912
 
-> CSLB license record for Phenomenal Pool & Landscape, Rocklin: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Phenomenal Pool & Landscape, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rocklin/phenomenal-pool-landscape-rocklin/
 
@@ -16,7 +16,7 @@ No flags in the CSLB record as of this date.
 
 Business type| Sole Owner  
 ---|---  
-Licenses held| C-27 Landscaping, C-35 Lathing and Plastering, C-53 Swimming Pool  
+Licenses held| B General Building, C-27 Landscaping, C-35 Lathing and Plastering, C-53 Swimming Pool  
 First licensed| September 11, 2023 (3 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Nestor Edgardo Romero** : Sole Owner (C-35 Lathing and Plastering); Sole Owner (C-53 Swimming Pool); Sole Owner (C-27 Landscaping); Sole Owner (B General Building)
 
 
 
@@ -81,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1109912 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109912). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1109912 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109912). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

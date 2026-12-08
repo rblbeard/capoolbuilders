@@ -1,6 +1,6 @@
-# Pool Builders in Indio, CA (50 Licensed) | CA Pool Builders
+# Pool Builders in Indio, CA (52 Licensed) | CA Pool Builders
 
-> 50 licensed C-53 pool contractors in Indio, California, with license status, bond and workers' comp from CSLB records.
+> 52 licensed C-53 pool contractors in Indio, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/indio/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/indio/
 
 # Pool Builders in Indio, CA
 
-50 contractors with a CSLB C-53 Swimming Pool license list a business address in Indio (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+52 contractors with a CSLB C-53 Swimming Pool license list a business address in Indio (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Indio at a glance.** 32 of 50 carry workers' compensation insurance; the other 18 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 23 for ten years or more, and 5 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Indio at a glance.** 32 of 52 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 23 for ten years or more, and 7 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Ace Pools](https://capoolbuilders.com/company/california/indio/ace-pools-indio/)Active
 
@@ -152,6 +152,10 @@ License #1128501 · C-53 · licensed since 2024 · Sole Owner
 
 License #1050546 · C-53, D-35 · licensed since 2019 · Sole Owner
 
+  * ### [Paradym Pools](https://capoolbuilders.com/company/california/indio/paradym-pools-indio/)Active
+
+License #1165008 · C-53 · licensed since 2026 · Limited Liability
+
   * ### [Premium Pool Plaster Inc](https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/)Active
 
 License #925614 · C-53 · licensed since 2008 · Corporation
@@ -173,6 +177,10 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
   * ### [Reliablue Pool Concepts Inc](https://capoolbuilders.com/company/california/indio/reliablue-pool-concepts-inc-indio/)Active
 
 License #1085448 · C-53 · licensed since 2021 · Corporation
+
+  * ### [Rostrata Outdoors Pools and Spas Inc](https://capoolbuilders.com/company/california/indio/rostrata-outdoors-pools-and-spas-inc-indio/)Active
+
+License #1160155 · C-53 · licensed since 2026 · Corporation
 
   * ### [Sancho's Landscape Construction](https://capoolbuilders.com/company/california/indio/sancho-s-landscape-construction-indio/)Active
 
@@ -241,4 +249,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

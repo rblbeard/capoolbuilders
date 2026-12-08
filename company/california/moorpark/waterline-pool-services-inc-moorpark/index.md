@@ -1,6 +1,6 @@
 # Waterline Pool Services Inc | Pool Contractor in Moorpark, CA | License #848691
 
-> CSLB license record for Waterline Pool Services Inc, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Waterline Pool Services Inc, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/waterline-pool-services-inc-moorpark/
 
@@ -50,10 +50,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Moorpark
 
-  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029
-  * [Enbody Custom Pool Construction](https://capoolbuilders.com/company/california/moorpark/enbody-custom-pool-construction-moorpark/) · license #501825 · suspended
+  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029 · suspended
   * [Hansen Waterscapes Inc](https://capoolbuilders.com/company/california/moorpark/hansen-waterscapes-inc-moorpark/) · license #958067
   * [JJC Building Contractor](https://capoolbuilders.com/company/california/moorpark/jjc-building-contractor-moorpark/) · license #1085619
+  * [Pacific Blue Pools & Spas](https://capoolbuilders.com/company/california/moorpark/pacific-blue-pools-spas-moorpark/) · license #565996
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #848691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #848691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # At Last Pool and Spa Services Inc | Pool Contractor in Lomita, CA | License #1150002
 
-> CSLB license record for At Last Pool and Spa Services Inc, Lomita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for At Last Pool and Spa Services Inc, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lomita/at-last-pool-and-spa-services-inc-lomita/
 
@@ -29,7 +29,8 @@ Phone on file| (424) 224-1428
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jason Leal** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Ana Judith Leal** : Chief Executive Officer/President
 
 
 
@@ -38,7 +39,7 @@ Phone on file| (424) 224-1428
   * [B & B Discount Pool and Spa Supply Inc](https://capoolbuilders.com/company/california/lomita/b-b-discount-pool-and-spa-supply-inc-lomita/) · license #817494 · suspended
   * [Eg Construction](https://capoolbuilders.com/company/california/lomita/eg-construction-lomita/) · license #611186
   * [George's Pool & Spa](https://capoolbuilders.com/company/california/lomita/george-s-pool-spa-lomita/) · license #978904
-  * [P D Development Inc](https://capoolbuilders.com/company/california/lomita/p-d-development-inc-lomita/) · license #1032570
+  * [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/lomita/ipools-service-repairs-llc-lomita/) · license #989150
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1150002 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1150002). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1150002 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1150002). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

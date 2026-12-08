@@ -1,6 +1,6 @@
 # Vera's Pool & Spa | Pool Contractor in Yucca Valley, CA | License #1041514
 
-> CSLB license record for Vera's Pool & Spa, Yucca Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Vera's Pool & Spa, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yucca-valley/vera-s-pool-spa-yucca-valley/
 
@@ -25,7 +25,7 @@ Phone on file| (714) 385-7992
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Humberto Vera** : Qualifier (RMO), CEO/President (C-27 Landscaping); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041514 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041514). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041514 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041514). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

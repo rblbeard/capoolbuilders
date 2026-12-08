@@ -1,6 +1,6 @@
-# Pool Builders in Valencia, CA (16 Licensed) | CA Pool Builders
+# Pool Builders in Valencia, CA (15 Licensed) | CA Pool Builders
 
-> 16 licensed C-53 pool contractors in Valencia, California, with license status, bond and workers' comp from CSLB records.
+> 15 licensed C-53 pool contractors in Valencia, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/valencia/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/valencia/
 
 # Pool Builders in Valencia, CA
 
-16 contractors with a CSLB C-53 Swimming Pool license list a business address in Valencia (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+15 contractors with a CSLB C-53 Swimming Pool license list a business address in Valencia (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Valencia at a glance.** 10 of 16 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 12 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Valencia at a glance.** 10 of 15 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 11 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Advanced Design Construction Inc](https://capoolbuilders.com/company/california/valencia/advanced-design-construction-inc-valencia/)Active
 
@@ -66,10 +66,6 @@ License #862353 · C-53 · licensed since 2005 · Corporation
 
 License #947195 · C-53 · licensed since 2010 · Corporation
 
-  * ### [R S P P S Inc](https://capoolbuilders.com/company/california/valencia/r-s-p-p-s-inc-valencia/)Active
-
-License #998562 · C-53 · licensed since 2014 · Corporation
-
   * ### [RC Pool Service](https://capoolbuilders.com/company/california/valencia/rc-pool-service-valencia/)Active
 
 License #626236 · C-53, D-35 · licensed since 1991 · Corporation
@@ -99,4 +95,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

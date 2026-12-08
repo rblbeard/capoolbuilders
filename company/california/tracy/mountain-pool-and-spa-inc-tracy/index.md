@@ -1,6 +1,6 @@
 # Mountain Pool and Spa Inc | Pool Contractor in Tracy, CA | License #1041196
 
-> CSLB license record for Mountain Pool and Spa Inc, Tracy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mountain Pool and Spa Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tracy/mountain-pool-and-spa-inc-tracy/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Freddy Rodriguez-lamas** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Severo Rodriguez** : Chief Executive Officer/President
 
 
 
@@ -53,7 +54,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Pacific Pool & Spa](https://capoolbuilders.com/company/california/tracy/pacific-pool-spa-tracy/) · license #651054
   * [Rizo's Pool Inc](https://capoolbuilders.com/company/california/tracy/rizo-s-pool-inc-tracy/) · license #1151388
   * [Black Stone River Pools Inc](https://capoolbuilders.com/company/california/tracy/black-stone-river-pools-inc-tracy/) · license #1100174
-  * [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/) · license #1148675
+  * [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/) · license #1148675 · suspended
 
 
 
@@ -77,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041196 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041196). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041196 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041196). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

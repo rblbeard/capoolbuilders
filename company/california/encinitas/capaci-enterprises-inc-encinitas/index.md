@@ -1,6 +1,6 @@
 # Capaci Enterprises Inc | Pool Contractor in Encinitas, CA | License #868248
 
-> CSLB license record for Capaci Enterprises Inc, Encinitas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Capaci Enterprises Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/encinitas/capaci-enterprises-inc-encinitas/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
-First licensed| November 23, 2005 (20 years)  
+First licensed| November 23, 2005 (21 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #868248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #868248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

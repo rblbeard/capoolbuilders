@@ -1,6 +1,6 @@
 # Neil O Anderson and Associates Inc | Pool Contractor in Olathe, KS | License #669004
 
-> CSLB license record for Neil O Anderson and Associates Inc, Olathe: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Neil O Anderson and Associates Inc, Olathe: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/olathe/neil-o-anderson-and-associates-inc-olathe/
 
@@ -51,4 +51,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #669004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=669004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #669004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=669004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Caribbean Pools | Pool Contractor in Escondido, CA | License #1060275
 
-> CSLB license record for Caribbean Pools, Escondido: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Caribbean Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/escondido/caribbean-pools-escondido/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 13, 2019 (6 years)  
+First licensed| November 13, 2019 (7 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -27,7 +27,7 @@ Phone on file| (760) 855-5542
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adrian Mendoza** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1060275 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060275). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1060275 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1060275). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

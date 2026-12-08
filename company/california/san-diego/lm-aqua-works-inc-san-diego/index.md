@@ -1,6 +1,6 @@
 # LM Aqua Works Inc | Pool Contractor in San Diego, CA | License #1162207
 
-> CSLB license record for LM Aqua Works Inc, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for LM Aqua Works Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/lm-aqua-works-inc-san-diego/
 
@@ -29,7 +29,8 @@ Phone on file| (619) 534-9355
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Luis Alfonso Menjivar** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Murillo Nora Cecilia Sandoval** : Officer
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1162207 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162207). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1162207 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162207). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

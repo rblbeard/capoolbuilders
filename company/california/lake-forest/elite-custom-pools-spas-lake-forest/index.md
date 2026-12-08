@@ -1,6 +1,6 @@
 # Elite Custom Pools & Spas | Pool Contractor in Lake Forest, CA | License #529870
 
-> CSLB license record for Elite Custom Pools & Spas, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elite Custom Pools & Spas, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/elite-custom-pools-spas-lake-forest/
 
@@ -32,9 +32,9 @@ Phone on file| (714) 606-4007
 ## Other pool builders in Lake Forest
 
   * [Lake Forest Pool and Spa Supply](https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/) · license #831942
+  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/) · license #1021565
   * [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/) · license #441548
   * [Moli Custom Landscape](https://capoolbuilders.com/company/california/lake-forest/moli-custom-landscape-lake-forest/) · license #1098651
-  * [Oceanscape Design Inc](https://capoolbuilders.com/company/california/lake-forest/oceanscape-design-inc-lake-forest/) · license #749315
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #529870 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=529870). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #529870 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=529870). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

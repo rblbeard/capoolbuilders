@@ -1,6 +1,6 @@
 # Rainbow Landscape | Pool Contractor in Camarillo, CA | License #496695
 
-> CSLB license record for Rainbow Landscape, Camarillo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rainbow Landscape, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/camarillo/rainbow-landscape-camarillo/
 
@@ -36,7 +36,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [Smith Roger L Inc](https://capoolbuilders.com/company/california/camarillo/smith-roger-l-inc-camarillo/) · license #495016
   * [Summit Pools & Spas](https://capoolbuilders.com/company/california/camarillo/summit-pools-spas-camarillo/) · license #346032
   * [Ventura Pools Spas & Waterfeatures](https://capoolbuilders.com/company/california/camarillo/ventura-pools-spas-waterfeatures-camarillo/) · license #950675
-  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339 · suspended
+  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #496695 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=496695). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #496695 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=496695). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

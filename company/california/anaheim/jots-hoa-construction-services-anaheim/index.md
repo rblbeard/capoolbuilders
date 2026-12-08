@@ -1,6 +1,6 @@
 # Jots Hoa Construction Services | Pool Contractor in Anaheim, CA | License #986716
 
-> CSLB license record for Jots Hoa Construction Services, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Jots Hoa Construction Services, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/jots-hoa-construction-services-anaheim/
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #986716 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=986716). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #986716 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=986716). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

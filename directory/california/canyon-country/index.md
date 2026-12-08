@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/canyon-country/
 
 **Canyon Country at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 6 for ten years or more, and 4 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [A P 1 Leak Detection Inc](https://capoolbuilders.com/company/california/canyon-country/a-p-1-leak-detection-inc-canyon-country/)Active
 
@@ -83,4 +83,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

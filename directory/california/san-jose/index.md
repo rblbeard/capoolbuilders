@@ -8,11 +8,15 @@ Source: https://capoolbuilders.com/directory/california/san-jose/
 
 # Pool Builders in San Jose, CA
 
-40 contractors with a CSLB C-53 Swimming Pool license list a business address in San Jose (Santa Clara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+40 contractors with a CSLB C-53 Swimming Pool license list a business address in San Jose (Santa Clara County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**San Jose at a glance.** 33 of 40 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 19 for ten years or more, and 8 for less than two. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**San Jose at a glance.** 32 of 40 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 18 for ten years or more, and 9 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+
+  * ### [A V Pools Inc](https://capoolbuilders.com/company/california/san-jose/a-v-pools-inc-san-jose/)Active
+
+License #1165515 · C-53 · licensed since 2026 · Corporation
 
   * ### [A&A Pools Inc](https://capoolbuilders.com/company/california/san-jose/a-a-pools-inc-san-jose/)Active
 
@@ -40,9 +44,11 @@ License #987522 · A, B, C-27, C-53 · licensed since 2013 · Corporation
 
 License #1128395 · A, B, C-27, C-53 · licensed since 2024 · Corporation
 
-  * ### [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/)Active
+  * ### [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/)Suspended
 
 License #915109 · C-53 · licensed since 2008 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Arreola Pools Inc](https://capoolbuilders.com/company/california/san-jose/arreola-pools-inc-san-jose/)Active
 
@@ -101,10 +107,6 @@ License #1089667 · C-53 · licensed since 2022 · Corporation
   * ### [Legacy Pool Repair](https://capoolbuilders.com/company/california/san-jose/legacy-pool-repair-san-jose/)Active
 
 License #1139135 · C-53 · licensed since 2025 · Corporation
-
-  * ### [Loayza's Landscaping Pools & Spas Inc](https://capoolbuilders.com/company/california/san-jose/loayza-s-landscaping-pools-spas-inc-san-jose/)Active
-
-License #546014 · B, C-27, C-53 · licensed since 1988 · Corporation
 
   * ### [Norcal Pool Construction](https://capoolbuilders.com/company/california/san-jose/norcal-pool-construction-san-jose/)Active
 
@@ -203,4 +205,4 @@ More builders nearby: [all of Santa Clara County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

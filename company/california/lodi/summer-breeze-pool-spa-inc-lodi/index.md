@@ -1,6 +1,6 @@
 # Summer Breeze Pool & Spa Inc | Pool Contractor in Lodi, CA | License #777905
 
-> CSLB license record for Summer Breeze Pool & Spa Inc, Lodi: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Summer Breeze Pool & Spa Inc, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lodi/summer-breeze-pool-spa-inc-lodi/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Lodi
 
   * [Total Site Maintenance](https://capoolbuilders.com/company/california/lodi/total-site-maintenance-lodi/) · license #843101
-  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213
+  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213 · suspended
   * [Evergreen Landscape Solutions Inc](https://capoolbuilders.com/company/california/lodi/evergreen-landscape-solutions-inc-lodi/) · license #1021111
   * [MJ Pacific Pools](https://capoolbuilders.com/company/california/lodi/mj-pacific-pools-lodi/) · license #1124975
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #777905 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=777905). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #777905 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=777905). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

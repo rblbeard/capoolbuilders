@@ -1,6 +1,6 @@
 # T M Pool Renovations LLC | Pool Contractor in San Diego, CA | License #1013237
 
-> CSLB license record for T M Pool Renovations LLC, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for T M Pool Renovations LLC, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/t-m-pool-renovations-llc-san-diego/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1013237 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1013237). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1013237 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1013237). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

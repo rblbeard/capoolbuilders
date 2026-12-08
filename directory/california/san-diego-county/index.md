@@ -1,4 +1,4 @@
-# Pool Builders in San Diego County (250 Licensed) | CA Pool Builders
+# Pool Builders in San Diego County (247 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in San Diego County, California, by city, from CSLB records.
 
@@ -8,23 +8,23 @@ Source: https://capoolbuilders.com/directory/california/san-diego-county/
 
 # Pool Builders in San Diego County
 
-250 contractors with a C-53 Swimming Pool license list a San Diego County business address. 14 are suspended right now.
+247 contractors with a C-53 Swimming Pool license list a San Diego County business address. 12 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**250** licensed pool contractors
+**247** licensed pool contractors
 
-**236** active
+**235** active
 
-**14** suspended
+**12** suspended
 
 **20** city pages
 
 ## Cities
 
   * [San Diego50 builders](https://capoolbuilders.com/directory/california/san-diego/)
-  * [El Cajon26 builders](https://capoolbuilders.com/directory/california/el-cajon/)
   * [Escondido25 builders](https://capoolbuilders.com/directory/california/escondido/)
+  * [El Cajon25 builders](https://capoolbuilders.com/directory/california/el-cajon/)
   * [Carlsbad21 builders](https://capoolbuilders.com/directory/california/carlsbad/)
   * [Oceanside15 builders](https://capoolbuilders.com/directory/california/oceanside/)
   * [Vista15 builders](https://capoolbuilders.com/directory/california/vista/)
@@ -32,13 +32,13 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
   * [Encinitas13 builders](https://capoolbuilders.com/directory/california/encinitas/)
   * [Chula Vista10 builders](https://capoolbuilders.com/directory/california/chula-vista/)
   * [Lakeside8 builders](https://capoolbuilders.com/directory/california/lakeside/)
-  * [Fallbrook7 builders](https://capoolbuilders.com/directory/california/fallbrook/)
   * [National City6 builders](https://capoolbuilders.com/directory/california/national-city/)
+  * [Fallbrook6 builders](https://capoolbuilders.com/directory/california/fallbrook/)
   * [Poway5 builders](https://capoolbuilders.com/directory/california/poway/)
   * [Santee5 builders](https://capoolbuilders.com/directory/california/santee/)
   * [Ramona5 builders](https://capoolbuilders.com/directory/california/ramona/)
-  * [Valley Center4 builders](https://capoolbuilders.com/directory/california/valley-center/)
   * [La Mesa4 builders](https://capoolbuilders.com/directory/california/la-mesa/)
+  * [Valley Center3 builders](https://capoolbuilders.com/directory/california/valley-center/)
   * [Jamul3 builders](https://capoolbuilders.com/directory/california/jamul/)
   * [Bonsall3 builders](https://capoolbuilders.com/directory/california/bonsall/)
   * [Alpine3 builders](https://capoolbuilders.com/directory/california/alpine/)

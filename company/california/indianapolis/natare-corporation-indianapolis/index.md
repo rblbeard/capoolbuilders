@@ -1,6 +1,6 @@
 # Natare Corporation | Pool Contractor in Indianapolis, IN | License #817108
 
-> CSLB license record for Natare Corporation, Indianapolis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Natare Corporation, Indianapolis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indianapolis/natare-corporation-indianapolis/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/indianapolis/natare-corpor
 # Natare Corporation
 
 Pool contractor in Indianapolis, Based outside California · CSLB license #817108 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -59,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #817108 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=817108). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #817108 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=817108). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

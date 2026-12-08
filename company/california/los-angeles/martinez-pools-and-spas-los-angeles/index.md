@@ -1,6 +1,6 @@
 # Martinez Pools and Spas | Pool Contractor in Los Angeles, CA | License #955334
 
-> CSLB license record for Martinez Pools and Spas, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Martinez Pools and Spas, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/martinez-pools-and-spas-los-angeles/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 7, 2010 (15 years)  
+First licensed| December 7, 2010 (16 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Starnet Insurance Company, through December 18, 2026  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #955334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #955334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

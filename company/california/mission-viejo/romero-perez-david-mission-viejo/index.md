@@ -1,6 +1,6 @@
 # Romero Perez David | Pool Contractor in Mission Viejo, CA | License #1076585
 
-> CSLB license record for Romero Perez David, Mission Viejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Romero Perez David, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-viejo/romero-perez-david-mission-viejo/
 
@@ -25,7 +25,7 @@ Phone on file| (949) 439-5746
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Romero David Perez** : Sole Owner (C-53 Swimming Pool); Sole Owner (C-36 Plumbing)
 
 
 
@@ -33,8 +33,8 @@ Phone on file| (949) 439-5746
 
   * [Serenity Pools & Landscaping LLC](https://capoolbuilders.com/company/california/mission-viejo/serenity-pools-landscaping-llc-mission-viejo/) · license #553699
   * [Swimming Pool Services & Repair LLC](https://capoolbuilders.com/company/california/mission-viejo/swimming-pool-services-repair-llc-mission-viejo/) · license #1056393
+  * [Trueline Shotcrete Inc](https://capoolbuilders.com/company/california/mission-viejo/trueline-shotcrete-inc-mission-viejo/) · license #1164338
   * [V I P Construction](https://capoolbuilders.com/company/california/mission-viejo/v-i-p-construction-mission-viejo/) · license #664861
-  * [Vagi Development Inc](https://capoolbuilders.com/company/california/mission-viejo/vagi-development-inc-mission-viejo/) · license #712113
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1076585 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076585). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1076585 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076585). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

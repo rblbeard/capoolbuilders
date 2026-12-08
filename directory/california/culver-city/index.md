@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/culver-city/
 
 # Pool Builders in Culver City, CA
 
-5 contractors with a CSLB C-53 Swimming Pool license list a business address in Culver City (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+5 contractors with a CSLB C-53 Swimming Pool license list a business address in Culver City (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Culver City at a glance.** 5 of 5 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Beverly West Pool Co Inc](https://capoolbuilders.com/company/california/culver-city/beverly-west-pool-co-inc-culver-city/)Active
 
@@ -30,9 +30,11 @@ License #1016248 · B, C-53 · licensed since 2016 · Corporation
 
 License #1125019 · C-53 · licensed since 2024 · Limited Liability
 
-  * ### [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/)Active
+  * ### [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/)Suspended
 
 License #845535 · C-53 · licensed since 2004 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -55,4 +57,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Mak Construction & Management | Pool Contractor in Beverly Hills, CA | License #1051463
 
-> CSLB license record for Mak Construction & Management, Beverly Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mak Construction & Management, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/beverly-hills/mak-construction-management-beverly-hills/
 
@@ -29,7 +29,7 @@ Phone on file| (310) 402-6030
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Matthew Kahrobaee** : Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building)
 
 
 
@@ -38,7 +38,7 @@ Phone on file| (310) 402-6030
   * [Rjjr Construction Corp](https://capoolbuilders.com/company/california/beverly-hills/rjjr-construction-corp-beverly-hills/) · license #607002
   * [Roozbeh Inc](https://capoolbuilders.com/company/california/beverly-hills/roozbeh-inc-beverly-hills/) · license #1041899
   * [Sunset Built Inc](https://capoolbuilders.com/company/california/beverly-hills/sunset-built-inc-beverly-hills/) · license #1005054
-  * [Castle Rock Designs Inc](https://capoolbuilders.com/company/california/beverly-hills/castle-rock-designs-inc-beverly-hills/) · license #925052
+  * [Babcock Designs & Development International Inc](https://capoolbuilders.com/company/california/beverly-hills/babcock-designs-development-international-inc-beverly-hills/) · license #1164747
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1051463 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1051463). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1051463 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1051463). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

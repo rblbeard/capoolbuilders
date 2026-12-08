@@ -1,6 +1,6 @@
 # Lago Del Sol LLC | Pool Contractor in Hanford, CA | License #1159894
 
-> CSLB license record for Lago Del Sol LLC, Hanford: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Lago Del Sol LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hanford/lago-del-sol-llc-hanford/
 
@@ -25,13 +25,13 @@ Phone on file| (559) 582-1625
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Brian David Perkins** : Qualifier (RMM) (B General Building); Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Hanford
 
-  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527 · suspended
+  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527
   * [Advanced Pools Inc](https://capoolbuilders.com/company/california/hanford/advanced-pools-inc-hanford/) · license #793334
   * [Advanced Pools Service and Repair LLC](https://capoolbuilders.com/company/california/hanford/advanced-pools-service-and-repair-llc-hanford/) · license #1146929
   * [C R E 8 Custom Pool and Spa](https://capoolbuilders.com/company/california/hanford/c-r-e-8-custom-pool-and-spa-hanford/) · license #1095721
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1159894 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1159894). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1159894 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1159894). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

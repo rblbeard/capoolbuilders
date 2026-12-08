@@ -1,6 +1,6 @@
 # Plascencia Pools & Landscaping | Pool Contractor in Pacoima, CA | License #790546
 
-> CSLB license record for Plascencia Pools & Landscaping, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Plascencia Pools & Landscaping, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/
 
@@ -19,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| January 26, 2001 (25 years)  
 License expires| January 31, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through February 18, 2027  
 Phone on file| (818) 899-2780  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJVVXpygCRwoARTAww5kAekcU)  
@@ -33,10 +33,10 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in Pacoima
 
-  * [R and D Pools](https://capoolbuilders.com/company/california/pacoima/r-and-d-pools-pacoima/) · license #1129186
   * [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/) · license #1125769
   * [S C Pool Plastering](https://capoolbuilders.com/company/california/pacoima/s-c-pool-plastering-pacoima/) · license #1056854
   * [Black Stallion Pools](https://capoolbuilders.com/company/california/pacoima/black-stallion-pools-pacoima/) · license #999576
+  * [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/) · license #1053050
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #790546 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=790546). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #790546 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=790546). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

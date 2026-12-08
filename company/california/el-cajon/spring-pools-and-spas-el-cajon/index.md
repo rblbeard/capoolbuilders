@@ -1,6 +1,6 @@
 # Spring Pools and Spas | Pool Contractor in El Cajon, CA | License #1112503
 
-> CSLB license record for Spring Pools and Spas, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Spring Pools and Spas, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-
 
 # Spring Pools and Spas
 
-Pool contractor in El Cajon, San Diego County · CSLB license #1112503 Active
+Pool contractor in El Cajon, San Diego County · CSLB license #1112503 Suspended
 
-Contractor's bond is set to cancel November 12, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 12, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -27,7 +29,8 @@ Phone on file| (619) 717-4446
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **William Joseph Turner** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Gonzalez Ramon Nunez** : Chief Executive Officer/President
 
 
 
@@ -60,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1112503 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112503). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1112503 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112503). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

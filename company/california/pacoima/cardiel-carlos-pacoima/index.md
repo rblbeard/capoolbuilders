@@ -1,6 +1,6 @@
 # Cardiel Carlos | Pool Contractor in Pacoima, CA | License #1053050
 
-> CSLB license record for Cardiel Carlos, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cardiel Carlos, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/
 
@@ -8,11 +8,9 @@ Source: https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pac
 
 # Cardiel Carlos
 
-Pool contractor in Pacoima, Los Angeles County · CSLB license #1053050 Suspended
+Pool contractor in Pacoima, Los Angeles County · CSLB license #1053050 Active
 
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled October 23, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -27,7 +25,7 @@ Phone on file| (818) 521-9232
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carlos Alberto Cardiel-martinez** : Sole Owner (C-27 Landscaping); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1053050 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053050). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1053050 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053050). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

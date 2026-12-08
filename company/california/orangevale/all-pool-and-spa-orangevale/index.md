@@ -1,6 +1,6 @@
 # All Pool and Spa | Pool Contractor in Orangevale, CA | License #808688
 
-> CSLB license record for All Pool and Spa, Orangevale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for All Pool and Spa, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orangevale/all-pool-and-spa-orangevale/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/orangevale/all-pool-and-sp
 
 Pool contractor in Orangevale, Sacramento County · CSLB license #808688 Active
 
-No flags in the CSLB record as of this date.
+Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
 
 ## License record
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #808688 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=808688). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #808688 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=808688). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

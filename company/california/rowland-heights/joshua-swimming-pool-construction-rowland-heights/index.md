@@ -1,6 +1,6 @@
 # Joshua Swimming Pool Construction | Pool Contractor in Rowland Heights, CA | License #1106732
 
-> CSLB license record for Joshua Swimming Pool Construction, Rowland Heights: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Joshua Swimming Pool Construction, Rowland Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rowland-heights/joshua-swimming-pool-construction-rowland-heights/
 
@@ -27,13 +27,13 @@ Phone on file| (562) 458-1029
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Hae Cheol Jeong** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Rowland Heights
 
-  * [H G Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/h-g-pool-construction-rowland-heights/) · license #1043752
+  * [H G Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/h-g-pool-construction-rowland-heights/) · license #1043752 · suspended
 
 
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1106732 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106732). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1106732 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1106732). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

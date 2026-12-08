@@ -1,4 +1,4 @@
-# Pool Builders in Placer County (59 Licensed) | CA Pool Builders
+# Pool Builders in Placer County (60 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Placer County, California, by city, from CSLB records.
 
@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/placer-county/
 
 # Pool Builders in Placer County
 
-59 contractors with a C-53 Swimming Pool license list a Placer County business address. 1 are suspended right now.
+60 contractors with a C-53 Swimming Pool license list a Placer County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**59** licensed pool contractors
+**60** licensed pool contractors
 
-**58** active
+**60** active
 
-**1** suspended
+**0** suspended
 
 **5** city pages
 
@@ -24,7 +24,7 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
 
   * [Roseville21 builders](https://capoolbuilders.com/directory/california/roseville/)
   * [Rocklin13 builders](https://capoolbuilders.com/directory/california/rocklin/)
-  * [Loomis9 builders](https://capoolbuilders.com/directory/california/loomis/)
+  * [Loomis10 builders](https://capoolbuilders.com/directory/california/loomis/)
   * [Granite Bay5 builders](https://capoolbuilders.com/directory/california/granite-bay/)
   * [Auburn4 builders](https://capoolbuilders.com/directory/california/auburn/)
 

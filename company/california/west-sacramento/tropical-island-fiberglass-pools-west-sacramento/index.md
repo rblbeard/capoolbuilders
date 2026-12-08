@@ -1,10 +1,10 @@
 # Tropical Island Fiberglass Pools | Pool Contractor in West Sacramento, CA | License #933158
 
-> CSLB license record for Tropical Island Fiberglass Pools, West Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tropical Island Fiberglass Pools, West Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-sacramento/tropical-island-fiberglass-pools-west-sacramento/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Yolo County](https://capoolbuilders.com/directory/california/yolo-county/) / [West Sacramento](https://capoolbuilders.com/directory/california/yolo-county/) / Tropical Island Fiberglass Pools
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Yolo County](https://capoolbuilders.com/directory/california/yolo-county/) / [West Sacramento](https://capoolbuilders.com/directory/california/west-sacramento/) / Tropical Island Fiberglass Pools
 
 # Tropical Island Fiberglass Pools
 
@@ -32,10 +32,11 @@ Phone on file| (916) 207-2402
 ## Other pool builders in West Sacramento
 
   * [Generation Pool Plastering Inc](https://capoolbuilders.com/company/california/west-sacramento/generation-pool-plastering-inc-west-sacramento/) · license #778539
+  * [Rodriguez Swimming Pool Specialties](https://capoolbuilders.com/company/california/west-sacramento/rodriguez-swimming-pool-specialties-west-sacramento/) · license #1121371
 
 
 
-[All pool builders in West Sacramento](https://capoolbuilders.com/directory/california/yolo-county/)
+[All pool builders in West Sacramento](https://capoolbuilders.com/directory/california/west-sacramento/)
 
 ## What a pool contractor checks here
 
@@ -55,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #933158 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=933158). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #933158 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=933158). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Parker's Pool and Spa Service | Pool Contractor in Redwood City, CA | License #1004619
 
-> CSLB license record for Parker's Pool and Spa Service, Redwood City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Parker's Pool and Spa Service, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redwood-city/parker-s-pool-and-spa-service-redwood-city/
 
@@ -33,7 +33,7 @@ Phone on file| (650) 369-5809
 
   * [Aquatech Swimming Pools Inc](https://capoolbuilders.com/company/california/redwood-city/aquatech-swimming-pools-inc-redwood-city/) · license #1051260
   * [Blue Sky Pool Services Inc](https://capoolbuilders.com/company/california/redwood-city/blue-sky-pool-services-inc-redwood-city/) · license #1071483
-  * [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/) · license #869849
+  * [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/) · license #869849 · suspended
 
 
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1004619 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1004619). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1004619 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1004619). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

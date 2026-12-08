@@ -1,6 +1,6 @@
 # Macbet Pools Inc | Pool Contractor in Rancho Cucamonga, CA | License #997004
 
-> CSLB license record for Macbet Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Macbet Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/macbet-pools-inc-rancho-cucamonga/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Rancho Cucamonga
 
-  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269 · suspended
+  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269
   * [Modern Paving Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/modern-paving-inc-rancho-cucamonga/) · license #621339
   * [Mountain View Pool Remodeling and Construction Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/mountain-view-pool-remodeling-and-construction-inc-rancho-cucamonga/) · license #932254
   * [Pool Drip Fix](https://capoolbuilders.com/company/california/rancho-cucamonga/pool-drip-fix-rancho-cucamonga/) · license #1101298
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #997004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=997004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #997004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=997004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Javi's Pool Inc | Pool Contractor in La Puente, CA | License #1002554
 
-> CSLB license record for Javi's Pool Inc, La Puente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Javi's Pool Inc, La Puente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-puente/javi-s-pool-inc-la-puente/
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1002554 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1002554). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1002554 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1002554). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Socal Pools | Pool Contractor in Redondo Beach, CA | License #850090
 
-> CSLB license record for Socal Pools, Redondo Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Socal Pools, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redondo-beach/socal-pools-redondo-beach/
 
@@ -21,7 +21,7 @@ CSLB record: a disciplinary bond was on this license from February 25, 2014 to J
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 17, 2004 (21 years)  
+First licensed| November 17, 2004 (22 years)  
 License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -59,6 +59,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Cross Pool Pond Spa Restoration](https://capoolbuilders.com/company/california/redondo-beach/cross-pool-pond-spa-restoration-redondo-beach/) · license #693782
   * [Dynamic Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/redondo-beach/dynamic-pool-spa-construction-inc-redondo-beach/) · license #877737
+  * [MD Pool Rescue Inc](https://capoolbuilders.com/company/california/redondo-beach/md-pool-rescue-inc-redondo-beach/) · license #1164974
   * [Oceanside Pools Inc](https://capoolbuilders.com/company/california/redondo-beach/oceanside-pools-inc-redondo-beach/) · license #830499
 
 
@@ -83,4 +84,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #850090 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=850090). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #850090 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=850090). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Paradise Pools & Spas | Pool Contractor in Bakersfield, CA | License #767549
 
-> CSLB license record for Paradise Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Paradise Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/paradise-pools-spas-bakersfield/
 
@@ -57,9 +57,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Bakersfield
 
   * [Pool Tek Corporation](https://capoolbuilders.com/company/california/bakersfield/pool-tek-corporation-bakersfield/) · license #1007752
+  * [Primetime Pool Building](https://capoolbuilders.com/company/california/bakersfield/primetime-pool-building-bakersfield/) · license #1165233
   * [Prism Pools](https://capoolbuilders.com/company/california/bakersfield/prism-pools-bakersfield/) · license #658185
   * [Pyrenees Pool and Spa](https://capoolbuilders.com/company/california/bakersfield/pyrenees-pool-and-spa-bakersfield/) · license #943908
-  * [Rock Bottom Inc](https://capoolbuilders.com/company/california/bakersfield/rock-bottom-inc-bakersfield/) · license #646895
 
 
 
@@ -83,4 +83,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #767549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #767549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=767549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

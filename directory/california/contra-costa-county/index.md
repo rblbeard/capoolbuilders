@@ -1,4 +1,4 @@
-# Pool Builders in Contra Costa County (71 Licensed) | CA Pool Builders
+# Pool Builders in Contra Costa County (70 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Contra Costa County, California, by city, from CSLB records.
 
@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/contra-costa-county/
 
 # Pool Builders in Contra Costa County
 
-71 contractors with a C-53 Swimming Pool license list a Contra Costa County business address. 2 are suspended right now.
+70 contractors with a C-53 Swimming Pool license list a Contra Costa County business address. 1 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**71** licensed pool contractors
+**70** licensed pool contractors
 
 **69** active
 
-**2** suspended
+**1** suspended
 
 **9** city pages
 
@@ -119,10 +119,6 @@ License #1096971 · B, C-53 · licensed since 2022 · Corporation
 
 
 ### Richmond
-
-  * ### [Bay Area Koi Ponds LLC](https://capoolbuilders.com/company/california/richmond/bay-area-koi-ponds-llc-richmond/)Active
-
-License #1052682 · C-53 · licensed since 2019 · Limited Liability
 
   * ### [Diaz Marin Pool Services](https://capoolbuilders.com/company/california/richmond/diaz-marin-pool-services-richmond/)Active
 

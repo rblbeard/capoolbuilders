@@ -1,6 +1,6 @@
 # Naf Construction Inc | Pool Contractor in Yorba Linda, CA | License #1132854
 
-> CSLB license record for Naf Construction Inc, Yorba Linda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Naf Construction Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yorba-linda/naf-construction-inc-yorba-linda/
 
@@ -11,6 +11,8 @@ Source: https://capoolbuilders.com/company/california/yorba-linda/naf-constructi
 Pool contractor in Yorba Linda, Orange County · CSLB license #1132854 Suspended
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+License renewal is due February 28, 2027.
 
 License first issued February 10, 2025, less than two years ago.
 
@@ -29,7 +31,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gary Thomas Anderson** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Noah Allen Faryniarz** : Chief Executive Officer/President
 
 
 
@@ -62,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1132854 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132854). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1132854 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132854). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

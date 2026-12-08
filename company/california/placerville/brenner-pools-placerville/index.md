@@ -1,6 +1,6 @@
 # Brenner Pools | Pool Contractor in Placerville, CA | License #1087156
 
-> CSLB license record for Brenner Pools, Placerville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Brenner Pools, Placerville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/placerville/brenner-pools-placerville/
 
@@ -29,7 +29,7 @@ Phone on file| (916) 529-9528
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Zachary Harris Brenner** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -51,4 +51,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1087156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1087156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

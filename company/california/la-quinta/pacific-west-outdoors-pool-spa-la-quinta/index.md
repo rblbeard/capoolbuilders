@@ -1,6 +1,6 @@
 # Pacific West Outdoors Pool & Spa | Pool Contractor in La Quinta, CA | License #1135413
 
-> CSLB license record for Pacific West Outdoors Pool & Spa, La Quinta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific West Outdoors Pool & Spa, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-quinta/pacific-west-outdoors-pool-spa-la-quinta/
 
@@ -33,7 +33,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Patrick Edward Whitcomb** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1135413 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135413). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1135413 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135413). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

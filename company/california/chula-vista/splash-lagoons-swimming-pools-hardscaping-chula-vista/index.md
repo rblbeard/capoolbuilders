@@ -1,6 +1,6 @@
 # Splash Lagoons Swimming Pools & Hardscaping | Pool Contractor in Chula Vista, CA | License #1074001
 
-> CSLB license record for Splash Lagoons Swimming Pools & Hardscaping, Chula Vista: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Splash Lagoons Swimming Pools & Hardscaping, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/chula-vista/splash-lagoons-swimming-pools-hardscaping-chula-vista/
 
@@ -25,7 +25,9 @@ Phone on file| (619) 207-4692
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Blanca Estela Quintana** : Chief Executive Officer/President
+  * **Juan Carlos Daykin** : Qualifier (RMO) (B General Building)
+  * **Axel Santos** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1074001 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074001). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1074001 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1074001). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

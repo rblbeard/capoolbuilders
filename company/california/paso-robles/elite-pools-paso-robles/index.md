@@ -1,6 +1,6 @@
 # Elite Pools | Pool Contractor in Paso Robles, CA | License #1137437
 
-> CSLB license record for Elite Pools, Paso Robles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elite Pools, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paso-robles/elite-pools-paso-robles/
 
@@ -25,7 +25,7 @@ Phone on file| (805) 975-4422
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adrian Villalobos** : Sole Owner (C-53 Swimming Pool); Sole Owner (C-8)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1137437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1137437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1137437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1137437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

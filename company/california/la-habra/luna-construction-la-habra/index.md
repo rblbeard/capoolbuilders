@@ -1,6 +1,6 @@
 # Luna Construction | Pool Contractor in La Habra, CA | License #772332
 
-> CSLB license record for Luna Construction, La Habra: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Luna Construction, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-habra/luna-construction-la-habra/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 7, 1999 (26 years)  
+First licensed| December 7, 1999 (27 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance,   
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #772332 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772332). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #772332 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772332). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

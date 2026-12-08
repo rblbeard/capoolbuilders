@@ -1,6 +1,6 @@
 # Sequoia Pools and Masonry Inc | Pool Contractor in Sherman Oaks, CA | License #1088959
 
-> CSLB license record for Sequoia Pools and Masonry Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sequoia Pools and Masonry Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/sequoia-pools-and-masonry-inc-sherman-oaks/
 
@@ -25,7 +25,8 @@ Phone on file| (818) 665-6699
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jiro Badalyan** : Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (C-29 Masonry)
+  * **Itay Zeltser** : Chief Executive Officer/President
 
 
 
@@ -34,7 +35,7 @@ Phone on file| (818) 665-6699
   * [Spectrum Pool Care](https://capoolbuilders.com/company/california/sherman-oaks/spectrum-pool-care-sherman-oaks/) · license #873353
   * [Supreme Pools La](https://capoolbuilders.com/company/california/sherman-oaks/supreme-pools-la-sherman-oaks/) · license #1154336
   * [Tidal Pools](https://capoolbuilders.com/company/california/sherman-oaks/tidal-pools-sherman-oaks/) · license #1046519 · suspended
-  * [Timeless Builds](https://capoolbuilders.com/company/california/sherman-oaks/timeless-builds-sherman-oaks/) · license #1064933 · suspended
+  * [Uv Construction & Development](https://capoolbuilders.com/company/california/sherman-oaks/uv-construction-development-sherman-oaks/) · license #1107961
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1088959 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088959). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1088959 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088959). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Ponce Pool Plaster | Pool Contractor in Antelope, CA | License #1158135
 
-> CSLB license record for Ponce Pool Plaster, Antelope: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ponce Pool Plaster, Antelope: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/antelope/ponce-pool-plaster-antelope/
 
@@ -29,7 +29,7 @@ Phone on file| (916) 547-4993
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Netzahualcoyotl Ponce** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1158135 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1158135). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1158135 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1158135). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

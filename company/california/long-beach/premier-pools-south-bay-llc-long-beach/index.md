@@ -1,6 +1,6 @@
 # Premier Pools South Bay LLC | Pool Contractor in Long Beach, CA | License #1130814
 
-> CSLB license record for Premier Pools South Bay LLC, Long Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Premier Pools South Bay LLC, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/long-beach/premier-pools-south-bay-llc-long-beach/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/long-beach/premier-pools-s
 # Premier Pools South Bay LLC
 
 Pool contractor in Long Beach, Los Angeles County · CSLB license #1130814 Active
-
-License renewal is due December 31, 2026.
 
 License first issued December 23, 2024, less than two years ago.
 
@@ -22,14 +20,15 @@ Business type| Limited Liability
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 23, 2024 (1 year)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 10, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 10, 2027  
 Phone on file| (949) 637-8101  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Reed Victor Hartzog** : LLC Manager
+  * **Blake Evyn Swanson** : Qualifier (RME) (C-53 Swimming Pool)
 
 
 
@@ -62,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1130814 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1130814). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1130814 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1130814). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Hurley's Pool & Spa | Pool Contractor in Lancaster, CA | License #887260
 
-> CSLB license record for Hurley's Pool & Spa, Lancaster: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hurley's Pool & Spa, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lancaster/hurley-s-pool-spa-lancaster/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/lancaster/hurley-s-pool-sp
 # Hurley's Pool & Spa
 
 Pool contractor in Lancaster, Los Angeles County · CSLB license #887260 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 14, 2006 (20 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (661) 265-7795  
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #887260 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=887260). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #887260 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=887260). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

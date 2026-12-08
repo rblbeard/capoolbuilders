@@ -1,6 +1,6 @@
-# Pool Builders in Valley Center, CA (4 Licensed) | CA Pool Builders
+# Pool Builders in Valley Center, CA (3 Licensed) | CA Pool Builders
 
-> 4 licensed C-53 pool contractors in Valley Center, California, with license status, bond and workers' comp from CSLB records.
+> 3 licensed C-53 pool contractors in Valley Center, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/valley-center/
 
@@ -8,17 +8,15 @@ Source: https://capoolbuilders.com/directory/california/valley-center/
 
 # Pool Builders in Valley Center, CA
 
-4 contractors with a CSLB C-53 Swimming Pool license list a business address in Valley Center (San Diego County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+3 contractors with a CSLB C-53 Swimming Pool license list a business address in Valley Center (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Valley Center at a glance.** 3 of 4 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 32 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Valley Center at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 32 years; 2 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-  * ### [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/)Suspended
+  * ### [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/)Active
 
 License #1028468 · C-27, C-53 · licensed since 2017 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Poolworks Design Inc](https://capoolbuilders.com/company/california/valley-center/poolworks-design-inc-valley-center/)Active
 
@@ -29,12 +27,6 @@ License #597631 · C-53 · licensed since 1990 · Corporation
 License #689730 · C-53, D-35 · licensed since 1994 · Corporation
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-  * ### [Valley Center Pools](https://capoolbuilders.com/company/california/valley-center/valley-center-pools-valley-center/)Suspended
-
-License #788086 · C-53 · licensed since 2000 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -57,4 +49,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Blue Legacy Pools LLC | Pool Contractor in La Quinta, CA | License #1156469
 
-> CSLB license record for Blue Legacy Pools LLC, La Quinta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Legacy Pools LLC, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-quinta/blue-legacy-pools-llc-la-quinta/
 
@@ -29,7 +29,7 @@ Phone on file| (760) 219-9208
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Holguin Francisco Mascorro** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -37,7 +37,7 @@ Phone on file| (760) 219-9208
 
   * [Competitive West Pool Construction](https://capoolbuilders.com/company/california/la-quinta/competitive-west-pool-construction-la-quinta/) · license #916827 · suspended
   * [Competitive West Pool Construction Inc](https://capoolbuilders.com/company/california/la-quinta/competitive-west-pool-construction-inc-la-quinta/) · license #1010403 · suspended
-  * [Garza Concepts](https://capoolbuilders.com/company/california/la-quinta/garza-concepts-la-quinta/) · license #1050039
+  * [Garza Concepts](https://capoolbuilders.com/company/california/la-quinta/garza-concepts-la-quinta/) · license #1050039 · suspended
   * [Geeson Pools](https://capoolbuilders.com/company/california/la-quinta/geeson-pools-la-quinta/) · license #963116
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1156469 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1156469). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1156469 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1156469). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

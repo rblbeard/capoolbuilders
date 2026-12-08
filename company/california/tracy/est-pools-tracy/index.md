@@ -1,6 +1,6 @@
 # Est Pools | Pool Contractor in Tracy, CA | License #1154984
 
-> CSLB license record for Est Pools, Tracy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Est Pools, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tracy/est-pools-tracy/
 
@@ -29,13 +29,13 @@ Phone on file| (925) 321-8271
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Silvestre Gustavo Guadalupe Estrada** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Tracy
 
-  * [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/) · license #1059044
+  * [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/) · license #1059044 · suspended
   * [Jalisco Pool Plumbing](https://capoolbuilders.com/company/california/tracy/jalisco-pool-plumbing-tracy/) · license #1142851
   * [KB Pool Remodeling](https://capoolbuilders.com/company/california/tracy/kb-pool-remodeling-tracy/) · license #1079704
   * [Liams Pools Plastering](https://capoolbuilders.com/company/california/tracy/liams-pools-plastering-tracy/) · license #1158230
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1154984 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154984). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1154984 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154984). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

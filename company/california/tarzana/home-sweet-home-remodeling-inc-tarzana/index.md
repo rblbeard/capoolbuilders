@@ -1,6 +1,6 @@
 # Home Sweet Home Remodeling Inc | Pool Contractor in Tarzana, CA | License #1073895
 
-> CSLB license record for Home Sweet Home Remodeling Inc, Tarzana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Home Sweet Home Remodeling Inc, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tarzana/home-sweet-home-remodeling-inc-tarzana/
 
@@ -25,7 +25,7 @@ Phone on file| (818) 573-7081
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Roy Kipper** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-27 Landscaping)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1073895 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1073895). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1073895 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1073895). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

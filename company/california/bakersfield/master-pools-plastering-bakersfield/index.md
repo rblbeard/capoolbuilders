@@ -1,6 +1,6 @@
 # Master Pools Plastering | Pool Contractor in Bakersfield, CA | License #1105985
 
-> CSLB license record for Master Pools Plastering, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Master Pools Plastering, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/master-pools-plastering-bakersfield/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ambriz Edgar Burgos** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -54,7 +54,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Melo's Pools LLC](https://capoolbuilders.com/company/california/bakersfield/melo-s-pools-llc-bakersfield/) · license #1163678
   * [Mitchell Kari Michele](https://capoolbuilders.com/company/california/bakersfield/mitchell-kari-michele-bakersfield/) · license #678342
-  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491
+  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491 · suspended
   * [Monji Landscape Companies](https://capoolbuilders.com/company/california/bakersfield/monji-landscape-companies-bakersfield/) · license #525512
 
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1105985 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1105985). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1105985 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1105985). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

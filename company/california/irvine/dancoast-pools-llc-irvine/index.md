@@ -1,6 +1,6 @@
 # Dancoast Pools LLC | Pool Contractor in Irvine, CA | License #1110376
 
-> CSLB license record for Dancoast Pools LLC, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dancoast Pools LLC, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/dancoast-pools-llc-irvine/
 
@@ -31,7 +31,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Daniel Michael Dressendorfer** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Chrisine Patronite Dressendorfer** : LLC Member
 
 
 
@@ -64,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1110376 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1110376). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1110376 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1110376). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

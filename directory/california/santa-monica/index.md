@@ -1,6 +1,6 @@
-# Pool Builders in Santa Monica, CA (4 Licensed) | CA Pool Builders
+# Pool Builders in Santa Monica, CA (3 Licensed) | CA Pool Builders
 
-> 4 licensed C-53 pool contractors in Santa Monica, California, with license status, bond and workers' comp from CSLB records.
+> 3 licensed C-53 pool contractors in Santa Monica, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/santa-monica/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/santa-monica/
 
 # Pool Builders in Santa Monica, CA
 
-4 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Monica (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+3 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Monica (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Monica at a glance.** 3 of 4 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 2 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Monica at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 1 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Biglar Pool Cleaning Services and Repair Inc](https://capoolbuilders.com/company/california/santa-monica/biglar-pool-cleaning-services-and-repair-inc-santa-monica/)Active
 
@@ -25,10 +25,6 @@ License #986600 · C-27, C-53 · licensed since 2013 · Corporation
   * ### [Waterstone Pools Corp](https://capoolbuilders.com/company/california/santa-monica/waterstone-pools-corp-santa-monica/)Active
 
 License #1095680 · C-53 · licensed since 2022 · Corporation
-
-  * ### [Westcoast Design Works Pools and Spas](https://capoolbuilders.com/company/california/santa-monica/westcoast-design-works-pools-and-spas-santa-monica/)Active
-
-License #815179 · C-36, C-53 · licensed since 2002 · Sole Owner
 
 
 
@@ -51,4 +47,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

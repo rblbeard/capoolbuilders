@@ -1,6 +1,6 @@
 # Walker Pools Incorporated | Pool Contractor in Moorpark, CA | License #300051
 
-> CSLB license record for Walker Pools Incorporated, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Walker Pools Incorporated, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/walker-pools-incorporated-moorpark/
 
@@ -34,9 +34,9 @@ Phone on file| (805) 501-4587
 ## Other pool builders in Moorpark
 
   * [Waterline Pool Services Inc](https://capoolbuilders.com/company/california/moorpark/waterline-pool-services-inc-moorpark/) · license #848691
-  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029
-  * [Enbody Custom Pool Construction](https://capoolbuilders.com/company/california/moorpark/enbody-custom-pool-construction-moorpark/) · license #501825 · suspended
+  * [Aquastructure](https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/) · license #1040029 · suspended
   * [Hansen Waterscapes Inc](https://capoolbuilders.com/company/california/moorpark/hansen-waterscapes-inc-moorpark/) · license #958067
+  * [JJC Building Contractor](https://capoolbuilders.com/company/california/moorpark/jjc-building-contractor-moorpark/) · license #1085619
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #300051 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=300051). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #300051 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=300051). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

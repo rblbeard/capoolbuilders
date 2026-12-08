@@ -1,6 +1,6 @@
 # California Pool Masters | Pool Contractor in Palm Desert, CA | License #979450
 
-> CSLB license record for California Pool Masters, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for California Pool Masters, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/california-pool-masters-palm-desert/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/palm-desert/california-poo
 # California Pool Masters
 
 Pool contractor in Palm Desert, Riverside County · CSLB license #979450 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 15, 2012 (13 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 275-9779  
@@ -83,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #979450 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=979450). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #979450 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=979450). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

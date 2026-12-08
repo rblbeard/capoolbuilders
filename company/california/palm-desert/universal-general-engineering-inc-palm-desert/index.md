@@ -1,6 +1,6 @@
 # Universal General & Engineering Inc | Pool Contractor in Palm Desert, CA | License #998909
 
-> CSLB license record for Universal General & Engineering Inc, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Universal General & Engineering Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/universal-general-engineering-inc-palm-desert/
 
@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-8, C-29 Masonry, C-35 Lathing and Plastering, C-53 Swimming Pool  
-First licensed| December 1, 2014 (11 years)  
+First licensed| December 1, 2014 (12 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Benchmark Insurance Company, through February 15, 2027  
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #998909 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=998909). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #998909 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=998909). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

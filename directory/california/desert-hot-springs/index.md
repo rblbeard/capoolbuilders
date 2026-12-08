@@ -8,15 +8,19 @@ Source: https://capoolbuilders.com/directory/california/desert-hot-springs/
 
 # Pool Builders in Desert Hot Springs, CA
 
-12 contractors with a CSLB C-53 Swimming Pool license list a business address in Desert Hot Springs (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Desert Hot Springs (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Desert Hot Springs at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 4 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Blue Laguna Pools & Spas](https://capoolbuilders.com/company/california/desert-hot-springs/blue-laguna-pools-spas-desert-hot-springs/)Active
 
 License #1149393 · C-53 · licensed since 2026 · Corporation
+
+  * ### [Boyle David](https://capoolbuilders.com/company/california/desert-hot-springs/boyle-david-desert-hot-springs/)Active
+
+License #997307 · C-53 · licensed since 2014 · Sole Owner
 
   * ### [Creative Ocean Blue Pool & Spa Inc](https://capoolbuilders.com/company/california/desert-hot-springs/creative-ocean-blue-pool-spa-inc-desert-hot-springs/)Active
 
@@ -58,12 +62,6 @@ License #1103607 · C-53 · licensed since 2023 · Corporation
 
 License #1116116 · C-53 · licensed since 2024 · Partnership
 
-  * ### [Sand Castle Pools and Spa](https://capoolbuilders.com/company/california/desert-hot-springs/sand-castle-pools-and-spa-desert-hot-springs/)Suspended
-
-License #954919 · C-53 · licensed since 2010 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
 
 
 
@@ -85,4 +83,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Horusicky Michael LLC | Pool Contractor in Rancho Palos Verdes, CA | License #1113118
 
-> CSLB license record for Horusicky Michael LLC, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Horusicky Michael LLC, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-palos-verdes/horusicky-michael-llc-rancho-palos-verdes/
 
@@ -21,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 27, 2023 (2 years)  
+First licensed| November 27, 2023 (3 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -29,7 +29,9 @@ Phone on file| (310) 938-9489
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Michael JR Horusicky** : LLC Manager
+  * **Michael Partrick Horusicky** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Laura Horusicky** : LLC Manager
 
 
 
@@ -59,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1113118 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1113118). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1113118 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1113118). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Casillas Pool and Spa Inc | Pool Contractor in La Habra, CA | License #1098319
 
-> CSLB license record for Casillas Pool and Spa Inc, La Habra: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Casillas Pool and Spa Inc, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-habra/casillas-pool-and-spa-inc-la-habra/
 
@@ -27,7 +27,8 @@ Phone on file| (562) 843-4517
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rafael Casillas** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Maria De La Paz Casillas** : Officer
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1098319 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098319). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1098319 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098319). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

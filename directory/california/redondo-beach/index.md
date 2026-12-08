@@ -1,6 +1,6 @@
-# Pool Builders in Redondo Beach, CA (4 Licensed) | CA Pool Builders
+# Pool Builders in Redondo Beach, CA (5 Licensed) | CA Pool Builders
 
-> 4 licensed C-53 pool contractors in Redondo Beach, California, with license status, bond and workers' comp from CSLB records.
+> 5 licensed C-53 pool contractors in Redondo Beach, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/redondo-beach/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/redondo-beach/
 
 # Pool Builders in Redondo Beach, CA
 
-4 contractors with a CSLB C-53 Swimming Pool license list a business address in Redondo Beach (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+5 contractors with a CSLB C-53 Swimming Pool license list a business address in Redondo Beach (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Redondo Beach at a glance.** 2 of 4 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Redondo Beach at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Cross Pool Pond Spa Restoration](https://capoolbuilders.com/company/california/redondo-beach/cross-pool-pond-spa-restoration-redondo-beach/)Active
 
@@ -21,6 +21,10 @@ License #693782 · B, C-53 · licensed since 1994 · Sole Owner
   * ### [Dynamic Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/redondo-beach/dynamic-pool-spa-construction-inc-redondo-beach/)Active
 
 License #877737 · C-53 · licensed since 2006 · Corporation
+
+  * ### [MD Pool Rescue Inc](https://capoolbuilders.com/company/california/redondo-beach/md-pool-rescue-inc-redondo-beach/)Active
+
+License #1164974 · C-53 · licensed since 2026 · Corporation
 
   * ### [Oceanside Pools Inc](https://capoolbuilders.com/company/california/redondo-beach/oceanside-pools-inc-redondo-beach/)Active
 
@@ -51,4 +55,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

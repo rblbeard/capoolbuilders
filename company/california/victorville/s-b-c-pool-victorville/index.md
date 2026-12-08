@@ -1,6 +1,6 @@
 # S B C Pool | Pool Contractor in Victorville, CA | License #933027
 
-> CSLB license record for S B C Pool, Victorville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for S B C Pool, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/victorville/s-b-c-pool-victorville/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/victorville/s-b-c-pool-vic
 
 Pool contractor in Victorville, San Bernardino County · CSLB license #933027 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -48,7 +48,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [W & W Pool & Spas Inc](https://capoolbuilders.com/company/california/victorville/w-w-pool-spas-inc-victorville/) · license #1036943
   * [Custom Mojave Pools Inc](https://capoolbuilders.com/company/california/victorville/custom-mojave-pools-inc-victorville/) · license #741360
   * [Elevated Pool Concepts](https://capoolbuilders.com/company/california/victorville/elevated-pool-concepts-victorville/) · license #1094567
-  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611 · suspended
+  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611
 
 
 
@@ -72,4 +72,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #933027 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=933027). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #933027 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=933027). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

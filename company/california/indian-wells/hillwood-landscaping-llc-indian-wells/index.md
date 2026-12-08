@@ -1,6 +1,6 @@
 # Hillwood Landscaping LLC | Pool Contractor in Indian Wells, CA | License #1145873
 
-> CSLB license record for Hillwood Landscaping LLC, Indian Wells: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hillwood Landscaping LLC, Indian Wells: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indian-wells/hillwood-landscaping-llc-indian-wells/
 
@@ -25,7 +25,7 @@ Phone on file| (760) 399-0365
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Richard Charles Hilliard** : Qualifier (RMM) (B General Building); Qualifier (RMM) (C-27 Landscaping); Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1145873 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1145873). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1145873 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1145873). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Spectrum Pool Care | Pool Contractor in Sherman Oaks, CA | License #873353
 
-> CSLB license record for Spectrum Pool Care, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Spectrum Pool Care, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/spectrum-pool-care-sherman-oaks/
 
@@ -51,8 +51,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Supreme Pools La](https://capoolbuilders.com/company/california/sherman-oaks/supreme-pools-la-sherman-oaks/) · license #1154336
   * [Tidal Pools](https://capoolbuilders.com/company/california/sherman-oaks/tidal-pools-sherman-oaks/) · license #1046519 · suspended
-  * [Timeless Builds](https://capoolbuilders.com/company/california/sherman-oaks/timeless-builds-sherman-oaks/) · license #1064933 · suspended
-  * [Timeless Builds Inc](https://capoolbuilders.com/company/california/sherman-oaks/timeless-builds-inc-sherman-oaks/) · license #1128960 · suspended
+  * [Uv Construction & Development](https://capoolbuilders.com/company/california/sherman-oaks/uv-construction-development-sherman-oaks/) · license #1107961
+  * [Wild Oak Construction](https://capoolbuilders.com/company/california/sherman-oaks/wild-oak-construction-sherman-oaks/) · license #1146494
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #873353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=873353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #873353 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=873353). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

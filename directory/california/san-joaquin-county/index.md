@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/san-joaquin-county/
 
 # Pool Builders in San Joaquin County
 
-42 contractors with a C-53 Swimming Pool license list a San Joaquin County business address. 1 are suspended right now.
+42 contractors with a C-53 Swimming Pool license list a San Joaquin County business address. 3 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **42** licensed pool contractors
 
-**41** active
+**39** active
 
-**1** suspended
+**3** suspended
 
 **6** city pages
 

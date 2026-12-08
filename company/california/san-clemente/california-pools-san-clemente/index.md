@@ -1,6 +1,6 @@
 # California Pools | Pool Contractor in San Clemente, CA | License #1054738
 
-> CSLB license record for California Pools, San Clemente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for California Pools, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente/
 
@@ -25,16 +25,16 @@ Phone on file| (949) 378-6308
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ryan Dean Vaughn** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in San Clemente
 
+  * [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente-1165324/) · license #1165324
   * [Living Waters Designs](https://capoolbuilders.com/company/california/san-clemente/living-waters-designs-san-clemente/) · license #809789
   * [Monaco Luxury Pools](https://capoolbuilders.com/company/california/san-clemente/monaco-luxury-pools-san-clemente/) · license #922992
   * [Oakbrook Landscape and Pool Construction Inc](https://capoolbuilders.com/company/california/san-clemente/oakbrook-landscape-and-pool-construction-inc-san-clemente/) · license #899481
-  * [Pool Specs](https://capoolbuilders.com/company/california/san-clemente/pool-specs-san-clemente/) · license #1154370
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1054738 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1054738). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1054738 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1054738). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # PG Pools & Construction Corp | Pool Contractor in Pacoima, CA | License #1147872
 
-> CSLB license record for PG Pools & Construction Corp, Pacoima: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for PG Pools & Construction Corp, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pacoima/pg-pools-construction-corp-pacoima/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 400-4590
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Pedro Gonzalez** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Pedro Ivan Gonzalez** : Officer
 
 
 
@@ -35,8 +36,8 @@ Phone on file| (818) 400-4590
 
   * [Pedro Gonzalez Pools & Construction](https://capoolbuilders.com/company/california/pacoima/pedro-gonzalez-pools-construction-pacoima/) · license #1058560
   * [Plascencia Pools & Landscaping](https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/) · license #790546
-  * [R and D Pools](https://capoolbuilders.com/company/california/pacoima/r-and-d-pools-pacoima/) · license #1129186
   * [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/) · license #1125769
+  * [S C Pool Plastering](https://capoolbuilders.com/company/california/pacoima/s-c-pool-plastering-pacoima/) · license #1056854
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1147872 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147872). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1147872 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147872). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

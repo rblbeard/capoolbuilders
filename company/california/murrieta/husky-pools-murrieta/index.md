@@ -1,6 +1,6 @@
 # Husky Pools | Pool Contractor in Murrieta, CA | License #1067431
 
-> CSLB license record for Husky Pools, Murrieta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Husky Pools, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/murrieta/husky-pools-murrieta/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jeffrey Joseph Bal** : Qualifier (RMO), CEO/President (D-06 Concrete Related Services); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1067431 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1067431). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1067431 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1067431). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

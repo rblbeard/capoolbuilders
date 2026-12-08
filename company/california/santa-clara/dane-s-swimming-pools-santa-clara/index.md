@@ -1,6 +1,6 @@
 # Dane's Swimming Pools | Pool Contractor in Santa Clara, CA | License #791311
 
-> CSLB license record for Dane's Swimming Pools, Santa Clara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dane's Swimming Pools, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clara/dane-s-swimming-pools-santa-clara/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/santa-clara/dane-s-swimmin
 # Dane's Swimming Pools
 
 Pool contractor in Santa Clara, Santa Clara County · CSLB license #791311 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -50,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Santa Clara
 
   * [Canderle Pools Inc](https://capoolbuilders.com/company/california/santa-clara/canderle-pools-inc-santa-clara/) · license #575404
-  * [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/) · license #900603 · suspended
+  * [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/) · license #900603
 
 
 
@@ -74,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #791311 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=791311). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #791311 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=791311). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

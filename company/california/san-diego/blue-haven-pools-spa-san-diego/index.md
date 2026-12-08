@@ -1,6 +1,6 @@
 # Blue Haven Pools & Spa | Pool Contractor in San Diego, CA | License #1011748
 
-> CSLB license record for Blue Haven Pools & Spa, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Haven Pools & Spa, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/blue-haven-pools-spa-san-diego/
 
@@ -55,7 +55,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in San Diego
 
   * [C E Pools Inc](https://capoolbuilders.com/company/california/san-diego/c-e-pools-inc-san-diego/) · license #1106707
-  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904
+  * [Cali Artistic Pools & Spa Inc](https://capoolbuilders.com/company/california/san-diego/cali-artistic-pools-spa-inc-san-diego/) · license #1146904 · suspended
   * [Cascade Pool's & Spa's](https://capoolbuilders.com/company/california/san-diego/cascade-pool-s-spa-s-san-diego/) · license #774207
   * [Cherry Pool Services Inc](https://capoolbuilders.com/company/california/san-diego/cherry-pool-services-inc-san-diego/) · license #1054690
 
@@ -81,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1011748 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1011748). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1011748 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1011748). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # H2o Pool & Spa Inc | Pool Contractor in Rancho Cucamonga, CA | License #1145615
 
-> CSLB license record for H2o Pool & Spa Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for H2o Pool & Spa Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/h2o-pool-spa-inc-rancho-cucamonga/
 
@@ -29,7 +29,7 @@ Phone on file| (909) 401-0302
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gonzalez Heder Ortiz** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -37,7 +37,7 @@ Phone on file| (909) 401-0302
 
   * [J & A Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/j-a-pool-spa-construction-inc-rancho-cucamonga/) · license #918291
   * [Macbet Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/macbet-pools-inc-rancho-cucamonga/) · license #997004
-  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269 · suspended
+  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269
   * [Modern Paving Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/modern-paving-inc-rancho-cucamonga/) · license #621339
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1145615 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1145615). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1145615 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1145615). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Artech Construction | Pool Contractor in Los Angeles, CA | License #848955
 
-> CSLB license record for Artech Construction, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Artech Construction, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/artech-construction-los-angeles/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| October 27, 2004 (22 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Service American Indemnity Company, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 1, 2027  
 Phone on file| (310) 926-9998  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #848955 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848955). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #848955 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=848955). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

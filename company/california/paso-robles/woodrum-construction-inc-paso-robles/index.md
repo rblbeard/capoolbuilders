@@ -1,6 +1,6 @@
 # Woodrum Construction Inc | Pool Contractor in Paso Robles, CA | License #1114466
 
-> CSLB license record for Woodrum Construction Inc, Paso Robles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Woodrum Construction Inc, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paso-robles/woodrum-construction-inc-paso-robles/
 
@@ -25,7 +25,8 @@ Phone on file| (805) 610-7990
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Chad Michael Woodrum** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Teri Lynn Flynn** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1114466 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114466). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1114466 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114466). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

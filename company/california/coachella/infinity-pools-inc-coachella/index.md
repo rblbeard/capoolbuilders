@@ -1,6 +1,6 @@
 # Infinity Pools Inc | Pool Contractor in Coachella, CA | License #1032301
 
-> CSLB license record for Infinity Pools Inc, Coachella: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Infinity Pools Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/coachella/infinity-pools-inc-coachella/
 
@@ -27,16 +27,21 @@ Phone on file| (760) 404-7625
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Maria Elena Leon** : Officer
+  * **Christopher Leon** : Officer
+  * **Leonardo Leon** : Officer
+  * **Omar Francisco Leon** : Officer
+  * **Jorge JR Rodriguez** : Officer
+  * **Jose Francisco Leon** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Coachella
 
   * [Pool & Spa Creations Inc](https://capoolbuilders.com/company/california/coachella/pool-spa-creations-inc-coachella/) · license #1151266
-  * [Rostrata Outdoors Pools & Spas](https://capoolbuilders.com/company/california/coachella/rostrata-outdoors-pools-spas-coachella/) · license #1160155
   * [Torres Landscape](https://capoolbuilders.com/company/california/coachella/torres-landscape-coachella/) · license #1065618
   * [Valley Pool Pros Excavation Inc](https://capoolbuilders.com/company/california/coachella/valley-pool-pros-excavation-inc-coachella/) · license #1046827
+  * [Aguilar Jeffrey](https://capoolbuilders.com/company/california/coachella/aguilar-jeffrey-coachella/) · license #1076188
 
 
 
@@ -60,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1032301 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032301). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1032301 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032301). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

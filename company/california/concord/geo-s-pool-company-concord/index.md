@@ -1,6 +1,6 @@
 # Geo's Pool Company | Pool Contractor in Concord, CA | License #1121687
 
-> CSLB license record for Geo's Pool Company, Concord: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Geo's Pool Company, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/concord/geo-s-pool-company-concord/
 
@@ -29,13 +29,13 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Garcia Jaime Geovanny Vasquez** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Concord
 
-  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549 · suspended
+  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549
   * [King's Pools](https://capoolbuilders.com/company/california/concord/king-s-pools-concord/) · license #819412
   * [Lincoln Aquatics](https://capoolbuilders.com/company/california/concord/lincoln-aquatics-concord/) · license #1030530
   * [Skim N Dip LLC](https://capoolbuilders.com/company/california/concord/skim-n-dip-llc-concord/) · license #1072978
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1121687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1121687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1121687 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1121687). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

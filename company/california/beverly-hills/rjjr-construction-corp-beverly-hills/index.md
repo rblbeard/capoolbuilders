@@ -1,6 +1,6 @@
 # Rjjr Construction Corp | Pool Contractor in Beverly Hills, CA | License #607002
 
-> CSLB license record for Rjjr Construction Corp, Beverly Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rjjr Construction Corp, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/beverly-hills/rjjr-construction-corp-beverly-hills/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| November 21, 1990 (35 years)  
+First licensed| November 21, 1990 (36 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -33,8 +33,8 @@ Phone on file| (949) 375-8618
 
   * [Roozbeh Inc](https://capoolbuilders.com/company/california/beverly-hills/roozbeh-inc-beverly-hills/) · license #1041899
   * [Sunset Built Inc](https://capoolbuilders.com/company/california/beverly-hills/sunset-built-inc-beverly-hills/) · license #1005054
+  * [Babcock Designs & Development International Inc](https://capoolbuilders.com/company/california/beverly-hills/babcock-designs-development-international-inc-beverly-hills/) · license #1164747
   * [Castle Rock Designs Inc](https://capoolbuilders.com/company/california/beverly-hills/castle-rock-designs-inc-beverly-hills/) · license #925052
-  * [Ceilbright Services Inc](https://capoolbuilders.com/company/california/beverly-hills/ceilbright-services-inc-beverly-hills/) · license #957706
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #607002 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=607002). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #607002 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=607002). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tuolumne-county/
 
 2 contractors with a C-53 Swimming Pool license list a Tuolumne County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **2** licensed pool contractors
 

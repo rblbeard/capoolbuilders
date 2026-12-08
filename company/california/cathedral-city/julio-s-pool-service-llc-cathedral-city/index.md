@@ -1,6 +1,6 @@
 # Julio's Pool Service LLC | Pool Contractor in Cathedral City, CA | License #1142244
 
-> CSLB license record for Julio's Pool Service LLC, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Julio's Pool Service LLC, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/julio-s-pool-service-llc-cathedral-city/
 
@@ -29,7 +29,10 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Robert Lawrence Bambusch** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Jose Alberto Rivera** : LLC Manager
+  * **Julio Exequiel Vargas** : LLC Manager
+  * **Jenifer Moscoco** : LLC Manager
 
 
 
@@ -54,7 +57,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Cathedral City
 
   * [Kindel Eric Pools](https://capoolbuilders.com/company/california/cathedral-city/kindel-eric-pools-cathedral-city/) · license #1045374
-  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109 · suspended
+  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109
   * [Living Water Pool Care Inc](https://capoolbuilders.com/company/california/cathedral-city/living-water-pool-care-inc-cathedral-city/) · license #1090935
   * [Lux Oasis Pool Construction](https://capoolbuilders.com/company/california/cathedral-city/lux-oasis-pool-construction-cathedral-city/) · license #1149979
 
@@ -80,4 +83,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1142244 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142244). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1142244 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142244). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

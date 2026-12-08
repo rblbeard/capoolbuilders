@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/ceres/
 
 **Ceres at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Custom Pools & Remodeling](https://capoolbuilders.com/company/california/ceres/custom-pools-remodeling-ceres/)Active
 
@@ -65,4 +65,4 @@ More builders nearby: [all of Stanislaus County](https://capoolbuilders.com/dire
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

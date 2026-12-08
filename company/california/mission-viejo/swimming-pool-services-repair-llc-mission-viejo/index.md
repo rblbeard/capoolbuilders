@@ -1,6 +1,6 @@
 # Swimming Pool Services & Repair LLC | Pool Contractor in Mission Viejo, CA | License #1056393
 
-> CSLB license record for Swimming Pool Services & Repair LLC, Mission Viejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Swimming Pool Services & Repair LLC, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-viejo/swimming-pool-services-repair-llc-mission-viejo/
 
@@ -25,16 +25,17 @@ Phone on file| (949) 496-6871
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mitchell Edward Schultz** : LLC Manager
+  * **Bruce William Nosbusch** : Qualifier (RMM) (C-53 Swimming Pool); Qualifier (RMM) (D-35 Pool and Spa Maintenance)
 
 
 
 ## Other pool builders in Mission Viejo
 
+  * [Trueline Shotcrete Inc](https://capoolbuilders.com/company/california/mission-viejo/trueline-shotcrete-inc-mission-viejo/) · license #1164338
   * [V I P Construction](https://capoolbuilders.com/company/california/mission-viejo/v-i-p-construction-mission-viejo/) · license #664861
   * [Vagi Development Inc](https://capoolbuilders.com/company/california/mission-viejo/vagi-development-inc-mission-viejo/) · license #712113
   * [Blue Pacific Pools](https://capoolbuilders.com/company/california/mission-viejo/blue-pacific-pools-mission-viejo/) · license #923454
-  * [Budget Pools](https://capoolbuilders.com/company/california/mission-viejo/budget-pools-mission-viejo/) · license #661552
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1056393 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1056393). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1056393 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1056393). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

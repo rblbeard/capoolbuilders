@@ -1,6 +1,6 @@
 # True Quality Pools Inc | Pool Contractor in Sacramento, CA | License #1047440
 
-> CSLB license record for True Quality Pools Inc, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for True Quality Pools Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/true-quality-pools-inc-sacramento/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 3, 2018 (7 years)  
+First licensed| December 3, 2018 (8 years)  
 License expires| August 31, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Ohio Security Insurance Company, through May 1, 2027  
@@ -25,7 +25,7 @@ Phone on file| (916) 752-2973
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Renee JR Estrada** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1047440 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047440). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1047440 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047440). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

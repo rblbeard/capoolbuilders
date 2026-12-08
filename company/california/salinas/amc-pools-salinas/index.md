@@ -1,6 +1,6 @@
 # Amc Pools | Pool Contractor in Salinas, CA | License #1031117
 
-> CSLB license record for Amc Pools, Salinas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Amc Pools, Salinas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/salinas/amc-pools-salinas/
 
@@ -25,7 +25,7 @@ Phone on file| (408) 722-6753
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Espinosa Francisco Moreno** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1031117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1031117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

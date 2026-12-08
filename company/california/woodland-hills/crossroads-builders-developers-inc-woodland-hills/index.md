@@ -1,6 +1,6 @@
 # Crossroads Builders & Developers Inc | Pool Contractor in Woodland Hills, CA | License #1125888
 
-> CSLB license record for Crossroads Builders & Developers Inc, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Crossroads Builders & Developers Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/crossroads-builders-developers-inc-woodland-hills/
 
@@ -25,7 +25,7 @@ Phone on file| (818) 940-5012
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ben Reuven Dottan** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1125888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1125888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1125888 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1125888). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

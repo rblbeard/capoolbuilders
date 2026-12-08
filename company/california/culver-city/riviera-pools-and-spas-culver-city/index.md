@@ -1,6 +1,6 @@
 # Riviera Pools and Spas | Pool Contractor in Culver City, CA | License #845535
 
-> CSLB license record for Riviera Pools and Spas, Culver City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Riviera Pools and Spas, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/
 
@@ -8,7 +8,9 @@ Source: https://capoolbuilders.com/company/california/culver-city/riviera-pools-
 
 # Riviera Pools and Spas
 
-Pool contractor in Culver City, Los Angeles County · CSLB license #845535 Active
+Pool contractor in Culver City, Los Angeles County · CSLB license #845535 Suspended
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -20,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| August 30, 2004 (22 years)  
 License expires| August 31, 2028  
 Bond| No contractor bond on record  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through July 2, 2027  
+Workers' comp| License does not have current W/C, State Compensation Insurance Fund, through July 2, 2027  
 Phone on file| (310) 437-4290  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJjzabszu6woARmZ2FqJM_0SU)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -76,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #845535 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=845535). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #845535 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=845535). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

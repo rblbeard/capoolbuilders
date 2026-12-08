@@ -1,6 +1,6 @@
 # Black Diamond Pools & Design | Pool Contractor in Bermuda Dunes, CA | License #977341
 
-> CSLB license record for Black Diamond Pools & Design, Bermuda Dunes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Black Diamond Pools & Design, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/bermuda-dunes/black-diamon
 
 # Black Diamond Pools & Design
 
-Pool contractor in Bermuda Dunes, Riverside County · CSLB license #977341 Active
+Pool contractor in Bermuda Dunes, Riverside County · CSLB license #977341 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #977341 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=977341). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #977341 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=977341). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

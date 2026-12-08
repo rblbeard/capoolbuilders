@@ -1,6 +1,6 @@
 # K C Pool Inc | Pool Contractor in Woodland Hills, CA | License #937610
 
-> CSLB license record for K C Pool Inc, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for K C Pool Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/k-c-pool-inc-woodland-hills/
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #937610 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=937610). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #937610 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=937610). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

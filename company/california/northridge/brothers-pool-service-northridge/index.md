@@ -1,6 +1,6 @@
 # Brothers Pool Service | Pool Contractor in Northridge, CA | License #841096
 
-> CSLB license record for Brothers Pool Service, Northridge: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Brothers Pool Service, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/northridge/brothers-pool-service-northridge/
 
@@ -51,8 +51,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Elite Remodeling & Development Inc](https://capoolbuilders.com/company/california/northridge/elite-remodeling-development-inc-northridge/) · license #975264
   * [Gold Coast Pool Inc](https://capoolbuilders.com/company/california/northridge/gold-coast-pool-inc-northridge/) · license #817094
-  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/northridge/los-angeles-pool-builders-inc-northridge/) · license #857866
   * [Pool Tune](https://capoolbuilders.com/company/california/northridge/pool-tune-northridge/) · license #585992
+  * [Proline Pool & Spas](https://capoolbuilders.com/company/california/northridge/proline-pool-spas-northridge/) · license #507962
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #841096 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=841096). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #841096 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=841096). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

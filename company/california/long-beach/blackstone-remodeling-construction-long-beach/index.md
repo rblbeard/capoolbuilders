@@ -1,6 +1,6 @@
 # Blackstone Remodeling & Construction | Pool Contractor in Long Beach, CA | License #1083455
 
-> CSLB license record for Blackstone Remodeling & Construction, Long Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blackstone Remodeling & Construction, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/
 
@@ -8,11 +8,9 @@ Source: https://capoolbuilders.com/company/california/long-beach/blackstone-remo
 
 # Blackstone Remodeling & Construction
 
-Pool contractor in Long Beach, Los Angeles County · CSLB license #1083455 Suspended
+Pool contractor in Long Beach, Los Angeles County · CSLB license #1083455 Active
 
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled September 16, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -29,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ponce Carlos Ivan Espino** : Sole Owner (C-27 Landscaping); Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building); Sole Owner (C-39 Roofing)
 
 
 
@@ -77,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1083455 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083455). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1083455 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083455). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

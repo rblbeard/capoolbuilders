@@ -1,6 +1,6 @@
 # Ace Pool Service Inc | Pool Contractor in Concord, CA | License #874020
 
-> CSLB license record for Ace Pool Service Inc, Concord: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ace Pool Service Inc, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/concord/ace-pool-service-inc-concord/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [All Clear Pools & Spa Maintenance](https://capoolbuilders.com/company/california/concord/all-clear-pools-spa-maintenance-concord/) · license #702710
   * [Aqua Pool Construction LLC](https://capoolbuilders.com/company/california/concord/aqua-pool-construction-llc-concord/) · license #816824
   * [Geo's Pool Company](https://capoolbuilders.com/company/california/concord/geo-s-pool-company-concord/) · license #1121687
-  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549 · suspended
+  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #874020 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=874020). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #874020 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=874020). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

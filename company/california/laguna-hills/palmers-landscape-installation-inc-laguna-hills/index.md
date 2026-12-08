@@ -1,6 +1,6 @@
 # Palmers Landscape Installation Inc | Pool Contractor in Laguna Hills, CA | License #740852
 
-> CSLB license record for Palmers Landscape Installation Inc, Laguna Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Palmers Landscape Installation Inc, Laguna Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/laguna-hills/palmers-landscape-installation-inc-laguna-hills/
 
@@ -45,7 +45,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Laguna Hills
 
-  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/laguna-hills/like-nu-concrete-inc-laguna-hills/) · license #1021565
+  * [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/laguna-hills/aquaterra-landscape-inc-laguna-hills/) · license #1098622 · suspended
   * [Modern Element Pools](https://capoolbuilders.com/company/california/laguna-hills/modern-element-pools-laguna-hills/) · license #1108332
 
 
@@ -70,4 +70,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #740852 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=740852). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #740852 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=740852). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

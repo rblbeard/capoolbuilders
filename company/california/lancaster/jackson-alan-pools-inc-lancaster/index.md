@@ -1,6 +1,6 @@
 # Jackson Alan Pools Inc | Pool Contractor in Lancaster, CA | License #787229
 
-> CSLB license record for Jackson Alan Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Jackson Alan Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lancaster/jackson-alan-pools-inc-lancaster/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/lancaster/jackson-alan-poo
 
 Pool contractor in Lancaster, Los Angeles County · CSLB license #787229 Active
 
-License renewal is due November 30, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| November 13, 2000 (26 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Pinnacle National Insurance Company, through July 15, 2027  
 Phone on file| (661) 273-7231  
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #787229 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=787229). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #787229 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=787229). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

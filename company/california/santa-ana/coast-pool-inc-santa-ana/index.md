@@ -1,6 +1,6 @@
 # Coast Pool Inc | Pool Contractor in Santa Ana, CA | License #1116803
 
-> CSLB license record for Coast Pool Inc, Santa Ana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coast Pool Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-ana/coast-pool-inc-santa-ana/
 
@@ -27,7 +27,7 @@ Phone on file| (714) 340-6069
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alfredo Lopez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1116803 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1116803). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1116803 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1116803). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Garza Concepts | Pool Contractor in La Quinta, CA | License #1050039
 
-> CSLB license record for Garza Concepts, La Quinta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Garza Concepts, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-quinta/garza-concepts-la-quinta/
 
@@ -8,9 +8,13 @@ Source: https://capoolbuilders.com/company/california/la-quinta/garza-concepts-l
 
 # Garza Concepts
 
-Pool contractor in La Quinta, Riverside County · CSLB license #1050039 Active
+Pool contractor in La Quinta, Riverside County · CSLB license #1050039 Suspended
 
-Contractor's bond is set to cancel December 4, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled December 4, 2026.
+
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -27,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Alberto Garza** : Sole Owner (C-27 Landscaping); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -76,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1050039 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050039). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1050039 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050039). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

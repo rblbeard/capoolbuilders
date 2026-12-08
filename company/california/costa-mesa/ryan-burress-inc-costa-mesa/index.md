@@ -1,6 +1,6 @@
 # Ryan Burress Inc | Pool Contractor in Costa Mesa, CA | License #946479
 
-> CSLB license record for Ryan Burress Inc, Costa Mesa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ryan Burress Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/costa-mesa/ryan-burress-inc-costa-mesa/
 
@@ -12,15 +12,13 @@ Pool contractor in Costa Mesa, Orange County · CSLB license #946479 Suspended
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
-License renewal is due December 31, 2026.
-
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-27 Landscaping, C-53 Swimming Pool  
 First licensed| April 29, 2010 (16 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, North River Insurance Company (the)  
 Workers' comp| License does not have current W/C, Pie Insurance Company (the), through September 5, 2026  
 Phone on file| (714) 975-1434  
@@ -36,7 +34,7 @@ Phone on file| (714) 975-1434
   * [Satter Nick Inc](https://capoolbuilders.com/company/california/costa-mesa/satter-nick-inc-costa-mesa/) · license #736155
   * [Tuscany Construction Co](https://capoolbuilders.com/company/california/costa-mesa/tuscany-construction-co-costa-mesa/) · license #494601
   * [Artisan Outdoor and Solena Landscape Co](https://capoolbuilders.com/company/california/costa-mesa/artisan-outdoor-and-solena-landscape-co-costa-mesa/) · license #623523
-  * [Berge Pools](https://capoolbuilders.com/company/california/costa-mesa/berge-pools-costa-mesa/) · license #717017
+  * [Backbay Custom Pools](https://capoolbuilders.com/company/california/costa-mesa/backbay-custom-pools-costa-mesa/) · license #813938
 
 
 
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #946479 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=946479). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #946479 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=946479). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

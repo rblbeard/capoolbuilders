@@ -1,6 +1,6 @@
 # Berger Pool Plumbing Inc | Pool Contractor in Arleta, CA | License #752692
 
-> CSLB license record for Berger Pool Plumbing Inc, Arleta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Berger Pool Plumbing Inc, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/arleta/berger-pool-plumbing-inc-arleta/
 
@@ -33,7 +33,7 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in Arleta
 
-  * [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/) · license #1009004
+  * [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/) · license #1009004 · suspended
   * [Merlin Pools](https://capoolbuilders.com/company/california/arleta/merlin-pools-arleta/) · license #1162524
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #752692 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=752692). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #752692 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=752692). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Everlasting Pools & Landscape | Pool Contractor in San Diego, CA | License #1118419
 
-> CSLB license record for Everlasting Pools & Landscape, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Everlasting Pools & Landscape, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/everlasting-pools-landscape-san-diego/
 
@@ -27,7 +27,10 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Yoav Hodd** : Qualifier (RMO), CEO/President (C-27 Landscaping)
+  * **Garcia Miguel Alejandro Aguas** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Vincent Edward Robles** : Qualifier (RMO) (B General Building)
+  * **Daniel Elazar** : Officer
 
 
 
@@ -77,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1118419 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1118419). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1118419 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1118419). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -8,15 +8,17 @@ Source: https://capoolbuilders.com/directory/california/laguna-hills/
 
 # Pool Builders in Laguna Hills, CA
 
-3 contractors with a CSLB C-53 Swimming Pool license list a business address in Laguna Hills (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+3 contractors with a CSLB C-53 Swimming Pool license list a business address in Laguna Hills (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Laguna Hills at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 1 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Laguna Hills at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 1 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-  * ### [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/laguna-hills/like-nu-concrete-inc-laguna-hills/)Active
+  * ### [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/laguna-hills/aquaterra-landscape-inc-laguna-hills/)Suspended
 
-License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
+License #1098622 · C-27, C-53 · licensed since 2022 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Modern Element Pools](https://capoolbuilders.com/company/california/laguna-hills/modern-element-pools-laguna-hills/)Active
 
@@ -47,4 +49,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

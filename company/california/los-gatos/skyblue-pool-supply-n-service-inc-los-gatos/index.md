@@ -1,6 +1,6 @@
 # Skyblue Pool Supply 'N Service Inc | Pool Contractor in Los Gatos, CA | License #272389
 
-> CSLB license record for Skyblue Pool Supply 'N Service Inc, Los Gatos: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Skyblue Pool Supply 'N Service Inc, Los Gatos: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-gatos/skyblue-pool-supply-n-service-inc-los-gatos/
 
@@ -34,7 +34,7 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in Los Gatos
 
-  * [Tsunami Pool and Spa](https://capoolbuilders.com/company/california/los-gatos/tsunami-pool-and-spa-los-gatos/) · license #1128464
+  * [Tsunami Pool & Spa Inc](https://capoolbuilders.com/company/california/los-gatos/tsunami-pool-spa-inc-los-gatos/) · license #1128464
   * [Anderson Jon Builds Inc](https://capoolbuilders.com/company/california/los-gatos/anderson-jon-builds-inc-los-gatos/) · license #889592
   * [Paradise Pools and Gardens](https://capoolbuilders.com/company/california/los-gatos/paradise-pools-and-gardens-los-gatos/) · license #773752
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #272389 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=272389). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #272389 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=272389). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

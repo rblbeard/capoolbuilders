@@ -1,6 +1,6 @@
 # Tom's Concrete Inc | Pool Contractor in Ontario, CA | License #996477
 
-> CSLB license record for Tom's Concrete Inc, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tom's Concrete Inc, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/tom-s-concrete-inc-ontario/
 
@@ -31,7 +31,7 @@ Phone on file| (909) 521-5277
 
 ## Other pool builders in Ontario
 
-  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030
+  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030 · suspended
   * [Blue Haven Pools](https://capoolbuilders.com/company/california/ontario/blue-haven-pools-ontario/) · license #816057
   * [Blue Whale Pool & Spa Remodeling](https://capoolbuilders.com/company/california/ontario/blue-whale-pool-spa-remodeling-ontario/) · license #1106320
   * [Blueline Pool Construction](https://capoolbuilders.com/company/california/ontario/blueline-pool-construction-ontario/) · license #1080691
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #996477 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=996477). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #996477 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=996477). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

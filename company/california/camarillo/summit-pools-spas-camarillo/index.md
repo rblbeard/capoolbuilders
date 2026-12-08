@@ -1,6 +1,6 @@
 # Summit Pools & Spas | Pool Contractor in Camarillo, CA | License #346032
 
-> CSLB license record for Summit Pools & Spas, Camarillo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Summit Pools & Spas, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/camarillo/summit-pools-spas-camarillo/
 
@@ -34,7 +34,7 @@ Google listing matched to this license by the same name and city; check that it 
 ## Other pool builders in Camarillo
 
   * [Ventura Pools Spas & Waterfeatures](https://capoolbuilders.com/company/california/camarillo/ventura-pools-spas-waterfeatures-camarillo/) · license #950675
-  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339 · suspended
+  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339
   * [Albanese Construction](https://capoolbuilders.com/company/california/camarillo/albanese-construction-camarillo/) · license #1031786
   * [Crystal Pools Inc](https://capoolbuilders.com/company/california/camarillo/crystal-pools-inc-camarillo/) · license #1092714
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #346032 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=346032). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #346032 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=346032). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

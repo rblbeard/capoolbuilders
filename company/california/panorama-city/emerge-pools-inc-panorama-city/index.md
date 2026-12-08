@@ -1,6 +1,6 @@
 # Emerge Pools Inc | Pool Contractor in Panorama City, CA | License #1010243
 
-> CSLB license record for Emerge Pools Inc, Panorama City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Emerge Pools Inc, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/panorama-city/emerge-pools-inc-panorama-city/
 
@@ -35,7 +35,7 @@ Google listing matched to this license by the same phone number; check that it i
 ## Other pool builders in Panorama City
 
   * [J A B S Pools and Spas](https://capoolbuilders.com/company/california/panorama-city/j-a-b-s-pools-and-spas-panorama-city/) · license #936142
-  * [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/) · license #1101820
+  * [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/) · license #1101820 · suspended
   * [La Custom Pool Builders Inc](https://capoolbuilders.com/company/california/panorama-city/la-custom-pool-builders-inc-panorama-city/) · license #1103651
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1010243 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1010243). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1010243 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1010243). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

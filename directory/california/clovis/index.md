@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/clovis/
 
 24 contractors with a CSLB C-53 Swimming Pool license list a business address in Clovis (Fresno County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Clovis at a glance.** 15 of 24 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 14 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Clovis at a glance.** 15 of 24 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 14 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [A J & T Plumbing & Electric Inc](https://capoolbuilders.com/company/california/clovis/a-j-t-plumbing-electric-inc-clovis/)Active
 
@@ -133,4 +133,4 @@ More builders nearby: [all of Fresno County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

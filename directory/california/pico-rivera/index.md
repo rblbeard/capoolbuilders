@@ -8,19 +8,21 @@ Source: https://capoolbuilders.com/directory/california/pico-rivera/
 
 # Pool Builders in Pico Rivera, CA
 
-4 contractors with a CSLB C-53 Swimming Pool license list a business address in Pico Rivera (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+4 contractors with a CSLB C-53 Swimming Pool license list a business address in Pico Rivera (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Pico Rivera at a glance.** 2 of 4 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 3 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Art's Pool Plastering & Remodeling Inc](https://capoolbuilders.com/company/california/pico-rivera/art-s-pool-plastering-remodeling-inc-pico-rivera/)Active
 
 License #906751 · C-53 · licensed since 2007 · Corporation
 
-  * ### [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/)Active
+  * ### [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/)Suspended
 
 License #990127 · C-53, D-35 · licensed since 2014 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [L E O S Pool Plasters Inc](https://capoolbuilders.com/company/california/pico-rivera/l-e-o-s-pool-plasters-inc-pico-rivera/)Active
 
@@ -51,4 +53,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

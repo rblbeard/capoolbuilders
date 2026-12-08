@@ -1,6 +1,6 @@
 # Rock Formations So Cal | Pool Contractor in Perris, CA | License #1041119
 
-> CSLB license record for Rock Formations So Cal, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rock Formations So Cal, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/rock-formations-so-cal-perris/
 
@@ -25,7 +25,7 @@ Phone on file| (714) 348-5379
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Yukary Thanairy Pardo** : Qualifier (RMO), CEO/President (C-29 Masonry); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

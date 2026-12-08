@@ -1,6 +1,6 @@
-# Pool Builders in Moreno Valley, CA (13 Licensed) | CA Pool Builders
+# Pool Builders in Moreno Valley, CA (12 Licensed) | CA Pool Builders
 
-> 13 licensed C-53 pool contractors in Moreno Valley, California, with license status, bond and workers' comp from CSLB records.
+> 12 licensed C-53 pool contractors in Moreno Valley, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/moreno-valley/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/moreno-valley/
 
 # Pool Builders in Moreno Valley, CA
 
-13 contractors with a CSLB C-53 Swimming Pool license list a business address in Moreno Valley (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Moreno Valley (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Moreno Valley at a glance.** 9 of 13 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 6 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Moreno Valley at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [3 Palms Pool and Spa](https://capoolbuilders.com/company/california/moreno-valley/3-palms-pool-and-spa-moreno-valley/)Active
 
@@ -48,12 +48,6 @@ License #1049347 · C-53 · licensed since 2019 · Sole Owner
 
 License #1132189 · C-53 · licensed since 2025 · Sole Owner
 
-  * ### [Olma's Pool Plastering](https://capoolbuilders.com/company/california/moreno-valley/olma-s-pool-plastering-moreno-valley/)Suspended
-
-License #892615 · C-53 · licensed since 2007 · Sole Owner
-
-License suspended: an unpaid judgment. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
   * ### [S & S Luxury Pools and Spas Repair](https://capoolbuilders.com/company/california/moreno-valley/s-s-luxury-pools-and-spas-repair-moreno-valley/)Active
 
 License #1017752 · C-53, D-35 · licensed since 2016 · Partnership
@@ -66,9 +60,11 @@ License #1153848 · C-53 · licensed since 2026 · Sole Owner
 
 License #830303 · C-29, C-53 · licensed since 2003 · Corporation
 
-  * ### [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/)Active
+  * ### [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/)Suspended
 
 License #1082465 · C-53 · licensed since 2021 · Corporation
+
+License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 
@@ -91,4 +87,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

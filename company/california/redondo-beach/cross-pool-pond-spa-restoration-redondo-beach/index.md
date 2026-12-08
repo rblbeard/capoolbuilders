@@ -1,6 +1,6 @@
 # Cross Pool Pond Spa Restoration | Pool Contractor in Redondo Beach, CA | License #693782
 
-> CSLB license record for Cross Pool Pond Spa Restoration, Redondo Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cross Pool Pond Spa Restoration, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redondo-beach/cross-pool-pond-spa-restoration-redondo-beach/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| August 3, 1994 (32 years)  
 License expires| August 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through January 1, 2027  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through January 1, 2028  
 Phone on file| (310) 374-0393  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJh2OX0mK0woARc2FmMt9zCcc)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -50,6 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Redondo Beach
 
   * [Dynamic Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/redondo-beach/dynamic-pool-spa-construction-inc-redondo-beach/) · license #877737
+  * [MD Pool Rescue Inc](https://capoolbuilders.com/company/california/redondo-beach/md-pool-rescue-inc-redondo-beach/) · license #1164974
   * [Oceanside Pools Inc](https://capoolbuilders.com/company/california/redondo-beach/oceanside-pools-inc-redondo-beach/) · license #830499
   * [Socal Pools](https://capoolbuilders.com/company/california/redondo-beach/socal-pools-redondo-beach/) · license #850090
 
@@ -75,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #693782 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=693782). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #693782 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=693782). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

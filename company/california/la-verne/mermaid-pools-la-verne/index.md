@@ -1,6 +1,6 @@
 # Mermaid Pools | Pool Contractor in La Verne, CA | License #949517
 
-> CSLB license record for Mermaid Pools, La Verne: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mermaid Pools, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-
 
 # Mermaid Pools
 
-Pool contractor in La Verne, Los Angeles County · CSLB license #949517 Active
+Pool contractor in La Verne, Los Angeles County · CSLB license #949517 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-46 Solar, C-53 Swimming Pool
 First licensed| June 30, 2010 (16 years)  
 License expires| June 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Hartford Casualty Insurance Company, through October 16, 2026  
+Workers' comp| License does not have current W/C, Hartford Casualty Insurance Company, through October 16, 2026  
 Phone on file| (800) 606-0406  
   
 ## People on the license
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #949517 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=949517). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #949517 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=949517). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

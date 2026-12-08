@@ -1,6 +1,6 @@
 # J B Pool Plastering Corp | Pool Contractor in Bloomington, CA | License #1062298
 
-> CSLB license record for J B Pool Plastering Corp, Bloomington: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J B Pool Plastering Corp, Bloomington: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bloomington/j-b-pool-plastering-corp-bloomington/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/bloomington/j-b-pool-plast
 # J B Pool Plastering Corp
 
 Pool contractor in Bloomington, San Bernardino County · CSLB license #1062298 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -25,7 +27,8 @@ Phone on file| (909) 961-2325
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Pascual Bravo** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Martinez Leticia Carillo** : Chief Executive Officer/President
 
 
 
@@ -55,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1062298 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1062298). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1062298 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1062298). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

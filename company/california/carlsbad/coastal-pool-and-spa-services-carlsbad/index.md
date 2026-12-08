@@ -1,6 +1,6 @@
 # Coastal Pool and Spa Services | Pool Contractor in Carlsbad, CA | License #1129239
 
-> CSLB license record for Coastal Pool and Spa Services, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coastal Pool and Spa Services, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/coastal-pool-and-spa-services-carlsbad/
 
@@ -10,10 +10,6 @@ Source: https://capoolbuilders.com/company/california/carlsbad/coastal-pool-and-
 
 Pool contractor in Carlsbad, San Diego County · CSLB license #1129239 Active
 
-License renewal is due November 30, 2026.
-
-License first issued November 18, 2024, less than two years ago.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -21,8 +17,8 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 18, 2024 (1 year)  
-License expires| November 30, 2026  
+First licensed| November 18, 2024 (2 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Norguard Insurance Company, through April 18, 2027  
 Phone on file| (760) 826-9678  
@@ -31,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Dylan Tyler Woods** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -54,9 +50,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Carlsbad
 
   * [DCW Engineering](https://capoolbuilders.com/company/california/carlsbad/dcw-engineering-carlsbad/) · license #1039351
-  * [De Maria Landtech](https://capoolbuilders.com/company/california/carlsbad/de-maria-landtech-carlsbad/) · license #709362
   * [Demaria Pool Plastering Inc](https://capoolbuilders.com/company/california/carlsbad/demaria-pool-plastering-inc-carlsbad/) · license #1065777
   * [Gary Jenkins Pool Service](https://capoolbuilders.com/company/california/carlsbad/gary-jenkins-pool-service-carlsbad/) · license #775074
+  * [Garys Pool Supplies LLC](https://capoolbuilders.com/company/california/carlsbad/garys-pool-supplies-llc-carlsbad/) · license #1150639 · suspended
 
 
 
@@ -80,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129239 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129239). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129239 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129239). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

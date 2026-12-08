@@ -1,6 +1,6 @@
 # Aqua Bella Pool and Spa Inc | Pool Contractor in Thousand Oaks, CA | License #1161641
 
-> CSLB license record for Aqua Bella Pool and Spa Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Bella Pool and Spa Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/thousand-oaks/aqua-bella-pool-and-spa-inc-thousand-oaks/
 
@@ -29,7 +29,7 @@ Phone on file| (805) 300-6058
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Michael Jacob I Monise** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1161641 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1161641). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1161641 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1161641). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Roozbeh Inc | Pool Contractor in Beverly Hills, CA | License #1041899
 
-> CSLB license record for Roozbeh Inc, Beverly Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Roozbeh Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/beverly-hills/roozbeh-inc-beverly-hills/
 
@@ -25,16 +25,16 @@ Phone on file| (310) 717-0170
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Roozbeh Aghdam** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (A General Engineering); Qualifier (RMO), CEO/President (C-46 Solar); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Beverly Hills
 
   * [Sunset Built Inc](https://capoolbuilders.com/company/california/beverly-hills/sunset-built-inc-beverly-hills/) · license #1005054
+  * [Babcock Designs & Development International Inc](https://capoolbuilders.com/company/california/beverly-hills/babcock-designs-development-international-inc-beverly-hills/) · license #1164747
   * [Castle Rock Designs Inc](https://capoolbuilders.com/company/california/beverly-hills/castle-rock-designs-inc-beverly-hills/) · license #925052
   * [Ceilbright Services Inc](https://capoolbuilders.com/company/california/beverly-hills/ceilbright-services-inc-beverly-hills/) · license #957706
-  * [Jonny Appleseed Landscaping Inc](https://capoolbuilders.com/company/california/beverly-hills/jonny-appleseed-landscaping-inc-beverly-hills/) · license #721274
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041899 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041899). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041899 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041899). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

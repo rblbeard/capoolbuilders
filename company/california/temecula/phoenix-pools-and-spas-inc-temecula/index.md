@@ -1,6 +1,6 @@
 # Phoenix Pools and Spas Inc | Pool Contractor in Temecula, CA | License #559593
 
-> CSLB license record for Phoenix Pools and Spas Inc, Temecula: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Phoenix Pools and Spas Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/temecula/phoenix-pools-and-spas-inc-temecula/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/temecula/phoenix-pools-and
 
 Pool contractor in Temecula, Riverside County · CSLB license #559593 Active
 
-License renewal is due January 31, 2027.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| March 7, 1989 (37 years)  
-License expires| January 31, 2027  
+License expires| January 31, 2029  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through September 15, 2027  
 Phone on file| (951) 695-0225  
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #559593 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=559593). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #559593 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=559593). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

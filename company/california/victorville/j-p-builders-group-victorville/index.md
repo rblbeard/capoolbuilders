@@ -1,6 +1,6 @@
 # J P Builders Group | Pool Contractor in Victorville, CA | License #1056611
 
-> CSLB license record for J P Builders Group, Victorville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J P Builders Group, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/victorville/j-p-builders-g
 
 # J P Builders Group
 
-Pool contractor in Victorville, San Bernardino County · CSLB license #1056611 Suspended
+Pool contractor in Victorville, San Bernardino County · CSLB license #1056611 Active
 
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -20,12 +20,12 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| August 2, 2019 (7 years)  
 License expires| August 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| License does not have current W/C, Technology Insurance Company Inc, through August 15, 2026  
+Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through August 15, 2027  
 Phone on file| (909) 953-6366  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jorge Rafael Paez-borquez** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1056611 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1056611). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1056611 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1056611). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

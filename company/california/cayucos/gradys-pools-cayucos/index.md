@@ -1,6 +1,6 @@
 # Gradys Pools | Pool Contractor in Cayucos, CA | License #1148561
 
-> CSLB license record for Gradys Pools, Cayucos: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gradys Pools, Cayucos: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cayucos/gradys-pools-cayucos/
 
@@ -22,14 +22,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| January 5, 2026 (less than 1 year)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through February 26, 2027  
+Workers' comp| Workers' Compensation Insurance, Pie Casualty Insurance Compnay, through November 3, 2027  
 Phone on file| (805) 858-8686  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJAQAAAEAU6oAR_Fyquh3-C7c)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mark Anthony Grady** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -51,4 +51,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1148561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1148561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

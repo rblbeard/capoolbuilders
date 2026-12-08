@@ -1,6 +1,6 @@
 # C D E Pools | Pool Contractor in Rancho Palos Verdes, CA | License #1093397
 
-> CSLB license record for C D E Pools, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for C D E Pools, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-palos-verdes/c-d-e-pools-rancho-palos-verdes/
 
@@ -25,7 +25,7 @@ Phone on file| (310) 408-0907
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Chad David Elliott** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1093397 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093397). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1093397 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093397). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

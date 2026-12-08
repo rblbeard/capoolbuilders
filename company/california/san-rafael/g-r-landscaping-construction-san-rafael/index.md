@@ -1,6 +1,6 @@
 # G & R Landscaping Construction | Pool Contractor in San Rafael, CA | License #928354
 
-> CSLB license record for G & R Landscaping Construction, San Rafael: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for G & R Landscaping Construction, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-rafael/g-r-landscaping-construction-san-rafael/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/san-rafael/g-r-landscaping
 
 Pool contractor in San Rafael, Marin County · CSLB license #928354 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #928354 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=928354). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #928354 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=928354). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

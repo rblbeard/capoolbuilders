@@ -1,6 +1,6 @@
 # Legacy Pool Repair | Pool Contractor in San Jose, CA | License #1139135
 
-> CSLB license record for Legacy Pool Repair, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Legacy Pool Repair, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/legacy-pool-repair-san-jose/
 
@@ -29,16 +29,16 @@ Phone on file| (510) 944-8187
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Miles Baden Anderson** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in San Jose
 
-  * [Loayza's Landscaping Pools & Spas Inc](https://capoolbuilders.com/company/california/san-jose/loayza-s-landscaping-pools-spas-inc-san-jose/) · license #546014
   * [Norcal Pool Construction](https://capoolbuilders.com/company/california/san-jose/norcal-pool-construction-san-jose/) · license #294213
   * [Olivera Pool Services](https://capoolbuilders.com/company/california/san-jose/olivera-pool-services-san-jose/) · license #1046393
   * [Padilla Pool Remodeling Inc](https://capoolbuilders.com/company/california/san-jose/padilla-pool-remodeling-inc-san-jose/) · license #1152408
+  * [Pleasure Pools](https://capoolbuilders.com/company/california/san-jose/pleasure-pools-san-jose/) · license #725969
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1139135 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139135). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1139135 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139135). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

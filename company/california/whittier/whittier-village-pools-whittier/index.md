@@ -1,6 +1,6 @@
 # Whittier Village Pools | Pool Contractor in Whittier, CA | License #1099606
 
-> CSLB license record for Whittier Village Pools, Whittier: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Whittier Village Pools, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/whittier/whittier-village-pools-whittier/
 
@@ -21,7 +21,7 @@ Business type| Corporation
 Licenses held| C-53 Swimming Pool  
 First licensed| December 12, 2022 (3 years)  
 License expires| December 31, 2026  
-Bond| $25,000 contractor's bond, Great American Insurance Company  
+Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Leasing Firm, Temp Agency, etc, Indemnity Insurance Company of North America, through August 1, 2027  
 Phone on file| (562) 693-9464  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJW7oQxsTUwoARvQAdk9nohtU)  
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jaclyn Cheri French** : Chief Executive Officer/President
+  * **Warren Alan Jackson** : Qualifier (RME) (C-53 Swimming Pool)
 
 
 
@@ -77,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1099606 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099606). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1099606 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1099606). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

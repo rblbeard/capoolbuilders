@@ -1,6 +1,6 @@
 # Tahoe Pool Service | Pool Contractor in South Lake Tahoe, CA | License #1001408
 
-> CSLB license record for Tahoe Pool Service, South Lake Tahoe: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tahoe Pool Service, South Lake Tahoe: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/south-lake-tahoe/tahoe-pool-service-south-lake-tahoe/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/south-lake-tahoe/tahoe-poo
 
 Pool contractor in South Lake Tahoe, El Dorado County · CSLB license #1001408 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -81,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1001408 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001408). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1001408 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001408). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

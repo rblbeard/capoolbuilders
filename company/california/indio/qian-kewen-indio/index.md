@@ -1,6 +1,6 @@
 # Qian Kewen | Pool Contractor in Indio, CA | License #1088477
 
-> CSLB license record for Qian Kewen, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Qian Kewen, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/qian-kewen-indio/
 
@@ -25,7 +25,7 @@ Phone on file| (626) 216-8712
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kewen Qian** : Sole Owner (B General Building); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -34,7 +34,7 @@ Phone on file| (626) 216-8712
   * [RS Pools Inc](https://capoolbuilders.com/company/california/indio/rs-pools-inc-indio/) · license #1106939
   * [Regalado Victor Pools](https://capoolbuilders.com/company/california/indio/regalado-victor-pools-indio/) · license #1094939 · suspended
   * [Reliablue Pool Concepts Inc](https://capoolbuilders.com/company/california/indio/reliablue-pool-concepts-inc-indio/) · license #1085448
-  * [Sancho's Landscape Construction](https://capoolbuilders.com/company/california/indio/sancho-s-landscape-construction-indio/) · license #921709
+  * [Rostrata Outdoors Pools and Spas Inc](https://capoolbuilders.com/company/california/indio/rostrata-outdoors-pools-and-spas-inc-indio/) · license #1160155
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1088477 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088477). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1088477 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088477). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

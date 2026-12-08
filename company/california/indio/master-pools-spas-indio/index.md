@@ -1,6 +1,6 @@
 # Master Pools & Spas | Pool Contractor in Indio, CA | License #238947
 
-> CSLB license record for Master Pools & Spas, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Master Pools & Spas, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/master-pools-spas-indio/
 
@@ -53,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [NXT Gen Pools Builds and Mods Inc](https://capoolbuilders.com/company/california/indio/nxt-gen-pools-builds-and-mods-inc-indio/) · license #1094102
   * [Ojeda Gerardo](https://capoolbuilders.com/company/california/indio/ojeda-gerardo-indio/) · license #1128501
   * [Outdoor Pool & Spa Repairs](https://capoolbuilders.com/company/california/indio/outdoor-pool-spa-repairs-indio/) · license #1050546
-  * [Premium Pool Plaster Inc](https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/) · license #925614
+  * [Paradym Pools](https://capoolbuilders.com/company/california/indio/paradym-pools-indio/) · license #1165008
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #238947 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=238947). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #238947 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=238947). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

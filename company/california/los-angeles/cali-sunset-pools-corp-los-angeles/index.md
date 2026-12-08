@@ -1,6 +1,6 @@
 # Cali Sunset Pools Corp | Pool Contractor in Los Angeles, CA | License #1104107
 
-> CSLB license record for Cali Sunset Pools Corp, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cali Sunset Pools Corp, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/cali-sunset-pools-corp-los-angeles/
 
@@ -31,13 +31,14 @@ Phone on file| (310) 936-0268
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Navarro Erik Ricardo Sigala** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Olmos Melvin Grijalva** : Officer
 
 
 
 ## Other pool builders in Los Angeles
 
-  * [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/) · license #725052
+  * [Caltron Construction Inc](https://capoolbuilders.com/company/california/los-angeles/caltron-construction-inc-los-angeles/) · license #725052 · suspended
   * [Cohen Development Incorporated](https://capoolbuilders.com/company/california/los-angeles/cohen-development-incorporated-los-angeles/) · license #856636
   * [Conrad Pool & Spa](https://capoolbuilders.com/company/california/los-angeles/conrad-pool-spa-los-angeles/) · license #589488
   * [Ecopools Inc](https://capoolbuilders.com/company/california/los-angeles/ecopools-inc-los-angeles/) · license #971962
@@ -64,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1104107 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1104107). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1104107 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1104107). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

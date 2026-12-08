@@ -1,6 +1,6 @@
 # Etza Builder Group LLC | Pool Contractor in Granada Hills, CA | License #1063931
 
-> CSLB license record for Etza Builder Group LLC, Granada Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Etza Builder Group LLC, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/granada-hills/etza-builder-group-llc-granada-hills/
 
@@ -25,7 +25,10 @@ Phone on file| (747) 388-3937
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Castillon Salcedo** : Qualifier (RMM) (A General Engineering); Qualifier (RMM) (B General Building); Qualifier (RMM) (C-53 Swimming Pool)
+  * **Judy Evita Rivas** : LLC Manager
+  * **Nicolas Salcedo** : Officer
+  * **Samuel Salcedo** : Officer
 
 
 
@@ -58,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1063931 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1063931). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1063931 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1063931). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # 5 Star Pool Plaster Inc | Pool Contractor in Modesto, CA | License #913300
 
-> CSLB license record for 5 Star Pool Plaster Inc, Modesto: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for 5 Star Pool Plaster Inc, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/modesto/5-star-pool-plaster-inc-modesto/
 
@@ -50,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Above Ground Pool Specialties](https://capoolbuilders.com/company/california/modesto/above-ground-pool-specialties-modesto/) · license #644804
   * [Bush Chuck Construction Inc](https://capoolbuilders.com/company/california/modesto/bush-chuck-construction-inc-modesto/) · license #1041492
   * [Central Valley Pools](https://capoolbuilders.com/company/california/modesto/central-valley-pools-modesto/) · license #748474
-  * [Diamond Pools](https://capoolbuilders.com/company/california/modesto/diamond-pools-modesto/) · license #1129353 · suspended
+  * [Doncam Consulting LLC](https://capoolbuilders.com/company/california/modesto/doncam-consulting-llc-modesto/) · license #999382
 
 
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #913300 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=913300). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #913300 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=913300). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

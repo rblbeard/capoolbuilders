@@ -1,6 +1,6 @@
 # Tide Wave Pools Inc | Pool Contractor in Pittsburg, CA | License #1132541
 
-> CSLB license record for Tide Wave Pools Inc, Pittsburg: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tide Wave Pools Inc, Pittsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pittsburg/tide-wave-pools-inc-pittsburg/
 
@@ -13,6 +13,8 @@ Pool contractor in Pittsburg, Contra Costa County · CSLB license #1132541 Suspe
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 Contractor's bond cancelled November 6, 2026.
+
+License renewal is due February 28, 2027.
 
 License first issued February 4, 2025, less than two years ago.
 
@@ -35,7 +37,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lucas De Carvalho Lea Silva** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -84,4 +86,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1132541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1132541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

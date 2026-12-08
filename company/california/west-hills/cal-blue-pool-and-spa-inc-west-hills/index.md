@@ -1,6 +1,6 @@
 # Cal Blue Pool and Spa Inc | Pool Contractor in West Hills, CA | License #1129090
 
-> CSLB license record for Cal Blue Pool and Spa Inc, West Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cal Blue Pool and Spa Inc, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-hills/cal-blue-pool-and-spa-inc-west-hills/
 
@@ -9,10 +9,6 @@ Source: https://capoolbuilders.com/company/california/west-hills/cal-blue-pool-a
 # Cal Blue Pool and Spa Inc
 
 Pool contractor in West Hills, Los Angeles County · CSLB license #1129090 Active
-
-License renewal is due November 30, 2026.
-
-License first issued November 13, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -23,15 +19,16 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 13, 2024 (1 year)  
-License expires| November 30, 2026  
+First licensed| November 13, 2024 (2 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (818) 201-9926  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Martin Manuel Telles** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Donna Leona Eliezer** : Chief Executive Officer/President
 
 
 
@@ -64,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129090 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129090). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129090 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129090). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

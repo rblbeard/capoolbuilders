@@ -8,17 +8,17 @@ Source: https://capoolbuilders.com/directory/california/sonoma-county/
 
 # Pool Builders in Sonoma County
 
-45 contractors with a C-53 Swimming Pool license list a Sonoma County business address. 0 are suspended right now.
+45 contractors with a C-53 Swimming Pool license list a Sonoma County business address. 1 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **45** licensed pool contractors
 
-**45** active
+**44** active
 
-**0** suspended
+**1** suspended
 
-**7** city pages
+**6** city pages
 
 ## Cities
 
@@ -28,7 +28,6 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
   * [Valley Ford3 builders](https://capoolbuilders.com/directory/california/valley-ford/)
   * [Sebastopol3 builders](https://capoolbuilders.com/directory/california/sebastopol/)
   * [Rohnert Park3 builders](https://capoolbuilders.com/directory/california/rohnert-park/)
-  * [Vineburg3 builders](https://capoolbuilders.com/directory/california/vineburg/)
 
 
 
@@ -58,6 +57,12 @@ License #738347 · C-46, C-53 · licensed since 1997 · Corporation
 
 ### Healdsburg
 
+  * ### [CB Design and Landscape](https://capoolbuilders.com/company/california/healdsburg/cb-design-and-landscape-healdsburg/)Suspended
+
+License #484996 · C-27, C-53 · licensed since 1986 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
   * ### [Pristine Pool & Spa](https://capoolbuilders.com/company/california/healdsburg/pristine-pool-spa-healdsburg/)Active
 
 License #408276 · B, C-53 · licensed since 1981 · Sole Owner
@@ -83,6 +88,19 @@ License #776451 · C-36, C-53 · licensed since 2000 · Sole Owner
   * ### [E M H Construction](https://capoolbuilders.com/company/california/sonoma/e-m-h-construction-sonoma/)Active
 
 License #1005239 · B, C-53 · licensed since 2015 · Sole Owner
+
+
+
+
+### Vineburg
+
+  * ### [Geo's Pool Service](https://capoolbuilders.com/company/california/vineburg/geo-s-pool-service-vineburg/)Active
+
+License #648725 · C-53, D-35 · licensed since 1992 · Partnership
+
+  * ### [H20 Experts Pool Service](https://capoolbuilders.com/company/california/vineburg/h20-experts-pool-service-vineburg/)Active
+
+License #891861 · C-53 · licensed since 2007 · Sole Owner
 
 
 

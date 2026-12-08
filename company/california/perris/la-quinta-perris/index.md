@@ -1,6 +1,6 @@
 # La Quinta | Pool Contractor in Perris, CA | License #756033
 
-> CSLB license record for La Quinta, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for La Quinta, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/la-quinta-perris/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/perris/la-quinta-perris/
 # La Quinta
 
 Pool contractor in Perris, Riverside County · CSLB license #756033 Active
+
+License renewal is due February 28, 2027.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #756033 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=756033). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #756033 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=756033). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

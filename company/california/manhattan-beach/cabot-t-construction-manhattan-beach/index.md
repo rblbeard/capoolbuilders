@@ -1,6 +1,6 @@
 # Cabot T Construction | Pool Contractor in Manhattan Beach, CA | License #851018
 
-> CSLB license record for Cabot T Construction, Manhattan Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cabot T Construction, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/manhattan-beach/cabot-t-construction-manhattan-beach/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 11, 2004 (21 years)  
+First licensed| December 11, 2004 (22 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through December 30, 2026  
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #851018 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=851018). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #851018 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=851018). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

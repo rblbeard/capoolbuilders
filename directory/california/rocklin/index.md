@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/rocklin/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rocklin (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [American Pool Plastering](https://capoolbuilders.com/company/california/rocklin/american-pool-plastering-rocklin/)Active
 
@@ -40,7 +40,7 @@ License #1055171 · C-53, D-35 · licensed since 2019 · Corporation
 
   * ### [Phenomenal Pool & Landscape](https://capoolbuilders.com/company/california/rocklin/phenomenal-pool-landscape-rocklin/)Active
 
-License #1109912 · C-27, C-35, C-53 · licensed since 2023 · Sole Owner
+License #1109912 · B, C-27, C-35, C-53 · licensed since 2023 · Sole Owner
 
   * ### [Phoenix Pool Systems](https://capoolbuilders.com/company/california/rocklin/phoenix-pool-systems-rocklin/)Active
 
@@ -87,4 +87,4 @@ More builders nearby: [all of Placer County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

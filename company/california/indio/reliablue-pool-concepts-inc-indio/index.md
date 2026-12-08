@@ -1,6 +1,6 @@
 # Reliablue Pool Concepts Inc | Pool Contractor in Indio, CA | License #1085448
 
-> CSLB license record for Reliablue Pool Concepts Inc, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Reliablue Pool Concepts Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/reliablue-pool-concepts-inc-indio/
 
@@ -25,16 +25,17 @@ Phone on file| (760) 972-7481
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lorenzo JR Valdez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Jose Manuel Rodriguez** : Officer
 
 
 
 ## Other pool builders in Indio
 
+  * [Rostrata Outdoors Pools and Spas Inc](https://capoolbuilders.com/company/california/indio/rostrata-outdoors-pools-and-spas-inc-indio/) · license #1160155
   * [Sancho's Landscape Construction](https://capoolbuilders.com/company/california/indio/sancho-s-landscape-construction-indio/) · license #921709
   * [Sands To Greens Landscape Inc](https://capoolbuilders.com/company/california/indio/sands-to-greens-landscape-inc-indio/) · license #891251
   * [Sharkpools Inc](https://capoolbuilders.com/company/california/indio/sharkpools-inc-indio/) · license #956125
-  * [Siqueiros Pools](https://capoolbuilders.com/company/california/indio/siqueiros-pools-indio/) · license #1052374
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1085448 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085448). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1085448 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1085448). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

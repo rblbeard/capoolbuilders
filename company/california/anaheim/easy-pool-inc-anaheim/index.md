@@ -1,6 +1,6 @@
 # Easy Pool Inc | Pool Contractor in Anaheim, CA | License #845412
 
-> CSLB license record for Easy Pool Inc, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Easy Pool Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/easy-pool-inc-anaheim/
 
@@ -34,9 +34,9 @@ Google listing matched to this license by the same phone number; check that it i
 ## Other pool builders in Anaheim
 
   * [Evans Mark Electric](https://capoolbuilders.com/company/california/anaheim/evans-mark-electric-anaheim/) · license #642829
-  * [Falcon Hill Construction Inc](https://capoolbuilders.com/company/california/anaheim/falcon-hill-construction-inc-anaheim/) · license #814672
   * [Galligar's Pools and Spas](https://capoolbuilders.com/company/california/anaheim/galligar-s-pools-and-spas-anaheim/) · license #1032591
   * [H20 Technologies](https://capoolbuilders.com/company/california/anaheim/h20-technologies-anaheim/) · license #537930
+  * [Influence Outdoors Landscape](https://capoolbuilders.com/company/california/anaheim/influence-outdoors-landscape-anaheim/) · license #1085331
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #845412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=845412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #845412 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=845412). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

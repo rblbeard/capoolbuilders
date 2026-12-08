@@ -1,6 +1,6 @@
 # Onepro Landscape | Pool Contractor in Corona, CA | License #1047816
 
-> CSLB license record for Onepro Landscape, Corona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Onepro Landscape, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/corona/onepro-landscape-corona/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/corona/onepro-landscape-co
 
 Pool contractor in Corona, Riverside County · CSLB license #1047816 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| December 12, 2018 (7 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, United Fire & Casualty Company, through March 5, 2027  
 Phone on file| (714) 805-1638  
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mejia Edgar Adolfo Xum** : Qualifier (RMO), CEO/President (C-27 Landscaping); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1047816 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047816). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1047816 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047816). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

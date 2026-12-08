@@ -1,6 +1,6 @@
 # RG Pools Spa & General Construction Inc | Pool Contractor in Sylmar, CA | License #752775
 
-> CSLB license record for RG Pools Spa & General Construction Inc, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for RG Pools Spa & General Construction Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/rg-pools-spa-general-construction-inc-sylmar/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| August 7, 1998 (28 years)  
 License expires| August 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through October 30, 2026  
+Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through October 30, 2027  
 Phone on file| (818) 652-9463  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJcx66eRiPwoARaMM41kufPok)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #752775 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=752775). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #752775 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=752775). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

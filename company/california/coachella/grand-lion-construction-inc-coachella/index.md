@@ -1,6 +1,6 @@
 # Grand Lion Construction Inc | Pool Contractor in Coachella, CA | License #1112119
 
-> CSLB license record for Grand Lion Construction Inc, Coachella: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Grand Lion Construction Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/coachella/grand-lion-construction-inc-coachella/
 
@@ -25,7 +25,8 @@ Phone on file| (760) 289-2505
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **John Christopher Krieg** : Qualifier (RMO) (A General Engineering); Qualifier (RMO) (B General Building); Qualifier (RMO) (C-8); Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (C-29 Masonry); Qualifier (RMO) (C-47 Manufactured Housing); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Edgar Chavez** : Chief Executive Officer/President
 
 
 
@@ -33,8 +34,8 @@ Phone on file| (760) 289-2505
 
   * [Infinity Pools Inc](https://capoolbuilders.com/company/california/coachella/infinity-pools-inc-coachella/) · license #1032301
   * [Pool & Spa Creations Inc](https://capoolbuilders.com/company/california/coachella/pool-spa-creations-inc-coachella/) · license #1151266
-  * [Rostrata Outdoors Pools & Spas](https://capoolbuilders.com/company/california/coachella/rostrata-outdoors-pools-spas-coachella/) · license #1160155
   * [Torres Landscape](https://capoolbuilders.com/company/california/coachella/torres-landscape-coachella/) · license #1065618
+  * [Valley Pool Pros Excavation Inc](https://capoolbuilders.com/company/california/coachella/valley-pool-pros-excavation-inc-coachella/) · license #1046827
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1112119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1112119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # H & H Pool Plastering Inc | Pool Contractor in Mission Hills, CA | License #1081424
 
-> CSLB license record for H & H Pool Plastering Inc, Mission Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for H & H Pool Plastering Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-hills/h-h-pool-plastering-inc-mission-hills/
 
@@ -20,12 +20,13 @@ Licenses held| C-53 Swimming Pool
 First licensed| September 20, 2021 (5 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through December 1, 2027  
 Phone on file| (818) 818-2768  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Luis Haro** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Manuel Haro-hernandez** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1081424 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081424). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1081424 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1081424). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

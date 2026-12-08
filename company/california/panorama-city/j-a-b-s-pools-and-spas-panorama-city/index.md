@@ -1,6 +1,6 @@
 # J A B S Pools and Spas | Pool Contractor in Panorama City, CA | License #936142
 
-> CSLB license record for J A B S Pools and Spas, Panorama City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J A B S Pools and Spas, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/panorama-city/j-a-b-s-pools-and-spas-panorama-city/
 
@@ -31,7 +31,7 @@ Phone on file| (818) 683-3103
 
 ## Other pool builders in Panorama City
 
-  * [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/) · license #1101820
+  * [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/) · license #1101820 · suspended
   * [La Custom Pool Builders Inc](https://capoolbuilders.com/company/california/panorama-city/la-custom-pool-builders-inc-panorama-city/) · license #1103651
   * [Emerge Pools Inc](https://capoolbuilders.com/company/california/panorama-city/emerge-pools-inc-panorama-city/) · license #1010243
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #936142 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=936142). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #936142 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=936142). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

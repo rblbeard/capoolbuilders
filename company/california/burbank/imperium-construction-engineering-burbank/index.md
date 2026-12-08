@@ -1,6 +1,6 @@
 # Imperium Construction & Engineering | Pool Contractor in Burbank, CA | License #1059110
 
-> CSLB license record for Imperium Construction & Engineering, Burbank: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Imperium Construction & Engineering, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/burbank/imperium-construction-engineering-burbank/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Rebecca Jesus Miller** : Qualifier (RMO), CEO/President (A General Engineering); Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (C-27 Landscaping); Qualifier (RMO), CEO/President (C-29 Masonry); Qualifier (RMO), CEO/President (C-47 Manufactured Housing); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1059110 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059110). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1059110 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1059110). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

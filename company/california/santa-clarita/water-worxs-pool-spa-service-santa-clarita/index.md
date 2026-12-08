@@ -1,6 +1,6 @@
 # Water Worxs Pool & Spa Service | Pool Contractor in Santa Clarita, CA | License #869380
 
-> CSLB license record for Water Worxs Pool & Spa Service, Santa Clarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Water Worxs Pool & Spa Service, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clarita/water-worxs-pool-spa-service-santa-clarita/
 
@@ -10,17 +10,17 @@ Source: https://capoolbuilders.com/company/california/santa-clarita/water-worxs-
 
 Pool contractor in Santa Clarita, Los Angeles County · CSLB license #869380 Active
 
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 13, 2005 (20 years)  
+First licensed| December 13, 2005 (21 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 16, 2027  
 Phone on file| (661) 755-1556  
   
 ## People on the license
@@ -33,8 +33,8 @@ Phone on file| (661) 755-1556
 
   * [Alex B Pool Service](https://capoolbuilders.com/company/california/santa-clarita/alex-b-pool-service-santa-clarita/) · license #1043643
   * [Blue Ocean Pool Construction](https://capoolbuilders.com/company/california/santa-clarita/blue-ocean-pool-construction-santa-clarita/) · license #1081285
-  * [Brian's Pool Service](https://capoolbuilders.com/company/california/santa-clarita/brian-s-pool-service-santa-clarita/) · license #823951
   * [H2o Construction Inc](https://capoolbuilders.com/company/california/santa-clarita/h2o-construction-inc-santa-clarita/) · license #839228
+  * [J D Construction](https://capoolbuilders.com/company/california/santa-clarita/j-d-construction-santa-clarita/) · license #883526
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #869380 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869380). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #869380 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869380). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

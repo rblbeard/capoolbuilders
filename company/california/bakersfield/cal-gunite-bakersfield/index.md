@@ -1,6 +1,6 @@
 # Cal Gunite | Pool Contractor in Bakersfield, CA | License #956024
 
-> CSLB license record for Cal Gunite, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cal Gunite, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/cal-gunite-bakersfield/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/bakersfield/cal-gunite-bak
 
 Pool contractor in Bakersfield, Kern County · CSLB license #956024 Active
 
-License renewal is due December 31, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 28, 2010 (15 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through June 1, 2027  
 Phone on file| (661) 589-0556  
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #956024 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=956024). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #956024 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=956024). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

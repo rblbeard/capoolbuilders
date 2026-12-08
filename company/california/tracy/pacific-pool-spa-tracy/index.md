@@ -1,6 +1,6 @@
 # Pacific Pool & Spa | Pool Contractor in Tracy, CA | License #651054
 
-> CSLB license record for Pacific Pool & Spa, Tracy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific Pool & Spa, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tracy/pacific-pool-spa-tracy/
 
@@ -37,7 +37,7 @@ Google listing matched to this license by the same phone number; check that it i
 
   * [Rizo's Pool Inc](https://capoolbuilders.com/company/california/tracy/rizo-s-pool-inc-tracy/) · license #1151388
   * [Black Stone River Pools Inc](https://capoolbuilders.com/company/california/tracy/black-stone-river-pools-inc-tracy/) · license #1100174
-  * [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/) · license #1148675
+  * [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/) · license #1148675 · suspended
   * [Est Pools](https://capoolbuilders.com/company/california/tracy/est-pools-tracy/) · license #1154984
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #651054 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=651054). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #651054 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=651054). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

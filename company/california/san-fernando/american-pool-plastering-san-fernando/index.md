@@ -1,6 +1,6 @@
 # American Pool Plastering | Pool Contractor in San Fernando, CA | License #927262
 
-> CSLB license record for American Pool Plastering, San Fernando: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for American Pool Plastering, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-fernando/american-pool-plastering-san-fernando/
 
@@ -53,8 +53,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Blue Haven Designs Pool and Landscape](https://capoolbuilders.com/company/california/san-fernando/blue-haven-designs-pool-and-landscape-san-fernando/) · license #1036991
   * [DLS Pools Inc](https://capoolbuilders.com/company/california/san-fernando/dls-pools-inc-san-fernando/) · license #1122016
-  * [Ice General Builder Inc](https://capoolbuilders.com/company/california/san-fernando/ice-general-builder-inc-san-fernando/) · license #696333
   * [Inspiration Pool Plastering, Inc](https://capoolbuilders.com/company/california/san-fernando/inspiration-pool-plastering-inc-san-fernando/) · license #993791
+  * [Legaspi Chris](https://capoolbuilders.com/company/california/san-fernando/legaspi-chris-san-fernando/) · license #1058355 · suspended
 
 
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #927262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #927262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=927262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

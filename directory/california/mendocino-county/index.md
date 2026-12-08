@@ -1,4 +1,4 @@
-# Pool Builders in Mendocino County (4 Licensed) | CA Pool Builders
+# Pool Builders in Mendocino County (3 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Mendocino County, California, by city, from CSLB records.
 
@@ -8,13 +8,13 @@ Source: https://capoolbuilders.com/directory/california/mendocino-county/
 
 # Pool Builders in Mendocino County
 
-4 contractors with a C-53 Swimming Pool license list a Mendocino County business address. 0 are suspended right now.
+3 contractors with a C-53 Swimming Pool license list a Mendocino County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**4** licensed pool contractors
+**3** licensed pool contractors
 
-**4** active
+**3** active
 
 **0** suspended
 
@@ -25,15 +25,6 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
   * ### [Countryside Creations Inc](https://capoolbuilders.com/company/california/comptche/countryside-creations-inc-comptche/)Active
 
 License #855122 · B, C-53 · licensed since 2005 · Corporation
-
-
-
-
-### Fort Bragg
-
-  * ### [Rider Lee Aquatics](https://capoolbuilders.com/company/california/fort-bragg/rider-lee-aquatics-fort-bragg/)Active
-
-License #1046436 · C-53 · licensed since 2018 · Sole Owner
 
 
 

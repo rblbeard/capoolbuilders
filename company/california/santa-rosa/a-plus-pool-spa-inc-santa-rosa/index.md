@@ -1,6 +1,6 @@
 # A Plus Pool & Spa Inc | Pool Contractor in Santa Rosa, CA | License #772369
 
-> CSLB license record for A Plus Pool & Spa Inc, Santa Rosa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for A Plus Pool & Spa Inc, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-rosa/a-plus-pool-spa-inc-santa-rosa/
 
@@ -17,10 +17,10 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 8, 1999 (26 years)  
+First licensed| December 8, 1999 (27 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through April 14, 2027  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through November 1, 2027  
 Phone on file| (707) 575-4360  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #772369 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772369). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #772369 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772369). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

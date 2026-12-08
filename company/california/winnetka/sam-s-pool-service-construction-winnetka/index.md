@@ -1,6 +1,6 @@
 # Sam's Pool Service & Construction | Pool Contractor in Winnetka, CA | License #1041757
 
-> CSLB license record for Sam's Pool Service & Construction, Winnetka: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sam's Pool Service & Construction, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/winnetka/sam-s-pool-service-construction-winnetka/
 
@@ -25,7 +25,7 @@ Phone on file| (818) 644-1442
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Samuel JR Vargas** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041757 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041757). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041757 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041757). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

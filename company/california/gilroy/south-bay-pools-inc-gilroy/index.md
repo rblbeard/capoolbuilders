@@ -1,6 +1,6 @@
 # South Bay Pools Inc | Pool Contractor in Gilroy, CA | License #1091433
 
-> CSLB license record for South Bay Pools Inc, Gilroy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for South Bay Pools Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc
 
 # South Bay Pools Inc
 
-Pool contractor in Gilroy, Santa Clara County · CSLB license #1091433 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled November 5, 2026.
+Pool contractor in Gilroy, Santa Clara County · CSLB license #1091433 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -23,22 +19,22 @@ Business type| Corporation
 Licenses held| C-53 Swimming Pool  
 First licensed| May 11, 2022 (4 years)  
 License expires| July 31, 2028  
-Bond| $25,000 contractor's bond, Great American Insurance Company  
+Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through May 7, 2027  
 Phone on file| (408) 759-2237  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Garcilazo Pablo Espinoza** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Gilroy
 
   * [Atlas Pools of Gilroy](https://capoolbuilders.com/company/california/gilroy/atlas-pools-of-gilroy-gilroy/) · license #373870
+  * [DR Pool and Spa LLC](https://capoolbuilders.com/company/california/gilroy/dr-pool-and-spa-llc-gilroy/) · license #1099408
   * [FHL General Contractor Inc](https://capoolbuilders.com/company/california/gilroy/fhl-general-contractor-inc-gilroy/) · license #1163789
   * [Greenstreak Landscaping Inc](https://capoolbuilders.com/company/california/gilroy/greenstreak-landscaping-inc-gilroy/) · license #586628
-  * [Shasta Pools Construction Inc](https://capoolbuilders.com/company/california/gilroy/shasta-pools-construction-inc-gilroy/) · license #1105168
 
 
 
@@ -62,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1091433 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1091433). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1091433 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1091433). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

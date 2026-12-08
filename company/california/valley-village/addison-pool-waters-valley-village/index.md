@@ -1,6 +1,6 @@
 # Addison Pool Waters | Pool Contractor in Valley Village, CA | License #1079203
 
-> CSLB license record for Addison Pool Waters, Valley Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Addison Pool Waters, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-village/addison-pool-waters-valley-village/
 
@@ -20,14 +20,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| August 3, 2021 (5 years)  
 License expires| August 31, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through November 26, 2026  
+Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 26, 2027  
 Phone on file| (818) 205-9255  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJI4XDPAGWwoARcLMNLnhP_MY)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Drake Addison Woods** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -51,8 +51,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Addison Pools](https://capoolbuilders.com/company/california/valley-village/addison-pools-valley-village/) · license #677299
   * [Addison Pools Inc](https://capoolbuilders.com/company/california/valley-village/addison-pools-inc-valley-village/) · license #753417
-  * [America Green Builders](https://capoolbuilders.com/company/california/valley-village/america-green-builders-valley-village/) · license #1020657
   * [Apollo Pools Inc](https://capoolbuilders.com/company/california/valley-village/apollo-pools-inc-valley-village/) · license #984973
+  * [Dream Pool Design](https://capoolbuilders.com/company/california/valley-village/dream-pool-design-valley-village/) · license #1149510
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1079203 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1079203). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1079203 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1079203). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Develoscapes Landscape | Pool Contractor in Valley Center, CA | License #1028468
 
-> CSLB license record for Develoscapes Landscape, Valley Center: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Develoscapes Landscape, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/
 
@@ -8,11 +8,9 @@ Source: https://capoolbuilders.com/company/california/valley-center/develoscapes
 
 # Develoscapes Landscape
 
-Pool contractor in Valley Center, San Diego County · CSLB license #1028468 Suspended
+Pool contractor in Valley Center, San Diego County · CSLB license #1028468 Active
 
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled October 22, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -21,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| June 28, 2017 (9 years)  
 License expires| June 30, 2027  
-Bond| $25,000 contractor's bond, Arch Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through October 20, 2026  
 Phone on file| (760) 294-2666  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJLyubQqj124ARRzu-3uSKJ7A)  
@@ -54,7 +52,6 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Poolworks Design Inc](https://capoolbuilders.com/company/california/valley-center/poolworks-design-inc-valley-center/) · license #597631
   * [Tropical Pools](https://capoolbuilders.com/company/california/valley-center/tropical-pools-valley-center/) · license #689730 · suspended
-  * [Valley Center Pools](https://capoolbuilders.com/company/california/valley-center/valley-center-pools-valley-center/) · license #788086 · suspended
 
 
 
@@ -78,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1028468 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1028468). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1028468 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1028468). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

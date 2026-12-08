@@ -1,6 +1,6 @@
 # Bear Paw Landscape | Pool Contractor in Ontario, CA | License #1037030
 
-> CSLB license record for Bear Paw Landscape, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bear Paw Landscape, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/ontario/bear-paw-landscape
 
 # Bear Paw Landscape
 
-Pool contractor in Ontario, San Bernardino County · CSLB license #1037030 Active
+Pool contractor in Ontario, San Bernardino County · CSLB license #1037030 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,14 +20,14 @@ Licenses held| C-27 Landscaping, C-53 Swimming Pool
 First licensed| March 20, 2018 (8 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Great American Alliance Insurance Company, through October 6, 2026  
+Workers' comp| License does not have current W/C, Great American Alliance Insurance Company, through October 6, 2026  
 Phone on file| (909) 437-3871  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJjabE6501w4AR9xOtIwjmNmk)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Joel Gonzalez-mejia** : Sole Owner (C-27 Landscaping); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1037030 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1037030). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1037030 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1037030). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

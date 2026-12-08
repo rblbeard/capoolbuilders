@@ -58,7 +58,7 @@ Replastering and remodeling a pool is pool work. The contractor who contracts wi
 
 Videos open on YouTube. Narration uses an AI voice modeled on Randy's, from his scripts.
 
-By Randy Beard, licensed California pool contractor (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping). Updated November 9, 2026. Practical guidance, not legal advice.
+By Randy Beard, licensed California pool contractor (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping). Updated December 8, 2026. Practical guidance, not legal advice.
 
 ## Your next steps
 

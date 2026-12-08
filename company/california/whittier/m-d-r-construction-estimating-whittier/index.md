@@ -1,6 +1,6 @@
 # M D R Construction/estimating | Pool Contractor in Whittier, CA | License #909117
 
-> CSLB license record for M D R Construction/estimating, Whittier: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M D R Construction/estimating, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/whittier/m-d-r-construction-estimating-whittier/
 
@@ -34,7 +34,7 @@ Phone on file| (562) 400-6102
   * [Matt Swimming Pool Construction](https://capoolbuilders.com/company/california/whittier/matt-swimming-pool-construction-whittier/) · license #1083520
   * [Nexus Pool Construction](https://capoolbuilders.com/company/california/whittier/nexus-pool-construction-whittier/) · license #1036765
   * [Pacific Island Pools](https://capoolbuilders.com/company/california/whittier/pacific-island-pools-whittier/) · license #614124 · suspended
-  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381
+  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381 · suspended
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #909117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=909117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #909117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=909117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

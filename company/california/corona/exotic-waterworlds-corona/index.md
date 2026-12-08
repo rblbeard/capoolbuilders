@@ -1,6 +1,6 @@
 # Exotic Waterworlds | Pool Contractor in Corona, CA | License #384563
 
-> CSLB license record for Exotic Waterworlds, Corona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Exotic Waterworlds, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/corona/exotic-waterworlds-corona/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-8, C-29 Masonry, C-53 Swimming Pool  
-First licensed| December 4, 1979 (46 years)  
+First licensed| December 4, 1979 (47 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Hartford Casualty Insurance Company, through May 9, 2027  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #384563 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=384563). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #384563 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=384563). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

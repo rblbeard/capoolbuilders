@@ -1,6 +1,6 @@
-# Pool Builders in Huntington Beach, CA (24 Licensed) | CA Pool Builders
+# Pool Builders in Huntington Beach, CA (23 Licensed) | CA Pool Builders
 
-> 24 licensed C-53 pool contractors in Huntington Beach, California, with license status, bond and workers' comp from CSLB records.
+> 23 licensed C-53 pool contractors in Huntington Beach, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/huntington-beach/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/huntington-beach/
 
 # Pool Builders in Huntington Beach, CA
 
-24 contractors with a CSLB C-53 Swimming Pool license list a business address in Huntington Beach (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+23 contractors with a CSLB C-53 Swimming Pool license list a business address in Huntington Beach (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Huntington Beach at a glance.** 10 of 24 carry workers' compensation insurance; the other 14 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 19 for ten years or more, and 1 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Huntington Beach at a glance.** 10 of 23 carry workers' compensation insurance; the other 13 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 18 for ten years or more, and 1 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquapure Pools](https://capoolbuilders.com/company/california/huntington-beach/aquapure-pools-huntington-beach/)Active
 
@@ -69,10 +69,6 @@ License #923171 · C-53 · licensed since 2008 · Corporation
   * ### [P B P S Inc](https://capoolbuilders.com/company/california/huntington-beach/p-b-p-s-inc-huntington-beach/)Active
 
 License #733007 · B, C-10, C-53 · licensed since 1997 · Corporation
-
-  * ### [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/huntington-beach/pacific-breeze-building-solutions-inc-huntington-beach/)Active
-
-License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
 
   * ### [Pacific Paradise Pools](https://capoolbuilders.com/company/california/huntington-beach/pacific-paradise-pools-huntington-beach/)Active
 
@@ -131,4 +127,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

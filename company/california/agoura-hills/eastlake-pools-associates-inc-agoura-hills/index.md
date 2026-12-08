@@ -1,6 +1,6 @@
 # Eastlake Pools & Associates Inc | Pool Contractor in Agoura Hills, CA | License #1047675
 
-> CSLB license record for Eastlake Pools & Associates Inc, Agoura Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Eastlake Pools & Associates Inc, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/agoura-hills/eastlake-pools-associates-inc-agoura-hills/
 
@@ -21,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 7, 2018 (7 years)  
+First licensed| December 7, 2018 (8 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, North River Insurance Company (the)  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -29,7 +29,9 @@ Phone on file| (818) 445-3385
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Sabrina Abezis Almany** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Joseph Almany** : Officer
+  * **Natanel Albert Almany** : Officer
 
 
 
@@ -37,8 +39,8 @@ Phone on file| (818) 445-3385
 
   * [Latorre Albert T](https://capoolbuilders.com/company/california/agoura-hills/latorre-albert-t-agoura-hills/) · license #283078
   * [Marino Pool and Spa](https://capoolbuilders.com/company/california/agoura-hills/marino-pool-and-spa-agoura-hills/) · license #528696
+  * [Noga Aquatic Solutions](https://capoolbuilders.com/company/california/agoura-hills/noga-aquatic-solutions-agoura-hills/) · license #1165164
   * [Noga Pool and Spa Inc](https://capoolbuilders.com/company/california/agoura-hills/noga-pool-and-spa-inc-agoura-hills/) · license #946647
-  * [Platner's Pools](https://capoolbuilders.com/company/california/agoura-hills/platner-s-pools-agoura-hills/) · license #713747
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1047675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1047675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

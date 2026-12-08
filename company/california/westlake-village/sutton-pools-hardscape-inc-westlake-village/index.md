@@ -1,6 +1,6 @@
 # Sutton Pools & Hardscape Inc | Pool Contractor in Westlake Village, CA | License #943561
 
-> CSLB license record for Sutton Pools & Hardscape Inc, Westlake Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sutton Pools & Hardscape Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/westlake-village/sutton-pools-hardscape-inc-westlake-village/
 
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #943561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #943561 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943561). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

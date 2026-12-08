@@ -1,6 +1,6 @@
 # Keegan H2o | Pool Contractor in Roseville, CA | License #1075938
 
-> CSLB license record for Keegan H2o, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Keegan H2o, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/keegan-h2o-roseville/
 
@@ -27,7 +27,7 @@ Phone on file| (916) 524-4774
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kevin William Keegan** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1075938 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075938). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1075938 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075938). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Moe's Pool Service Inc | Pool Contractor in Riverside, CA | License #1042908
 
-> CSLB license record for Moe's Pool Service Inc, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moe's Pool Service Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/moe-s-pool-service-inc-riverside/
 
@@ -25,7 +25,9 @@ Phone on file| (909) 827-2322
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Modesto Gomez** : Chief Executive Officer/President
+  * **Lorena Gomez** : Officer
+  * **Eric Benjamin Gomez** : Qualifier (RMO) (D-35 Pool and Spa Maintenance); Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -73,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1042908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1042908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

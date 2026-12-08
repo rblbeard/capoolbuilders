@@ -1,6 +1,6 @@
 # Pool Masters Inc | Pool Contractor in Sherman Oaks, CA | License #1112793
 
-> CSLB license record for Pool Masters Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Masters Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/pool-masters-inc-sherman-oaks/
 
@@ -10,22 +10,23 @@ Source: https://capoolbuilders.com/company/california/sherman-oaks/pool-masters-
 
 Pool contractor in Sherman Oaks, Los Angeles County · CSLB license #1112793 Active
 
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 15, 2023 (2 years)  
+First licensed| November 15, 2023 (3 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, Pie Casualty Insurance Compnay, through November 20, 2027  
 Phone on file| (818) 643-5777  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gregary Haver Harte** : Qualifier (RMO) (C-27 Landscaping)
+  * **Nisan Kabessa** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1112793 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112793). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1112793 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1112793). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Clarity Pool and Solar Service | Pool Contractor in Santa Clara, CA | License #900603
 
-> CSLB license record for Clarity Pool and Solar Service, Santa Clara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Clarity Pool and Solar Service, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/
 
@@ -8,11 +8,9 @@ Source: https://capoolbuilders.com/company/california/santa-clara/clarity-pool-a
 
 # Clarity Pool and Solar Service
 
-Pool contractor in Santa Clara, Santa Clara County · CSLB license #900603 Suspended
+Pool contractor in Santa Clara, Santa Clara County · CSLB license #900603 Active
 
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled November 4, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -21,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
 First licensed| July 20, 2007 (19 years)  
 License expires| July 31, 2027  
-Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 31, 2027  
 Phone on file| (650) 704-8899  
   
@@ -58,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #900603 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900603). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #900603 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=900603). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

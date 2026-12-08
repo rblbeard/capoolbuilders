@@ -1,6 +1,6 @@
 # Matt Swimming Pool Construction | Pool Contractor in Whittier, CA | License #1083520
 
-> CSLB license record for Matt Swimming Pool Construction, Whittier: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Matt Swimming Pool Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/whittier/matt-swimming-pool-construction-whittier/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/whittier/matt-swimming-poo
 # Matt Swimming Pool Construction
 
 Pool contractor in Whittier, Los Angeles County · CSLB license #1083520 Active
+
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -29,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alfaro Edwin Oswaldo Herrarte** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -56,7 +58,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Nexus Pool Construction](https://capoolbuilders.com/company/california/whittier/nexus-pool-construction-whittier/) · license #1036765
   * [Pacific Island Pools](https://capoolbuilders.com/company/california/whittier/pacific-island-pools-whittier/) · license #614124 · suspended
-  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381
+  * [Rendition Landscape Inc](https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/) · license #1029381 · suspended
   * [Sal Gallo MSN Pool Services Corp](https://capoolbuilders.com/company/california/whittier/sal-gallo-msn-pool-services-corp-whittier/) · license #1046791
 
 
@@ -81,4 +83,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1083520 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083520). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1083520 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083520). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

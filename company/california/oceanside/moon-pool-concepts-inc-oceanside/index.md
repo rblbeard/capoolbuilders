@@ -1,6 +1,6 @@
 # Moon Pool Concepts Inc | Pool Contractor in Oceanside, CA | License #1144289
 
-> CSLB license record for Moon Pool Concepts Inc, Oceanside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moon Pool Concepts Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/oceanside/moon-pool-concep
 
 # Moon Pool Concepts Inc
 
-Pool contractor in Oceanside, San Diego County · CSLB license #1144289 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled October 16, 2026.
+Pool contractor in Oceanside, San Diego County · CSLB license #1144289 Active
 
 License first issued September 30, 2025, less than two years ago.
 
@@ -33,7 +29,7 @@ Phone on file| (760) 670-8077
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Joseph Tyler Moon** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -66,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1144289 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144289). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1144289 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144289). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

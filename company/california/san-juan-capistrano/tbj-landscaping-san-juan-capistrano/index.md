@@ -1,6 +1,6 @@
 # TBJ Landscaping | Pool Contractor in San Juan Capistrano, CA | License #1131052
 
-> CSLB license record for TBJ Landscaping, San Juan Capistrano: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for TBJ Landscaping, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-juan-capistrano/tbj-landscaping-san-juan-capistrano/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/san-juan-capistrano/tbj-la
 # TBJ Landscaping
 
 Pool contractor in San Juan Capistrano, Orange County · CSLB license #1131052 Active
-
-License renewal is due December 31, 2026.
 
 License first issued December 30, 2024, less than two years ago.
 
@@ -22,20 +20,22 @@ Business type| Corporation
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| December 30, 2024 (1 year)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
-Phone on file| (949) 300-8935  
+Phone on file| (949) 388-5928  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jephte Nevarez Lopez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Terry Ray Burns** : Qualifier (RMO) (C-27 Landscaping)
+  * **Blake William Goodfellow** : Officer
 
 
 
 ## Other pool builders in San Juan Capistrano
 
-  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337
+  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337 · suspended
   * [Aquatic Service Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/aquatic-service-inc-san-juan-capistrano/) · license #808306
   * [Calsouth Pool & Spa Services](https://capoolbuilders.com/company/california/san-juan-capistrano/calsouth-pool-spa-services-san-juan-capistrano/) · license #995618
   * [Cross David L Co](https://capoolbuilders.com/company/california/san-juan-capistrano/cross-david-l-co-san-juan-capistrano/) · license #1030023
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1131052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1131052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1131052 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1131052). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

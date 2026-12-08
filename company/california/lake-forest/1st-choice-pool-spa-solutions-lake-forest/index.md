@@ -1,6 +1,6 @@
 # 1ST Choice Pool & Spa Solutions | Pool Contractor in Lake Forest, CA | License #1031530
 
-> CSLB license record for 1ST Choice Pool & Spa Solutions, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for 1ST Choice Pool & Spa Solutions, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/1st-choice-pool-spa-solutions-lake-forest/
 
@@ -20,12 +20,12 @@ Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance
 First licensed| September 29, 2017 (9 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, National Fire Insurance Company of Hartford, through September 25, 2026  
+Workers' comp| Workers' Compensation Insurance, Eastguard Insurance Company, through October 8, 2027  
 Phone on file| (949) 355-9396  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ruiz David Castillo** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -34,7 +34,7 @@ Phone on file| (949) 355-9396
   * [Creative Atmospheres Inc](https://capoolbuilders.com/company/california/lake-forest/creative-atmospheres-inc-lake-forest/) · license #925248
   * [Elite Custom Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/elite-custom-pools-spas-lake-forest/) · license #529870
   * [Lake Forest Pool and Spa Supply](https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/) · license #831942
-  * [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/) · license #441548
+  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/) · license #1021565
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1031530 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031530). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1031530 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031530). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

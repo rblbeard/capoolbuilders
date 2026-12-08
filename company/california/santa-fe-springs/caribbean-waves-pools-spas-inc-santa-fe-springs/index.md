@@ -1,6 +1,6 @@
 # Caribbean Waves Pools & Spas Inc | Pool Contractor in Santa Fe Springs, CA | License #1097085
 
-> CSLB license record for Caribbean Waves Pools & Spas Inc, Santa Fe Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Caribbean Waves Pools & Spas Inc, Santa Fe Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-fe-springs/caribbean-waves-pools-spas-inc-santa-fe-springs/
 
@@ -25,7 +25,8 @@ Phone on file| (562) 248-8890
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carlos Ramon Smith** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Walter Estuardo Castillo** : Officer
 
 
 
@@ -47,4 +48,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1097085 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1097085). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1097085 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1097085). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

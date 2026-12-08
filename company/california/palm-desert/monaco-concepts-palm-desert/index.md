@@ -1,6 +1,6 @@
 # Monaco Concepts | Pool Contractor in Palm Desert, CA | License #879317
 
-> CSLB license record for Monaco Concepts, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Monaco Concepts, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/monaco-concepts-palm-desert/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Palm Desert
 
   * [Perez Raygada Javier Arturo](https://capoolbuilders.com/company/california/palm-desert/perez-raygada-javier-arturo-palm-desert/) · license #940021
-  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248
+  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248 · suspended
   * [RB Pools](https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-desert/) · license #1101573
   * [Sipovac Construction Inc](https://capoolbuilders.com/company/california/palm-desert/sipovac-construction-inc-palm-desert/) · license #581636
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #879317 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=879317). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #879317 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=879317). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

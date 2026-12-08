@@ -1,6 +1,6 @@
 # Samy's Pool Plastering Inc | Pool Contractor in Riverside, CA | License #1107471
 
-> CSLB license record for Samy's Pool Plastering Inc, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Samy's Pool Plastering Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/samy-s-pool-plastering-inc-riverside/
 
@@ -25,7 +25,8 @@ Phone on file| (949) 929-4416
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Josafat Monroy-romero** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Mondragon Samuel Antonio Hernandez** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1107471 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1107471). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1107471 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1107471). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

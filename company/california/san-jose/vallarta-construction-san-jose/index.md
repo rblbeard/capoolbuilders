@@ -1,6 +1,6 @@
 # Vallarta Construction | Pool Contractor in San Jose, CA | License #671282
 
-> CSLB license record for Vallarta Construction, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Vallarta Construction, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/vallarta-construction-san-jose/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-36 Plumbing, C-53 Swimming Pool
 First licensed| May 14, 1993 (33 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2027  
 Phone on file| (408) 529-2434  
   
 ## People on the license
@@ -34,7 +34,7 @@ Phone on file| (408) 529-2434
   * [Vallarta Pools Inc](https://capoolbuilders.com/company/california/san-jose/vallarta-pools-inc-san-jose/) · license #1107877
   * [Vega's Pool Plastering Inc](https://capoolbuilders.com/company/california/san-jose/vega-s-pool-plastering-inc-san-jose/) · license #1158466
   * [Wooding Jeffrey](https://capoolbuilders.com/company/california/san-jose/wooding-jeffrey-san-jose/) · license #761783
-  * [A&A Pools Inc](https://capoolbuilders.com/company/california/san-jose/a-a-pools-inc-san-jose/) · license #1086335
+  * [A V Pools Inc](https://capoolbuilders.com/company/california/san-jose/a-v-pools-inc-san-jose/) · license #1165515
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #671282 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=671282). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #671282 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=671282). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

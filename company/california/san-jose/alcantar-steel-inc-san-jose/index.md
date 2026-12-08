@@ -1,6 +1,6 @@
 # Alcantar Steel Inc | Pool Contractor in San Jose, CA | License #634589
 
-> CSLB license record for Alcantar Steel Inc, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Alcantar Steel Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/alcantar-steel-inc-san-jose/
 
@@ -34,7 +34,7 @@ Phone on file| (408) 528-8401
 
   * [Allsite Corp Goods/services Construction](https://capoolbuilders.com/company/california/san-jose/allsite-corp-goods-services-construction-san-jose/) · license #987522
   * [Allsite Corporation Landscaping](https://capoolbuilders.com/company/california/san-jose/allsite-corporation-landscaping-san-jose/) · license #1128395
-  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109
+  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109 · suspended
   * [Arreola Pools Inc](https://capoolbuilders.com/company/california/san-jose/arreola-pools-inc-san-jose/) · license #1040124
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #634589 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=634589). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #634589 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=634589). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

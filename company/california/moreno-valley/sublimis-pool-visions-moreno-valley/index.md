@@ -1,6 +1,6 @@
 # Sublimis Pool Visions | Pool Contractor in Moreno Valley, CA | License #1153848
 
-> CSLB license record for Sublimis Pool Visions, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sublimis Pool Visions, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/sublimis-pool-visions-moreno-valley/
 
@@ -29,14 +29,14 @@ Phone on file| (951) 807-2172
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Noel Arturo Mauricio** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Moreno Valley
 
   * [Tropical Breeze Pools](https://capoolbuilders.com/company/california/moreno-valley/tropical-breeze-pools-moreno-valley/) · license #830303
-  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465
+  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465 · suspended
   * [3 Palms Pool and Spa](https://capoolbuilders.com/company/california/moreno-valley/3-palms-pool-and-spa-moreno-valley/) · license #1116194
   * [A G Concrete](https://capoolbuilders.com/company/california/moreno-valley/a-g-concrete-moreno-valley/) · license #944909 · suspended
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1153848 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153848). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1153848 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153848). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

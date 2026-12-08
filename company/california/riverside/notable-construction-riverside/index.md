@@ -1,6 +1,6 @@
 # Notable Construction | Pool Contractor in Riverside, CA | License #1044318
 
-> CSLB license record for Notable Construction, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Notable Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/notable-construction-riverside/
 
@@ -25,7 +25,8 @@ Phone on file| (562) 846-7882
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Figueroa Jesus Antonio Perez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
+  * **Jackeline Perez** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1044318 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1044318). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1044318 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1044318). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

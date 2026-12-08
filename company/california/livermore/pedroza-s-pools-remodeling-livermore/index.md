@@ -1,6 +1,6 @@
 # Pedroza's Pools Remodeling | Pool Contractor in Livermore, CA | License #1113164
 
-> CSLB license record for Pedroza's Pools Remodeling, Livermore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pedroza's Pools Remodeling, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/livermore/pedroza-s-pools-remodeling-livermore/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 28, 2023 (2 years)  
+First licensed| November 28, 2023 (3 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 27, 2027  
@@ -25,7 +25,8 @@ Phone on file| (925) 315-2370
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Garcilazo Pablo Espinoza** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Jimenez Juan Francisco Pedroza** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1113164 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1113164). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1113164 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1113164). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Creations Pools | Pool Contractor in Sylmar, CA | License #1148722
 
-> CSLB license record for Creations Pools, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Creations Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/creations-pools-sylmar/
 
@@ -29,7 +29,7 @@ Phone on file| (818) 723-8334
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Martinez Pedro Martinez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -38,7 +38,7 @@ Phone on file| (818) 723-8334
   * [Del Oro Pools Inc](https://capoolbuilders.com/company/california/sylmar/del-oro-pools-inc-sylmar/) · license #1114697
   * [Diaz Pools](https://capoolbuilders.com/company/california/sylmar/diaz-pools-sylmar/) · license #1081383
   * [Dynamic Construction Pools & Spas](https://capoolbuilders.com/company/california/sylmar/dynamic-construction-pools-spas-sylmar/) · license #652598
-  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638
+  * [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/) · license #1115638 · suspended
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1148722 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148722). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1148722 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148722). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

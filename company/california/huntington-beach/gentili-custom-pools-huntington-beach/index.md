@@ -1,6 +1,6 @@
 # Gentili Custom Pools | Pool Contractor in Huntington Beach, CA | License #509462
 
-> CSLB license record for Gentili Custom Pools, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gentili Custom Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/gentili-custom-pools-huntington-beach/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/huntington-beach/gentili-c
 
 Pool contractor in Huntington Beach, Orange County · CSLB license #509462 Active
 
-Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-27 Landscaping, C-53 Swimming Pool
 First licensed| April 22, 1987 (39 years)  
 License expires| March 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Exempt (no employees reported to CSLB)  
+Workers' comp| Workers' Compensation Insurance, Employers Compensation Insurance Company, through November 19, 2027  
 Phone on file| (714) 848-1007  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJn2ZClsAm3YARKQytwJsyWzA)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #509462 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=509462). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #509462 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=509462). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

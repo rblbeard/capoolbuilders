@@ -1,6 +1,6 @@
 # S & S Luxury Pools and Spas Repair | Pool Contractor in Moreno Valley, CA | License #1017752
 
-> CSLB license record for S & S Luxury Pools and Spas Repair, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for S & S Luxury Pools and Spas Repair, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/s-s-luxury-pools-and-spas-repair-moreno-valley/
 
@@ -34,7 +34,7 @@ Phone on file| (909) 731-4076
 
   * [Sublimis Pool Visions](https://capoolbuilders.com/company/california/moreno-valley/sublimis-pool-visions-moreno-valley/) · license #1153848
   * [Tropical Breeze Pools](https://capoolbuilders.com/company/california/moreno-valley/tropical-breeze-pools-moreno-valley/) · license #830303
-  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465
+  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465 · suspended
   * [3 Palms Pool and Spa](https://capoolbuilders.com/company/california/moreno-valley/3-palms-pool-and-spa-moreno-valley/) · license #1116194
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1017752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1017752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1017752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1017752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,10 +1,10 @@
 # Geo's Pool Service | Pool Contractor in Vineburg, CA | License #648725
 
-> CSLB license record for Geo's Pool Service, Vineburg: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Geo's Pool Service, Vineburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/vineburg/geo-s-pool-service-vineburg/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Sonoma County](https://capoolbuilders.com/directory/california/sonoma-county/) / [Vineburg](https://capoolbuilders.com/directory/california/vineburg/) / Geo's Pool Service
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Sonoma County](https://capoolbuilders.com/directory/california/sonoma-county/) / [Vineburg](https://capoolbuilders.com/directory/california/sonoma-county/) / Geo's Pool Service
 
 # Geo's Pool Service
 
@@ -33,11 +33,10 @@ Phone on file| (707) 938-0340
 ## Other pool builders in Vineburg
 
   * [H20 Experts Pool Service](https://capoolbuilders.com/company/california/vineburg/h20-experts-pool-service-vineburg/) · license #891861
-  * [Geo's Pool Company](https://capoolbuilders.com/company/california/vineburg/geo-s-pool-company-vineburg/) · license #751739
 
 
 
-[All pool builders in Vineburg](https://capoolbuilders.com/directory/california/vineburg/)
+[All pool builders in Vineburg](https://capoolbuilders.com/directory/california/sonoma-county/)
 
 ## What a pool contractor checks here
 
@@ -57,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #648725 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=648725). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #648725 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=648725). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

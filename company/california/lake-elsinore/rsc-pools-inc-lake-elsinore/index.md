@@ -1,6 +1,6 @@
 # RSC Pools Inc | Pool Contractor in Lake Elsinore, CA | License #1127637
 
-> CSLB license record for RSC Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for RSC Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-elsinore/rsc-pools-inc-lake-elsinore/
 
@@ -20,12 +20,13 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| October 10, 2024 (2 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Great American Alliance Insurance Company, through November 28, 2026  
+Workers' comp| Workers' Compensation Insurance, Great American Alliance Insurance Company, through November 28, 2027  
 Phone on file| (949) 922-0146  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Fuentes Elder Roemiro Rojas** : Officer
+  * **Salazar Jose Alberto Rojas** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1127637 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1127637). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1127637 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1127637). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

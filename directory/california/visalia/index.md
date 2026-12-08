@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/visalia/
 
 **Visalia at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 6 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [21 Pools Inc](https://capoolbuilders.com/company/california/visalia/21-pools-inc-visalia/)Active
 
@@ -95,4 +95,4 @@ More builders nearby: [all of Tulare County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

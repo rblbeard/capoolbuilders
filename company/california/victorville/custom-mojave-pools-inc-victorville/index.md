@@ -1,6 +1,6 @@
 # Custom Mojave Pools Inc | Pool Contractor in Victorville, CA | License #741360
 
-> CSLB license record for Custom Mojave Pools Inc, Victorville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Custom Mojave Pools Inc, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/victorville/custom-mojave-pools-inc-victorville/
 
@@ -32,7 +32,7 @@ Phone on file| (888) 293-8488
 ## Other pool builders in Victorville
 
   * [Elevated Pool Concepts](https://capoolbuilders.com/company/california/victorville/elevated-pool-concepts-victorville/) · license #1094567
-  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611 · suspended
+  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611
   * [Rivas Curb 4 Less Landscaping](https://capoolbuilders.com/company/california/victorville/rivas-curb-4-less-landscaping-victorville/) · license #1018564
   * [S B C Pool](https://capoolbuilders.com/company/california/victorville/s-b-c-pool-victorville/) · license #933027
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #741360 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=741360). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #741360 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=741360). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/oceanside/
 
 # Pool Builders in Oceanside, CA
 
-15 contractors with a CSLB C-53 Swimming Pool license list a business address in Oceanside (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+15 contractors with a CSLB C-53 Swimming Pool license list a business address in Oceanside (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Oceanside at a glance.** 11 of 15 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Bullet Excavation](https://capoolbuilders.com/company/california/oceanside/bullet-excavation-oceanside/)Active
 
@@ -54,11 +54,9 @@ License #1072927 · C-53 · licensed since 2021 · Corporation
 
 License #943043 · C-53 · licensed since 2010 · Corporation
 
-  * ### [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/)Suspended
+  * ### [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/)Active
 
 License #1144289 · C-53 · licensed since 2025 · Corporation
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Proscapes By R H C Inc](https://capoolbuilders.com/company/california/oceanside/proscapes-by-r-h-c-inc-oceanside/)Active
 
@@ -97,4 +95,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

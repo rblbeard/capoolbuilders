@@ -1,6 +1,6 @@
 # The Tattooed Contractor | Pool Contractor in Yucaipa, CA | License #804025
 
-> CSLB license record for The Tattooed Contractor, Yucaipa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for The Tattooed Contractor, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yucaipa/the-tattooed-contractor-yucaipa/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/yucaipa/the-tattooed-contr
 
 Pool contractor in Yucaipa, San Bernardino County · CSLB license #804025 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool, D-06 Concrete Related Services, D28  
 First licensed| February 7, 2002 (24 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Employers Preferred Insurance Company, through July 3, 2027  
 Phone on file| (760) 799-8674  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #804025 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=804025). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #804025 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=804025). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Addison Construction | Pool Contractor in San Diego, CA | License #999574
 
-> CSLB license record for Addison Construction, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Addison Construction, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/addison-construction-san-diego/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/san-diego/addison-construc
 
 Pool contractor in San Diego, San Diego County · CSLB license #999574 Active
 
-License renewal is due December 31, 2026.
-
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-36 Plumbing, C-53 Swimming Pool  
 First licensed| December 29, 2014 (11 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (619) 992-0019  
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #999574 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=999574). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #999574 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=999574). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

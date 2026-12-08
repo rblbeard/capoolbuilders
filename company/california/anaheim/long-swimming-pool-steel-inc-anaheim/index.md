@@ -1,6 +1,6 @@
 # Long Swimming Pool Steel Inc | Pool Contractor in Anaheim, CA | License #375923
 
-> CSLB license record for Long Swimming Pool Steel Inc, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Long Swimming Pool Steel Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/long-swimming-pool-steel-inc-anaheim/
 
@@ -36,7 +36,7 @@ Google listing matched to this license by the same name and city; check that it 
 
   * [Mccollom Concrete & Masonry Inc](https://capoolbuilders.com/company/california/anaheim/mccollom-concrete-masonry-inc-anaheim/) · license #1078452
   * [Nixon Pools Inc](https://capoolbuilders.com/company/california/anaheim/nixon-pools-inc-anaheim/) · license #1158921
-  * [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/) · license #1146158 · suspended
+  * [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/) · license #1146158
   * [Outside the Lines Inc](https://capoolbuilders.com/company/california/anaheim/outside-the-lines-inc-anaheim/) · license #899893
 
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #375923 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=375923). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #375923 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=375923). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

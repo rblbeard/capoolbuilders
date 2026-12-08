@@ -1,6 +1,6 @@
 # Green Gorilla Pools | Pool Contractor in Hemet, CA | License #1135185
 
-> CSLB license record for Green Gorilla Pools, Hemet: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Green Gorilla Pools, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hemet/green-gorilla-pools-hemet/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/hemet/green-gorilla-pools-
 # Green Gorilla Pools
 
 Pool contractor in Hemet, Riverside County · CSLB license #1135185 Active
+
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 License first issued April 1, 2025, less than two years ago.
 
@@ -31,7 +33,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Arreola Jose Manuel Garcia** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -64,4 +66,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1135185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1135185 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135185). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

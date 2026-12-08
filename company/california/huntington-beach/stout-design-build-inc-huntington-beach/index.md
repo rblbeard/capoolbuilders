@@ -1,6 +1,6 @@
 # Stout Design - Build Inc | Pool Contractor in Huntington Beach, CA | License #980007
 
-> CSLB license record for Stout Design - Build Inc, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Stout Design - Build Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/stout-design-build-inc-huntington-beach/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool
 First licensed| January 9, 2013 (13 years)  
 License expires| January 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Employers Assurance Company, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through December 1, 2027  
 Phone on file| (310) 853-0332  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ_RF2Ybu8woARQufrVB_oUOo)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #980007 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=980007). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #980007 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=980007). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

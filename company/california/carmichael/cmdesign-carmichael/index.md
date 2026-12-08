@@ -1,6 +1,6 @@
 # Cmdesign | Pool Contractor in Carmichael, CA | License #1075604
 
-> CSLB license record for Cmdesign, Carmichael: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Cmdesign, Carmichael: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carmichael/cmdesign-carmichael/
 
@@ -25,7 +25,7 @@ Phone on file| (916) 769-3450
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Cory Saunders Macfarlane** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
 
 
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1075604 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075604). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1075604 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075604). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Andy's Pools Inc | Pool Contractor in Orange, CA | License #1051781
 
-> CSLB license record for Andy's Pools Inc, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Andy's Pools Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/andy-s-pools-inc-orange/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Andy Garcia** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Ibarra Rodolfo Garcia** : Officer
 
 
 
@@ -52,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Angeles Pool Plastering Inc](https://capoolbuilders.com/company/california/orange/angeles-pool-plastering-inc-orange/) · license #918877
   * [Arzola Peter](https://capoolbuilders.com/company/california/orange/arzola-peter-orange/) · license #1092146
   * [Atg Poolscapes](https://capoolbuilders.com/company/california/orange/atg-poolscapes-orange/) · license #1103741
-  * [Balderas Brother's Pool Builders](https://capoolbuilders.com/company/california/orange/balderas-brother-s-pool-builders-orange/) · license #1130776 · suspended
+  * [B German Lopez Remodels Pools](https://capoolbuilders.com/company/california/orange/b-german-lopez-remodels-pools-orange/) · license #992335
 
 
 
@@ -76,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1051781 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1051781). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1051781 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1051781). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

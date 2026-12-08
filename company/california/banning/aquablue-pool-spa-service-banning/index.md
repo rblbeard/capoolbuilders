@@ -1,6 +1,6 @@
 # Aquablue Pool & Spa Service | Pool Contractor in Banning, CA | License #907309
 
-> CSLB license record for Aquablue Pool & Spa Service, Banning: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquablue Pool & Spa Service, Banning: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/banning/aquablue-pool-spa-service-banning/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 3, 2007 (18 years)  
+First licensed| December 3, 2007 (19 years)  
 License expires| May 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through May 1, 2027  
@@ -29,14 +29,6 @@ Phone on file| (909) 821-5972
   * **Cecca Patricia Ann Di** : Officer
 
 
-
-## Other pool builders in Banning
-
-  * [P K R Construction](https://capoolbuilders.com/company/california/banning/p-k-r-construction-banning/) · license #1068181
-
-
-
-[All pool builders in Banning](https://capoolbuilders.com/directory/california/riverside-county/)
 
 ## What a pool contractor checks here
 
@@ -56,4 +48,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #907309 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907309). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #907309 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=907309). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

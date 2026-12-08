@@ -1,6 +1,6 @@
 # Pinnacle Pools Inc | Pool Contractor in Lake Elsinore, CA | License #966951
 
-> CSLB license record for Pinnacle Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pinnacle Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-elsinore/pinnacle-pools-inc-lake-elsinore/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/lake-elsinore/pinnacle-poo
 # Pinnacle Pools Inc
 
 Pool contractor in Lake Elsinore, Riverside County · CSLB license #966951 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| October 21, 2011 (15 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (951) 330-6090  
@@ -63,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #966951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=966951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #966951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=966951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

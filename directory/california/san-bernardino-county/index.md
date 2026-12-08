@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/san-bernardino-county/
 
 # Pool Builders in San Bernardino County
 
-175 contractors with a C-53 Swimming Pool license list a San Bernardino County business address. 6 are suspended right now.
+175 contractors with a C-53 Swimming Pool license list a San Bernardino County business address. 8 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
 **175** licensed pool contractors
 
-**169** active
+**167** active
 
-**6** suspended
+**8** suspended
 
 **16** city pages
 
@@ -111,9 +111,11 @@ License #932227 · C-29, C-53 · licensed since 2009 · Sole Owner
 
 ### Helendale
 
-  * ### [Earthcraft Inc](https://capoolbuilders.com/company/california/helendale/earthcraft-inc-helendale/)Active
+  * ### [Earthcraft Inc](https://capoolbuilders.com/company/california/helendale/earthcraft-inc-helendale/)Suspended
 
 License #425442 · A, C-27, C-53 · licensed since 1982 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [JR Pools & Spas](https://capoolbuilders.com/company/california/helendale/jr-pools-spas-helendale/)Active
 

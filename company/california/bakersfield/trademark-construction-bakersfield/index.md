@@ -1,6 +1,6 @@
 # Trademark Construction | Pool Contractor in Bakersfield, CA | License #826778
 
-> CSLB license record for Trademark Construction, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Trademark Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/bakersfield/trademark-cons
 
 # Trademark Construction
 
-Pool contractor in Bakersfield, Kern County · CSLB license #826778 Active
+Pool contractor in Bakersfield, Kern County · CSLB license #826778 Suspended
 
-Contractor's bond is set to cancel November 11, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 11, 2026.
 
 License renewal is due December 31, 2026.
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #826778 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=826778). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #826778 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=826778). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

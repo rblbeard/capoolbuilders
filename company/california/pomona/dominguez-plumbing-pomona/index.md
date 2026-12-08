@@ -1,6 +1,6 @@
 # Dominguez Plumbing | Pool Contractor in Pomona, CA | License #1065149
 
-> CSLB license record for Dominguez Plumbing, Pomona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Dominguez Plumbing, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pomona/dominguez-plumbing-pomona/
 
@@ -25,7 +25,7 @@ Phone on file| (626) 471-1488
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Castro Gabriel Dominguez** : Qualifier (RMO), CEO/President (C-36 Plumbing); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1065149 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1065149). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1065149 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1065149). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

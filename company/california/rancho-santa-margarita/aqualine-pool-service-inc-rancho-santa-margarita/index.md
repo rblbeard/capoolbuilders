@@ -1,6 +1,6 @@
 # Aqualine Pool Service Inc | Pool Contractor in Rancho Santa Margarita, CA | License #515862
 
-> CSLB license record for Aqualine Pool Service Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqualine Pool Service Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-santa-margarita/aqualine-pool-service-inc-rancho-santa-margarita/
 
@@ -32,9 +32,9 @@ Phone on file| (714) 742-9597
 ## Other pool builders in Rancho Santa Margarita
 
   * [Ember Shield USA](https://capoolbuilders.com/company/california/rancho-santa-margarita/ember-shield-usa-rancho-santa-margarita/) · license #1114925 · suspended
+  * [Fifth Element Ecco Design Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/fifth-element-ecco-design-inc-rancho-santa-margarita/) · license #976587
   * [Hernandez Vincente Lopez JR](https://capoolbuilders.com/company/california/rancho-santa-margarita/hernandez-vincente-lopez-jr-rancho-santa-margarita/) · license #609106 · suspended
-  * [Martinez Piril Marvin Manolo](https://capoolbuilders.com/company/california/rancho-santa-margarita/martinez-piril-marvin-manolo-rancho-santa-margarita/) · license #1111928
-  * [Pacific Waterscapes](https://capoolbuilders.com/company/california/rancho-santa-margarita/pacific-waterscapes-rancho-santa-margarita/) · license #836541
+  * [Leese Dave Concrete](https://capoolbuilders.com/company/california/rancho-santa-margarita/leese-dave-concrete-rancho-santa-margarita/) · license #656338
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #515862 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=515862). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #515862 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=515862). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

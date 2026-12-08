@@ -1,6 +1,6 @@
 # Tropical Pools | Pool Contractor in Valley Center, CA | License #689730
 
-> CSLB license record for Tropical Pools, Valley Center: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tropical Pools, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-center/tropical-pools-valley-center/
 
@@ -34,8 +34,7 @@ Phone on file| (619) 997-7425
 
 ## Other pool builders in Valley Center
 
-  * [Valley Center Pools](https://capoolbuilders.com/company/california/valley-center/valley-center-pools-valley-center/) · license #788086 · suspended
-  * [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/) · license #1028468 · suspended
+  * [Develoscapes Landscape](https://capoolbuilders.com/company/california/valley-center/develoscapes-landscape-valley-center/) · license #1028468
   * [Poolworks Design Inc](https://capoolbuilders.com/company/california/valley-center/poolworks-design-inc-valley-center/) · license #597631
 
 
@@ -60,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #689730 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=689730). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #689730 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=689730). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

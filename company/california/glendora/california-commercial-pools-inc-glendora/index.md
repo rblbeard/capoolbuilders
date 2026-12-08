@@ -1,6 +1,6 @@
 # California Commercial Pools Inc | Pool Contractor in Glendora, CA | License #415172
 
-> CSLB license record for California Commercial Pools Inc, Glendora: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for California Commercial Pools Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/glendora/california-commercial-pools-inc-glendora/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 4, 1981 (44 years)  
+First licensed| December 4, 1981 (45 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Endurance Assurance Corporation  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through September 3, 2027  
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #415172 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=415172). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #415172 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=415172). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

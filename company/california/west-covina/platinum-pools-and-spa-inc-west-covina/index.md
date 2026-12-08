@@ -1,6 +1,6 @@
 # Platinum Pools and Spa Inc | Pool Contractor in West Covina, CA | License #1147460
 
-> CSLB license record for Platinum Pools and Spa Inc, West Covina: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Platinum Pools and Spa Inc, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-covina/platinum-pools-and-spa-inc-west-covina/
 
@@ -29,7 +29,9 @@ Phone on file| (909) 723-6003
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Armando Gomez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **David Armando JR Gomez** : Officer
+  * **Mickie Milina Gomez** : Officer
 
 
 
@@ -61,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1147460 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147460). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1147460 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1147460). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

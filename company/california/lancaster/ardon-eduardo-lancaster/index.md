@@ -1,6 +1,6 @@
 # Ardon Eduardo | Pool Contractor in Lancaster, CA | License #1047921
 
-> CSLB license record for Ardon Eduardo, Lancaster: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ardon Eduardo, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lancaster/ardon-eduardo-lancaster/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/lancaster/ardon-eduardo-la
 
 Pool contractor in Lancaster, Los Angeles County · CSLB license #1047921 Active
 
-License renewal is due December 31, 2026.
-
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -20,14 +18,14 @@ Business type| Sole Owner
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| December 13, 2018 (7 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (805) 990-9045  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Eduardo Antonio Ardon** : Sole Owner (C-53 Swimming Pool); Sole Owner (B General Building)
 
 
 
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1047921 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047921). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1047921 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1047921). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

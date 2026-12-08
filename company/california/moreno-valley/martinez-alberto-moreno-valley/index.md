@@ -1,6 +1,6 @@
 # Martinez Alberto | Pool Contractor in Moreno Valley, CA | License #1132189
 
-> CSLB license record for Martinez Alberto, Moreno Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Martinez Alberto, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moreno-valley/martinez-alberto-moreno-valley/
 
@@ -29,16 +29,16 @@ Phone on file| (951) 490-5217
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alberto Martinez** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Moreno Valley
 
-  * [Olma's Pool Plastering](https://capoolbuilders.com/company/california/moreno-valley/olma-s-pool-plastering-moreno-valley/) · license #892615 · suspended
   * [S & S Luxury Pools and Spas Repair](https://capoolbuilders.com/company/california/moreno-valley/s-s-luxury-pools-and-spas-repair-moreno-valley/) · license #1017752
   * [Sublimis Pool Visions](https://capoolbuilders.com/company/california/moreno-valley/sublimis-pool-visions-moreno-valley/) · license #1153848
   * [Tropical Breeze Pools](https://capoolbuilders.com/company/california/moreno-valley/tropical-breeze-pools-moreno-valley/) · license #830303
+  * [United Pools & Spas Inc](https://capoolbuilders.com/company/california/moreno-valley/united-pools-spas-inc-moreno-valley/) · license #1082465 · suspended
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1132189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1132189 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132189). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

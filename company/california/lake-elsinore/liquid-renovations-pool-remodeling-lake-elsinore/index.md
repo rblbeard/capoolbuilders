@@ -1,6 +1,6 @@
 # Liquid Renovations Pool Remodeling | Pool Contractor in Lake Elsinore, CA | License #1061887
 
-> CSLB license record for Liquid Renovations Pool Remodeling, Lake Elsinore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Liquid Renovations Pool Remodeling, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-elsinore/liquid-renovations-pool-remodeling-lake-elsinore/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/lake-elsinore/liquid-renov
 
 Pool contractor in Lake Elsinore, Riverside County · CSLB license #1061887 Active
 
-License renewal is due December 31, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,7 +18,7 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| January 2, 2020 (6 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through January 16, 2027  
 Phone on file| (951) 805-5241  
@@ -29,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Wes Tucker Kurz** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -75,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1061887 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061887). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1061887 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1061887). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

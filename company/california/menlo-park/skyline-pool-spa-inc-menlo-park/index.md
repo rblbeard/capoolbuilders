@@ -1,6 +1,6 @@
 # Skyline Pool & Spa Inc | Pool Contractor in Menlo Park, CA | License #745698
 
-> CSLB license record for Skyline Pool & Spa Inc, Menlo Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Skyline Pool & Spa Inc, Menlo Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menlo-park/skyline-pool-spa-inc-menlo-park/
 
@@ -69,4 +69,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #745698 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=745698). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #745698 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=745698). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

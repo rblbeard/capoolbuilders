@@ -1,6 +1,6 @@
 # Socal Commercial Pool and Spa | Pool Contractor in Norco, CA | License #1064575
 
-> CSLB license record for Socal Commercial Pool and Spa, Norco: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Socal Commercial Pool and Spa, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norco/socal-commercial-pool-and-spa-norco/
 
@@ -25,7 +25,7 @@ Phone on file| (909) 472-9619
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Marshall Bryan Guthrie** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -33,7 +33,7 @@ Phone on file| (909) 472-9619
 
   * [Aquawolf Pools](https://capoolbuilders.com/company/california/norco/aquawolf-pools-norco/) · license #1123195
   * [Orange County Pools Inc](https://capoolbuilders.com/company/california/norco/orange-county-pools-inc-norco/) · license #839719
-  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414 · suspended
+  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414
   * [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/) · license #1087262
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1064575 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1064575). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1064575 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1064575). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

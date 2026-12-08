@@ -1,6 +1,6 @@
 # Aquastructure | Pool Contractor in Moorpark, CA | License #1040029
 
-> CSLB license record for Aquastructure, Moorpark: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquastructure, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/moorpark/aquastructure-moorpark/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/moorpark/aquastructure-moo
 
 # Aquastructure
 
-Pool contractor in Moorpark, Ventura County · CSLB license #1040029 Active
+Pool contractor in Moorpark, Ventura County · CSLB license #1040029 Suspended
 
-Contractor's bond is set to cancel November 19, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 19, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -27,16 +29,18 @@ Phone on file| (818) 535-5840
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Erik William Thiele** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Erik Richard Thiele** : Officer
+  * **Mary Elizabeth Thiele** : Officer
 
 
 
 ## Other pool builders in Moorpark
 
-  * [Enbody Custom Pool Construction](https://capoolbuilders.com/company/california/moorpark/enbody-custom-pool-construction-moorpark/) · license #501825 · suspended
   * [Hansen Waterscapes Inc](https://capoolbuilders.com/company/california/moorpark/hansen-waterscapes-inc-moorpark/) · license #958067
   * [JJC Building Contractor](https://capoolbuilders.com/company/california/moorpark/jjc-building-contractor-moorpark/) · license #1085619
   * [Pacific Blue Pools & Spas](https://capoolbuilders.com/company/california/moorpark/pacific-blue-pools-spas-moorpark/) · license #565996
+  * [Preciado Steve Pools](https://capoolbuilders.com/company/california/moorpark/preciado-steve-pools-moorpark/) · license #743078
 
 
 
@@ -60,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1040029 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040029). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1040029 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040029). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Canderle Pools Inc | Pool Contractor in Santa Clara, CA | License #575404
 
-> CSLB license record for Canderle Pools Inc, Santa Clara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Canderle Pools Inc, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-clara/canderle-pools-inc-santa-clara/
 
@@ -34,7 +34,7 @@ Google listing matched to this license by the same name and city; check that it 
 
 ## Other pool builders in Santa Clara
 
-  * [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/) · license #900603 · suspended
+  * [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/) · license #900603
   * [Dane's Swimming Pools](https://capoolbuilders.com/company/california/santa-clara/dane-s-swimming-pools-santa-clara/) · license #791311
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #575404 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=575404). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #575404 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=575404). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

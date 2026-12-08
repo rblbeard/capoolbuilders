@@ -1,6 +1,6 @@
 # Abc Swimming Pool Products | Pool Contractor in Los Alamitos, CA | License #289078
 
-> CSLB license record for Abc Swimming Pool Products, Los Alamitos: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Abc Swimming Pool Products, Los Alamitos: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-alamitos/abc-swimming-pool-products-los-alamitos/
 
@@ -17,7 +17,7 @@ Contractor's bond cancelled December 12, 2019.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-10 Electrical, C-27 Landscaping, C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| November 26, 1973 (52 years)  
+First licensed| November 26, 1973 (53 years)  
 License expires| May 31, 2027  
 Bond| $15,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Pacific Compensation Insurance Company, through November 15, 2026  
@@ -71,4 +71,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #289078 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=289078). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #289078 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=289078). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Newcomb Pools & Landworks | Pool Contractor in Menifee, CA | License #1109326
 
-> CSLB license record for Newcomb Pools & Landworks, Menifee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Newcomb Pools & Landworks, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menifee/newcomb-pools-landworks-menifee/
 
@@ -27,7 +27,7 @@ Phone on file| (951) 526-8062
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Harley Donovan Thom Newcome-riviere** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (951) 526-8062
   * [PVG Enterprises Inc](https://capoolbuilders.com/company/california/menifee/pvg-enterprises-inc-menifee/) · license #1154097
   * [Quality Custom Pools Inc](https://capoolbuilders.com/company/california/menifee/quality-custom-pools-inc-menifee/) · license #795820
   * [Rip Concrete](https://capoolbuilders.com/company/california/menifee/rip-concrete-menifee/) · license #1068268
-  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314 · suspended
+  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1109326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1109326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

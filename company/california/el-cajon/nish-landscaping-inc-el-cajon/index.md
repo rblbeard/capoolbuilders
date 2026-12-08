@@ -1,6 +1,6 @@
 # Nish Landscaping Inc | Pool Contractor in El Cajon, CA | License #869233
 
-> CSLB license record for Nish Landscaping Inc, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Nish Landscaping Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/nish-landscaping-inc-el-cajon/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 12, 2005 (20 years)  
+First licensed| December 12, 2005 (21 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Amtrust Insurance Company, through December 31, 2026  
@@ -33,9 +33,9 @@ Phone on file| (619) 987-9523
 ## Other pool builders in El Cajon
 
   * [Padre Pools](https://capoolbuilders.com/company/california/el-cajon/padre-pools-el-cajon/) · license #347179
-  * [Payan Pool Service Inc](https://capoolbuilders.com/company/california/el-cajon/payan-pool-service-inc-el-cajon/) · license #738950
   * [Plunge Pools West Inc](https://capoolbuilders.com/company/california/el-cajon/plunge-pools-west-inc-el-cajon/) · license #1163050
   * [Quality Pools](https://capoolbuilders.com/company/california/el-cajon/quality-pools-el-cajon/) · license #1098164
+  * [Reyes Waterfall Landscaping](https://capoolbuilders.com/company/california/el-cajon/reyes-waterfall-landscaping-el-cajon/) · license #1025438
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #869233 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869233). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #869233 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869233). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

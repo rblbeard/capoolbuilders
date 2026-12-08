@@ -1,6 +1,6 @@
 # Premium Pools & Spas | Pool Contractor in Perris, CA | License #1078638
 
-> CSLB license record for Premium Pools & Spas, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Premium Pools & Spas, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/premium-pools-spas-perris/
 
@@ -27,7 +27,8 @@ Phone on file| (714) 768-8781
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Guillermo SR Sanchez** : Officer
+  * **Victor Sanchez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1078638 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078638). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1078638 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078638). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

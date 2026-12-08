@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/escondido/
 
 25 contractors with a CSLB C-53 Swimming Pool license list a business address in Escondido (San Diego County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Escondido at a glance.** 12 of 25 carry workers' compensation insurance; the other 13 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Escondido at a glance.** 13 of 25 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [4 Way Pool Excavation Inc](https://capoolbuilders.com/company/california/escondido/4-way-pool-excavation-inc-escondido/)Active
 
@@ -139,4 +139,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

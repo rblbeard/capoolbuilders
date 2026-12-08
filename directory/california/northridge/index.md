@@ -1,6 +1,6 @@
-# Pool Builders in Northridge, CA (11 Licensed) | CA Pool Builders
+# Pool Builders in Northridge, CA (10 Licensed) | CA Pool Builders
 
-> 11 licensed C-53 pool contractors in Northridge, California, with license status, bond and workers' comp from CSLB records.
+> 10 licensed C-53 pool contractors in Northridge, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/northridge/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/northridge/
 
 # Pool Builders in Northridge, CA
 
-11 contractors with a CSLB C-53 Swimming Pool license list a business address in Northridge (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+10 contractors with a CSLB C-53 Swimming Pool license list a business address in Northridge (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Northridge at a glance.** 6 of 11 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Northridge at a glance.** 5 of 10 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 6 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Brothers Pool Service](https://capoolbuilders.com/company/california/northridge/brothers-pool-service-northridge/)Active
 
@@ -25,12 +25,6 @@ License #975264 · B, C-53 · licensed since 2012 · Corporation
   * ### [Gold Coast Pool Inc](https://capoolbuilders.com/company/california/northridge/gold-coast-pool-inc-northridge/)Active
 
 License #817094 · C-53 · licensed since 2003 · Corporation
-
-  * ### [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/northridge/los-angeles-pool-builders-inc-northridge/)Active
-
-License #857866 · C-53 · licensed since 2005 · Corporation
-
-Contractor's bond cancelled August 16, 2007.
 
   * ### [Pool Tune](https://capoolbuilders.com/company/california/northridge/pool-tune-northridge/)Active
 
@@ -81,4 +75,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

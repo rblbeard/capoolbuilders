@@ -1,6 +1,6 @@
 # Rod C Development | Pool Contractor in Buena Park, CA | License #842017
 
-> CSLB license record for Rod C Development, Buena Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rod C Development, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/buena-park/rod-c-development-buena-park/
 
@@ -16,7 +16,7 @@ No flags in the CSLB record as of this date.
 
 Business type| Corporation  
 ---|---  
-Licenses held| B General Building, C-53 Swimming Pool  
+Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
 First licensed| July 1, 2004 (22 years)  
 License expires| September 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #842017 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=842017). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #842017 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=842017). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

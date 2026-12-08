@@ -1,6 +1,6 @@
 # Neptune Pools and Spas | Pool Contractor in San Diego, CA | License #1050008
 
-> CSLB license record for Neptune Pools and Spas, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Neptune Pools and Spas, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/neptune-pools-and-spas-san-diego/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/san-diego/neptune-pools-an
 # Neptune Pools and Spas
 
 Pool contractor in San Diego, San Diego County · CSLB license #1050008 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -25,7 +27,9 @@ Phone on file| (888) 737-6657
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Katherine Hyde King-acosta** : Officer
+  * **Joshua James Lawson** : Officer
+  * **Kenneth William III King** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -58,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1050008 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050008). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1050008 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050008). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

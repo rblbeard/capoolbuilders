@@ -1,6 +1,6 @@
 # MJ Pools & Spas | Pool Contractor in Shingle Springs, CA | License #1055812
 
-> CSLB license record for MJ Pools & Spas, Shingle Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for MJ Pools & Spas, Shingle Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/shingle-springs/mj-pools-spas-shingle-springs/
 
@@ -25,7 +25,8 @@ Phone on file| (530) 672-0322
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Michael John Janssen** : Qualifier (RMO), CEO/President (C-12 Earthwork and Paving); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Gayle F Janssen** : Officer
 
 
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1055812 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1055812). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1055812 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1055812). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

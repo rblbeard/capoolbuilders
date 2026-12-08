@@ -1,6 +1,6 @@
 # SD Cali Pools | Pool Contractor in El Cajon, CA | License #1078209
 
-> CSLB license record for SD Cali Pools, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for SD Cali Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/sd-cali-pools-el-cajon/
 
@@ -27,14 +27,14 @@ Phone on file| (619) 740-9639
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Damian Diaz** : Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in El Cajon
 
   * [Sol Pacific Pool Plastering Inc](https://capoolbuilders.com/company/california/el-cajon/sol-pacific-pool-plastering-inc-el-cajon/) · license #1003193
-  * [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/) · license #1112503
+  * [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/) · license #1112503 · suspended
   * [Summer Pools Inc](https://capoolbuilders.com/company/california/el-cajon/summer-pools-inc-el-cajon/) · license #1149580
   * [Trinity Pools](https://capoolbuilders.com/company/california/el-cajon/trinity-pools-el-cajon/) · license #1064309
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1078209 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078209). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1078209 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1078209). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

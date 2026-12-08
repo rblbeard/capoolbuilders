@@ -1,6 +1,6 @@
 # Pool & Spa New Generation Inc | Pool Contractor in Sylmar, CA | License #1128855
 
-> CSLB license record for Pool & Spa New Generation Inc, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool & Spa New Generation Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/pool-spa-new-generation-inc-sylmar/
 
@@ -27,14 +27,14 @@ Phone on file| (818) 335-0067
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gonzalez Miguel Angel Gonzalez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Sylmar
 
   * [Pool and Spa Builders Inc](https://capoolbuilders.com/company/california/sylmar/pool-and-spa-builders-inc-sylmar/) · license #939545
-  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908
+  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908 · suspended
   * [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/) · license #625132
   * [RG Pools Spa & General Construction Inc](https://capoolbuilders.com/company/california/sylmar/rg-pools-spa-general-construction-inc-sylmar/) · license #752775
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128855 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128855). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128855 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128855). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

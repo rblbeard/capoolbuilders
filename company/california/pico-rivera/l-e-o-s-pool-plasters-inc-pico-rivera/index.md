@@ -1,6 +1,6 @@
 # L E O S Pool Plasters Inc | Pool Contractor in Pico Rivera, CA | License #1161199
 
-> CSLB license record for L E O S Pool Plasters Inc, Pico Rivera: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for L E O S Pool Plasters Inc, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pico-rivera/l-e-o-s-pool-plasters-inc-pico-rivera/
 
@@ -31,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Leonardo Rafael Martinez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -39,7 +39,7 @@ Google listing matched to this license by the same phone number; check that it i
 
   * [Pools By Franco](https://capoolbuilders.com/company/california/pico-rivera/pools-by-franco-pico-rivera/) · license #953577
   * [Art's Pool Plastering & Remodeling Inc](https://capoolbuilders.com/company/california/pico-rivera/art-s-pool-plastering-remodeling-inc-pico-rivera/) · license #906751
-  * [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/) · license #990127
+  * [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/) · license #990127 · suspended
 
 
 
@@ -63,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1161199 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1161199). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1161199 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1161199). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

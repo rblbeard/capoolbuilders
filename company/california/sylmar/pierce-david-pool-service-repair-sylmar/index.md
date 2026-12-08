@@ -1,6 +1,6 @@
 # Pierce David Pool Service & Repair | Pool Contractor in Sylmar, CA | License #481066
 
-> CSLB license record for Pierce David Pool Service & Repair, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pierce David Pool Service & Repair, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/pierce-david-pool-service-repair-sylmar/
 
@@ -48,7 +48,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Pool & Spa New Generation Inc](https://capoolbuilders.com/company/california/sylmar/pool-spa-new-generation-inc-sylmar/) · license #1128855
   * [Pool and Spa Builders Inc](https://capoolbuilders.com/company/california/sylmar/pool-and-spa-builders-inc-sylmar/) · license #939545
-  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908
+  * [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/) · license #373908 · suspended
   * [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/) · license #625132
 
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #481066 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=481066). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #481066 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=481066). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

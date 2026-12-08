@@ -1,6 +1,6 @@
 # Energy Renovation Center Inc | Pool Contractor in Arlington, TX | License #1009326
 
-> CSLB license record for Energy Renovation Center Inc, Arlington: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Energy Renovation Center Inc, Arlington: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/arlington/energy-renovation-center-inc-arlington/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-10 Electrical, C-53 Swimming Pool  
-First licensed| December 2, 2015 (10 years)  
+First licensed| December 2, 2015 (11 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 5, 2027  
@@ -47,4 +47,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1009326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1009326 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009326). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

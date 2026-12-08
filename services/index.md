@@ -10,14 +10,14 @@ Source: https://capoolbuilders.com/services/
 
 From what each licensed builder's own website says.
 
-  * [Gunite and Shotcrete Pool Builders](https://capoolbuilders.com/services/gunite-shotcrete-pool-builders/) 201 builders
+  * [Gunite and Shotcrete Pool Builders](https://capoolbuilders.com/services/gunite-shotcrete-pool-builders/) 200 builders
   * [Fiberglass Pool Builders](https://capoolbuilders.com/services/fiberglass-pool-builders/) 35 builders
-  * [Pool Remodeling and Replastering](https://capoolbuilders.com/services/pool-remodeling/) 648 builders
-  * [Spa and Hot Tub Builders](https://capoolbuilders.com/services/spa-builders/) 278 builders
-  * [Water and Fire Features](https://capoolbuilders.com/services/water-fire-features/) 516 builders
-  * [Pool Decks, Hardscape and Outdoor Kitchens](https://capoolbuilders.com/services/pool-decks-outdoor-kitchens/) 413 builders
-  * [Pool Builders That Offer Financing](https://capoolbuilders.com/services/pool-builders-with-financing/) 243 builders
-  * [Commercial Pool Builders](https://capoolbuilders.com/services/commercial-pool-builders/) 194 builders
+  * [Pool Remodeling and Replastering](https://capoolbuilders.com/services/pool-remodeling/) 643 builders
+  * [Spa and Hot Tub Builders](https://capoolbuilders.com/services/spa-builders/) 275 builders
+  * [Water and Fire Features](https://capoolbuilders.com/services/water-fire-features/) 512 builders
+  * [Pool Decks, Hardscape and Outdoor Kitchens](https://capoolbuilders.com/services/pool-decks-outdoor-kitchens/) 411 builders
+  * [Pool Builders That Offer Financing](https://capoolbuilders.com/services/pool-builders-with-financing/) 242 builders
+  * [Commercial Pool Builders](https://capoolbuilders.com/services/commercial-pool-builders/) 192 builders
 
 
 

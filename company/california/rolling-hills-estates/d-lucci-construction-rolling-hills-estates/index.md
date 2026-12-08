@@ -1,10 +1,10 @@
 # D'lucci Construction | Pool Contractor in Rolling Hills Estates, CA | License #1039902
 
-> CSLB license record for D'lucci Construction, Rolling Hills Estates: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for D'lucci Construction, Rolling Hills Estates: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rolling-hills-estates/d-lucci-construction-rolling-hills-estates/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Los Angeles County](https://capoolbuilders.com/directory/california/los-angeles-county/) / [Rolling Hills Estates](https://capoolbuilders.com/directory/california/rolling-hills-estates/) / D'lucci Construction
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Los Angeles County](https://capoolbuilders.com/directory/california/los-angeles-county/) / [Rolling Hills Estates](https://capoolbuilders.com/directory/california/los-angeles-county/) / D'lucci Construction
 
 # D'lucci Construction
 
@@ -25,18 +25,19 @@ Phone on file| (310) 683-8919
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Janis Marie Lucciarini** : Chief Executive Officer/President
+  * **Ernesto Alvarez** : Qualifier (RMO) (B General Building)
+  * **Thomas Edward Lucciarini** : Qualifier (RME) (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Rolling Hills Estates
 
-  * [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/rolling-hills-estates/ipools-service-repairs-llc-rolling-hills-estates/) · license #989150
   * [T C'S Pool Service](https://capoolbuilders.com/company/california/rolling-hills-estates/t-c-s-pool-service-rolling-hills-estates/) · license #928527
 
 
 
-[All pool builders in Rolling Hills Estates](https://capoolbuilders.com/directory/california/rolling-hills-estates/)
+[All pool builders in Rolling Hills Estates](https://capoolbuilders.com/directory/california/los-angeles-county/)
 
 ## What a pool contractor checks here
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1039902 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039902). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1039902 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039902). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

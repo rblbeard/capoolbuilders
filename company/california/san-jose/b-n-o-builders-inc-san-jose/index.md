@@ -1,6 +1,6 @@
 # B N O Builders Inc | Pool Contractor in San Jose, CA | License #1107971
 
-> CSLB license record for B N O Builders Inc, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for B N O Builders Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/b-n-o-builders-inc-san-jose/
 
@@ -25,7 +25,9 @@ Phone on file| (949) 287-9136
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Joe Anthony Garnica** : Qualifier (RMO) (A General Engineering); Qualifier (RMO) (B General Building); Qualifier (RMO) (C-8); Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (C-29 Masonry); Qualifier (RMO) (C-47 Manufactured Housing); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Ben Giat** : Chief Executive Officer/President
+  * **Omer Milner** : Officer
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1107971 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1107971). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1107971 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1107971). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

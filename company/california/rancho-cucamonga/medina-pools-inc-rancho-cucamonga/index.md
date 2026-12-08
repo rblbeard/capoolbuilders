@@ -1,6 +1,6 @@
 # Medina Pools Inc | Pool Contractor in Rancho Cucamonga, CA | License #1001269
 
-> CSLB license record for Medina Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Medina Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/rancho-cucamonga/medina-po
 
 # Medina Pools Inc
 
-Pool contractor in Rancho Cucamonga, San Bernardino County · CSLB license #1001269 Suspended
+Pool contractor in Rancho Cucamonga, San Bernardino County · CSLB license #1001269 Active
 
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 14, 2015 (11 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| License does not have current W/C, National Liability and Fire Insurance Company, through September 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Eastguard Insurance Company, through October 16, 2027  
 Phone on file| (310) 592-7519  
   
 ## People on the license
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1001269 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001269). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1001269 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1001269). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

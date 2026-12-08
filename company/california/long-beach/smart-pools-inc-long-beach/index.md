@@ -1,6 +1,6 @@
 # Smart Pools Inc | Pool Contractor in Long Beach, CA | License #1121930
 
-> CSLB license record for Smart Pools Inc, Long Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Smart Pools Inc, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/long-beach/smart-pools-inc-long-beach/
 
@@ -25,14 +25,15 @@ Phone on file| (562) 756-2452
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adrian Torres** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Carlos Torres** : Officer
 
 
 
 ## Other pool builders in Long Beach
 
   * [Aguirre Adam](https://capoolbuilders.com/company/california/long-beach/aguirre-adam-long-beach/) · license #1077901
-  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455 · suspended
+  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455
   * [Blue Coral Pool Service](https://capoolbuilders.com/company/california/long-beach/blue-coral-pool-service-long-beach/) · license #918344
   * [Defender Pool Service](https://capoolbuilders.com/company/california/long-beach/defender-pool-service-long-beach/) · license #775982
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1121930 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1121930). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1121930 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1121930). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

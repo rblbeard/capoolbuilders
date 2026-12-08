@@ -1,6 +1,6 @@
 # Pristine Pool & Spa | Pool Contractor in Healdsburg, CA | License #408276
 
-> CSLB license record for Pristine Pool & Spa, Healdsburg: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pristine Pool & Spa, Healdsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/healdsburg/pristine-pool-spa-healdsburg/
 
@@ -47,6 +47,14 @@ Not mentioned on the website: builds new pools, spas and hot tubs, water and fir
 
 Read from the builder's own website on November 9, 2026. A service listed here means the website mentions it; it is not a recommendation or a check of the work.
 
+## Other pool builders in Healdsburg
+
+  * [CB Design and Landscape](https://capoolbuilders.com/company/california/healdsburg/cb-design-and-landscape-healdsburg/) · license #484996 · suspended
+
+
+
+[All pool builders in Healdsburg](https://capoolbuilders.com/directory/california/sonoma-county/)
+
 ## What a pool contractor checks here
 
 The $25,000 contractor's bond is the legal minimum, and it is shared by everyone with a claim against this license. On a $100,000 pool it covers very little, so it is not a substitute for a good contract.
@@ -65,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #408276 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=408276). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #408276 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=408276). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

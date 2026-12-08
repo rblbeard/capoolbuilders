@@ -1,6 +1,6 @@
-# Pool Builders in Lake Forest, CA (12 Licensed) | CA Pool Builders
+# Pool Builders in Lake Forest, CA (13 Licensed) | CA Pool Builders
 
-> 12 licensed C-53 pool contractors in Lake Forest, California, with license status, bond and workers' comp from CSLB records.
+> 13 licensed C-53 pool contractors in Lake Forest, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/lake-forest/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/lake-forest/
 
 # Pool Builders in Lake Forest, CA
 
-12 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Forest (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+13 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Forest (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Lake Forest at a glance.** 9 of 12 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 9 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lake Forest at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 10 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [1ST Choice Pool & Spa Solutions](https://capoolbuilders.com/company/california/lake-forest/1st-choice-pool-spa-solutions-lake-forest/)Active
 
@@ -29,6 +29,10 @@ License #529870 · C-53 · licensed since 1988 · Sole Owner
   * ### [Lake Forest Pool and Spa Supply](https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/)Active
 
 License #831942 · C-10, C-53, D-35 · licensed since 2004 · Sole Owner
+
+  * ### [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/)Active
+
+License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
 
   * ### [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/)Active
 
@@ -83,4 +87,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Scharbrough Rick Pool & Spa Service | Pool Contractor in Menifee, CA | License #563314
 
-> CSLB license record for Scharbrough Rick Pool & Spa Service, Menifee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Scharbrough Rick Pool & Spa Service, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/menifee/scharbrough-rick-p
 
 # Scharbrough Rick Pool & Spa Service
 
-Pool contractor in Menifee, Riverside County · CSLB license #563314 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled October 28, 2026.
+Pool contractor in Menifee, Riverside County · CSLB license #563314 Active
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -25,7 +21,7 @@ Business type| Sole Owner
 Licenses held| C-53 Swimming Pool  
 First licensed| April 3, 1989 (37 years)  
 License expires| September 30, 2028  
-Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
+Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (626) 367-2724  
   
@@ -64,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #563314 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=563314). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #563314 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=563314). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

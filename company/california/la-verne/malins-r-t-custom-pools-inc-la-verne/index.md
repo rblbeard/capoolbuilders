@@ -1,6 +1,6 @@
 # Malins R T Custom Pools Inc | Pool Contractor in La Verne, CA | License #893883
 
-> CSLB license record for Malins R T Custom Pools Inc, La Verne: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Malins R T Custom Pools Inc, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-verne/malins-r-t-custom-pools-inc-la-verne/
 
@@ -34,7 +34,7 @@ Phone on file| (760) 403-3728
 
 ## Other pool builders in La Verne
 
-  * [Mermaid Pools](https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/) · license #949517
+  * [Mermaid Pools](https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/) · license #949517 · suspended
   * [Pool Concepts of California Inc](https://capoolbuilders.com/company/california/la-verne/pool-concepts-of-california-inc-la-verne/) · license #763003
   * [Pool Systems Plus](https://capoolbuilders.com/company/california/la-verne/pool-systems-plus-la-verne/) · license #836351
   * [Campbell Landscapes Inc](https://capoolbuilders.com/company/california/la-verne/campbell-landscapes-inc-la-verne/) · license #572044
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #893883 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=893883). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #893883 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=893883). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

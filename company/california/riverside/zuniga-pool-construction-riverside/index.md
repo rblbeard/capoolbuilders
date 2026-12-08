@@ -1,6 +1,6 @@
 # Zuniga Pool Construction | Pool Contractor in Riverside, CA | License #1033099
 
-> CSLB license record for Zuniga Pool Construction, Riverside: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Zuniga Pool Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/riverside/zuniga-pool-construction-riverside/
 
@@ -17,17 +17,17 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| November 17, 2017 (8 years)  
+First licensed| November 17, 2017 (9 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 16, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 16, 2027  
 Phone on file| (951) 202-5588  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJa5F1oqJY5g8RhOFMBfi-_XY)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Brandon Michael Zuniga** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1033099 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033099). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1033099 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033099). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

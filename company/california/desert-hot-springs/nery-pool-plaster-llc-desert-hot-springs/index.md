@@ -1,6 +1,6 @@
 # Nery Pool Plaster LLC | Pool Contractor in Desert Hot Springs, CA | License #1144432
 
-> CSLB license record for Nery Pool Plaster LLC, Desert Hot Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Nery Pool Plaster LLC, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/desert-hot-springs/nery-pool-plaster-llc-desert-hot-springs/
 
@@ -27,7 +27,8 @@ Phone on file| (760) 507-9204
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Chaidez Isaias Soto** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Chanchavac Blanca Ester Juarez** : LLC Member
 
 
 
@@ -36,7 +37,7 @@ Phone on file| (760) 507-9204
   * [Ocean Springs Tech Inc](https://capoolbuilders.com/company/california/desert-hot-springs/ocean-springs-tech-inc-desert-hot-springs/) · license #920435
   * [Pacific Line Pool Service Inc](https://capoolbuilders.com/company/california/desert-hot-springs/pacific-line-pool-service-inc-desert-hot-springs/) · license #1103607
   * [R & D Pool Service A Partnership](https://capoolbuilders.com/company/california/desert-hot-springs/r-d-pool-service-a-partnership-desert-hot-springs/) · license #1116116
-  * [Sand Castle Pools and Spa](https://capoolbuilders.com/company/california/desert-hot-springs/sand-castle-pools-and-spa-desert-hot-springs/) · license #954919 · suspended
+  * [Blue Laguna Pools & Spas](https://capoolbuilders.com/company/california/desert-hot-springs/blue-laguna-pools-spas-desert-hot-springs/) · license #1149393
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1144432 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144432). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1144432 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1144432). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

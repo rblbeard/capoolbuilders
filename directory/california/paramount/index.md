@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/paramount/
 
 **Paramount at a glance.** 1 of 3 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 1 years; 1 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [365 Pros Pools Inc](https://capoolbuilders.com/company/california/paramount/365-pros-pools-inc-paramount/)Active
 
@@ -47,4 +47,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

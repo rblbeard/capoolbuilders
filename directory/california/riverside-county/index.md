@@ -1,4 +1,4 @@
-# Pool Builders in Riverside County (427 Licensed) | CA Pool Builders
+# Pool Builders in Riverside County (424 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Riverside County, California, by city, from CSLB records.
 
@@ -8,32 +8,32 @@ Source: https://capoolbuilders.com/directory/california/riverside-county/
 
 # Pool Builders in Riverside County
 
-427 contractors with a C-53 Swimming Pool license list a Riverside County business address. 27 are suspended right now.
+424 contractors with a C-53 Swimming Pool license list a Riverside County business address. 24 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**427** licensed pool contractors
+**424** licensed pool contractors
 
 **400** active
 
-**27** suspended
+**24** suspended
 
 **29** city pages
 
 ## Cities
 
-  * [Indio50 builders](https://capoolbuilders.com/directory/california/indio/)
+  * [Indio52 builders](https://capoolbuilders.com/directory/california/indio/)
   * [Riverside38 builders](https://capoolbuilders.com/directory/california/riverside/)
   * [Temecula33 builders](https://capoolbuilders.com/directory/california/temecula/)
   * [Corona30 builders](https://capoolbuilders.com/directory/california/corona/)
   * [Palm Desert27 builders](https://capoolbuilders.com/directory/california/palm-desert/)
-  * [Cathedral City26 builders](https://capoolbuilders.com/directory/california/cathedral-city/)
+  * [Cathedral City25 builders](https://capoolbuilders.com/directory/california/cathedral-city/)
   * [La Quinta21 builders](https://capoolbuilders.com/directory/california/la-quinta/)
   * [Perris16 builders](https://capoolbuilders.com/directory/california/perris/)
   * [Murrieta16 builders](https://capoolbuilders.com/directory/california/murrieta/)
   * [Lake Elsinore14 builders](https://capoolbuilders.com/directory/california/lake-elsinore/)
-  * [Moreno Valley13 builders](https://capoolbuilders.com/directory/california/moreno-valley/)
-  * [Coachella13 builders](https://capoolbuilders.com/directory/california/coachella/)
+  * [Moreno Valley12 builders](https://capoolbuilders.com/directory/california/moreno-valley/)
+  * [Coachella12 builders](https://capoolbuilders.com/directory/california/coachella/)
   * [Desert Hot Springs12 builders](https://capoolbuilders.com/directory/california/desert-hot-springs/)
   * [Menifee12 builders](https://capoolbuilders.com/directory/california/menifee/)
   * [Palm Springs10 builders](https://capoolbuilders.com/directory/california/palm-springs/)
@@ -47,9 +47,9 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
   * [Wildomar6 builders](https://capoolbuilders.com/directory/california/wildomar/)
   * [Canyon Lake5 builders](https://capoolbuilders.com/directory/california/canyon-lake/)
   * [San Jacinto5 builders](https://capoolbuilders.com/directory/california/san-jacinto/)
-  * [Rancho Mirage5 builders](https://capoolbuilders.com/directory/california/rancho-mirage/)
   * [Beaumont4 builders](https://capoolbuilders.com/directory/california/beaumont/)
   * [Thermal4 builders](https://capoolbuilders.com/directory/california/thermal/)
+  * [Rancho Mirage4 builders](https://capoolbuilders.com/directory/california/rancho-mirage/)
   * [Nuevo3 builders](https://capoolbuilders.com/directory/california/nuevo/)
 
 
@@ -61,10 +61,6 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
   * ### [Aquablue Pool & Spa Service](https://capoolbuilders.com/company/california/banning/aquablue-pool-spa-service-banning/)Active
 
 License #907309 · C-53, D-35 · licensed since 2007 · Corporation
-
-  * ### [P K R Construction](https://capoolbuilders.com/company/california/banning/p-k-r-construction-banning/)Active
-
-License #1068181 · A, B, C-53 · licensed since 2020 · Corporation
 
 
 
@@ -106,11 +102,9 @@ License #611524 · C-53 · licensed since 1991 · Sole Owner
 
 License #997644 · C-53, D-06 · licensed since 2014 · Corporation
 
-  * ### [M C Construction](https://capoolbuilders.com/company/california/mira-loma/m-c-construction-mira-loma/)Suspended
+  * ### [M C Construction](https://capoolbuilders.com/company/california/mira-loma/m-c-construction-mira-loma/)Active
 
 License #771353 · C-29, C-53 · licensed since 1999 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 

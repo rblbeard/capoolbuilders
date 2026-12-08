@@ -1,6 +1,6 @@
 # PMC Construction Partners Inc | Pool Contractor in San Diego, CA | License #1156026
 
-> CSLB license record for PMC Construction Partners Inc, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for PMC Construction Partners Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/pmc-construction-partners-inc-san-diego/
 
@@ -27,7 +27,7 @@ Phone on file| (760) 201-6461
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Peter Andrew Mcnamara** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-21 Demolition); Qualifier (RMO), CEO/President (C-36 Plumbing); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1156026 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1156026). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1156026 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1156026). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

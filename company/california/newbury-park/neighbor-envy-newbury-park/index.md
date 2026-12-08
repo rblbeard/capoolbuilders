@@ -1,6 +1,6 @@
 # Neighbor Envy | Pool Contractor in Newbury Park, CA | License #1126639
 
-> CSLB license record for Neighbor Envy, Newbury Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Neighbor Envy, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/newbury-park/neighbor-envy-newbury-park/
 
@@ -25,7 +25,12 @@ Phone on file| (818) 434-1505
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Alexander Thomas Arleo** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Eric Joseph Foglesong** : Qualifier (RMM) (B General Building)
+  * **Sarah Nicole Gaffney** : LLC Member
+  * **George JR Arleo** : LLC Member
+  * **Andrew Jacob Foglesong** : LLC Member
+  * **Annalynn Dulce Quemuel** : LLC Member
 
 
 
@@ -58,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1126639 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126639). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1126639 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126639). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

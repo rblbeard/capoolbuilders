@@ -1,6 +1,6 @@
 # Confluence Landscapes-a Joint Venture | Pool Contractor in Cool, CA | License #1151520
 
-> CSLB license record for Confluence Landscapes-a Joint Venture, Cool: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Confluence Landscapes-a Joint Venture, Cool: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cool/confluence-landscapes-a-joint-venture-cool/
 
@@ -27,7 +27,8 @@ Phone on file| (530) 444-2031
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Studio the Confluence** : Entity (JV) (C-53 Swimming Pool)
+  * **Landscapes Woodward 's**: Entity (JV) (C-27 Landscaping)
 
 
 
@@ -57,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1151520 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1151520). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1151520 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1151520). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

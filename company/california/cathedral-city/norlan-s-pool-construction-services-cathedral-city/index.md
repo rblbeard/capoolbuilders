@@ -1,6 +1,6 @@
 # Norlan's Pool Construction & Services | Pool Contractor in Cathedral City, CA | License #1053075
 
-> CSLB license record for Norlan's Pool Construction & Services, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Norlan's Pool Construction & Services, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/norlan-s-pool-construction-services-cathedral-city/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Norlan J Gonzalez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (D-06 Concrete Related Services)
+  * **Karla Patricia Gonzalez-martinez** : Officer
 
 
 
@@ -52,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Piedrasanta Pools](https://capoolbuilders.com/company/california/cathedral-city/piedrasanta-pools-cathedral-city/) · license #1074996
   * [Pinnacle Pool Scapes](https://capoolbuilders.com/company/california/cathedral-city/pinnacle-pool-scapes-cathedral-city/) · license #1133477
   * [Poolco](https://capoolbuilders.com/company/california/cathedral-city/poolco-cathedral-city/) · license #1126915
-  * [Xpress Pool Plaster - A Partnership](https://capoolbuilders.com/company/california/cathedral-city/xpress-pool-plaster-a-partnership-cathedral-city/) · license #1128845
+  * [Abel's Pools](https://capoolbuilders.com/company/california/cathedral-city/abel-s-pools-cathedral-city/) · license #1042608
 
 
 
@@ -76,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1053075 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053075). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1053075 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053075). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

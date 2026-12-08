@@ -1,6 +1,6 @@
 # Luchese Tom Plumbing | Pool Contractor in Penngrove, CA | License #776451
 
-> CSLB license record for Luchese Tom Plumbing, Penngrove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Luchese Tom Plumbing, Penngrove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/penngrove/luchese-tom-plumbing-penngrove/
 
@@ -20,7 +20,7 @@ Licenses held| C-36 Plumbing, C-53 Swimming Pool
 First licensed| March 21, 2000 (26 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through November 28, 2026  
+Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through November 28, 2027  
 Phone on file| (707) 975-1051  
   
 ## People on the license
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #776451 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=776451). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #776451 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=776451). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

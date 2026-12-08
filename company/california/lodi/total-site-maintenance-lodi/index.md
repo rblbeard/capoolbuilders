@@ -1,6 +1,6 @@
 # Total Site Maintenance | Pool Contractor in Lodi, CA | License #843101
 
-> CSLB license record for Total Site Maintenance, Lodi: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Total Site Maintenance, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lodi/total-site-maintenance-lodi/
 
@@ -20,7 +20,7 @@ Licenses held| C-27 Landscaping, C-53 Swimming Pool
 First licensed| July 20, 2004 (22 years)  
 License expires| July 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through December 1, 2027  
 Phone on file| (888) 557-9337  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ6xU9DPOfmoAR4DSRWUEmQoE)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -47,7 +47,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Lodi
 
-  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213
+  * [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/) · license #900213 · suspended
   * [Evergreen Landscape Solutions Inc](https://capoolbuilders.com/company/california/lodi/evergreen-landscape-solutions-inc-lodi/) · license #1021111
   * [MJ Pacific Pools](https://capoolbuilders.com/company/california/lodi/mj-pacific-pools-lodi/) · license #1124975
   * [River Mist Pool](https://capoolbuilders.com/company/california/lodi/river-mist-pool-lodi/) · license #921034
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #843101 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=843101). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #843101 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=843101). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Vincent Pools Inc | Pool Contractor in Pipersville, PA | License #1129119
 
-> CSLB license record for Vincent Pools Inc, Pipersville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Vincent Pools Inc, Pipersville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pipersville/vincent-pools-inc-pipersville/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/pipersville/vincent-pools-
 # Vincent Pools Inc
 
 Pool contractor in Pipersville, Based outside California · CSLB license #1129119 Active
-
-License first issued November 14, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 14, 2024 (1 year)  
+First licensed| November 14, 2024 (2 years)  
 License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Ohio Casualty Insurance Company (the)  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -31,7 +29,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Christopher Michael Vincent** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -67,4 +65,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

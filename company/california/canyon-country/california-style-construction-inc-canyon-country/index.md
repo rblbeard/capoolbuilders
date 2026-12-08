@@ -1,6 +1,6 @@
 # California Style Construction Inc | Pool Contractor in Canyon Country, CA | License #700080
 
-> CSLB license record for California Style Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for California Style Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/california-style-construction-inc-canyon-country/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 12, 1994 (31 years)  
+First licensed| December 12, 1994 (32 years)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #700080 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=700080). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #700080 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=700080). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

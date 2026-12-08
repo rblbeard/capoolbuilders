@@ -1,6 +1,6 @@
 # Desert Pool and Turf | Pool Contractor in Bermuda Dunes, CA | License #1045465
 
-> CSLB license record for Desert Pool and Turf, Bermuda Dunes: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Desert Pool and Turf, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bermuda-dunes/desert-pool-and-turf-bermuda-dunes/
 
@@ -25,7 +25,8 @@ Phone on file| (951) 333-5317
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **John Anthony Preciado** : Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Yesenia Preciado** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1045465 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1045465). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1045465 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1045465). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

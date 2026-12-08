@@ -1,4 +1,4 @@
-# Pool Builders in Kern County (67 Licensed) | CA Pool Builders
+# Pool Builders in Kern County (69 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Kern County, California, by city, from CSLB records.
 
@@ -8,21 +8,21 @@ Source: https://capoolbuilders.com/directory/california/kern-county/
 
 # Pool Builders in Kern County
 
-67 contractors with a C-53 Swimming Pool license list a Kern County business address. 3 are suspended right now.
+69 contractors with a C-53 Swimming Pool license list a Kern County business address. 5 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**67** licensed pool contractors
+**69** licensed pool contractors
 
 **64** active
 
-**3** suspended
+**5** suspended
 
 **2** city pages
 
 ## Cities
 
-  * [Bakersfield57 builders](https://capoolbuilders.com/directory/california/bakersfield/)
+  * [Bakersfield59 builders](https://capoolbuilders.com/directory/california/bakersfield/)
   * [Ridgecrest5 builders](https://capoolbuilders.com/directory/california/ridgecrest/)
 
 

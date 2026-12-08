@@ -1,6 +1,6 @@
 # Green Dome Construction Inc | Pool Contractor in Woodland Hills, CA | License #1073073
 
-> CSLB license record for Green Dome Construction Inc, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Green Dome Construction Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/green-dome-construction-inc-woodland-hills/
 
@@ -19,7 +19,7 @@ Business type| Corporation
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| January 28, 2021 (5 years)  
 License expires| January 31, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 13, 2027  
 Phone on file| (213) 761-1090  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJX4YTUbMhUk0RF0SiWEPsTQw)  
@@ -27,7 +27,8 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ishay Amit Ben** : Qualifier (RMO), CEO/President (B General Building)
+  * **Claude Mitchell Parks** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1073073 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1073073). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1073073 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1073073). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

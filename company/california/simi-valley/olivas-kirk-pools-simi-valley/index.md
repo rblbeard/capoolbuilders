@@ -1,6 +1,6 @@
 # Olivas Kirk Pools | Pool Contractor in Simi Valley, CA | License #925628
 
-> CSLB license record for Olivas Kirk Pools, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Olivas Kirk Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/olivas-kirk-pools-simi-valley/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 3, 2008 (17 years)  
+First licensed| December 3, 2008 (18 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through January 24, 2027  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #925628 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925628). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #925628 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925628). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

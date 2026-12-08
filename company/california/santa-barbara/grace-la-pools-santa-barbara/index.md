@@ -1,6 +1,6 @@
 # Grace La Pools | Pool Contractor in Santa Barbara, CA | License #1110651
 
-> CSLB license record for Grace La Pools, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Grace La Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/grace-la-pools-santa-barbara/
 
@@ -25,7 +25,8 @@ Phone on file| (805) 403-7937
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Hector Nunez** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Kate Suzanne Marshall** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1110651 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1110651). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1110651 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1110651). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

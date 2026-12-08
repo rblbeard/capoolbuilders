@@ -1,6 +1,6 @@
 # Four Seasons Landscape | Pool Contractor in Harbor City, CA | License #955939
 
-> CSLB license record for Four Seasons Landscape, Harbor City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Four Seasons Landscape, Harbor City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/harbor-city/four-seasons-landscape-harbor-city/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/harbor-city/four-seasons-l
 
 Pool contractor in Harbor City, Los Angeles County · CSLB license #955939 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,10 +18,10 @@ Business type| Corporation
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| December 23, 2010 (15 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through September 29, 2027  
-Phone on file| (310) 993-1856  
+Phone on file| (714) 933-0506  
   
 ## People on the license
 
@@ -56,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #955939 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955939). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #955939 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=955939). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Bella Pools | Pool Contractor in Anaheim, CA | License #1128752
 
-> CSLB license record for Bella Pools, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bella Pools, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/bella-pools-anaheim/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/anaheim/bella-pools-anahei
 
 Pool contractor in Anaheim, Orange County · CSLB license #1128752 Active
 
-License renewal is due November 30, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -20,14 +18,14 @@ Business type| Corporation
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 6, 2024 (2 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 24, 2027  
 Phone on file| (714) 224-8011  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Angel Reyes-alatriste** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -35,8 +33,8 @@ Phone on file| (714) 224-8011
 
   * [Easy Pool Inc](https://capoolbuilders.com/company/california/anaheim/easy-pool-inc-anaheim/) · license #845412
   * [Evans Mark Electric](https://capoolbuilders.com/company/california/anaheim/evans-mark-electric-anaheim/) · license #642829
-  * [Falcon Hill Construction Inc](https://capoolbuilders.com/company/california/anaheim/falcon-hill-construction-inc-anaheim/) · license #814672
   * [Galligar's Pools and Spas](https://capoolbuilders.com/company/california/anaheim/galligar-s-pools-and-spas-anaheim/) · license #1032591
+  * [H20 Technologies](https://capoolbuilders.com/company/california/anaheim/h20-technologies-anaheim/) · license #537930
 
 
 
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128752 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128752). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

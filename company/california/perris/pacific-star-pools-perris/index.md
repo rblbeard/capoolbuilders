@@ -1,6 +1,6 @@
 # Pacific Star Pools | Pool Contractor in Perris, CA | License #1088366
 
-> CSLB license record for Pacific Star Pools, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pacific Star Pools, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/pacific-star-pools-perris/
 
@@ -20,12 +20,13 @@ Licenses held| C-53 Swimming Pool
 First licensed| March 10, 2022 (4 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, National Liability and Fire Insurance Company, through November 7, 2026  
+Workers' comp| Workers' Compensation Insurance, National Liability and Fire Insurance Company, through November 7, 2027  
 Phone on file| (714) 496-4581  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **David Anthony Scelsi** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Vallecillo Jose Jesus Rodriguez** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1088366 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088366). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1088366 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1088366). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

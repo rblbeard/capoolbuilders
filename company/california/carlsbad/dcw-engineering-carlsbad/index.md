@@ -1,6 +1,6 @@
 # DCW Engineering | Pool Contractor in Carlsbad, CA | License #1039351
 
-> CSLB license record for DCW Engineering, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for DCW Engineering, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/dcw-engineering-carlsbad/
 
@@ -25,16 +25,16 @@ Phone on file| (760) 431-1334
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Daniel Scott Folz** : Sole Owner (B General Building); Sole Owner (C-29 Masonry); Sole Owner (C-27 Landscaping); Sole Owner (C-12 Earthwork and Paving); Sole Owner (C-53 Swimming Pool); Sole Owner (C-50 Reinforcing Steel); Sole Owner (Hazardous Substance Removal); Sole Owner (A General Engineering)
 
 
 
 ## Other pool builders in Carlsbad
 
-  * [De Maria Landtech](https://capoolbuilders.com/company/california/carlsbad/de-maria-landtech-carlsbad/) · license #709362
   * [Demaria Pool Plastering Inc](https://capoolbuilders.com/company/california/carlsbad/demaria-pool-plastering-inc-carlsbad/) · license #1065777
   * [Gary Jenkins Pool Service](https://capoolbuilders.com/company/california/carlsbad/gary-jenkins-pool-service-carlsbad/) · license #775074
   * [Garys Pool Supplies LLC](https://capoolbuilders.com/company/california/carlsbad/garys-pool-supplies-llc-carlsbad/) · license #1150639 · suspended
+  * [Green Land Co](https://capoolbuilders.com/company/california/carlsbad/green-land-co-carlsbad/) · license #616929
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1039351 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039351). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1039351 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1039351). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

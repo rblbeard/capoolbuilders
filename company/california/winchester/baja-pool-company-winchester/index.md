@@ -1,6 +1,6 @@
 # Baja Pool Company | Pool Contractor in Winchester, CA | License #1132501
 
-> CSLB license record for Baja Pool Company, Winchester: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Baja Pool Company, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/winchester/baja-pool-company-winchester/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/winchester/baja-pool-compa
 # Baja Pool Company
 
 Pool contractor in Winchester, Riverside County · CSLB license #1132501 Active
+
+License renewal is due February 28, 2027.
 
 License first issued February 3, 2025, less than two years ago.
 
@@ -29,7 +31,7 @@ Phone on file| (951) 634-4183
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Daniel Christopher Akin** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1132501 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132501). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1132501 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1132501). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

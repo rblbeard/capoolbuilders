@@ -1,6 +1,6 @@
-# Pool Builders in Rancho Mirage, CA (5 Licensed) | CA Pool Builders
+# Pool Builders in Rancho Mirage, CA (4 Licensed) | CA Pool Builders
 
-> 5 licensed C-53 pool contractors in Rancho Mirage, California, with license status, bond and workers' comp from CSLB records.
+> 4 licensed C-53 pool contractors in Rancho Mirage, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/rancho-mirage/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/rancho-mirage/
 
 # Pool Builders in Rancho Mirage, CA
 
-5 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Mirage (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+4 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Mirage (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rancho Mirage at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Rancho Mirage at a glance.** 2 of 4 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Bubble Springs](https://capoolbuilders.com/company/california/rancho-mirage/bubble-springs-rancho-mirage/)Active
 
@@ -29,10 +29,6 @@ License #745278 · C-27, C-53, D-06 · licensed since 1998 · Corporation
   * ### [Foley James Pools & Spas](https://capoolbuilders.com/company/california/rancho-mirage/foley-james-pools-spas-rancho-mirage/)Active
 
 License #1106695 · C-27, C-53 · licensed since 2023 · Sole Owner
-
-  * ### [Stonecreek Pools & Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/stonecreek-pools-spas-inc-rancho-mirage/)Active
-
-License #365900 · C-27, C-53 · licensed since 1978 · Corporation
 
 
 
@@ -55,4 +51,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

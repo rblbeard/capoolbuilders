@@ -1,6 +1,6 @@
 # Streamscapes Inc | Pool Contractor in Truckee, CA | License #1124549
 
-> CSLB license record for Streamscapes Inc, Truckee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Streamscapes Inc, Truckee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/truckee/streamscapes-inc-truckee/
 
@@ -20,14 +20,14 @@ Licenses held| C-53 Swimming Pool
 First licensed| August 1, 2024 (2 years)  
 License expires| August 31, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 12, 2027  
+Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through October 10, 2027  
 Phone on file| (530) 816-0484  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJZzTzD4vgm4ARnCv_TUWS-0U)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Tyler Lee Brown** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -70,4 +70,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

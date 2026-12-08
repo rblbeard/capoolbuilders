@@ -1,6 +1,6 @@
 # Creative Atmospheres Inc | Pool Contractor in Lake Forest, CA | License #925248
 
-> CSLB license record for Creative Atmospheres Inc, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Creative Atmospheres Inc, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/creative-atmospheres-inc-lake-forest/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 24, 2008 (17 years)  
+First licensed| November 24, 2008 (18 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -36,8 +36,8 @@ Google listing matched to this license by the same phone number; check that it i
 
   * [Elite Custom Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/elite-custom-pools-spas-lake-forest/) · license #529870
   * [Lake Forest Pool and Spa Supply](https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/) · license #831942
+  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/) · license #1021565
   * [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/) · license #441548
-  * [Moli Custom Landscape](https://capoolbuilders.com/company/california/lake-forest/moli-custom-landscape-lake-forest/) · license #1098651
 
 
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #925248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #925248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

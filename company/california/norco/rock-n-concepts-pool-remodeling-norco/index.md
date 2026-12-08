@@ -1,6 +1,6 @@
 # Rock N Concepts Pool Remodeling | Pool Contractor in Norco, CA | License #1087262
 
-> CSLB license record for Rock N Concepts Pool Remodeling, Norco: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rock N Concepts Pool Remodeling, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool
 # Rock N Concepts Pool Remodeling
 
 Pool contractor in Norco, Riverside County · CSLB license #1087262 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -27,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Camacho Juan Martinez** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Enich Martinez** : Chief Executive Officer/President
 
 
 
@@ -75,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1087262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1087262 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087262). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

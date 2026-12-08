@@ -1,6 +1,6 @@
 # Premium Pool Plaster Inc | Pool Contractor in Indio, CA | License #925614
 
-> CSLB license record for Premium Pool Plaster Inc, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Premium Pool Plaster Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/premium-pool-plaster-inc-indio/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 3, 2008 (17 years)  
+First licensed| December 3, 2008 (18 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through May 1, 2027  
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #925614 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925614). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #925614 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=925614). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

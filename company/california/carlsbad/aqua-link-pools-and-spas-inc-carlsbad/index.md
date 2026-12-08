@@ -1,6 +1,6 @@
 # Aqua - Link Pools and Spas Inc | Pool Contractor in Carlsbad, CA | License #869134
 
-> CSLB license record for Aqua - Link Pools and Spas Inc, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua - Link Pools and Spas Inc, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/aqua-link-pools-and-spas-inc-carlsbad/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 9, 2005 (20 years)  
+First licensed| December 9, 2005 (21 years)  
 License expires| May 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through June 1, 2027  
@@ -37,7 +37,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [Armstrong Pools](https://capoolbuilders.com/company/california/carlsbad/armstrong-pools-carlsbad/) · license #1136268
   * [Coastal Pool and Spa Services](https://capoolbuilders.com/company/california/carlsbad/coastal-pool-and-spa-services-carlsbad/) · license #1129239
   * [DCW Engineering](https://capoolbuilders.com/company/california/carlsbad/dcw-engineering-carlsbad/) · license #1039351
-  * [De Maria Landtech](https://capoolbuilders.com/company/california/carlsbad/de-maria-landtech-carlsbad/) · license #709362
+  * [Demaria Pool Plastering Inc](https://capoolbuilders.com/company/california/carlsbad/demaria-pool-plastering-inc-carlsbad/) · license #1065777
 
 
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #869134 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869134). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #869134 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=869134). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

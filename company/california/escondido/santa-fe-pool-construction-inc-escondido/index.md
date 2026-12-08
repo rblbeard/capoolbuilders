@@ -1,6 +1,6 @@
 # Santa Fe Pool Construction Inc | Pool Contractor in Escondido, CA | License #1126306
 
-> CSLB license record for Santa Fe Pool Construction Inc, Escondido: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Santa Fe Pool Construction Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/escondido/santa-fe-pool-construction-inc-escondido/
 
@@ -25,7 +25,9 @@ Phone on file| (760) 801-0055
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Michael Joseph Medulla** : Qualifier (RMO) (C-10 Electrical); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Shirley Kay Medulla** : Chief Executive Officer/President
+  * **Michael Joseph II Medulla** : Officer
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1126306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1126306 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126306). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

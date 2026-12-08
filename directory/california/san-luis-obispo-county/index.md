@@ -1,4 +1,4 @@
-# Pool Builders in San Luis Obispo County (26 Licensed) | CA Pool Builders
+# Pool Builders in San Luis Obispo County (25 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in San Luis Obispo County, California, by city, from CSLB records.
 
@@ -8,15 +8,15 @@ Source: https://capoolbuilders.com/directory/california/san-luis-obispo-county/
 
 # Pool Builders in San Luis Obispo County
 
-26 contractors with a C-53 Swimming Pool license list a San Luis Obispo County business address. 1 are suspended right now.
+25 contractors with a C-53 Swimming Pool license list a San Luis Obispo County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**26** licensed pool contractors
+**25** licensed pool contractors
 
 **25** active
 
-**1** suspended
+**0** suspended
 
 **2** city pages
 
@@ -61,17 +61,6 @@ License #495248 · C-53 · licensed since 1986 · Sole Owner
   * ### [Gradys Pools](https://capoolbuilders.com/company/california/cayucos/gradys-pools-cayucos/)Active
 
 License #1148561 · C-53 · licensed since 2026 · Sole Owner
-
-
-
-
-### Grover Beach
-
-  * ### [Rincon Pool Design](https://capoolbuilders.com/company/california/grover-beach/rincon-pool-design-grover-beach/)Suspended
-
-License #425859 · C-53 · licensed since 1982 · Sole Owner
-
-License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 

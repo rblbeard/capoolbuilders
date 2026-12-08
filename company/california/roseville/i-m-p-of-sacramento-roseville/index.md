@@ -1,6 +1,6 @@
 # I M P of Sacramento | Pool Contractor in Roseville, CA | License #455629
 
-> CSLB license record for I M P of Sacramento, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for I M P of Sacramento, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/i-m-p-of-sacramento-roseville/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #455629 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=455629). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #455629 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=455629). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

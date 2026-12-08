@@ -1,6 +1,6 @@
 # Life Saver Pool Fence of El Dorado | Pool Contractor in Shingle Springs, CA | License #1041315
 
-> CSLB license record for Life Saver Pool Fence of El Dorado, Shingle Springs: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Life Saver Pool Fence of El Dorado, Shingle Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/shingle-springs/life-saver-pool-fence-of-el-dorado-shingle-springs/
 
@@ -25,7 +25,8 @@ Phone on file| (530) 363-6717
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Marc Alan Aldridge** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
+  * **Jessica Shante Aldridge** : Officer
 
 
 
@@ -56,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1041315 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041315). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1041315 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1041315). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

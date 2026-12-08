@@ -1,6 +1,6 @@
 # Fresno Clovis Pools | Pool Contractor in Friant, CA | License #932614
 
-> CSLB license record for Fresno Clovis Pools, Friant: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Fresno Clovis Pools, Friant: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/friant/fresno-clovis-pools-friant/
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #932614 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=932614). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #932614 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=932614). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

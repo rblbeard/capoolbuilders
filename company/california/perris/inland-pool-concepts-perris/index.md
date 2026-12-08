@@ -1,6 +1,6 @@
 # Inland Pool Concepts | Pool Contractor in Perris, CA | License #1042208
 
-> CSLB license record for Inland Pool Concepts, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Inland Pool Concepts, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/inland-pool-concepts-perris/
 
@@ -27,7 +27,7 @@ Phone on file| (951) 906-2969
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Patrick Nabil Boctor** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1042208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1042208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

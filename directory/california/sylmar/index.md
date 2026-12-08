@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/sylmar/
 
 # Pool Builders in Sylmar, CA
 
-46 contractors with a CSLB C-53 Swimming Pool license list a business address in Sylmar (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+46 contractors with a CSLB C-53 Swimming Pool license list a business address in Sylmar (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Sylmar at a glance.** 25 of 46 carry workers' compensation insurance; the other 21 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 26 for ten years or more, and 7 for less than two. 11 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [3LM Pool and Spa Inc](https://capoolbuilders.com/company/california/sylmar/3lm-pool-and-spa-inc-sylmar/)Active
 
@@ -66,9 +66,11 @@ License #1081383 · C-53 · licensed since 2021 · Corporation
 
 License #652598 · C-53 · licensed since 1992 · Sole Owner
 
-  * ### [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/)Active
+  * ### [Elegant Pools](https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/)Suspended
 
 License #1115638 · B, C-53 · licensed since 2024 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Empire Luxury Pools](https://capoolbuilders.com/company/california/sylmar/empire-luxury-pools-sylmar/)Active
 
@@ -156,9 +158,11 @@ License #1128855 · C-53 · licensed since 2024 · Corporation
 
 License #939545 · A, B, C-8, C-27, C-29, C-36, C-53 · licensed since 2009 · Corporation
 
-  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Active
+  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Suspended
 
 License #373908 · C-35, C-53 · licensed since 1979 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/)Active
 
@@ -221,4 +225,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

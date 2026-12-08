@@ -1,6 +1,6 @@
-# Pool Builders in Anaheim, CA (30 Licensed) | CA Pool Builders
+# Pool Builders in Anaheim, CA (29 Licensed) | CA Pool Builders
 
-> 30 licensed C-53 pool contractors in Anaheim, California, with license status, bond and workers' comp from CSLB records.
+> 29 licensed C-53 pool contractors in Anaheim, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/anaheim/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/anaheim/
 
 # Pool Builders in Anaheim, CA
 
-30 contractors with a CSLB C-53 Swimming Pool license list a business address in Anaheim (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+29 contractors with a CSLB C-53 Swimming Pool license list a business address in Anaheim (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Anaheim at a glance.** 23 of 30 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 17 for ten years or more, and 4 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Anaheim at a glance.** 22 of 29 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 16 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Alcaraz Custom Concrete](https://capoolbuilders.com/company/california/anaheim/alcaraz-custom-concrete-anaheim/)Active
 
@@ -45,10 +45,6 @@ License #845412 · C-53 · licensed since 2004 · Corporation
   * ### [Evans Mark Electric](https://capoolbuilders.com/company/california/anaheim/evans-mark-electric-anaheim/)Active
 
 License #642829 · B, C-8, C-10, C-53 · licensed since 1992 · Sole Owner
-
-  * ### [Falcon Hill Construction Inc](https://capoolbuilders.com/company/california/anaheim/falcon-hill-construction-inc-anaheim/)Active
-
-License #814672 · A, B, C-16, C-27, C-53 · licensed since 2002 · Corporation
 
   * ### [Galligar's Pools and Spas](https://capoolbuilders.com/company/california/anaheim/galligar-s-pools-and-spas-anaheim/)Active
 
@@ -88,11 +84,9 @@ CSLB record: a disciplinary bond is on this license since June 25, 2026 (CSLB ca
 
 License #1158921 · C-53 · licensed since 2026 · Corporation
 
-  * ### [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/)Suspended
+  * ### [Oasis Blu Pools](https://capoolbuilders.com/company/california/anaheim/oasis-blu-pools-anaheim/)Active
 
 License #1146158 · C-53 · licensed since 2025 · Limited Liability
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Outside the Lines Inc](https://capoolbuilders.com/company/california/anaheim/outside-the-lines-inc-anaheim/)Active
 
@@ -161,4 +155,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

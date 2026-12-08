@@ -1,6 +1,6 @@
 # Modern Element Pools | Pool Contractor in Laguna Hills, CA | License #1108332
 
-> CSLB license record for Modern Element Pools, Laguna Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Modern Element Pools, Laguna Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/laguna-hills/modern-element-pools-laguna-hills/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carlos Eduardo Perez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Laguna Hills
 
   * [Palmers Landscape Installation Inc](https://capoolbuilders.com/company/california/laguna-hills/palmers-landscape-installation-inc-laguna-hills/) · license #740852
-  * [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/laguna-hills/like-nu-concrete-inc-laguna-hills/) · license #1021565
+  * [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/laguna-hills/aquaterra-landscape-inc-laguna-hills/) · license #1098622 · suspended
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1108332 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1108332). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1108332 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1108332). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

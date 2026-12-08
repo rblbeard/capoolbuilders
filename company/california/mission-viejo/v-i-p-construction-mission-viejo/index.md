@@ -1,6 +1,6 @@
 # V I P Construction | Pool Contractor in Mission Viejo, CA | License #664861
 
-> CSLB license record for V I P Construction, Mission Viejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for V I P Construction, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-viejo/v-i-p-construction-mission-viejo/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/mission-viejo/v-i-p-constr
 # V I P Construction
 
 Pool contractor in Mission Viejo, Orange County · CSLB license #664861 Active
+
+Contractor's bond is set to cancel January 1, 2027. Check the license again before you sign.
 
 License renewal is due December 31, 2026.
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #664861 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=664861). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #664861 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=664861). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

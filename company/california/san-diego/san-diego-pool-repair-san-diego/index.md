@@ -1,6 +1,6 @@
 # San Diego Pool Repair | Pool Contractor in San Diego, CA | License #1153745
 
-> CSLB license record for San Diego Pool Repair, San Diego: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for San Diego Pool Repair, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-diego/san-diego-pool-repair-san-diego/
 
@@ -29,7 +29,7 @@ Phone on file| (619) 405-6467
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Robert De Largy Hill** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1153745 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153745). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1153745 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153745). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

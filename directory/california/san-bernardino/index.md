@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/san-bernardino/
 
 # Pool Builders in San Bernardino, CA
 
-15 contractors with a CSLB C-53 Swimming Pool license list a business address in San Bernardino (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+15 contractors with a CSLB C-53 Swimming Pool license list a business address in San Bernardino (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **San Bernardino at a glance.** 5 of 15 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 9 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Anderson Construction](https://capoolbuilders.com/company/california/san-bernardino/anderson-construction-san-bernardino/)Active
 
@@ -26,9 +26,11 @@ License #658461 · C-35, C-53 · licensed since 1992 · Corporation
 
 License #1091657 · C-53 · licensed since 2022 · Sole Owner
 
-  * ### [Innovation High Swimming Pools Inc](https://capoolbuilders.com/company/california/san-bernardino/innovation-high-swimming-pools-inc-san-bernardino/)Active
+  * ### [Innovation High Swimming Pools Inc](https://capoolbuilders.com/company/california/san-bernardino/innovation-high-swimming-pools-inc-san-bernardino/)Suspended
 
 License #1146317 · C-53 · licensed since 2025 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [JR. Swimming Pools & Spas Inc](https://capoolbuilders.com/company/california/san-bernardino/jr-swimming-pools-spas-inc-san-bernardino/)Active
 
@@ -95,4 +97,4 @@ More builders nearby: [all of San Bernardino County](https://capoolbuilders.com/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

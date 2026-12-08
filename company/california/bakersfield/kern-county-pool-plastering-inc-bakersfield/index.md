@@ -1,6 +1,6 @@
 # Kern County Pool Plastering Inc | Pool Contractor in Bakersfield, CA | License #1141894
 
-> CSLB license record for Kern County Pool Plastering Inc, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kern County Pool Plastering Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/kern-county-pool-plastering-inc-bakersfield/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **William Joshua Redick** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-35 Lathing and Plastering)
 
 
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1141894 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1141894). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1141894 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1141894). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

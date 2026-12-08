@@ -1,6 +1,6 @@
 # Ultra Wave Pools | Pool Contractor in Northridge, CA | License #1117514
 
-> CSLB license record for Ultra Wave Pools, Northridge: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ultra Wave Pools, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/northridge/ultra-wave-pools-northridge/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Aram Marabyan** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -38,7 +38,7 @@ Google listing matched to this license by the same name and city; check that it 
   * [Brothers Pool Service](https://capoolbuilders.com/company/california/northridge/brothers-pool-service-northridge/) · license #841096
   * [Elite Remodeling & Development Inc](https://capoolbuilders.com/company/california/northridge/elite-remodeling-development-inc-northridge/) · license #975264
   * [Gold Coast Pool Inc](https://capoolbuilders.com/company/california/northridge/gold-coast-pool-inc-northridge/) · license #817094
-  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/northridge/los-angeles-pool-builders-inc-northridge/) · license #857866
+  * [Pool Tune](https://capoolbuilders.com/company/california/northridge/pool-tune-northridge/) · license #585992
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1117514 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117514). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1117514 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117514). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Bayrich Construction Inc | Pool Contractor in Anaheim, CA | License #430347
 
-> CSLB license record for Bayrich Construction Inc, Anaheim: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bayrich Construction Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/anaheim/bayrich-construction-inc-anaheim/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Bella Pools](https://capoolbuilders.com/company/california/anaheim/bella-pools-anaheim/) · license #1128752
   * [Easy Pool Inc](https://capoolbuilders.com/company/california/anaheim/easy-pool-inc-anaheim/) · license #845412
   * [Evans Mark Electric](https://capoolbuilders.com/company/california/anaheim/evans-mark-electric-anaheim/) · license #642829
-  * [Falcon Hill Construction Inc](https://capoolbuilders.com/company/california/anaheim/falcon-hill-construction-inc-anaheim/) · license #814672
+  * [Galligar's Pools and Spas](https://capoolbuilders.com/company/california/anaheim/galligar-s-pools-and-spas-anaheim/) · license #1032591
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #430347 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=430347). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #430347 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=430347). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Mark Caballero Pools and Spas Inc | Pool Contractor in Huntington Beach, CA | License #923171
 
-> CSLB license record for Mark Caballero Pools and Spas Inc, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mark Caballero Pools and Spas Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/mark-caballero-pools-and-spas-inc-huntington-beach/
 
@@ -34,9 +34,9 @@ Phone on file| (714) 309-2890
 ## Other pool builders in Huntington Beach
 
   * [P B P S Inc](https://capoolbuilders.com/company/california/huntington-beach/p-b-p-s-inc-huntington-beach/) · license #733007
-  * [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/huntington-beach/pacific-breeze-building-solutions-inc-huntington-beach/) · license #1019675
   * [Pacific Paradise Pools](https://capoolbuilders.com/company/california/huntington-beach/pacific-paradise-pools-huntington-beach/) · license #522119
   * [Pool & Spa Innovations](https://capoolbuilders.com/company/california/huntington-beach/pool-spa-innovations-huntington-beach/) · license #711255
+  * [Poolside Creationz](https://capoolbuilders.com/company/california/huntington-beach/poolside-creationz-huntington-beach/) · license #1054757
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #923171 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=923171). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #923171 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=923171). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

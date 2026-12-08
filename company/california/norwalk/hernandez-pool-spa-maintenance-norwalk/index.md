@@ -1,6 +1,6 @@
 # Hernandez Pool & Spa Maintenance | Pool Contractor in Norwalk, CA | License #854829
 
-> CSLB license record for Hernandez Pool & Spa Maintenance, Norwalk: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hernandez Pool & Spa Maintenance, Norwalk: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norwalk/hernandez-pool-spa-maintenance-norwalk/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/norwalk/hernandez-pool-spa
 
 Pool contractor in Norwalk, Los Angeles County · CSLB license #854829 Active
 
-No flags in the CSLB record as of this date.
+Contractor's bond is set to cancel December 17, 2026. Check the license again before you sign.
 
 ## License record
 
@@ -55,4 +55,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #854829 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=854829). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #854829 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=854829). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

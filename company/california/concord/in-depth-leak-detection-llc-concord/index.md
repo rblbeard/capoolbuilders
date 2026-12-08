@@ -1,6 +1,6 @@
 # In-depth Leak Detection LLC | Pool Contractor in Concord, CA | License #681549
 
-> CSLB license record for In-depth Leak Detection LLC, Concord: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for In-depth Leak Detection LLC, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/
 
@@ -8,16 +8,16 @@ Source: https://capoolbuilders.com/company/california/concord/in-depth-leak-dete
 
 # In-depth Leak Detection LLC
 
-Pool contractor in Concord, Contra Costa County · CSLB license #681549 Suspended
+Pool contractor in Concord, Contra Costa County · CSLB license #681549 Active
 
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-36 Plumbing, C-53 Swimming Pool  
-First licensed| December 7, 1993 (32 years)  
+First licensed| December 7, 1993 (33 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through January 1, 2027  
@@ -76,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #681549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=681549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #681549 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=681549). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

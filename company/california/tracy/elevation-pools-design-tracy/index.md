@@ -1,6 +1,6 @@
 # Elevation Pools & Design | Pool Contractor in Tracy, CA | License #1148675
 
-> CSLB license record for Elevation Pools & Design, Tracy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elevation Pools & Design, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/tracy/elevation-pools-desi
 
 # Elevation Pools & Design
 
-Pool contractor in Tracy, San Joaquin County · CSLB license #1148675 Active
+Pool contractor in Tracy, San Joaquin County · CSLB license #1148675 Suspended
 
-Contractor's bond is set to cancel November 21, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 21, 2026.
 
 License first issued January 7, 2026, less than two years ago.
 
@@ -33,7 +35,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ernesto Aguilar Barrera** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -56,7 +58,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Tracy
 
   * [Est Pools](https://capoolbuilders.com/company/california/tracy/est-pools-tracy/) · license #1154984
-  * [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/) · license #1059044
+  * [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/) · license #1059044 · suspended
   * [Jalisco Pool Plumbing](https://capoolbuilders.com/company/california/tracy/jalisco-pool-plumbing-tracy/) · license #1142851
   * [KB Pool Remodeling](https://capoolbuilders.com/company/california/tracy/kb-pool-remodeling-tracy/) · license #1079704
 
@@ -82,4 +84,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1148675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1148675 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148675). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

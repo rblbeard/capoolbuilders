@@ -1,6 +1,6 @@
 # M R Pools and Spas | Pool Contractor in Thermal, CA | License #1128682
 
-> CSLB license record for M R Pools and Spas, Thermal: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M R Pools and Spas, Thermal: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/thermal/m-r-pools-and-spas-thermal/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/thermal/m-r-pools-and-spas
 # M R Pools and Spas
 
 Pool contractor in Thermal, Riverside County · CSLB license #1128682 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,14 +20,14 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| November 4, 2024 (2 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 609-8463  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Moises Ramos** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -61,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128682 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128682). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128682 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128682). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

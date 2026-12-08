@@ -1,6 +1,6 @@
 # Custom Derian Pools & Construction | Pool Contractor in Simi Valley, CA | License #977981
 
-> CSLB license record for Custom Derian Pools & Construction, Simi Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Custom Derian Pools & Construction, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/simi-valley/custom-derian-pools-construction-simi-valley/
 
@@ -51,7 +51,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Diamond In the Rough Construction - SCV Pools](https://capoolbuilders.com/company/california/simi-valley/diamond-in-the-rough-construction-scv-pools-simi-valley/) · license #1018100
   * [Don Spratt Landscape](https://capoolbuilders.com/company/california/simi-valley/don-spratt-landscape-simi-valley/) · license #852730
   * [Eco Landworks](https://capoolbuilders.com/company/california/simi-valley/eco-landworks-simi-valley/) · license #1013925
-  * [JB Pools Inc](https://capoolbuilders.com/company/california/simi-valley/jb-pools-inc-simi-valley/) · license #983126
+  * [Fine Finish Builders Inc](https://capoolbuilders.com/company/california/simi-valley/fine-finish-builders-inc-simi-valley/) · license #1019031
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #977981 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=977981). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #977981 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=977981). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Truclear Pools LLC | Pool Contractor in Roseville, CA | License #1153337
 
-> CSLB license record for Truclear Pools LLC, Roseville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Truclear Pools LLC, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/roseville/truclear-pools-llc-roseville/
 
@@ -31,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Nicholas Anthony Harmon** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -56,7 +56,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Alta Sierra Pools Inc](https://capoolbuilders.com/company/california/roseville/alta-sierra-pools-inc-roseville/) · license #864370
   * [Aqua Bella Pools](https://capoolbuilders.com/company/california/roseville/aqua-bella-pools-roseville/) · license #1051649
   * [C & R Pool Plastering Inc](https://capoolbuilders.com/company/california/roseville/c-r-pool-plastering-inc-roseville/) · license #828320
-  * [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/) · license #1133189 · suspended
+  * [Captivate Pools](https://capoolbuilders.com/company/california/roseville/captivate-pools-roseville/) · license #1133189
 
 
 
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1153337 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153337). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1153337 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1153337). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

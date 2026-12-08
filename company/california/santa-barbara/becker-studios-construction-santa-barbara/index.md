@@ -1,6 +1,6 @@
 # Becker Studios Construction | Pool Contractor in Santa Barbara, CA | License #713248
 
-> CSLB license record for Becker Studios Construction, Santa Barbara: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Becker Studios Construction, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-barbara/becker-studios-construction-santa-barbara/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| October 4, 1995 (31 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 25, 2027  
+Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through October 25, 2027  
 Phone on file| (805) 965-9555  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJgfNoSoMT6YARlavMq-Ps2nk)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #713248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=713248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #713248 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=713248). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Garden Lights Landscape Development Inc | Pool Contractor in Orinda, CA | License #702845
 
-> CSLB license record for Garden Lights Landscape Development Inc, Orinda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Garden Lights Landscape Development Inc, Orinda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orinda/garden-lights-landscape-development-inc-orinda/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/orinda/garden-lights-lands
 
 Pool contractor in Orinda, Contra Costa County · CSLB license #702845 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -66,4 +66,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #702845 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=702845). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #702845 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=702845). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

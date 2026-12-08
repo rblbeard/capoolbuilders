@@ -1,6 +1,6 @@
 # Perez Raygada Javier Arturo | Pool Contractor in Palm Desert, CA | License #940021
 
-> CSLB license record for Perez Raygada Javier Arturo, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Perez Raygada Javier Arturo, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/perez-raygada-javier-arturo-palm-desert/
 
@@ -33,7 +33,7 @@ Phone on file| (760) 200-7066
 
 ## Other pool builders in Palm Desert
 
-  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248
+  * [Pivot Custom Pools LLC](https://capoolbuilders.com/company/california/palm-desert/pivot-custom-pools-llc-palm-desert/) · license #1153248 · suspended
   * [RB Pools](https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-desert/) · license #1101573
   * [Sipovac Construction Inc](https://capoolbuilders.com/company/california/palm-desert/sipovac-construction-inc-palm-desert/) · license #581636
   * [Universal General & Engineering Inc](https://capoolbuilders.com/company/california/palm-desert/universal-general-engineering-inc-palm-desert/) · license #998909
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #940021 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940021). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #940021 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940021). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

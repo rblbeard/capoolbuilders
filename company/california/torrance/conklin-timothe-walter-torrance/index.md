@@ -1,6 +1,6 @@
 # Conklin Timothe Walter | Pool Contractor in Torrance, CA | License #1053567
 
-> CSLB license record for Conklin Timothe Walter, Torrance: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Conklin Timothe Walter, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/torrance/conklin-timothe-walter-torrance/
 
@@ -27,7 +27,7 @@ Phone on file| (310) 344-2864
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Timothe Walter Conklin** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (310) 344-2864
   * [K R S Construction](https://capoolbuilders.com/company/california/torrance/k-r-s-construction-torrance/) · license #997115
   * [Leak Hounds](https://capoolbuilders.com/company/california/torrance/leak-hounds-torrance/) · license #998219
   * [Nakamaru Henry K](https://capoolbuilders.com/company/california/torrance/nakamaru-henry-k-torrance/) · license #299632
-  * [Oly's Pool & Spa Plastering Inc](https://capoolbuilders.com/company/california/torrance/oly-s-pool-spa-plastering-inc-torrance/) · license #756289
+  * [Paradise Pool and Spa Service](https://capoolbuilders.com/company/california/torrance/paradise-pool-and-spa-service-torrance/) · license #926847
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1053567 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053567). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1053567 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1053567). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

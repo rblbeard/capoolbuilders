@@ -1,6 +1,6 @@
 # Sharpe Design Swimming Pools | Pool Contractor in Loomis, CA | License #1031834
 
-> CSLB license record for Sharpe Design Swimming Pools, Loomis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sharpe Design Swimming Pools, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/loomis/sharpe-design-swimming-pools-loomis/
 
@@ -25,16 +25,17 @@ Phone on file| (866) 766-5717
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Matthew James Sharpe** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-8)
+  * **Megan Michelle Sharpe** : Officer
 
 
 
 ## Other pool builders in Loomis
 
+  * [CJR Concrete & Landscape Construction](https://capoolbuilders.com/company/california/loomis/cjr-concrete-landscape-construction-loomis/) · license #1082237
   * [Cosgrove Custom Pools Inc](https://capoolbuilders.com/company/california/loomis/cosgrove-custom-pools-inc-loomis/) · license #1005123
   * [French Pool Excavation](https://capoolbuilders.com/company/california/loomis/french-pool-excavation-loomis/) · license #1111908
   * [Golden Valley Development](https://capoolbuilders.com/company/california/loomis/golden-valley-development-loomis/) · license #1030793
-  * [Granite Pools](https://capoolbuilders.com/company/california/loomis/granite-pools-loomis/) · license #654656
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1031834 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031834). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1031834 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031834). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

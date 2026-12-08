@@ -1,6 +1,6 @@
 # Sparkle Pool & Spa Service | Pool Contractor in Walnut Creek, CA | License #926085
 
-> CSLB license record for Sparkle Pool & Spa Service, Walnut Creek: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sparkle Pool & Spa Service, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/walnut-creek/sparkle-pool-spa-service-walnut-creek/
 
@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 11, 2008 (17 years)  
+First licensed| December 11, 2008 (18 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 13, 2027  
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #926085 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=926085). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #926085 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=926085). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

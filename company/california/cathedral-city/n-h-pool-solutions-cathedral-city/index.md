@@ -1,6 +1,6 @@
 # N H Pool Solutions | Pool Contractor in Cathedral City, CA | License #897118
 
-> CSLB license record for N H Pool Solutions, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for N H Pool Solutions, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/n-h-pool-solutions-cathedral-city/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #897118 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=897118). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #897118 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=897118). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

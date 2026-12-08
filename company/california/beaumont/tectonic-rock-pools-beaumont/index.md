@@ -1,6 +1,6 @@
 # Tectonic Rock Pools | Pool Contractor in Beaumont, CA | License #1082973
 
-> CSLB license record for Tectonic Rock Pools, Beaumont: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tectonic Rock Pools, Beaumont: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/beaumont/tectonic-rock-pools-beaumont/
 
@@ -25,7 +25,7 @@ Phone on file| (909) 241-4764
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Josue Bermudez** : Sole Owner (B General Building); Sole Owner (C-53 Swimming Pool); Sole Owner (C-27 Landscaping)
 
 
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1082973 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1082973). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1082973 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1082973). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

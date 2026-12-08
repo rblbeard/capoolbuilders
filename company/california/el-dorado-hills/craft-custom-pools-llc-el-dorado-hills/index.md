@@ -1,6 +1,6 @@
 # Craft Custom Pools LLC | Pool Contractor in El Dorado Hills, CA | License #1122904
 
-> CSLB license record for Craft Custom Pools LLC, El Dorado Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Craft Custom Pools LLC, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-dorado-hills/craft-custom-pools-llc-el-dorado-hills/
 
@@ -27,7 +27,7 @@ Phone on file| (408) 515-2860
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ryan Edward Coelho** : Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1122904 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1122904). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1122904 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1122904). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

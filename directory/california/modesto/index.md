@@ -1,6 +1,6 @@
-# Pool Builders in Modesto, CA (23 Licensed) | CA Pool Builders
+# Pool Builders in Modesto, CA (22 Licensed) | CA Pool Builders
 
-> 23 licensed C-53 pool contractors in Modesto, California, with license status, bond and workers' comp from CSLB records.
+> 22 licensed C-53 pool contractors in Modesto, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/modesto/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/modesto/
 
 # Pool Builders in Modesto, CA
 
-23 contractors with a CSLB C-53 Swimming Pool license list a business address in Modesto (Stanislaus County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+22 contractors with a CSLB C-53 Swimming Pool license list a business address in Modesto (Stanislaus County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Modesto at a glance.** 10 of 23 carry workers' compensation insurance; the other 13 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 13 for ten years or more, and 5 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Modesto at a glance.** 10 of 22 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 13 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [5 Star Pool Plaster Inc](https://capoolbuilders.com/company/california/modesto/5-star-pool-plaster-inc-modesto/)Active
 
@@ -29,12 +29,6 @@ License #1041492 · B, C-53 · licensed since 2018 · Corporation
   * ### [Central Valley Pools](https://capoolbuilders.com/company/california/modesto/central-valley-pools-modesto/)Active
 
 License #748474 · C-53 · licensed since 1998 · Partnership
-
-  * ### [Diamond Pools](https://capoolbuilders.com/company/california/modesto/diamond-pools-modesto/)Suspended
-
-License #1129353 · C-53 · licensed since 2024 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Doncam Consulting LLC](https://capoolbuilders.com/company/california/modesto/doncam-consulting-llc-modesto/)Active
 
@@ -80,9 +74,11 @@ License #1120411 · C-53 · licensed since 2024 · Corporation
 
 License #1076115 · C-53 · licensed since 2021 · Corporation
 
-  * ### [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/)Active
+  * ### [Salas John Pool's](https://capoolbuilders.com/company/california/modesto/salas-john-pool-s-modesto/)Suspended
 
 License #1101803 · C-53 · licensed since 2023 · Sole Owner
+
+License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Signature Swimming & Spa](https://capoolbuilders.com/company/california/modesto/signature-swimming-spa-modesto/)Active
 
@@ -129,4 +125,4 @@ More builders nearby: [all of Stanislaus County](https://capoolbuilders.com/dire
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

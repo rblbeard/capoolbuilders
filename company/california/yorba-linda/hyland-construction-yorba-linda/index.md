@@ -1,6 +1,6 @@
 # Hyland Construction | Pool Contractor in Yorba Linda, CA | License #1142569
 
-> CSLB license record for Hyland Construction, Yorba Linda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hyland Construction, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/yorba-linda/hyland-construction-yorba-linda/
 
@@ -27,7 +27,8 @@ Phone on file| (714) 837-8438
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Samuel Shen Yuan Chiang** : Qualifier (RMO) (B General Building); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Margaret Lu** : Chief Executive Officer/President
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1142569 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142569). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1142569 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1142569). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # D & P Pools | Pool Contractor in Middletown, CA | License #500941
 
-> CSLB license record for D & P Pools, Middletown: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for D & P Pools, Middletown: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/middletown/d-p-pools-middletown/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/middletown/d-p-pools-middl
 
 Pool contractor in Middletown, Lake County · CSLB license #500941 Active
 
-License renewal is due November 30, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -18,7 +18,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| November 4, 1986 (40 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 1, 2027  
 Phone on file| (707) 263-3464  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #500941 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=500941). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #500941 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=500941). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

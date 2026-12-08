@@ -1,6 +1,6 @@
 # La Jolla Pools Inc | Pool Contractor in National City, CA | License #1118545
 
-> CSLB license record for La Jolla Pools Inc, National City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for La Jolla Pools Inc, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/national-city/la-jolla-pools-inc-national-city/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Joseph Warren Marsh** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Wendy Ann Marsh** : Officer
 
 
 
@@ -49,7 +50,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in National City
 
-  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519 · suspended
+  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519
   * [Catalina Pools Inc](https://capoolbuilders.com/company/california/national-city/catalina-pools-inc-national-city/) · license #1023407
   * [Estrada's Pools](https://capoolbuilders.com/company/california/national-city/estrada-s-pools-national-city/) · license #1026427
   * [Guaranteed Pool Plastering](https://capoolbuilders.com/company/california/national-city/guaranteed-pool-plastering-national-city/) · license #803368
@@ -76,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1118545 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1118545). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1118545 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1118545). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

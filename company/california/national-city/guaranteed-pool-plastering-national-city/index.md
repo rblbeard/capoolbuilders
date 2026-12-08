@@ -1,6 +1,6 @@
 # Guaranteed Pool Plastering | Pool Contractor in National City, CA | License #803368
 
-> CSLB license record for Guaranteed Pool Plastering, National City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Guaranteed Pool Plastering, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/national-city/guaranteed-pool-plastering-national-city/
 
@@ -49,7 +49,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [JWB Pools](https://capoolbuilders.com/company/california/national-city/jwb-pools-national-city/) · license #932235 · suspended
   * [La Jolla Pools Inc](https://capoolbuilders.com/company/california/national-city/la-jolla-pools-inc-national-city/) · license #1118545
-  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519 · suspended
+  * [Next World Pools & Landscapes](https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/) · license #828519
   * [Catalina Pools Inc](https://capoolbuilders.com/company/california/national-city/catalina-pools-inc-national-city/) · license #1023407
 
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #803368 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=803368). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #803368 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=803368). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

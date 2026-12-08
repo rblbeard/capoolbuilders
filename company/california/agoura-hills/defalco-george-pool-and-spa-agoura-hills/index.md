@@ -1,6 +1,6 @@
 # Defalco George Pool and Spa | Pool Contractor in Agoura Hills, CA | License #713642
 
-> CSLB license record for Defalco George Pool and Spa, Agoura Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Defalco George Pool and Spa, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/agoura-hills/defalco-george-pool-and-spa-agoura-hills/
 
@@ -38,7 +38,7 @@ Phone on file| (818) 585-3887
   * [Eastlake Pools & Associates Inc](https://capoolbuilders.com/company/california/agoura-hills/eastlake-pools-associates-inc-agoura-hills/) · license #1047675
   * [Latorre Albert T](https://capoolbuilders.com/company/california/agoura-hills/latorre-albert-t-agoura-hills/) · license #283078
   * [Marino Pool and Spa](https://capoolbuilders.com/company/california/agoura-hills/marino-pool-and-spa-agoura-hills/) · license #528696
-  * [Noga Pool and Spa Inc](https://capoolbuilders.com/company/california/agoura-hills/noga-pool-and-spa-inc-agoura-hills/) · license #946647
+  * [Noga Aquatic Solutions](https://capoolbuilders.com/company/california/agoura-hills/noga-aquatic-solutions-agoura-hills/) · license #1165164
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #713642 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=713642). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #713642 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=713642). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

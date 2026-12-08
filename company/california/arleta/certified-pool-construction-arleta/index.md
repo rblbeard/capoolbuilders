@@ -1,6 +1,6 @@
 # Certified Pool Construction | Pool Contractor in Arleta, CA | License #1009004
 
-> CSLB license record for Certified Pool Construction, Arleta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Certified Pool Construction, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/
 
@@ -8,7 +8,9 @@ Source: https://capoolbuilders.com/company/california/arleta/certified-pool-cons
 
 # Certified Pool Construction
 
-Pool contractor in Arleta, Los Angeles County · CSLB license #1009004 Active
+Pool contractor in Arleta, Los Angeles County · CSLB license #1009004 Suspended
+
+License suspended: an unpaid judgment. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -19,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 16, 2015 (10 years)  
+First licensed| November 16, 2015 (11 years)  
 License expires| June 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1009004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1009004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1009004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

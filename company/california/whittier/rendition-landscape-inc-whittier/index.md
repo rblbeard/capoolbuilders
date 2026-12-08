@@ -1,6 +1,6 @@
 # Rendition Landscape Inc | Pool Contractor in Whittier, CA | License #1029381
 
-> CSLB license record for Rendition Landscape Inc, Whittier: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rendition Landscape Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/whittier/rendition-landscape-inc-whittier/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/whittier/rendition-landsca
 
 # Rendition Landscape Inc
 
-Pool contractor in Whittier, Los Angeles County · CSLB license #1029381 Active
+Pool contractor in Whittier, Los Angeles County · CSLB license #1029381 Suspended
 
-Contractor's bond is set to cancel December 3, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled December 3, 2026.
 
 ## License record
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1029381 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1029381). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1029381 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1029381). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

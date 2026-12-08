@@ -1,6 +1,6 @@
 # Modern Pool Scapes Corp | Pool Contractor in Sylmar, CA | License #1159320
 
-> CSLB license record for Modern Pool Scapes Corp, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Modern Pool Scapes Corp, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/modern-pool-scapes-corp-sylmar/
 
@@ -29,7 +29,7 @@ Phone on file| (747) 236-9332
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Garcia Miguel Angel Rodriguez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1159320 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1159320). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1159320 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1159320). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

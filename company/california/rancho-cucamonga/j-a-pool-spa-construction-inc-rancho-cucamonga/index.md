@@ -1,6 +1,6 @@
 # J & A Pool & Spa Construction Inc | Pool Contractor in Rancho Cucamonga, CA | License #918291
 
-> CSLB license record for J & A Pool & Spa Construction Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J & A Pool & Spa Construction Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cucamonga/j-a-pool-spa-construction-inc-rancho-cucamonga/
 
@@ -32,7 +32,7 @@ Phone on file| (909) 944-0462
 ## Other pool builders in Rancho Cucamonga
 
   * [Macbet Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/macbet-pools-inc-rancho-cucamonga/) · license #997004
-  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269 · suspended
+  * [Medina Pools Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/medina-pools-inc-rancho-cucamonga/) · license #1001269
   * [Modern Paving Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/modern-paving-inc-rancho-cucamonga/) · license #621339
   * [Mountain View Pool Remodeling and Construction Inc](https://capoolbuilders.com/company/california/rancho-cucamonga/mountain-view-pool-remodeling-and-construction-inc-rancho-cucamonga/) · license #932254
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #918291 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=918291). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #918291 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=918291). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

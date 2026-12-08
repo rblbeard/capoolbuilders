@@ -1,6 +1,6 @@
 # M G Landscaping Pools & Spas | Pool Contractor in Mission Viejo, CA | License #580949
 
-> CSLB license record for M G Landscaping Pools & Spas, Mission Viejo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M G Landscaping Pools & Spas, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-viejo/m-g-landscaping-pools-spas-mission-viejo/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #580949 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=580949). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #580949 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=580949). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

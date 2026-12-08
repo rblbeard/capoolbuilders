@@ -1,6 +1,6 @@
 # Above Ground Pool Specialties | Pool Contractor in Modesto, CA | License #644804
 
-> CSLB license record for Above Ground Pool Specialties, Modesto: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Above Ground Pool Specialties, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/modesto/above-ground-pool-specialties-modesto/
 
@@ -35,8 +35,8 @@ Phone on file| (209) 572-3765
 
   * [Bush Chuck Construction Inc](https://capoolbuilders.com/company/california/modesto/bush-chuck-construction-inc-modesto/) · license #1041492
   * [Central Valley Pools](https://capoolbuilders.com/company/california/modesto/central-valley-pools-modesto/) · license #748474
-  * [Diamond Pools](https://capoolbuilders.com/company/california/modesto/diamond-pools-modesto/) · license #1129353 · suspended
   * [Doncam Consulting LLC](https://capoolbuilders.com/company/california/modesto/doncam-consulting-llc-modesto/) · license #999382
+  * [H 2 0 Pools By Mark Arnold](https://capoolbuilders.com/company/california/modesto/h-2-0-pools-by-mark-arnold-modesto/) · license #903099
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #644804 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=644804). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #644804 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=644804). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

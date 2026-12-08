@@ -1,6 +1,6 @@
 # J & L Constructors Inc | Pool Contractor in Huntington Beach, CA | License #974212
 
-> CSLB license record for J & L Constructors Inc, Huntington Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J & L Constructors Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/huntington-beach/j-l-constructors-inc-huntington-beach/
 
@@ -20,7 +20,7 @@ Licenses held| A General Engineering, B General Building, C-20 HVAC, C-53 Swimmi
 First licensed| June 25, 2012 (14 years)  
 License expires| March 31, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
-Workers' comp| License does not have current W/C, State Compensation Insurance Fund, through December 3, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 3, 2027  
 Phone on file| (714) 931-9367  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJm7JuOl2b3IARr96AB-cAb9s)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #974212 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=974212). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #974212 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=974212). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

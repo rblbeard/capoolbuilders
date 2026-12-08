@@ -1,6 +1,6 @@
 # Legacy Pool & Spa Repair | Pool Contractor in Sacramento, CA | License #1087743
 
-> CSLB license record for Legacy Pool & Spa Repair, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Legacy Pool & Spa Repair, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/legacy-pool-spa-repair-sacramento/
 
@@ -27,16 +27,16 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kelli Erin Carrillo** : Sole Owner (D-35 Pool and Spa Maintenance); Sole Owner (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Sacramento
 
+  * [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/) · license #814159
   * [Pato Steel Pools Construction Inc](https://capoolbuilders.com/company/california/sacramento/pato-steel-pools-construction-inc-sacramento/) · license #1092435
   * [Proscapes Design Pool Landscape](https://capoolbuilders.com/company/california/sacramento/proscapes-design-pool-landscape-sacramento/) · license #852590
   * [Rushford Pools Concrete and Landscape Construction](https://capoolbuilders.com/company/california/sacramento/rushford-pools-concrete-and-landscape-construction-sacramento/) · license #1003834
-  * [Sac Pool Pros Inc](https://capoolbuilders.com/company/california/sacramento/sac-pool-pros-inc-sacramento/) · license #1001713
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1087743 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087743). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1087743 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1087743). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

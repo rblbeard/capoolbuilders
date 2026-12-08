@@ -1,6 +1,6 @@
-# Pool Builders in San Clemente, CA (9 Licensed) | CA Pool Builders
+# Pool Builders in San Clemente, CA (10 Licensed) | CA Pool Builders
 
-> 9 licensed C-53 pool contractors in San Clemente, California, with license status, bond and workers' comp from CSLB records.
+> 10 licensed C-53 pool contractors in San Clemente, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/san-clemente/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/san-clemente/
 
 # Pool Builders in San Clemente, CA
 
-9 contractors with a CSLB C-53 Swimming Pool license list a business address in San Clemente (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+10 contractors with a CSLB C-53 Swimming Pool license list a business address in San Clemente (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**San Clemente at a glance.** 6 of 9 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 7 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**San Clemente at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 7 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Alderete Construction, Pools & Solar Plumbing](https://capoolbuilders.com/company/california/san-clemente/alderete-construction-pools-solar-plumbing-san-clemente/)Active
 
@@ -25,6 +25,10 @@ License #982985 · C-53 · licensed since 2013 · Sole Owner
   * ### [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente/)Active
 
 License #1054738 · C-53 · licensed since 2019 · Corporation
+
+  * ### [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente-1165324/)Active
+
+License #1165324 · C-53 · licensed since 2026 · Corporation
 
   * ### [Living Waters Designs](https://capoolbuilders.com/company/california/san-clemente/living-waters-designs-san-clemente/)Active
 
@@ -71,4 +75,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Aquatic Technology Pool & Spa | Pool Contractor in Morgan Hill, CA | License #721117
 
-> CSLB license record for Aquatic Technology Pool & Spa, Morgan Hill: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquatic Technology Pool & Spa, Morgan Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/morgan-hill/aquatic-technology-pool-spa-morgan-hill/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/morgan-hill/aquatic-techno
 # Aquatic Technology Pool & Spa
 
 Pool contractor in Morgan Hill, Santa Clara County · CSLB license #721117 Active
-
-Contractor's bond is set to cancel November 22, 2026. Check the license again before you sign.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -21,7 +19,7 @@ Business type| Corporation
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| April 9, 1996 (30 years)  
 License expires| April 30, 2028  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (408) 776-8220  
   
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #721117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #721117 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=721117). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # La Pool & Spa | Pool Contractor in Perris, CA | License #1109541
 
-> CSLB license record for La Pool & Spa, Perris: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for La Pool & Spa, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/perris/la-pool-spa-perris/
 
@@ -20,12 +20,12 @@ Licenses held| C-53 Swimming Pool
 First licensed| August 31, 2023 (3 years)  
 License expires| August 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through November 4, 2026  
+Workers' comp| Workers' Compensation Insurance, Amtrust Insurance Company, through November 4, 2027  
 Phone on file| (909) 519-5371  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Murillo Anselmo Luis Aguilar** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1109541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1109541 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1109541). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

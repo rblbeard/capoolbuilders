@@ -1,6 +1,6 @@
 # Moli Custom Landscape | Pool Contractor in Lake Forest, CA | License #1098651
 
-> CSLB license record for Moli Custom Landscape, Lake Forest: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moli Custom Landscape, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/lake-forest/moli-custom-landscape-lake-forest/
 
@@ -25,7 +25,8 @@ Phone on file| (949) 975-9795
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Haoyang Wang** : Qualifier (RMO) (C-27 Landscaping); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Yao Yao** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1098651 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098651). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1098651 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098651). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

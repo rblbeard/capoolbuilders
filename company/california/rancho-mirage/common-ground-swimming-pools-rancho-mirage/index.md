@@ -1,6 +1,6 @@
 # Common Ground Swimming Pools | Pool Contractor in Rancho Mirage, CA | License #745278
 
-> CSLB license record for Common Ground Swimming Pools, Rancho Mirage: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Common Ground Swimming Pools, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-mirage/common-ground-swimming-pools-rancho-mirage/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/rancho-mirage/common-groun
 # Common Ground Swimming Pools
 
 Pool contractor in Rancho Mirage, Riverside County · CSLB license #745278 Active
+
+License renewal is due February 28, 2027.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -52,7 +54,6 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Rancho Mirage
 
   * [Foley James Pools & Spas](https://capoolbuilders.com/company/california/rancho-mirage/foley-james-pools-spas-rancho-mirage/) · license #1106695
-  * [Stonecreek Pools & Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/stonecreek-pools-spas-inc-rancho-mirage/) · license #365900
   * [Bubble Springs](https://capoolbuilders.com/company/california/rancho-mirage/bubble-springs-rancho-mirage/) · license #728796
   * [Buena Vista Pools and Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/buena-vista-pools-and-spas-inc-rancho-mirage/) · license #934332
 
@@ -78,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #745278 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=745278). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #745278 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=745278). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

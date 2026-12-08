@@ -1,6 +1,6 @@
 # Torres A O Construction Co | Pool Contractor in Indio, CA | License #550498
 
-> CSLB license record for Torres A O Construction Co, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Torres A O Construction Co, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/torres-a-o-construction-co-indio/
 
@@ -17,7 +17,7 @@ CSLB record: a disciplinary bond was on this license from April 1, 2020 to May 2
 Business type| Sole Owner  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-20 HVAC, C-53 Swimming Pool  
-First licensed| December 8, 1988 (37 years)  
+First licensed| December 8, 1988 (38 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 22, 2027  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #550498 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=550498). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #550498 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=550498). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Heatwave Pool Solar | Pool Contractor in Poway, CA | License #1140409
 
-> CSLB license record for Heatwave Pool Solar, Poway: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Heatwave Pool Solar, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/poway/heatwave-pool-solar-poway/
 
@@ -22,14 +22,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| July 15, 2025 (1 year)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through November 22, 2026  
+Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through November 22, 2027  
 Phone on file| (858) 218-6671  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ1fkR97Xf5EYR5a99K0md-rM)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kevin Michael Bowman** : Chief Executive Officer/President
+  * **Hugo Francisco Perez** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1140409 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1140409). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1140409 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1140409). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

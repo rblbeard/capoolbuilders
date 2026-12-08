@@ -1,6 +1,6 @@
 # Altera Landscape | Pool Contractor in Dana Point, CA | License #893827
 
-> CSLB license record for Altera Landscape, Dana Point: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Altera Landscape, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/dana-point/altera-landscape-dana-point/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/dana-point/altera-landscap
 
 Pool contractor in Dana Point, Orange County · CSLB license #893827 Active
 
-Contractor's bond is set to cancel November 26, 2026. Check the license again before you sign.
+No flags in the CSLB record as of this date.
 
 ## License record
 
@@ -71,4 +71,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #893827 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=893827). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #893827 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=893827). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

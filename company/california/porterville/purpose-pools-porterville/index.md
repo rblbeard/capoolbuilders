@@ -1,6 +1,6 @@
 # Purpose Pools | Pool Contractor in Porterville, CA | License #1129336
 
-> CSLB license record for Purpose Pools, Porterville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Purpose Pools, Porterville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/porterville/purpose-pools-porterville/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/porterville/purpose-pools-
 # Purpose Pools
 
 Pool contractor in Porterville, Tulare County · CSLB license #1129336 Active
-
-License first issued November 19, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -21,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 19, 2024 (1 year)  
+First licensed| November 19, 2024 (2 years)  
 License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -29,7 +27,7 @@ Phone on file| (559) 594-7287
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jonthon Alexander SR Deaver** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129336 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129336). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129336 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129336). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

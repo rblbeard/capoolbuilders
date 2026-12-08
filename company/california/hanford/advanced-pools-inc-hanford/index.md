@@ -1,6 +1,6 @@
 # Advanced Pools Inc | Pool Contractor in Hanford, CA | License #793334
 
-> CSLB license record for Advanced Pools Inc, Hanford: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Advanced Pools Inc, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hanford/advanced-pools-inc-hanford/
 
@@ -53,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
   * [Advanced Pools Service and Repair LLC](https://capoolbuilders.com/company/california/hanford/advanced-pools-service-and-repair-llc-hanford/) · license #1146929
   * [C R E 8 Custom Pool and Spa](https://capoolbuilders.com/company/california/hanford/c-r-e-8-custom-pool-and-spa-hanford/) · license #1095721
   * [Lago Del Sol LLC](https://capoolbuilders.com/company/california/hanford/lago-del-sol-llc-hanford/) · license #1159894
-  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527 · suspended
+  * [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/) · license #1139527
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #793334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=793334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #793334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=793334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

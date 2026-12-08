@@ -1,6 +1,6 @@
 # Sunshine Aquatics Inc | Pool Contractor in Windsor, CA | License #687129
 
-> CSLB license record for Sunshine Aquatics Inc, Windsor: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sunshine Aquatics Inc, Windsor: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/windsor/sunshine-aquatics-inc-windsor/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #687129 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=687129). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #687129 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=687129). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

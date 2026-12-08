@@ -1,6 +1,6 @@
-# Pool Builders in Bakersfield, CA (57 Licensed) | CA Pool Builders
+# Pool Builders in Bakersfield, CA (59 Licensed) | CA Pool Builders
 
-> 57 licensed C-53 pool contractors in Bakersfield, California, with license status, bond and workers' comp from CSLB records.
+> 59 licensed C-53 pool contractors in Bakersfield, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/bakersfield/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/bakersfield/
 
 # Pool Builders in Bakersfield, CA
 
-57 contractors with a CSLB C-53 Swimming Pool license list a business address in Bakersfield (Kern County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+59 contractors with a CSLB C-53 Swimming Pool license list a business address in Bakersfield (Kern County). 4 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Bakersfield at a glance.** 37 of 57 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 39 for ten years or more, and 3 for less than two. 17 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Bakersfield at a glance.** 37 of 59 carry workers' compensation insurance; the other 22 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 40 for ten years or more, and 4 for less than two. 17 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Abateco](https://capoolbuilders.com/company/california/bakersfield/abateco-bakersfield/)Active
 
@@ -104,6 +104,10 @@ License #1089671 · C-53 · licensed since 2022 · Corporation
 
 License #1026311 · C-53 · licensed since 2017 · Limited Liability
 
+  * ### [Estrada Valentine](https://capoolbuilders.com/company/california/bakersfield/estrada-valentine-bakersfield/)Active
+
+License #948738 · C-53 · licensed since 2010 · Sole Owner
+
   * ### [Floriano](https://capoolbuilders.com/company/california/bakersfield/floriano-bakersfield/)Active
 
 License #791426 · B, C-12, C-27, C-53 · licensed since 2001 · Sole Owner
@@ -168,9 +172,11 @@ License #1163678 · C-53 · licensed since 2026 · Limited Liability
 
 License #678342 · B, C-53 · licensed since 1993 · Sole Owner
 
-  * ### [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/)Active
+  * ### [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/)Suspended
 
 License #925491 · A, B, C-10, C-20, C-36, C-53 · licensed since 2008 · Limited Liability
+
+License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Monji Landscape Companies](https://capoolbuilders.com/company/california/bakersfield/monji-landscape-companies-bakersfield/)Active
 
@@ -196,6 +202,10 @@ License #767549 · C-53 · licensed since 1999 · Corporation
 
 License #1007752 · C-53, D-35 · licensed since 2015 · Corporation
 
+  * ### [Primetime Pool Building](https://capoolbuilders.com/company/california/bakersfield/primetime-pool-building-bakersfield/)Active
+
+License #1165233 · C-53 · licensed since 2026 · Sole Owner
+
   * ### [Prism Pools](https://capoolbuilders.com/company/california/bakersfield/prism-pools-bakersfield/)Active
 
 License #658185 · C-53 · licensed since 1992 · Sole Owner
@@ -216,9 +226,11 @@ License #1126122 · C-53 · licensed since 2024 · Corporation
 
 License #1082217 · C-53 · licensed since 2021 · Corporation
 
-  * ### [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/)Active
+  * ### [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/)Suspended
 
 License #826778 · A, B, C-53 · licensed since 2003 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Trujillo Masonery & Pools](https://capoolbuilders.com/company/california/bakersfield/trujillo-masonery-pools-bakersfield/)Active
 
@@ -267,4 +279,4 @@ More builders nearby: [all of Kern County](https://capoolbuilders.com/directory/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

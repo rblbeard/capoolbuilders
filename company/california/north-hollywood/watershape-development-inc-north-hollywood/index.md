@@ -1,6 +1,6 @@
 # Watershape Development Inc | Pool Contractor in North Hollywood, CA | License #1080556
 
-> CSLB license record for Watershape Development Inc, North Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Watershape Development Inc, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/north-hollywood/watershape-development-inc-north-hollywood/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 850-8993
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Robert Aleksanyan** : Chief Executive Officer/President
+  * **Mata Jorge Luis Arzeta** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -35,7 +36,7 @@ Phone on file| (818) 850-8993
 
   * [All Phase Pools](https://capoolbuilders.com/company/california/north-hollywood/all-phase-pools-north-hollywood/) · license #1122329
   * [Aqua Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/north-hollywood/aqua-pool-spa-construction-inc-north-hollywood/) · license #1046115
-  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766
+  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766 · suspended
   * [Deed's Pools](https://capoolbuilders.com/company/california/north-hollywood/deed-s-pools-north-hollywood/) · license #1036304
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1080556 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1080556). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1080556 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1080556). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

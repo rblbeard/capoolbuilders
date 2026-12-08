@@ -1,6 +1,6 @@
 # Fivestars Landscaping | Pool Contractor in Woodland Hills, CA | License #1103138
 
-> CSLB license record for Fivestars Landscaping, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Fivestars Landscaping, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/fivestars-landscaping-woodland-hills/
 
@@ -25,7 +25,9 @@ Phone on file| (818) 740-6519
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Harush Itay Ben** : Chief Executive Officer/President
+  * **Los Santos Cristian De** : Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (B General Building)
+  * **Kevin M Talwar** : Qualifier (RMO) (C-27 Landscaping)
 
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1103138 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1103138). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1103138 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1103138). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,4 +1,4 @@
-# Pool Plastering and Remodel Contractors in California (133 Licensed) | CA Pool Builders
+# Pool Plastering and Remodel Contractors in California (132 Licensed) | CA Pool Builders
 
 > Licensed C-53 pool plastering, resurfacing and remodel contractors in California, by county, from CSLB records.
 
@@ -8,7 +8,7 @@ Source: https://capoolbuilders.com/pool-remodeling-replastering-contractors/
 
 # Pool plastering and remodel contractors
 
-133 licensed C-53 pool contractors whose business name says plastering, resurfacing, remodeling, renovation or tile. Many other builders on this site also remodel pools; these are the ones whose name says so. Listed by county, then city.
+132 licensed C-53 pool contractors whose business name says plastering, resurfacing, remodeling, renovation or tile. Many other builders on this site also remodel pools; these are the ones whose name says so. Listed by county, then city.
 
 Before you hire for a remodel, read [what to check on a pool remodel or replaster](https://capoolbuilders.com/guides/pool-remodeling-replastering/).
 
@@ -126,9 +126,11 @@ License #1159487 · C-53 · licensed since 2026 · Corporation
 
 License #856957 · C-53 · licensed since 2005 · Corporation
 
-  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Active
+  * ### [Preciado M Pool Plastering Inc](https://capoolbuilders.com/company/california/sylmar/preciado-m-pool-plastering-inc-sylmar/)Suspended
 
 License #373908 · C-35, C-53 · licensed since 1979 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Premier Pool Plastering](https://capoolbuilders.com/company/california/sylmar/premier-pool-plastering-sylmar/)Active
 
@@ -137,10 +139,6 @@ License #625132 · C-35, C-53 · licensed since 1991 · Corporation
   * ### [Remi Pool Remodeling Inc](https://capoolbuilders.com/company/california/sylmar/remi-pool-remodeling-inc-sylmar/)Active
 
 License #1081926 · C-53 · licensed since 2021 · Corporation
-
-  * ### [Oly's Pool & Spa Plastering Inc](https://capoolbuilders.com/company/california/torrance/oly-s-pool-spa-plastering-inc-torrance/)Active
-
-License #756289 · C-53 · licensed since 1998 · Corporation
 
   * ### [South Bay Pool Restoration](https://capoolbuilders.com/company/california/torrance/south-bay-pool-restoration-torrance/)Active
 
@@ -175,10 +173,6 @@ License #1017595 · C-53 · licensed since 2016 · Corporation
 
 License #1121176 · C-53 · licensed since 2024 · Corporation
 
-  * ### [Xpress Pool Plaster - A Partnership](https://capoolbuilders.com/company/california/cathedral-city/xpress-pool-plaster-a-partnership-cathedral-city/)Active
-
-License #1128845 · C-53 · licensed since 2024 · Partnership
-
   * ### [Diaz Pools Plastering](https://capoolbuilders.com/company/california/coachella/diaz-pools-plastering-coachella/)Active
 
 License #1110186 · C-53 · licensed since 2023 · Sole Owner
@@ -210,12 +204,6 @@ License #1061887 · C-53 · licensed since 2020 · Corporation
   * ### [Ca's Finest & Quality Pool Plastering Inc](https://capoolbuilders.com/company/california/moreno-valley/ca-s-finest-quality-pool-plastering-inc-moreno-valley/)Active
 
 License #1148412 · C-53 · licensed since 2025 · Corporation
-
-  * ### [Olma's Pool Plastering](https://capoolbuilders.com/company/california/moreno-valley/olma-s-pool-plastering-moreno-valley/)Suspended
-
-License #892615 · C-53 · licensed since 2007 · Sole Owner
-
-License suspended: an unpaid judgment. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/)Active
 
@@ -349,6 +337,10 @@ License #1037279 · C-53 · licensed since 2018 · Sole Owner
 
 License #918877 · C-53 · licensed since 2008 · Corporation
 
+  * ### [B German Lopez Remodels Pools](https://capoolbuilders.com/company/california/orange/b-german-lopez-remodels-pools-orange/)Active
+
+License #992335 · C-53 · licensed since 2014 · Sole Owner
+
   * ### [Pool Guys Remodeling & Repair the](https://capoolbuilders.com/company/california/orange/pool-guys-remodeling-repair-the-orange/)Active
 
 License #798564 · C-53 · licensed since 2001 · Corporation
@@ -454,9 +446,11 @@ License #1091118 · B, C-53 · licensed since 2022 · Corporation
 
 License #907458 · C-53, C-54 · licensed since 2007 · Corporation
 
-  * ### [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/)Active
+  * ### [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/)Suspended
 
 License #900213 · C-35, C-53 · licensed since 2007 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [KB Pool Remodeling](https://capoolbuilders.com/company/california/tracy/kb-pool-remodeling-tracy/)Active
 
@@ -523,6 +517,27 @@ License #1158466 · C-53 · licensed since 2026 · Corporation
 
 
 
+## Sacramento County
+
+  * ### [Ponce Pool Plaster](https://capoolbuilders.com/company/california/antelope/ponce-pool-plaster-antelope/)Active
+
+License #1158135 · C-53 · licensed since 2026 · Sole Owner
+
+  * ### [Marquez Pool Plastering](https://capoolbuilders.com/company/california/elk-grove/marquez-pool-plastering-elk-grove/)Active
+
+License #1097208 · C-53 · licensed since 2022 · Sole Owner
+
+  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Active
+
+License #1052415 · C-53 · licensed since 2019 · Sole Owner
+
+  * ### [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/)Active
+
+License #814159 · C-27, C-53 · licensed since 2002 · Sole Owner
+
+
+
+
 ## Kern County
 
   * ### [Bakersfield Pool Plastering](https://capoolbuilders.com/company/california/bakersfield/bakersfield-pool-plastering-bakersfield/)Active
@@ -540,25 +555,6 @@ License #1141894 · C-35, C-53 · licensed since 2025 · Corporation
   * ### [Master Pools Plastering](https://capoolbuilders.com/company/california/bakersfield/master-pools-plastering-bakersfield/)Active
 
 License #1105985 · C-53 · licensed since 2023 · Sole Owner
-
-
-
-
-## Sacramento County
-
-  * ### [Ponce Pool Plaster](https://capoolbuilders.com/company/california/antelope/ponce-pool-plaster-antelope/)Active
-
-License #1158135 · C-53 · licensed since 2026 · Sole Owner
-
-  * ### [Marquez Pool Plastering](https://capoolbuilders.com/company/california/elk-grove/marquez-pool-plastering-elk-grove/)Active
-
-License #1097208 · C-53 · licensed since 2022 · Sole Owner
-
-  * ### [Oasis Pool Tile Cleaning](https://capoolbuilders.com/company/california/rancho-cordova/oasis-pool-tile-cleaning-rancho-cordova/)Suspended
-
-License #1052415 · C-53 · licensed since 2019 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
 

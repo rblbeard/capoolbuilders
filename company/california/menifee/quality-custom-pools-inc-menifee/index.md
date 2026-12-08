@@ -1,6 +1,6 @@
 # Quality Custom Pools Inc | Pool Contractor in Menifee, CA | License #795820
 
-> CSLB license record for Quality Custom Pools Inc, Menifee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Quality Custom Pools Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/menifee/quality-custom-pools-inc-menifee/
 
@@ -53,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Menifee
 
   * [Rip Concrete](https://capoolbuilders.com/company/california/menifee/rip-concrete-menifee/) · license #1068268
-  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314 · suspended
+  * [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/) · license #563314
   * [Taylor Made Pools Inc](https://capoolbuilders.com/company/california/menifee/taylor-made-pools-inc-menifee/) · license #795053
   * [4K Pools](https://capoolbuilders.com/company/california/menifee/4k-pools-menifee/) · license #1080191
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #795820 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=795820). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #795820 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=795820). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

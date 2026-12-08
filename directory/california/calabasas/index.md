@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/calabasas/
 
 **Calabasas at a glance.** 4 of 8 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 36 years; 6 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aloha Construction Inc](https://capoolbuilders.com/company/california/calabasas/aloha-construction-inc-calabasas/)Active
 
@@ -67,4 +67,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

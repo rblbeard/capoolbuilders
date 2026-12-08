@@ -1,6 +1,6 @@
 # Skinny Dippers Corporation | Pool Contractor in Bakersfield, CA | License #1126122
 
-> CSLB license record for Skinny Dippers Corporation, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Skinny Dippers Corporation, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/skinny-dippers-corporation-bakersfield/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Adam Rich Crowell** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Bakersfield
 
   * [Tinoco Custom Pools & Spas](https://capoolbuilders.com/company/california/bakersfield/tinoco-custom-pools-spas-bakersfield/) · license #1082217
-  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778
+  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778 · suspended
   * [Trujillo Masonery & Pools](https://capoolbuilders.com/company/california/bakersfield/trujillo-masonery-pools-bakersfield/) · license #1038800
   * [Venable's Tree Service](https://capoolbuilders.com/company/california/bakersfield/venable-s-tree-service-bakersfield/) · license #786687
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1126122 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126122). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1126122 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126122). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

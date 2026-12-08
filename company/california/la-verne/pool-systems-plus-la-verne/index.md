@@ -1,6 +1,6 @@
 # Pool Systems Plus | Pool Contractor in La Verne, CA | License #836351
 
-> CSLB license record for Pool Systems Plus, La Verne: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pool Systems Plus, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-verne/pool-systems-plus-la-verne/
 
@@ -52,7 +52,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Campbell Landscapes Inc](https://capoolbuilders.com/company/california/la-verne/campbell-landscapes-inc-la-verne/) · license #572044
   * [Malins R T Custom Pools Inc](https://capoolbuilders.com/company/california/la-verne/malins-r-t-custom-pools-inc-la-verne/) · license #893883
-  * [Mermaid Pools](https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/) · license #949517
+  * [Mermaid Pools](https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/) · license #949517 · suspended
   * [Pool Concepts of California Inc](https://capoolbuilders.com/company/california/la-verne/pool-concepts-of-california-inc-la-verne/) · license #763003
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #836351 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=836351). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #836351 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=836351). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

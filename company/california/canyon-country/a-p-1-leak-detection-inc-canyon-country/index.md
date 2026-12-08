@@ -1,6 +1,6 @@
 # A P 1 Leak Detection Inc | Pool Contractor in Canyon Country, CA | License #740182
 
-> CSLB license record for A P 1 Leak Detection Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for A P 1 Leak Detection Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/a-p-1-leak-detection-inc-canyon-country/
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #740182 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=740182). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #740182 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=740182). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

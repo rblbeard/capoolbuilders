@@ -1,6 +1,6 @@
-# Pool Builders in Agoura Hills, CA (11 Licensed) | CA Pool Builders
+# Pool Builders in Agoura Hills, CA (12 Licensed) | CA Pool Builders
 
-> 11 licensed C-53 pool contractors in Agoura Hills, California, with license status, bond and workers' comp from CSLB records.
+> 12 licensed C-53 pool contractors in Agoura Hills, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/agoura-hills/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/agoura-hills/
 
 # Pool Builders in Agoura Hills, CA
 
-11 contractors with a CSLB C-53 Swimming Pool license list a business address in Agoura Hills (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Agoura Hills (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Agoura Hills at a glance.** 5 of 11 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 8 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Agoura Hills at a glance.** 5 of 12 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 8 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Apex Pool & Spa](https://capoolbuilders.com/company/california/agoura-hills/apex-pool-spa-agoura-hills/)Active
 
@@ -48,6 +48,10 @@ License #283078 · B, C-53 · licensed since 1973 · Sole Owner
 
 License #528696 · B, C-53 · licensed since 1988 · Sole Owner
 
+  * ### [Noga Aquatic Solutions](https://capoolbuilders.com/company/california/agoura-hills/noga-aquatic-solutions-agoura-hills/)Active
+
+License #1165164 · C-53 · licensed since 2026 · Sole Owner
+
   * ### [Noga Pool and Spa Inc](https://capoolbuilders.com/company/california/agoura-hills/noga-pool-and-spa-inc-agoura-hills/)Active
 
 License #946647 · C-53 · licensed since 2010 · Corporation
@@ -81,4 +85,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

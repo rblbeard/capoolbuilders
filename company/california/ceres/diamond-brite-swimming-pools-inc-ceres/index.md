@@ -1,6 +1,6 @@
 # Diamond Brite Swimming Pools Inc | Pool Contractor in Ceres, CA | License #1076935
 
-> CSLB license record for Diamond Brite Swimming Pools Inc, Ceres: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Diamond Brite Swimming Pools Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ceres/diamond-brite-swimming-pools-inc-ceres/
 
@@ -27,7 +27,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Guerrero Adrian Coria** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
 
 
 
@@ -77,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1076935 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076935). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1076935 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1076935). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Aqua Pool Construction LLC | Pool Contractor in Concord, CA | License #816824
 
-> CSLB license record for Aqua Pool Construction LLC, Concord: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Pool Construction LLC, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/concord/aqua-pool-construction-llc-concord/
 
@@ -33,7 +33,7 @@ Phone on file| (925) 890-1596
 ## Other pool builders in Concord
 
   * [Geo's Pool Company](https://capoolbuilders.com/company/california/concord/geo-s-pool-company-concord/) · license #1121687
-  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549 · suspended
+  * [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/) · license #681549
   * [King's Pools](https://capoolbuilders.com/company/california/concord/king-s-pools-concord/) · license #819412
   * [Lincoln Aquatics](https://capoolbuilders.com/company/california/concord/lincoln-aquatics-concord/) · license #1030530
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #816824 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=816824). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #816824 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=816824). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

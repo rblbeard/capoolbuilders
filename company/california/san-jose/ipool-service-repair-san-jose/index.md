@@ -1,6 +1,6 @@
 # Ipool Service & Repair | Pool Contractor in San Jose, CA | License #1005315
 
-> CSLB license record for Ipool Service & Repair, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Ipool Service & Repair, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/ipool-service-repair-san-jose/
 
@@ -33,8 +33,8 @@ Phone on file| (408) 309-9988
 
   * [JG Bay Area Pools Inc](https://capoolbuilders.com/company/california/san-jose/jg-bay-area-pools-inc-san-jose/) · license #1089667
   * [Legacy Pool Repair](https://capoolbuilders.com/company/california/san-jose/legacy-pool-repair-san-jose/) · license #1139135
-  * [Loayza's Landscaping Pools & Spas Inc](https://capoolbuilders.com/company/california/san-jose/loayza-s-landscaping-pools-spas-inc-san-jose/) · license #546014
   * [Norcal Pool Construction](https://capoolbuilders.com/company/california/san-jose/norcal-pool-construction-san-jose/) · license #294213
+  * [Olivera Pool Services](https://capoolbuilders.com/company/california/san-jose/olivera-pool-services-san-jose/) · license #1046393
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1005315 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1005315). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1005315 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1005315). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

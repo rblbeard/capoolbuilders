@@ -1,6 +1,6 @@
 # Neighborhood Pool Service LLC | Pool Contractor in Hanford, CA | License #1139527
 
-> CSLB license record for Neighborhood Pool Service LLC, Hanford: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Neighborhood Pool Service LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/
 
@@ -8,9 +8,7 @@ Source: https://capoolbuilders.com/company/california/hanford/neighborhood-pool-
 
 # Neighborhood Pool Service LLC
 
-Pool contractor in Hanford, Kings County · CSLB license #1139527 Suspended
-
-License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+Pool contractor in Hanford, Kings County · CSLB license #1139527 Active
 
 License first issued June 26, 2025, less than two years ago.
 
@@ -22,12 +20,14 @@ Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance
 First licensed| June 26, 2025 (1 year)  
 License expires| June 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 26, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 26, 2027  
 Phone on file| (805) 391-9839  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Morgan Christopher Litchfield** : Qualifier (RMO) (D-35 Pool and Spa Maintenance); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Holdings LLC Neighborhood** : LLC Member
+  * **Monique Estelle Litchfield** : Officer
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1139527 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139527). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1139527 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139527). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/manteca/
 
 # Pool Builders in Manteca, CA
 
-6 contractors with a CSLB C-53 Swimming Pool license list a business address in Manteca (San Joaquin County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
+6 contractors with a CSLB C-53 Swimming Pool license list a business address in Manteca (San Joaquin County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
 **Manteca at a glance.** 6 of 6 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquatic Pool and Spa Inc](https://capoolbuilders.com/company/california/manteca/aquatic-pool-and-spa-inc-manteca/)Active
 
@@ -24,11 +24,9 @@ License #335403 · C-27, C-53 · licensed since 1977 · Corporation
 
 Contractor's bond cancelled November 15, 2002.
 
-  * ### [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/)Suspended
+  * ### [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/)Active
 
 License #1093758 · C-53 · licensed since 2022 · Sole Owner
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [L & L Construction Co](https://capoolbuilders.com/company/california/manteca/l-l-construction-co-manteca/)Active
 
@@ -63,4 +61,4 @@ More builders nearby: [all of San Joaquin County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,4 +1,4 @@
-# Pool Builders in Los Angeles County (665 Licensed) | CA Pool Builders
+# Pool Builders in Los Angeles County (660 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Los Angeles County, California, by city, from CSLB records.
 
@@ -8,82 +8,81 @@ Source: https://capoolbuilders.com/directory/california/los-angeles-county/
 
 # Pool Builders in Los Angeles County
 
-665 contractors with a C-53 Swimming Pool license list a Los Angeles County business address. 27 are suspended right now.
+660 contractors with a C-53 Swimming Pool license list a Los Angeles County business address. 33 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**665** licensed pool contractors
+**660** licensed pool contractors
 
-**638** active
+**627** active
 
-**27** suspended
+**33** suspended
 
-**68** city pages
+**67** city pages
 
 ## Cities
 
   * [Sylmar46 builders](https://capoolbuilders.com/directory/california/sylmar/)
   * [Los Angeles35 builders](https://capoolbuilders.com/directory/california/los-angeles/)
-  * [Pacoima20 builders](https://capoolbuilders.com/directory/california/pacoima/)
-  * [Woodland Hills19 builders](https://capoolbuilders.com/directory/california/woodland-hills/)
-  * [Sherman Oaks19 builders](https://capoolbuilders.com/directory/california/sherman-oaks/)
+  * [Woodland Hills20 builders](https://capoolbuilders.com/directory/california/woodland-hills/)
+  * [Pacoima19 builders](https://capoolbuilders.com/directory/california/pacoima/)
   * [Lancaster17 builders](https://capoolbuilders.com/directory/california/lancaster/)
   * [Whittier17 builders](https://capoolbuilders.com/directory/california/whittier/)
-  * [Valencia16 builders](https://capoolbuilders.com/directory/california/valencia/)
+  * [Sherman Oaks17 builders](https://capoolbuilders.com/directory/california/sherman-oaks/)
   * [Van Nuys15 builders](https://capoolbuilders.com/directory/california/van-nuys/)
-  * [Torrance15 builders](https://capoolbuilders.com/directory/california/torrance/)
+  * [Valencia15 builders](https://capoolbuilders.com/directory/california/valencia/)
+  * [Torrance14 builders](https://capoolbuilders.com/directory/california/torrance/)
   * [Glendora13 builders](https://capoolbuilders.com/directory/california/glendora/)
-  * [Santa Clarita13 builders](https://capoolbuilders.com/directory/california/santa-clarita/)
   * [Palmdale13 builders](https://capoolbuilders.com/directory/california/palmdale/)
+  * [Santa Clarita12 builders](https://capoolbuilders.com/directory/california/santa-clarita/)
   * [Canyon Country12 builders](https://capoolbuilders.com/directory/california/canyon-country/)
+  * [Agoura Hills12 builders](https://capoolbuilders.com/directory/california/agoura-hills/)
   * [Castaic12 builders](https://capoolbuilders.com/directory/california/castaic/)
   * [Burbank11 builders](https://capoolbuilders.com/directory/california/burbank/)
   * [Long Beach11 builders](https://capoolbuilders.com/directory/california/long-beach/)
-  * [Agoura Hills11 builders](https://capoolbuilders.com/directory/california/agoura-hills/)
-  * [Northridge11 builders](https://capoolbuilders.com/directory/california/northridge/)
   * [North Hollywood10 builders](https://capoolbuilders.com/directory/california/north-hollywood/)
   * [Granada Hills10 builders](https://capoolbuilders.com/directory/california/granada-hills/)
+  * [Northridge10 builders](https://capoolbuilders.com/directory/california/northridge/)
   * [West Hills9 builders](https://capoolbuilders.com/directory/california/west-hills/)
   * [Encino9 builders](https://capoolbuilders.com/directory/california/encino/)
   * [Monrovia9 builders](https://capoolbuilders.com/directory/california/monrovia/)
-  * [Valley Village8 builders](https://capoolbuilders.com/directory/california/valley-village/)
+  * [Beverly Hills8 builders](https://capoolbuilders.com/directory/california/beverly-hills/)
   * [Sun Valley8 builders](https://capoolbuilders.com/directory/california/sun-valley/)
   * [Glendale8 builders](https://capoolbuilders.com/directory/california/glendale/)
   * [Reseda8 builders](https://capoolbuilders.com/directory/california/reseda/)
   * [Calabasas8 builders](https://capoolbuilders.com/directory/california/calabasas/)
   * [Pasadena8 builders](https://capoolbuilders.com/directory/california/pasadena/)
-  * [Beverly Hills7 builders](https://capoolbuilders.com/directory/california/beverly-hills/)
   * [San Dimas7 builders](https://capoolbuilders.com/directory/california/san-dimas/)
   * [Pomona7 builders](https://capoolbuilders.com/directory/california/pomona/)
   * [Tarzana7 builders](https://capoolbuilders.com/directory/california/tarzana/)
-  * [San Fernando7 builders](https://capoolbuilders.com/directory/california/san-fernando/)
-  * [Mission Hills7 builders](https://capoolbuilders.com/directory/california/mission-hills/)
+  * [Lomita7 builders](https://capoolbuilders.com/directory/california/lomita/)
+  * [Valley Village7 builders](https://capoolbuilders.com/directory/california/valley-village/)
   * [Chatsworth6 builders](https://capoolbuilders.com/directory/california/chatsworth/)
   * [Winnetka6 builders](https://capoolbuilders.com/directory/california/winnetka/)
-  * [Lomita6 builders](https://capoolbuilders.com/directory/california/lomita/)
+  * [San Fernando6 builders](https://capoolbuilders.com/directory/california/san-fernando/)
   * [Newhall6 builders](https://capoolbuilders.com/directory/california/newhall/)
+  * [Mission Hills6 builders](https://capoolbuilders.com/directory/california/mission-hills/)
   * [Culver City5 builders](https://capoolbuilders.com/directory/california/culver-city/)
+  * [La Mirada5 builders](https://capoolbuilders.com/directory/california/la-mirada/)
   * [Claremont5 builders](https://capoolbuilders.com/directory/california/claremont/)
   * [Canoga Park5 builders](https://capoolbuilders.com/directory/california/canoga-park/)
   * [Acton5 builders](https://capoolbuilders.com/directory/california/acton/)
   * [Malibu5 builders](https://capoolbuilders.com/directory/california/malibu/)
   * [North Hills5 builders](https://capoolbuilders.com/directory/california/north-hills/)
+  * [Redondo Beach5 builders](https://capoolbuilders.com/directory/california/redondo-beach/)
   * [La Verne5 builders](https://capoolbuilders.com/directory/california/la-verne/)
   * [Panorama City4 builders](https://capoolbuilders.com/directory/california/panorama-city/)
-  * [La Mirada4 builders](https://capoolbuilders.com/directory/california/la-mirada/)
   * [Palos Verdes Estates4 builders](https://capoolbuilders.com/directory/california/palos-verdes-estates/)
   * [West Covina4 builders](https://capoolbuilders.com/directory/california/west-covina/)
   * [Manhattan Beach4 builders](https://capoolbuilders.com/directory/california/manhattan-beach/)
   * [La Habra Heights4 builders](https://capoolbuilders.com/directory/california/la-habra-heights/)
-  * [Santa Monica4 builders](https://capoolbuilders.com/directory/california/santa-monica/)
   * [Pico Rivera4 builders](https://capoolbuilders.com/directory/california/pico-rivera/)
-  * [Redondo Beach4 builders](https://capoolbuilders.com/directory/california/redondo-beach/)
   * [Arleta3 builders](https://capoolbuilders.com/directory/california/arleta/)
   * [San Pedro3 builders](https://capoolbuilders.com/directory/california/san-pedro/)
-  * [Rolling Hills Estates3 builders](https://capoolbuilders.com/directory/california/rolling-hills-estates/)
   * [Bellflower3 builders](https://capoolbuilders.com/directory/california/bellflower/)
   * [Porter Ranch3 builders](https://capoolbuilders.com/directory/california/porter-ranch/)
   * [Monterey Park3 builders](https://capoolbuilders.com/directory/california/monterey-park/)
+  * [Santa Monica3 builders](https://capoolbuilders.com/directory/california/santa-monica/)
   * [Azusa3 builders](https://capoolbuilders.com/directory/california/azusa/)
   * [Arcadia3 builders](https://capoolbuilders.com/directory/california/arcadia/)
   * [Paramount3 builders](https://capoolbuilders.com/directory/california/paramount/)
@@ -94,6 +93,15 @@ CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbui
 
 
 ## Smaller towns
+
+### Agua Dulce
+
+  * ### [Stoneage Masons](https://capoolbuilders.com/company/california/agua-dulce/stoneage-masons-agua-dulce/)Active
+
+License #1056461 · C-29, C-53 · licensed since 2019 · Corporation
+
+
+
 
 ### Alhambra
 
@@ -478,11 +486,26 @@ License suspended: the LLC's required liability insurance lapsed. A suspended co
 
 
 
+### Rolling Hills Estates
+
+  * ### [D'lucci Construction](https://capoolbuilders.com/company/california/rolling-hills-estates/d-lucci-construction-rolling-hills-estates/)Active
+
+License #1039902 · B, C-53 · licensed since 2018 · Corporation
+
+  * ### [T C'S Pool Service](https://capoolbuilders.com/company/california/rolling-hills-estates/t-c-s-pool-service-rolling-hills-estates/)Active
+
+License #928527 · C-53, D-35 · licensed since 2009 · Sole Owner
+
+
+
+
 ### Rowland Heights
 
-  * ### [H G Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/h-g-pool-construction-rowland-heights/)Active
+  * ### [H G Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/h-g-pool-construction-rowland-heights/)Suspended
 
 License #1043752 · C-53, D-35 · licensed since 2018 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Joshua Swimming Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/joshua-swimming-pool-construction-rowland-heights/)Active
 

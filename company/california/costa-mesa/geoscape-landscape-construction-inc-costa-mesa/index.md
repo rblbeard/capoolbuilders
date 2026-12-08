@@ -1,6 +1,6 @@
 # Geoscape Landscape Construction Inc | Pool Contractor in Costa Mesa, CA | License #632334
 
-> CSLB license record for Geoscape Landscape Construction Inc, Costa Mesa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Geoscape Landscape Construction Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/costa-mesa/geoscape-landscape-construction-inc-costa-mesa/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 20, 1991 (34 years)  
+First licensed| November 20, 1991 (35 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through June 1, 2027  
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #632334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=632334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #632334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=632334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

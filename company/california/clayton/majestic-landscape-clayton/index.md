@@ -1,6 +1,6 @@
 # Majestic Landscape | Pool Contractor in Clayton, CA | License #373538
 
-> CSLB license record for Majestic Landscape, Clayton: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Majestic Landscape, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/clayton/majestic-landscape-clayton/
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #373538 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=373538). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #373538 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=373538). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

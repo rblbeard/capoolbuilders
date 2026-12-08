@@ -1,6 +1,6 @@
 # Earthcraft Inc | Pool Contractor in Helendale, CA | License #425442
 
-> CSLB license record for Earthcraft Inc, Helendale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Earthcraft Inc, Helendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/helendale/earthcraft-inc-helendale/
 
@@ -8,9 +8,11 @@ Source: https://capoolbuilders.com/company/california/helendale/earthcraft-inc-h
 
 # Earthcraft Inc
 
-Pool contractor in Helendale, San Bernardino County · CSLB license #425442 Active
+Pool contractor in Helendale, San Bernardino County · CSLB license #425442 Suspended
 
-Contractor's bond is set to cancel November 18, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled November 18, 2026.
 
 ## License record
 
@@ -56,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #425442 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=425442). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #425442 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=425442). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

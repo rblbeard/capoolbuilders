@@ -1,6 +1,6 @@
 # Marcelo's Pros Pools | Pool Contractor in Orange, CA | License #1129334
 
-> CSLB license record for Marcelo's Pros Pools, Orange: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Marcelo's Pros Pools, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orange/marcelo-s-pros-pools-orange/
 
@@ -9,10 +9,6 @@ Source: https://capoolbuilders.com/company/california/orange/marcelo-s-pros-pool
 # Marcelo's Pros Pools
 
 Pool contractor in Orange, Orange County · CSLB license #1129334 Active
-
-License renewal is due November 30, 2026.
-
-License first issued November 19, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -23,8 +19,8 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 19, 2024 (1 year)  
-License expires| November 30, 2026  
+First licensed| November 19, 2024 (2 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (714) 951-3749  
@@ -33,7 +29,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Marcelo Lopez** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -66,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129334 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129334). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Blue Sky Pool Services Inc | Pool Contractor in Redwood City, CA | License #1071483
 
-> CSLB license record for Blue Sky Pool Services Inc, Redwood City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Sky Pool Services Inc, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/redwood-city/blue-sky-pool-services-inc-redwood-city/
 
@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 1, 2020 (5 years)  
+First licensed| December 1, 2020 (6 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through July 23, 2027  
@@ -29,13 +29,15 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gabriel Jimenez Ortiz** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Raymond Ortiz** : Chief Executive Officer/President
+  * **Martha Jimenez Ortiz** : Officer
 
 
 
 ## Other pool builders in Redwood City
 
-  * [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/) · license #869849
+  * [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/) · license #869849 · suspended
   * [Parker's Pool and Spa Service](https://capoolbuilders.com/company/california/redwood-city/parker-s-pool-and-spa-service-redwood-city/) · license #1004619
   * [Aquatech Swimming Pools Inc](https://capoolbuilders.com/company/california/redwood-city/aquatech-swimming-pools-inc-redwood-city/) · license #1051260
 
@@ -61,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1071483 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071483). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1071483 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1071483). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

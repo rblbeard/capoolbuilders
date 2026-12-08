@@ -1,6 +1,6 @@
 # Waterstone Pools Corp | Pool Contractor in Santa Monica, CA | License #1095680
 
-> CSLB license record for Waterstone Pools Corp, Santa Monica: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Waterstone Pools Corp, Santa Monica: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-monica/waterstone-pools-corp-santa-monica/
 
@@ -25,13 +25,13 @@ Phone on file| (714) 404-0602
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Raul Jimenez** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Elizabeth Rocha** : Chief Executive Officer/President
 
 
 
 ## Other pool builders in Santa Monica
 
-  * [Westcoast Design Works Pools and Spas](https://capoolbuilders.com/company/california/santa-monica/westcoast-design-works-pools-and-spas-santa-monica/) · license #815179
   * [Biglar Pool Cleaning Services and Repair Inc](https://capoolbuilders.com/company/california/santa-monica/biglar-pool-cleaning-services-and-repair-inc-santa-monica/) · license #1137391
   * [On Golden Pond Inc](https://capoolbuilders.com/company/california/santa-monica/on-golden-pond-inc-santa-monica/) · license #986600
 
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1095680 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1095680). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1095680 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1095680). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

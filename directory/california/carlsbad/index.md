@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/carlsbad/
 
 21 contractors with a CSLB C-53 Swimming Pool license list a business address in Carlsbad (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Carlsbad at a glance.** 11 of 21 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 12 for ten years or more, and 5 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Carlsbad at a glance.** 10 of 21 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 11 for ten years or more, and 5 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aqua - Link Pools and Spas Inc](https://capoolbuilders.com/company/california/carlsbad/aqua-link-pools-and-spas-inc-carlsbad/)Active
 
@@ -29,10 +29,6 @@ License #1129239 · C-53 · licensed since 2024 · Corporation
   * ### [DCW Engineering](https://capoolbuilders.com/company/california/carlsbad/dcw-engineering-carlsbad/)Active
 
 License #1039351 · A, B, C-12, C-27, C-29, C-50, C-53, Hazardous · licensed since 2018 · Sole Owner
-
-  * ### [De Maria Landtech](https://capoolbuilders.com/company/california/carlsbad/de-maria-landtech-carlsbad/)Active
-
-License #709362 · C-27, C-53 · licensed since 1995 · Corporation
 
   * ### [Demaria Pool Plastering Inc](https://capoolbuilders.com/company/california/carlsbad/demaria-pool-plastering-inc-carlsbad/)Active
 
@@ -59,6 +55,10 @@ License #921381 · C-53 · licensed since 2008 · Sole Owner
   * ### [KP Pools LLC](https://capoolbuilders.com/company/california/carlsbad/kp-pools-llc-carlsbad/)Active
 
 License #1063945 · C-53 · licensed since 2020 · Limited Liability
+
+  * ### [Kyzer Pools](https://capoolbuilders.com/company/california/carlsbad/kyzer-pools-carlsbad/)Active
+
+License #1165563 · C-53 · licensed since 2026 · Corporation
 
   * ### [Outdoor Living Landscape](https://capoolbuilders.com/company/california/carlsbad/outdoor-living-landscape-carlsbad/)Active
 
@@ -123,4 +123,4 @@ More builders nearby: [all of San Diego County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

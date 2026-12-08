@@ -1,6 +1,6 @@
 # Tuliplandcare Corporation | Pool Contractor in Santa Ana, CA | License #1021553
 
-> CSLB license record for Tuliplandcare Corporation, Santa Ana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tuliplandcare Corporation, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/santa-ana/tuliplandcare-corporation-santa-ana/
 
@@ -10,6 +10,8 @@ Source: https://capoolbuilders.com/company/california/santa-ana/tuliplandcare-co
 
 Pool contractor in Santa Ana, Orange County · CSLB license #1021553 Active
 
+License renewal is due February 28, 2027.
+
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -17,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 7, 2016 (9 years)  
+First licensed| December 7, 2016 (10 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -78,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1021553 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1021553). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1021553 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1021553). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

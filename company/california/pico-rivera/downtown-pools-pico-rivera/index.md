@@ -1,6 +1,6 @@
 # Downtown Pools | Pool Contractor in Pico Rivera, CA | License #990127
 
-> CSLB license record for Downtown Pools, Pico Rivera: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Downtown Pools, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/pico-rivera/downtown-pools
 
 # Downtown Pools
 
-Pool contractor in Pico Rivera, Los Angeles County · CSLB license #990127 Active
+Pool contractor in Pico Rivera, Los Angeles County · CSLB license #990127 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,7 +20,7 @@ Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance
 First licensed| January 24, 2014 (12 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Wellfleet New York Insurance Company, through October 16, 2026  
+Workers' comp| License does not have current W/C, Wellfleet New York Insurance Company, through October 16, 2026  
 Phone on file| (310) 341-6123  
   
 ## People on the license
@@ -57,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #990127 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=990127). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #990127 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=990127). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

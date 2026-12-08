@@ -1,6 +1,6 @@
 # Miguel's Pool & Spa Service A Partnership | Pool Contractor in Manteca, CA | License #965156
 
-> CSLB license record for Miguel's Pool & Spa Service A Partnership, Manteca: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Miguel's Pool & Spa Service A Partnership, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/manteca/miguel-s-pool-spa-service-a-partnership-manteca/
 
@@ -35,7 +35,7 @@ Phone on file| (209) 815-3806
   * [Pool Excavation](https://capoolbuilders.com/company/california/manteca/pool-excavation-manteca/) · license #563820
   * [Aquatic Pool and Spa Inc](https://capoolbuilders.com/company/california/manteca/aquatic-pool-and-spa-inc-manteca/) · license #872889
   * [Aquos Pools Com](https://capoolbuilders.com/company/california/manteca/aquos-pools-com-manteca/) · license #335403
-  * [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/) · license #1093758 · suspended
+  * [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/) · license #1093758
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #965156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=965156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #965156 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=965156). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

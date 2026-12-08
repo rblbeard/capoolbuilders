@@ -1,6 +1,6 @@
 # Elegant Pools | Pool Contractor in Sylmar, CA | License #1115638
 
-> CSLB license record for Elegant Pools, Sylmar: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elegant Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylmar/
 
@@ -8,9 +8,9 @@ Source: https://capoolbuilders.com/company/california/sylmar/elegant-pools-sylma
 
 # Elegant Pools
 
-Pool contractor in Sylmar, Los Angeles County · CSLB license #1115638 Active
+Pool contractor in Sylmar, Los Angeles County · CSLB license #1115638 Suspended
 
-No flags in the CSLB record as of this date.
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 ## License record
 
@@ -20,12 +20,13 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| January 29, 2024 (2 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through June 6, 2027  
+Workers' comp| License does not have current W/C, State Compensation Insurance Fund, through June 6, 2027  
 Phone on file| (818) 792-9437  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **A J Hampton** : Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (B General Building)
+  * **Lorenzo R Duenas** : Chief Executive Officer/President
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1115638 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1115638). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1115638 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1115638). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Artisan Outdoor and Solena Landscape Co | Pool Contractor in Costa Mesa, CA | License #623523
 
-> CSLB license record for Artisan Outdoor and Solena Landscape Co, Costa Mesa: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Artisan Outdoor and Solena Landscape Co, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/costa-mesa/artisan-outdoor-and-solena-landscape-co-costa-mesa/
 
@@ -32,7 +32,7 @@ Phone on file| (714) 655-3624
 
 ## Other pool builders in Costa Mesa
 
-  * [Berge Pools](https://capoolbuilders.com/company/california/costa-mesa/berge-pools-costa-mesa/) · license #717017
+  * [Backbay Custom Pools](https://capoolbuilders.com/company/california/costa-mesa/backbay-custom-pools-costa-mesa/) · license #813938
   * [Casa Building Corp](https://capoolbuilders.com/company/california/costa-mesa/casa-building-corp-costa-mesa/) · license #1132534
   * [Coastline Pools](https://capoolbuilders.com/company/california/costa-mesa/coastline-pools-costa-mesa/) · license #1082075
   * [Dreamscapes By M G R Inc](https://capoolbuilders.com/company/california/costa-mesa/dreamscapes-by-m-g-r-inc-costa-mesa/) · license #694588
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #623523 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=623523). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #623523 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=623523). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

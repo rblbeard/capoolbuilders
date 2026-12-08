@@ -1,6 +1,6 @@
 # Hernandez Vincente Lopez JR | Pool Contractor in Rancho Santa Margarita, CA | License #609106
 
-> CSLB license record for Hernandez Vincente Lopez JR, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Hernandez Vincente Lopez JR, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-santa-margarita/hernandez-vincente-lopez-jr-rancho-santa-margarita/
 
@@ -37,10 +37,10 @@ Phone on file| (949) 632-1958
 
 ## Other pool builders in Rancho Santa Margarita
 
+  * [Leese Dave Concrete](https://capoolbuilders.com/company/california/rancho-santa-margarita/leese-dave-concrete-rancho-santa-margarita/) · license #656338
   * [Martinez Piril Marvin Manolo](https://capoolbuilders.com/company/california/rancho-santa-margarita/martinez-piril-marvin-manolo-rancho-santa-margarita/) · license #1111928
   * [Pacific Waterscapes](https://capoolbuilders.com/company/california/rancho-santa-margarita/pacific-waterscapes-rancho-santa-margarita/) · license #836541
   * [Shell Sea's Pool's and Spa's Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/shell-sea-s-pool-s-and-spa-s-inc-rancho-santa-margarita/) · license #767612
-  * [Aqualine Pool Service Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/aqualine-pool-service-inc-rancho-santa-margarita/) · license #515862
 
 
 
@@ -64,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #609106 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=609106). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #609106 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=609106). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

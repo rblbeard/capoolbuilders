@@ -1,6 +1,6 @@
-# Pool Builders in Sherman Oaks, CA (19 Licensed) | CA Pool Builders
+# Pool Builders in Sherman Oaks, CA (17 Licensed) | CA Pool Builders
 
-> 19 licensed C-53 pool contractors in Sherman Oaks, California, with license status, bond and workers' comp from CSLB records.
+> 17 licensed C-53 pool contractors in Sherman Oaks, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/sherman-oaks/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/sherman-oaks/
 
 # Pool Builders in Sherman Oaks, CA
 
-19 contractors with a CSLB C-53 Swimming Pool license list a business address in Sherman Oaks (Los Angeles County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+17 contractors with a CSLB C-53 Swimming Pool license list a business address in Sherman Oaks (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sherman Oaks at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 6 for ten years or more, and 3 for less than two. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Sherman Oaks at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 6 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Agam Pool and Spa Inc](https://capoolbuilders.com/company/california/sherman-oaks/agam-pool-and-spa-inc-sherman-oaks/)Active
 
@@ -72,18 +72,6 @@ License #1046519 · C-53 · licensed since 2018 · Sole Owner
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
-  * ### [Timeless Builds](https://capoolbuilders.com/company/california/sherman-oaks/timeless-builds-sherman-oaks/)Suspended
-
-License #1064933 · B, C-53 · licensed since 2020 · Corporation
-
-License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-  * ### [Timeless Builds Inc](https://capoolbuilders.com/company/california/sherman-oaks/timeless-builds-inc-sherman-oaks/)Suspended
-
-License #1128960 · B, C-53 · licensed since 2024 · Corporation
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
   * ### [Uv Construction & Development](https://capoolbuilders.com/company/california/sherman-oaks/uv-construction-development-sherman-oaks/)Active
 
 License #1107961 · B, C-20, C-36, C-53 · licensed since 2023 · Corporation
@@ -117,4 +105,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

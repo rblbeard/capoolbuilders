@@ -1,6 +1,6 @@
 # Moda Outdoor Living | Pool Contractor in Woodland Hills, CA | License #1102152
 
-> CSLB license record for Moda Outdoor Living, Woodland Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moda Outdoor Living, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/woodland-hills/moda-outdoor-living-woodland-hills/
 
@@ -27,7 +27,11 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ilan Koifman** : Officer
+  * **Yuan Deng** : Qualifier (RMO) (B General Building)
+  * **Ilan Shimon Ben-or** : Officer
+  * **Carlos Munguia** : Qualifier (RMO) (C-27 Landscaping)
+  * **Robert Thomas Smith** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -81,4 +85,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1102152 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1102152). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1102152 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1102152). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Total Certified Pools | Pool Contractor in Fontana, CA | License #1092789
 
-> CSLB license record for Total Certified Pools, Fontana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Total Certified Pools, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fontana/total-certified-pools-fontana/
 
@@ -27,7 +27,7 @@ Phone on file| (909) 437-2200
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Erick Enrique Torres** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1092789 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1092789). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1092789 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1092789). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Triforce Pool Construction | Pool Contractor in Garden Grove, CA | License #613735
 
-> CSLB license record for Triforce Pool Construction, Garden Grove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Triforce Pool Construction, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/garden-grove/triforce-pool-construction-garden-grove/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/garden-grove/triforce-pool
 
 Pool contractor in Garden Grove, Orange County · CSLB license #613735 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #613735 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=613735). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #613735 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=613735). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

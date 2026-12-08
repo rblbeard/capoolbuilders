@@ -1,6 +1,6 @@
 # Trinity Builders & Design Inc | Pool Contractor in Reseda, CA | License #988119
 
-> CSLB license record for Trinity Builders & Design Inc, Reseda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Trinity Builders & Design Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/reseda/trinity-builders-design-inc-reseda/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-10 Electrical, C-53 Swimming Pool
 First licensed| October 31, 2013 (13 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Omaha National Casualty Company, through November 15, 2026  
+Workers' comp| Workers' Compensation Insurance, Omaha National Casualty Company, through November 15, 2027  
 Phone on file| (818) 578-8476  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ_cdCg9WbwoARemG3ViS24RA)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #988119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=988119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #988119 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=988119). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

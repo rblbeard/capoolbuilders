@@ -1,6 +1,6 @@
 # Outdoor Concepts Landscape & Design Inc | Pool Contractor in Laguna Niguel, CA | License #831378
 
-> CSLB license record for Outdoor Concepts Landscape & Design Inc, Laguna Niguel: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Outdoor Concepts Landscape & Design Inc, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/laguna-niguel/outdoor-concepts-landscape-design-inc-laguna-niguel/
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #831378 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=831378). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #831378 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=831378). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

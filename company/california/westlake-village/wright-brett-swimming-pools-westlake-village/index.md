@@ -1,6 +1,6 @@
 # Wright Brett Swimming Pools | Pool Contractor in Westlake Village, CA | License #788308
 
-> CSLB license record for Wright Brett Swimming Pools, Westlake Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Wright Brett Swimming Pools, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/westlake-village/wright-brett-swimming-pools-westlake-village/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 5, 2000 (25 years)  
+First licensed| December 5, 2000 (26 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #788308 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=788308). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #788308 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=788308). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

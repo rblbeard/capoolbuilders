@@ -1,6 +1,6 @@
 # Moby's Pool and Spa | Pool Contractor in West Covina, CA | License #732524
 
-> CSLB license record for Moby's Pool and Spa, West Covina: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Moby's Pool and Spa, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/west-covina/moby-s-pool-and-spa-west-covina/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/west-covina/moby-s-pool-an
 # Moby's Pool and Spa
 
 Pool contractor in West Covina, Los Angeles County · CSLB license #732524 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -20,7 +22,7 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 13, 1997 (29 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 1, 2027  
 Phone on file| (626) 678-0920  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJX-rTAucow4ARlAsv5OPQ8ys)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -59,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #732524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=732524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #732524 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=732524). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

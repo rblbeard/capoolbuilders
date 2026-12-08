@@ -1,6 +1,6 @@
 # Poolco | Pool Contractor in Cathedral City, CA | License #1126915
 
-> CSLB license record for Poolco, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Poolco, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/poolco-cathedral-city/
 
@@ -29,7 +29,7 @@ Google listing matched to this license by the same name and city; check that it 
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Fabiola Romero** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -48,10 +48,10 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Cathedral City
 
-  * [Xpress Pool Plaster - A Partnership](https://capoolbuilders.com/company/california/cathedral-city/xpress-pool-plaster-a-partnership-cathedral-city/) · license #1128845
   * [Abel's Pools](https://capoolbuilders.com/company/california/cathedral-city/abel-s-pools-cathedral-city/) · license #1042608
   * [Alvarez Arturo](https://capoolbuilders.com/company/california/cathedral-city/alvarez-arturo-cathedral-city/) · license #1132707
   * [Amp Pool and Spa LLC](https://capoolbuilders.com/company/california/cathedral-city/amp-pool-and-spa-llc-cathedral-city/) · license #1121232
+  * [Baja Paradise Pool Remodeling Inc](https://capoolbuilders.com/company/california/cathedral-city/baja-paradise-pool-remodeling-inc-cathedral-city/) · license #1121176
 
 
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1126915 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126915). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1126915 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1126915). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

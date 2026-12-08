@@ -1,6 +1,6 @@
 # Robinson Pools & Spas | Pool Contractor in Rocklin, CA | License #798297
 
-> CSLB license record for Robinson Pools & Spas, Rocklin: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Robinson Pools & Spas, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rocklin/robinson-pools-spas-rocklin/
 
@@ -74,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #798297 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=798297). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #798297 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=798297). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

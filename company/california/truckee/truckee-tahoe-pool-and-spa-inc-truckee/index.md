@@ -1,6 +1,6 @@
 # Truckee Tahoe Pool and Spa Inc | Pool Contractor in Truckee, CA | License #1038058
 
-> CSLB license record for Truckee Tahoe Pool and Spa Inc, Truckee: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Truckee Tahoe Pool and Spa Inc, Truckee: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/truckee/truckee-tahoe-pool-and-spa-inc-truckee/
 
@@ -20,12 +20,12 @@ Licenses held| C-53 Swimming Pool
 First licensed| April 12, 2018 (8 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through October 12, 2027  
+Workers' comp| Workers' Compensation Insurance, Security National Insurance Company, through October 10, 2027  
 Phone on file| (530) 816-0484  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Tyler Lee Brown** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -56,4 +56,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1038058 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1038058). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1038058 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1038058). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

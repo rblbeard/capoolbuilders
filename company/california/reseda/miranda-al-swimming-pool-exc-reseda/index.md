@@ -1,6 +1,6 @@
 # Miranda Al Swimming Pool Exc | Pool Contractor in Reseda, CA | License #289368
 
-> CSLB license record for Miranda Al Swimming Pool Exc, Reseda: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Miranda Al Swimming Pool Exc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/reseda/miranda-al-swimming-pool-exc-reseda/
 
@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 18, 1973 (52 years)  
+First licensed| December 18, 1973 (53 years)  
 License expires| February 29, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #289368 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=289368). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #289368 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=289368). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

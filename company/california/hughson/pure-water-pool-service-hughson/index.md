@@ -1,6 +1,6 @@
 # Pure Water Pool Service | Pool Contractor in Hughson, CA | License #772125
 
-> CSLB license record for Pure Water Pool Service, Hughson: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pure Water Pool Service, Hughson: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/hughson/pure-water-pool-service-hughson/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 2, 1999 (26 years)  
+First licensed| December 2, 1999 (27 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Endurance Assurance Corporation, through March 1, 2027  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #772125 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772125). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #772125 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=772125). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

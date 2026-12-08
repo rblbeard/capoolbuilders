@@ -1,6 +1,6 @@
 # Green Land Co | Pool Contractor in Carlsbad, CA | License #616929
 
-> CSLB license record for Green Land Co, Carlsbad: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Green Land Co, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/carlsbad/green-land-co-carlsbad/
 
@@ -33,8 +33,8 @@ Phone on file| (760) 753-1500
 
   * [Hakenson Todd](https://capoolbuilders.com/company/california/carlsbad/hakenson-todd-carlsbad/) · license #921381
   * [KP Pools LLC](https://capoolbuilders.com/company/california/carlsbad/kp-pools-llc-carlsbad/) · license #1063945
+  * [Kyzer Pools](https://capoolbuilders.com/company/california/carlsbad/kyzer-pools-carlsbad/) · license #1165563
   * [Outdoor Living Landscape](https://capoolbuilders.com/company/california/carlsbad/outdoor-living-landscape-carlsbad/) · license #1141187
-  * [Pacific Southwest Pool & Spa](https://capoolbuilders.com/company/california/carlsbad/pacific-southwest-pool-spa-carlsbad/) · license #719474
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #616929 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=616929). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #616929 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=616929). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

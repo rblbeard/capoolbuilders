@@ -1,6 +1,6 @@
 # South Hills Pool & Spa | Pool Contractor in San Clemente, CA | License #420122
 
-> CSLB license record for South Hills Pool & Spa, San Clemente: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for South Hills Pool & Spa, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-clemente/south-hills-pool-spa-san-clemente/
 
@@ -19,7 +19,7 @@ Business type| Sole Owner
 Licenses held| B General Building, C-53 Swimming Pool  
 First licensed| March 25, 1982 (44 years)  
 License expires| March 31, 2028  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (949) 483-6387  
   
@@ -34,7 +34,7 @@ Phone on file| (949) 483-6387
   * [Alderete Construction, Pools & Solar Plumbing](https://capoolbuilders.com/company/california/san-clemente/alderete-construction-pools-solar-plumbing-san-clemente/) · license #830602
   * [Bill's Pool Supply & Service](https://capoolbuilders.com/company/california/san-clemente/bill-s-pool-supply-service-san-clemente/) · license #982985
   * [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente/) · license #1054738
-  * [Living Waters Designs](https://capoolbuilders.com/company/california/san-clemente/living-waters-designs-san-clemente/) · license #809789
+  * [California Pools](https://capoolbuilders.com/company/california/san-clemente/california-pools-san-clemente-1165324/) · license #1165324
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #420122 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=420122). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #420122 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=420122). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

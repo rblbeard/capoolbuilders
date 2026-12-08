@@ -1,6 +1,6 @@
 # Klear Sand | Pool Contractor in Ontario, CA | License #1040426
 
-> CSLB license record for Klear Sand, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Klear Sand, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/klear-sand-ontario/
 
@@ -27,7 +27,7 @@ Phone on file| (909) 728-6079
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jesse Sandoval** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -36,7 +36,7 @@ Phone on file| (909) 728-6079
   * [Morales Jesse & Sons](https://capoolbuilders.com/company/california/ontario/morales-jesse-sons-ontario/) · license #618714
   * [Paradise Pool Supplies & Repairs](https://capoolbuilders.com/company/california/ontario/paradise-pool-supplies-repairs-ontario/) · license #994024
   * [Tom's Concrete Inc](https://capoolbuilders.com/company/california/ontario/tom-s-concrete-inc-ontario/) · license #996477
-  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030
+  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030 · suspended
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1040426 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040426). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1040426 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040426). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

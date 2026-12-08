@@ -1,6 +1,6 @@
 # Mcrae Pools & Spas | Pool Contractor in La Quinta, CA | License #823017
 
-> CSLB license record for Mcrae Pools & Spas, La Quinta: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mcrae Pools & Spas, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-quinta/mcrae-pools-spas-la-quinta/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/la-quinta/mcrae-pools-spas
 # Mcrae Pools & Spas
 
 Pool contractor in La Quinta, Riverside County · CSLB license #823017 Active
-
-Contractor's bond is set to cancel November 11, 2026. Check the license again before you sign.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -21,7 +19,7 @@ Business type| Sole Owner
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
 First licensed| August 22, 2003 (23 years)  
 License expires| August 31, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 774-6343  
   
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #823017 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=823017). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #823017 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=823017). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

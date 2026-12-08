@@ -1,6 +1,6 @@
 # Refined Pools | Pool Contractor in Glendora, CA | License #1098208
 
-> CSLB license record for Refined Pools, Glendora: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Refined Pools, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/glendora/refined-pools-glendora/
 
@@ -27,7 +27,7 @@ Phone on file| None on file
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Levi Matthew Molina** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1098208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1098208 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1098208). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

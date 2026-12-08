@@ -1,6 +1,6 @@
 # Islas Pools Inc | Pool Contractor in Cathedral City, CA | License #1114078
 
-> CSLB license record for Islas Pools Inc, Cathedral City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Islas Pools Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/cathedral-city/islas-pools-inc-cathedral-city/
 
@@ -19,13 +19,14 @@ Business type| Corporation
 Licenses held| C-53 Swimming Pool  
 First licensed| December 18, 2023 (2 years)  
 License expires| December 31, 2027  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through December 15, 2026  
 Phone on file| (760) 272-5475  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Abraham Islas** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Laura Ramiro Islas** : Officer
 
 
 
@@ -33,7 +34,7 @@ Phone on file| (760) 272-5475
 
   * [Julio's Pool Service LLC](https://capoolbuilders.com/company/california/cathedral-city/julio-s-pool-service-llc-cathedral-city/) · license #1142244
   * [Kindel Eric Pools](https://capoolbuilders.com/company/california/cathedral-city/kindel-eric-pools-cathedral-city/) · license #1045374
-  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109 · suspended
+  * [Landscape By Design](https://capoolbuilders.com/company/california/cathedral-city/landscape-by-design-cathedral-city/) · license #1006109
   * [Living Water Pool Care Inc](https://capoolbuilders.com/company/california/cathedral-city/living-water-pool-care-inc-cathedral-city/) · license #1090935
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1114078 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114078). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1114078 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1114078). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

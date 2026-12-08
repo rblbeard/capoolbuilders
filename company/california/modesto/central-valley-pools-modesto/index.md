@@ -1,6 +1,6 @@
 # Central Valley Pools | Pool Contractor in Modesto, CA | License #748474
 
-> CSLB license record for Central Valley Pools, Modesto: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Central Valley Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/modesto/central-valley-pools-modesto/
 
@@ -32,10 +32,10 @@ Phone on file| (209) 568-3621
 
 ## Other pool builders in Modesto
 
-  * [Diamond Pools](https://capoolbuilders.com/company/california/modesto/diamond-pools-modesto/) · license #1129353 · suspended
   * [Doncam Consulting LLC](https://capoolbuilders.com/company/california/modesto/doncam-consulting-llc-modesto/) · license #999382
   * [H 2 0 Pools By Mark Arnold](https://capoolbuilders.com/company/california/modesto/h-2-0-pools-by-mark-arnold-modesto/) · license #903099
   * [Happy Pools](https://capoolbuilders.com/company/california/modesto/happy-pools-modesto/) · license #1114282
+  * [K L Enterprises](https://capoolbuilders.com/company/california/modesto/k-l-enterprises-modesto/) · license #972153
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #748474 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=748474). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #748474 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=748474). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

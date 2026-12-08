@@ -1,6 +1,6 @@
 # Blue Haven Designs Pool and Landscape | Pool Contractor in San Fernando, CA | License #1036991
 
-> CSLB license record for Blue Haven Designs Pool and Landscape, San Fernando: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Blue Haven Designs Pool and Landscape, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-fernando/blue-haven-designs-pool-and-landscape-san-fernando/
 
@@ -25,16 +25,16 @@ Phone on file| (747) 999-7571
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gerardo Sanchez** : Qualifier (RMO), CEO/President (D-35 Pool and Spa Maintenance); Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-27 Landscaping)
 
 
 
 ## Other pool builders in San Fernando
 
   * [DLS Pools Inc](https://capoolbuilders.com/company/california/san-fernando/dls-pools-inc-san-fernando/) · license #1122016
-  * [Ice General Builder Inc](https://capoolbuilders.com/company/california/san-fernando/ice-general-builder-inc-san-fernando/) · license #696333
   * [Inspiration Pool Plastering, Inc](https://capoolbuilders.com/company/california/san-fernando/inspiration-pool-plastering-inc-san-fernando/) · license #993791
   * [Legaspi Chris](https://capoolbuilders.com/company/california/san-fernando/legaspi-chris-san-fernando/) · license #1058355 · suspended
+  * [Pools and Spas Unlimited](https://capoolbuilders.com/company/california/san-fernando/pools-and-spas-unlimited-san-fernando/) · license #1104544
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1036991 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1036991). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1036991 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1036991). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

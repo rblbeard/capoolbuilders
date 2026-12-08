@@ -1,6 +1,6 @@
 # Herrera Luis Rick | Pool Contractor in Palmdale, CA | License #892348
 
-> CSLB license record for Herrera Luis Rick, Palmdale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Herrera Luis Rick, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick-palmdale/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick
 # Herrera Luis Rick
 
 Pool contractor in Palmdale, Los Angeles County · CSLB license #892348 Active
-
-License renewal is due November 30, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| March 9, 2007 (19 years)  
-License expires| November 30, 2026  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (818) 916-3187  
@@ -35,7 +33,7 @@ Phone on file| (818) 916-3187
 
 ## Other pool builders in Palmdale
 
-  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523 · suspended
+  * [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/) · license #1074523
   * [Marc Nagel](https://capoolbuilders.com/company/california/palmdale/marc-nagel-palmdale/) · license #1153136
   * [Murphy Pools & Spas](https://capoolbuilders.com/company/california/palmdale/murphy-pools-spas-palmdale/) · license #732007
   * [Pool Boss Corp](https://capoolbuilders.com/company/california/palmdale/pool-boss-corp-palmdale/) · license #1061221 · suspended
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #892348 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=892348). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #892348 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=892348). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

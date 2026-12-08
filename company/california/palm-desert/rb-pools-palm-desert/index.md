@@ -1,6 +1,6 @@
 # RB Pools | Pool Contractor in Palm Desert, CA | License #1101573
 
-> CSLB license record for RB Pools, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for RB Pools, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-desert/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/palm-desert/rb-pools-palm-
 # RB Pools
 
 Pool contractor in Palm Desert, Riverside County · CSLB license #1101573 Active
+
+License renewal is due February 28, 2027.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -20,14 +22,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| February 16, 2023 (3 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through December 8, 2026  
+Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through December 8, 2027  
 Phone on file| (760) 397-5141  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJYcflGIhvTaUR7bQzCPwVrMA)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Moxie Jin Wanderlust** : Officer
+  * **Rana Annette Ara** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -77,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1101573 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1101573). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1101573 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1101573). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

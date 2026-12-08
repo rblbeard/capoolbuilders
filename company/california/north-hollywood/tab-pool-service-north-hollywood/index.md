@@ -1,6 +1,6 @@
 # Tab Pool Service | Pool Contractor in North Hollywood, CA | License #979678
 
-> CSLB license record for Tab Pool Service, North Hollywood: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tab Pool Service, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/north-hollywood/tab-pool-service-north-hollywood/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/north-hollywood/tab-pool-s
 # Tab Pool Service
 
 Pool contractor in North Hollywood, Los Angeles County · CSLB license #979678 Active
-
-License renewal is due December 31, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -22,7 +20,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 20, 2012 (13 years)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (661) 313-2407  
@@ -38,7 +36,7 @@ Phone on file| (661) 313-2407
   * [Watershape Development Inc](https://capoolbuilders.com/company/california/north-hollywood/watershape-development-inc-north-hollywood/) · license #1080556
   * [All Phase Pools](https://capoolbuilders.com/company/california/north-hollywood/all-phase-pools-north-hollywood/) · license #1122329
   * [Aqua Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/north-hollywood/aqua-pool-spa-construction-inc-north-hollywood/) · license #1046115
-  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766
+  * [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/) · license #1108766 · suspended
 
 
 
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #979678 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=979678). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #979678 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=979678). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

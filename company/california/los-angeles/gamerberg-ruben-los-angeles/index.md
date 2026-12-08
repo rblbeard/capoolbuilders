@@ -1,6 +1,6 @@
 # Gamerberg Ruben | Pool Contractor in Los Angeles, CA | License #868230
 
-> CSLB license record for Gamerberg Ruben, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Gamerberg Ruben, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/gamerberg-ruben-los-angeles/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-10 Electrical, C-17 Glazing, C-36 Plumbing, C-51 Structural Steel, C-53 Swimming Pool  
-First licensed| November 23, 2005 (20 years)  
+First licensed| November 23, 2005 (21 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -33,8 +33,8 @@ Phone on file| (818) 612-0273
 
   * [Island Pools & Waterscapes](https://capoolbuilders.com/company/california/los-angeles/island-pools-waterscapes-los-angeles/) · license #584288
   * [Landscape Conservation Design Inc](https://capoolbuilders.com/company/california/los-angeles/landscape-conservation-design-inc-los-angeles/) · license #974083
+  * [Los Angeles Pool Builders Inc](https://capoolbuilders.com/company/california/los-angeles/los-angeles-pool-builders-inc-los-angeles/) · license #857866
   * [Marmol Radziner An Architectural Corporation](https://capoolbuilders.com/company/california/los-angeles/marmol-radziner-an-architectural-corporation-los-angeles/) · license #734381
-  * [Martinez Pools and Spas](https://capoolbuilders.com/company/california/los-angeles/martinez-pools-and-spas-los-angeles/) · license #955334
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #868230 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868230). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #868230 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=868230). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

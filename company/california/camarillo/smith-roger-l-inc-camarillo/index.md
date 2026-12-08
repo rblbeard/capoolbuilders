@@ -1,6 +1,6 @@
 # Smith Roger L Inc | Pool Contractor in Camarillo, CA | License #495016
 
-> CSLB license record for Smith Roger L Inc, Camarillo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Smith Roger L Inc, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/camarillo/smith-roger-l-inc-camarillo/
 
@@ -34,7 +34,7 @@ Phone on file| (805) 482-6009
 
   * [Summit Pools & Spas](https://capoolbuilders.com/company/california/camarillo/summit-pools-spas-camarillo/) · license #346032
   * [Ventura Pools Spas & Waterfeatures](https://capoolbuilders.com/company/california/camarillo/ventura-pools-spas-waterfeatures-camarillo/) · license #950675
-  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339 · suspended
+  * [Aaa Pool Pros LLC](https://capoolbuilders.com/company/california/camarillo/aaa-pool-pros-llc-camarillo/) · license #1057339
   * [Albanese Construction](https://capoolbuilders.com/company/california/camarillo/albanese-construction-camarillo/) · license #1031786
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #495016 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=495016). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #495016 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=495016). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

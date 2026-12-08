@@ -1,6 +1,6 @@
 # Sierra Pool Plastering and Tile Inc | Pool Contractor in Clovis, CA | License #978697
 
-> CSLB license record for Sierra Pool Plastering and Tile Inc, Clovis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sierra Pool Plastering and Tile Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/clovis/sierra-pool-plastering-and-tile-inc-clovis/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/clovis/sierra-pool-plaster
 
 Pool contractor in Clovis, Fresno County · CSLB license #978697 Active
 
-License renewal is due November 30, 2026.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -19,8 +17,8 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 14, 2012 (13 years)  
-License expires| November 30, 2026  
+First licensed| November 14, 2012 (14 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Amguard Insurance Company, through January 1, 2027  
 Phone on file| (559) 840-2612  
@@ -62,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #978697 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=978697). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #978697 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=978697). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

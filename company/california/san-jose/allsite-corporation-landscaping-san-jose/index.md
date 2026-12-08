@@ -1,6 +1,6 @@
 # Allsite Corporation Landscaping | Pool Contractor in San Jose, CA | License #1128395
 
-> CSLB license record for Allsite Corporation Landscaping, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Allsite Corporation Landscaping, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/allsite-corporation-landscaping-san-jose/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Timothy Waite Wheeler** : Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (A General Engineering); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Jarrett Dale Hughes** : Qualifier (RMO) (C-27 Landscaping)
 
 
 
@@ -46,7 +47,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in San Jose
 
-  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109
+  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109 · suspended
   * [Arreola Pools Inc](https://capoolbuilders.com/company/california/san-jose/arreola-pools-inc-san-jose/) · license #1040124
   * [B N O Builders Inc](https://capoolbuilders.com/company/california/san-jose/b-n-o-builders-inc-san-jose/) · license #1107971
   * [Bella Vista Pools & Spa Inc](https://capoolbuilders.com/company/california/san-jose/bella-vista-pools-spa-inc-san-jose/) · license #1131643
@@ -73,4 +74,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1128395 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128395). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1128395 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1128395). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

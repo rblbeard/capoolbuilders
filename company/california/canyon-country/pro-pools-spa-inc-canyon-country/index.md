@@ -1,6 +1,6 @@
 # Pro Pools & Spa Inc | Pool Contractor in Canyon Country, CA | License #1162746
 
-> CSLB license record for Pro Pools & Spa Inc, Canyon Country: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pro Pools & Spa Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canyon-country/pro-pools-spa-inc-canyon-country/
 
@@ -27,7 +27,9 @@ Phone on file| (661) 803-2401
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gary Alan Bright** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Fabricio Javier Valenzuela** : Chief Executive Officer/President
+  * **Fabricio Valenzuela** : Officer
 
 
 
@@ -60,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1162746 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162746). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1162746 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1162746). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/norco/
 
 # Pool Builders in Norco, CA
 
-7 contractors with a CSLB C-53 Swimming Pool license list a business address in Norco (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+7 contractors with a CSLB C-53 Swimming Pool license list a business address in Norco (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Norco at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Aquawolf Pools](https://capoolbuilders.com/company/california/norco/aquawolf-pools-norco/)Active
 
@@ -22,11 +22,9 @@ License #1123195 · C-53 · licensed since 2024 · Corporation
 
 License #839719 · C-53 · licensed since 2004 · Corporation
 
-  * ### [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/)Suspended
+  * ### [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/)Active
 
 License #800414 · C-53 · licensed since 2001 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/)Active
 
@@ -67,4 +65,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Steel Design Inc | Pool Contractor in Canoga Park, CA | License #1033228
 
-> CSLB license record for Steel Design Inc, Canoga Park: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Steel Design Inc, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/canoga-park/steel-design-inc-canoga-park/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-50 Reinforcing Steel, C-53 Swimming Pool  
-First licensed| November 22, 2017 (8 years)  
+First licensed| November 22, 2017 (9 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 7, 2027  
@@ -25,7 +25,8 @@ Phone on file| (818) 854-1685
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Mata Jorge Luis Arzeta** : Qualifier (RMO), CEO/President (C-50 Reinforcing Steel); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Rios Jose Cruz Arzeta** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1033228 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033228). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1033228 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1033228). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

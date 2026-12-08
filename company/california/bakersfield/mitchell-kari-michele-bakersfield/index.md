@@ -1,6 +1,6 @@
 # Mitchell Kari Michele | Pool Contractor in Bakersfield, CA | License #678342
 
-> CSLB license record for Mitchell Kari Michele, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mitchell Kari Michele, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/mitchell-kari-michele-bakersfield/
 
@@ -31,7 +31,7 @@ Phone on file| (661) 323-4529
 
 ## Other pool builders in Bakersfield
 
-  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491
+  * [Monarch Home Services](https://capoolbuilders.com/company/california/bakersfield/monarch-home-services-bakersfield/) · license #925491 · suspended
   * [Monji Landscape Companies](https://capoolbuilders.com/company/california/bakersfield/monji-landscape-companies-bakersfield/) · license #525512
   * [Nevergreen Pools and Construction Services](https://capoolbuilders.com/company/california/bakersfield/nevergreen-pools-and-construction-services-bakersfield/) · license #738063
   * [Nupools](https://capoolbuilders.com/company/california/bakersfield/nupools-bakersfield/) · license #749872
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #678342 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=678342). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #678342 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=678342). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

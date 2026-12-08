@@ -1,6 +1,6 @@
 # Aqua Source LLC | Pool Contractor in Galt, CA | License #940786
 
-> CSLB license record for Aqua Source LLC, Galt: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Source LLC, Galt: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/galt/aqua-source-llc-galt/
 
@@ -17,10 +17,10 @@ No flags in the CSLB record as of this date.
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 10, 2009 (16 years)  
+First licensed| December 10, 2009 (17 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through October 11, 2026  
+Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through October 11, 2027  
 Phone on file| (209) 745-6401  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJo69TQdi8moARwMKjm-Vw9ho)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #940786 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940786). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #940786 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=940786). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

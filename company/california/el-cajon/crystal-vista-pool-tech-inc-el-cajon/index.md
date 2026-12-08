@@ -1,6 +1,6 @@
 # Crystal Vista Pool Tech Inc | Pool Contractor in El Cajon, CA | License #1133720
 
-> CSLB license record for Crystal Vista Pool Tech Inc, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Crystal Vista Pool Tech Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/crystal-vista-pool-tech-inc-el-cajon/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/el-cajon/crystal-vista-poo
 # Crystal Vista Pool Tech Inc
 
 Pool contractor in El Cajon, San Diego County · CSLB license #1133720 Active
+
+License renewal is due February 28, 2027.
 
 License first issued February 27, 2025, less than two years ago.
 
@@ -31,7 +33,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Padilla Carlos Alberto Mondragon** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -55,8 +57,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Custom Pools & Landscaping](https://capoolbuilders.com/company/california/el-cajon/custom-pools-landscaping-el-cajon/) · license #756254
   * [Del Valle Pools](https://capoolbuilders.com/company/california/el-cajon/del-valle-pools-el-cajon/) · license #1077355
-  * [Figueroa Inocencio](https://capoolbuilders.com/company/california/el-cajon/figueroa-inocencio-el-cajon/) · license #925241
   * [Frank & Sons Landscape Construction Inc](https://capoolbuilders.com/company/california/el-cajon/frank-sons-landscape-construction-inc-el-cajon/) · license #735014
+  * [GM Pools](https://capoolbuilders.com/company/california/el-cajon/gm-pools-el-cajon/) · license #1035577
 
 
 
@@ -80,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1133720 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133720). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1133720 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1133720). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

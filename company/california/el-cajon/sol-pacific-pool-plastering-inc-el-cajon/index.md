@@ -1,6 +1,6 @@
 # Sol Pacific Pool Plastering Inc | Pool Contractor in El Cajon, CA | License #1003193
 
-> CSLB license record for Sol Pacific Pool Plastering Inc, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sol Pacific Pool Plastering Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/sol-pacific-pool-plastering-inc-el-cajon/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/el-cajon/sol-pacific-pool-
 # Sol Pacific Pool Plastering Inc
 
 Pool contractor in El Cajon, San Diego County · CSLB license #1003193 Active
+
+Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -55,7 +57,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in El Cajon
 
-  * [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/) · license #1112503
+  * [Spring Pools and Spas](https://capoolbuilders.com/company/california/el-cajon/spring-pools-and-spas-el-cajon/) · license #1112503 · suspended
   * [Summer Pools Inc](https://capoolbuilders.com/company/california/el-cajon/summer-pools-inc-el-cajon/) · license #1149580
   * [Trinity Pools](https://capoolbuilders.com/company/california/el-cajon/trinity-pools-el-cajon/) · license #1064309
   * [Unique Pool Innovations](https://capoolbuilders.com/company/california/el-cajon/unique-pool-innovations-el-cajon/) · license #1038497
@@ -82,4 +84,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1003193 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1003193). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1003193 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1003193). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

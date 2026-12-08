@@ -1,6 +1,6 @@
 # Samp Ventures Inc | Pool Contractor in Castaic, CA | License #1154897
 
-> CSLB license record for Samp Ventures Inc, Castaic: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Samp Ventures Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/castaic/samp-ventures-inc-castaic/
 
@@ -27,7 +27,8 @@ Phone on file| (818) 307-5944
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Aaron Sternberg** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Mark Garrick Pesin** : Officer
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1154897 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154897). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1154897 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1154897). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

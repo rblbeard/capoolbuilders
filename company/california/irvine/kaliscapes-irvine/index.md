@@ -1,6 +1,6 @@
 # Kaliscapes | Pool Contractor in Irvine, CA | License #1040436
 
-> CSLB license record for Kaliscapes, Irvine: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Kaliscapes, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/irvine/kaliscapes-irvine/
 
@@ -20,14 +20,16 @@ Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool
 First licensed| June 8, 2018 (8 years)  
 License expires| June 30, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 12, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 12, 2027  
 Phone on file| (949) 774-8498  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJL7oFyoEa1GcRBbZxr9BQQKU)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kerem Simsek** : Chief Executive Officer/President
+  * **Castro Jaime Calles** : Qualifier (RMO) (C-53 Swimming Pool); Qualifier (RMO) (C-27 Landscaping)
+  * **Uscanga Oscar JR Hernandez** : Qualifier (RMO) (B General Building)
 
 
 
@@ -76,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1040436 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040436). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1040436 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1040436). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Serenity Custom Pools Inc | Pool Contractor in Orangevale, CA | License #1102566
 
-> CSLB license record for Serenity Custom Pools Inc, Orangevale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Serenity Custom Pools Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/orangevale/serenity-custom-pools-inc-orangevale/
 
@@ -27,7 +27,8 @@ Phone on file| (916) 805-4973
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Yuriy Zakernichnyy** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Maksim Zakernichnyy** : Chief Executive Officer/President
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1102566 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1102566). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1102566 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1102566). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # MC Laughlin Landscape Construction | Pool Contractor in San Juan Capistrano, CA | License #670691
 
-> CSLB license record for MC Laughlin Landscape Construction, San Juan Capistrano: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for MC Laughlin Landscape Construction, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/
 
@@ -8,9 +8,13 @@ Source: https://capoolbuilders.com/company/california/san-juan-capistrano/mc-lau
 
 # MC Laughlin Landscape Construction
 
-Pool contractor in San Juan Capistrano, Orange County · CSLB license #670691 Active
+Pool contractor in San Juan Capistrano, Orange County · CSLB license #670691 Suspended
 
-Contractor's bond is set to cancel December 5, 2026. Check the license again before you sign.
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
+
+Contractor's bond cancelled December 5, 2026.
+
+Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
 
@@ -20,7 +24,7 @@ Licenses held| C-27 Landscaping, C-53 Swimming Pool
 First licensed| May 5, 1993 (33 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
-Workers' comp| Workers' Compensation Insurance, Employers Preferred Insurance Company, through October 29, 2026  
+Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (949) 285-2431  
   
 ## People on the license
@@ -36,7 +40,7 @@ Phone on file| (949) 285-2431
   * [New West Landscapes](https://capoolbuilders.com/company/california/san-juan-capistrano/new-west-landscapes-san-juan-capistrano/) · license #653313
   * [South County Pool Builders Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/south-county-pool-builders-inc-san-juan-capistrano/) · license #1023064
   * [TBJ Landscaping](https://capoolbuilders.com/company/california/san-juan-capistrano/tbj-landscaping-san-juan-capistrano/) · license #1131052
-  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337
+  * [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/) · license #515337 · suspended
 
 
 
@@ -60,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #670691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=670691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #670691 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=670691). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

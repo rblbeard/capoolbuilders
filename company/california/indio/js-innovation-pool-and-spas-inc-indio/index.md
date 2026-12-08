@@ -1,6 +1,6 @@
 # JS Innovation Pool and Spas Inc | Pool Contractor in Indio, CA | License #1075986
 
-> CSLB license record for JS Innovation Pool and Spas Inc, Indio: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for JS Innovation Pool and Spas Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/indio/js-innovation-pool-and-spas-inc-indio/
 
@@ -25,7 +25,7 @@ Phone on file| (760) 863-9981
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Juan Carlos Soto** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1075986 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075986). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1075986 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1075986). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

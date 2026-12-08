@@ -1,6 +1,6 @@
 # Mar Bella Pool & Spas Inc | Pool Contractor in Pomona, CA | License #1139178
 
-> CSLB license record for Mar Bella Pool & Spas Inc, Pomona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mar Bella Pool & Spas Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pomona/mar-bella-pool-spas-inc-pomona/
 
@@ -29,7 +29,8 @@ Phone on file| (909) 631-5520
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Kalen John Triesch** : Qualifier (RMO) (C-53 Swimming Pool)
+  * **Mercado Aldrovani Cruz** : Chief Executive Officer/President
 
 
 
@@ -62,4 +63,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1139178 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139178). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1139178 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1139178). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

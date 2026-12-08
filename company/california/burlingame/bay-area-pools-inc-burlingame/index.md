@@ -1,6 +1,6 @@
 # Bay Area Pools Inc | Pool Contractor in Burlingame, CA | License #680665
 
-> CSLB license record for Bay Area Pools Inc, Burlingame: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Bay Area Pools Inc, Burlingame: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/burlingame/bay-area-pools-inc-burlingame/
 
@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| November 19, 1993 (32 years)  
+First licensed| November 19, 1993 (33 years)  
 License expires| June 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through May 17, 2027  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #680665 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=680665). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #680665 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=680665). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

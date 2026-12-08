@@ -1,6 +1,6 @@
 # Carlos Pools Spas and Gardens Inc | Pool Contractor in San Dimas, CA | License #1135481
 
-> CSLB license record for Carlos Pools Spas and Gardens Inc, San Dimas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Carlos Pools Spas and Gardens Inc, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-dimas/carlos-pools-spas-and-gardens-inc-san-dimas/
 
@@ -22,14 +22,15 @@ Licenses held| C-53 Swimming Pool
 First licensed| April 7, 2025 (1 year)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
-Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through October 31, 2026  
+Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through October 31, 2027  
 Phone on file| (626) 332-8731  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJEd2vGVwow4ARCuS8-rKyCU4)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Austin Marie Beck** : Chief Executive Officer/President
+  * **Stephen Paul Beck** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -80,4 +81,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1135481 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135481). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1135481 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1135481). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

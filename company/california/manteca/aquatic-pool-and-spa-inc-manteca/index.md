@@ -1,6 +1,6 @@
 # Aquatic Pool and Spa Inc | Pool Contractor in Manteca, CA | License #872889
 
-> CSLB license record for Aquatic Pool and Spa Inc, Manteca: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquatic Pool and Spa Inc, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/manteca/aquatic-pool-and-spa-inc-manteca/
 
@@ -34,7 +34,7 @@ Google listing matched to this license by the same phone number; check that it i
 ## Other pool builders in Manteca
 
   * [Aquos Pools Com](https://capoolbuilders.com/company/california/manteca/aquos-pools-com-manteca/) · license #335403
-  * [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/) · license #1093758 · suspended
+  * [J J Pools](https://capoolbuilders.com/company/california/manteca/j-j-pools-manteca/) · license #1093758
   * [L & L Construction Co](https://capoolbuilders.com/company/california/manteca/l-l-construction-co-manteca/) · license #1158347
   * [Miguel's Pool & Spa Service A Partnership](https://capoolbuilders.com/company/california/manteca/miguel-s-pool-spa-service-a-partnership-manteca/) · license #965156
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #872889 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=872889). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #872889 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=872889). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

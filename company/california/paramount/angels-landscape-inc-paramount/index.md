@@ -1,6 +1,6 @@
 # Angels Landscape Inc | Pool Contractor in Paramount, CA | License #835924
 
-> CSLB license record for Angels Landscape Inc, Paramount: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Angels Landscape Inc, Paramount: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paramount/angels-landscape-inc-paramount/
 
@@ -70,4 +70,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #835924 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=835924). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #835924 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=835924). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

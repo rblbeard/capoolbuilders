@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/north-hollywood/
 
 # Pool Builders in North Hollywood, CA
 
-10 contractors with a CSLB C-53 Swimming Pool license list a business address in North Hollywood (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+10 contractors with a CSLB C-53 Swimming Pool license list a business address in North Hollywood (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **North Hollywood at a glance.** 2 of 10 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 3 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [All Phase Pools](https://capoolbuilders.com/company/california/north-hollywood/all-phase-pools-north-hollywood/)Active
 
@@ -22,9 +22,11 @@ License #1122329 · C-53 · licensed since 2024 · Corporation
 
 License #1046115 · B, C-53 · licensed since 2018 · Corporation
 
-  * ### [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/)Active
+  * ### [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/)Suspended
 
 License #1108766 · C-53 · licensed since 2023 · Corporation
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Deed's Pools](https://capoolbuilders.com/company/california/north-hollywood/deed-s-pools-north-hollywood/)Active
 
@@ -75,4 +77,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

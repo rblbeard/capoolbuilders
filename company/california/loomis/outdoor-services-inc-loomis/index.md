@@ -1,6 +1,6 @@
 # Outdoor Services Inc | Pool Contractor in Loomis, CA | License #956414
 
-> CSLB license record for Outdoor Services Inc, Loomis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Outdoor Services Inc, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/loomis/outdoor-services-inc-loomis/
 
@@ -34,8 +34,8 @@ Phone on file| (916) 316-3211
 
   * [Red Leaf Developments Inc](https://capoolbuilders.com/company/california/loomis/red-leaf-developments-inc-loomis/) · license #900817
   * [Sharpe Design Swimming Pools](https://capoolbuilders.com/company/california/loomis/sharpe-design-swimming-pools-loomis/) · license #1031834
+  * [CJR Concrete & Landscape Construction](https://capoolbuilders.com/company/california/loomis/cjr-concrete-landscape-construction-loomis/) · license #1082237
   * [Cosgrove Custom Pools Inc](https://capoolbuilders.com/company/california/loomis/cosgrove-custom-pools-inc-loomis/) · license #1005123
-  * [French Pool Excavation](https://capoolbuilders.com/company/california/loomis/french-pool-excavation-loomis/) · license #1111908
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #956414 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=956414). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #956414 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=956414). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

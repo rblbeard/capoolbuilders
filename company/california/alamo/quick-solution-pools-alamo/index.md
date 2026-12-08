@@ -1,6 +1,6 @@
 # Quick Solution Pools | Pool Contractor in Alamo, CA | License #1130951
 
-> CSLB license record for Quick Solution Pools, Alamo: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Quick Solution Pools, Alamo: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/alamo/quick-solution-pools-alamo/
 
@@ -9,8 +9,6 @@ Source: https://capoolbuilders.com/company/california/alamo/quick-solution-pools
 # Quick Solution Pools
 
 Pool contractor in Alamo, Contra Costa County · CSLB license #1130951 Active
-
-License renewal is due December 31, 2026.
 
 License first issued December 26, 2024, less than two years ago.
 
@@ -24,7 +22,7 @@ Business type| Sole Owner
 ---|---  
 Licenses held| C-53 Swimming Pool  
 First licensed| December 26, 2024 (1 year)  
-License expires| December 31, 2026  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (925) 316-9402  
@@ -33,7 +31,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Moran Rene Alexander Figueroa** : Sole Owner (C-53 Swimming Pool)
 
 
 
@@ -78,4 +76,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1130951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1130951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1130951 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1130951). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

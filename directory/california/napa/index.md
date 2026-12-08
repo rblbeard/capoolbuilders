@@ -12,7 +12,7 @@ Source: https://capoolbuilders.com/directory/california/napa/
 
 **Napa at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 6 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Blackard Pool Construction & Remodeling](https://capoolbuilders.com/company/california/napa/blackard-pool-construction-remodeling-napa/)Active
 
@@ -69,4 +69,4 @@ More builders nearby: [all of Napa County](https://capoolbuilders.com/directory/
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

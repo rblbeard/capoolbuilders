@@ -1,6 +1,6 @@
 # Vigil Pool Services Co | Pool Contractor in Palm Desert, CA | License #1124974
 
-> CSLB license record for Vigil Pool Services Co, Palm Desert: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Vigil Pool Services Co, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/palm-desert/vigil-pool-services-co-palm-desert/
 
@@ -21,7 +21,7 @@ Business type| Corporation
 Licenses held| C-53 Swimming Pool  
 First licensed| August 12, 2024 (2 years)  
 License expires| August 31, 2028  
-Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
+Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (760) 851-5542  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ0-qCudP92oARqdBvUihey8g)  
@@ -29,7 +29,7 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Noe Vigil-maldonado** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124974 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124974). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124974 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124974). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

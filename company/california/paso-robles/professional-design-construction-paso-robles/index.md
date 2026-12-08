@@ -1,6 +1,6 @@
 # Professional Design & Construction | Pool Contractor in Paso Robles, CA | License #627821
 
-> CSLB license record for Professional Design & Construction, Paso Robles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Professional Design & Construction, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/paso-robles/professional-design-construction-paso-robles/
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #627821 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=627821). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #627821 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=627821). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

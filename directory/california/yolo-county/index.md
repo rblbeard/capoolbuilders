@@ -1,4 +1,4 @@
-# Pool Builders in Yolo County (6 Licensed) | CA Pool Builders
+# Pool Builders in Yolo County (7 Licensed) | CA Pool Builders
 
 > Every licensed C-53 pool contractor in Yolo County, California, by city, from CSLB records.
 
@@ -8,30 +8,25 @@ Source: https://capoolbuilders.com/directory/california/yolo-county/
 
 # Pool Builders in Yolo County
 
-6 contractors with a C-53 Swimming Pool license list a Yolo County business address. 0 are suspended right now.
+7 contractors with a C-53 Swimming Pool license list a Yolo County business address. 0 are suspended right now.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-**6** licensed pool contractors
+**7** licensed pool contractors
 
-**6** active
+**7** active
 
 **0** suspended
 
-## Builders
+**1** city pages
 
-### West Sacramento
+## Cities
 
-  * ### [Generation Pool Plastering Inc](https://capoolbuilders.com/company/california/west-sacramento/generation-pool-plastering-inc-west-sacramento/)Active
-
-License #778539 · C-35, C-53 · licensed since 2000 · Corporation
-
-  * ### [Tropical Island Fiberglass Pools](https://capoolbuilders.com/company/california/west-sacramento/tropical-island-fiberglass-pools-west-sacramento/)Active
-
-License #933158 · C-53, D-35 · licensed since 2009 · Sole Owner
+  * [West Sacramento3 builders](https://capoolbuilders.com/directory/california/west-sacramento/)
 
 
 
+## Smaller towns
 
 ### Winters
 

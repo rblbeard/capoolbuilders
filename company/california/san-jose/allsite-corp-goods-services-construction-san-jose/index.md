@@ -1,6 +1,6 @@
 # Allsite Corp Goods/services Construction | Pool Contractor in San Jose, CA | License #987522
 
-> CSLB license record for Allsite Corp Goods/services Construction, San Jose: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Allsite Corp Goods/services Construction, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/san-jose/allsite-corp-goods-services-construction-san-jose/
 
@@ -49,7 +49,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in San Jose
 
   * [Allsite Corporation Landscaping](https://capoolbuilders.com/company/california/san-jose/allsite-corporation-landscaping-san-jose/) · license #1128395
-  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109
+  * [Aqua Blue Swimming Pools Construction Inc](https://capoolbuilders.com/company/california/san-jose/aqua-blue-swimming-pools-construction-inc-san-jose/) · license #915109 · suspended
   * [Arreola Pools Inc](https://capoolbuilders.com/company/california/san-jose/arreola-pools-inc-san-jose/) · license #1040124
   * [B N O Builders Inc](https://capoolbuilders.com/company/california/san-jose/b-n-o-builders-inc-san-jose/) · license #1107971
 
@@ -75,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #987522 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=987522). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #987522 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=987522). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Tropical Breeze Custom Pools Inc | Pool Contractor in Fontana, CA | License #793818
 
-> CSLB license record for Tropical Breeze Custom Pools Inc, Fontana: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Tropical Breeze Custom Pools Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/fontana/tropical-breeze-custom-pools-inc-fontana/
 
@@ -35,7 +35,7 @@ Phone on file| (909) 782-0666
   * [Waterscape Pools & Spas Inc](https://capoolbuilders.com/company/california/fontana/waterscape-pools-spas-inc-fontana/) · license #1124302
   * [West Coast Home Remodeling Inc](https://capoolbuilders.com/company/california/fontana/west-coast-home-remodeling-inc-fontana/) · license #1119790
   * [Aaction Pools](https://capoolbuilders.com/company/california/fontana/aaction-pools-fontana/) · license #1121784
-  * [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/) · license #1059467
+  * [Aquatic Horizon Pools & Spas](https://capoolbuilders.com/company/california/fontana/aquatic-horizon-pools-spas-fontana/) · license #1059467 · suspended
 
 
 
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #793818 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=793818). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #793818 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=793818). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

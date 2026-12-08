@@ -1,6 +1,6 @@
 # FHL General Contractor Inc | Pool Contractor in Gilroy, CA | License #1163789
 
-> CSLB license record for FHL General Contractor Inc, Gilroy: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for FHL General Contractor Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/gilroy/fhl-general-contractor-inc-gilroy/
 
@@ -25,7 +25,9 @@ Phone on file| (408) 514-7300
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Gordon Wardell Drummond** : Qualifier (RMO) (A General Engineering); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Fernando JR Lopez** : Officer
+  * **Hernandez Fernando Lopez** : Chief Executive Officer/President
 
 
 
@@ -33,7 +35,7 @@ Phone on file| (408) 514-7300
 
   * [Greenstreak Landscaping Inc](https://capoolbuilders.com/company/california/gilroy/greenstreak-landscaping-inc-gilroy/) · license #586628
   * [Shasta Pools Construction Inc](https://capoolbuilders.com/company/california/gilroy/shasta-pools-construction-inc-gilroy/) · license #1105168
-  * [South Bay Pools Inc](https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/) · license #1091433 · suspended
+  * [South Bay Pools Inc](https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/) · license #1091433
   * [Atlas Pools of Gilroy](https://capoolbuilders.com/company/california/gilroy/atlas-pools-of-gilroy-gilroy/) · license #373870
 
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1163789 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163789). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1163789 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1163789). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

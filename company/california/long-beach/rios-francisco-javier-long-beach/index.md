@@ -1,6 +1,6 @@
 # Rios Francisco Javier | Pool Contractor in Long Beach, CA | License #1012037
 
-> CSLB license record for Rios Francisco Javier, Long Beach: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Rios Francisco Javier, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/long-beach/rios-francisco-javier-long-beach/
 
@@ -34,7 +34,7 @@ Phone on file| (562) 243-5308
   * [Silva Joshua](https://capoolbuilders.com/company/california/long-beach/silva-joshua-long-beach/) · license #875251
   * [Smart Pools Inc](https://capoolbuilders.com/company/california/long-beach/smart-pools-inc-long-beach/) · license #1121930
   * [Aguirre Adam](https://capoolbuilders.com/company/california/long-beach/aguirre-adam-long-beach/) · license #1077901
-  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455 · suspended
+  * [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/) · license #1083455
 
 
 
@@ -58,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1012037 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1012037). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1012037 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1012037). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

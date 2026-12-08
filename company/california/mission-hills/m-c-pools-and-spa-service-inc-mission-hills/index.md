@@ -1,6 +1,6 @@
 # M C Pools and Spa Service Inc | Pool Contractor in Mission Hills, CA | License #976944
 
-> CSLB license record for M C Pools and Spa Service Inc, Mission Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M C Pools and Spa Service Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/mission-hills/m-c-pools-and-spa-service-inc-mission-hills/
 
@@ -36,7 +36,7 @@ Phone on file| (818) 384-4257
   * [Prestige Builders](https://capoolbuilders.com/company/california/mission-hills/prestige-builders-mission-hills/) · license #849683
   * [Socal Splash Pools Inc](https://capoolbuilders.com/company/california/mission-hills/socal-splash-pools-inc-mission-hills/) · license #1122678
   * [Yaku Pools Inc](https://capoolbuilders.com/company/california/mission-hills/yaku-pools-inc-mission-hills/) · license #1065151
-  * [Carrillo Fabian Pools](https://capoolbuilders.com/company/california/mission-hills/carrillo-fabian-pools-mission-hills/) · license #1046370 · suspended
+  * [H & H Pool Plastering Inc](https://capoolbuilders.com/company/california/mission-hills/h-h-pool-plastering-inc-mission-hills/) · license #1081424
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #976944 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=976944). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #976944 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=976944). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Sun Worx | Pool Contractor in Sacramento, CA | License #1129581
 
-> CSLB license record for Sun Worx, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Sun Worx, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/sun-worx-sacramento/
 
@@ -10,24 +10,23 @@ Source: https://capoolbuilders.com/company/california/sacramento/sun-worx-sacram
 
 Pool contractor in Sacramento, Sacramento County · CSLB license #1129581 Active
 
-License renewal is due November 30, 2026.
-
-License first issued November 25, 2024, less than two years ago.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| November 25, 2024 (1 year)  
-License expires| November 30, 2026  
+First licensed| November 25, 2024 (2 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Pie Casualty Insurance Compnay, through October 16, 2026  
+Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through October 16, 2027  
 Phone on file| (916) 664-7772  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Edgar Giovani Cortez** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (B General Building)
+  * **Jessica Castellanos Sillas** : Officer
 
 
 
@@ -60,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1129581 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129581). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1129581 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1129581). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

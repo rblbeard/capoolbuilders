@@ -8,15 +8,17 @@ Source: https://capoolbuilders.com/directory/california/lodi/
 
 # Pool Builders in Lodi, CA
 
-7 contractors with a CSLB C-53 Swimming Pool license list a business address in Lodi (San Joaquin County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
+7 contractors with a CSLB C-53 Swimming Pool license list a business address in Lodi (San Joaquin County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lodi at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 4 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lodi at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 5 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
-  * ### [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/)Active
+  * ### [Dominguez Pool Plastering Corp](https://capoolbuilders.com/company/california/lodi/dominguez-pool-plastering-corp-lodi/)Suspended
 
 License #900213 · C-35, C-53 · licensed since 2007 · Corporation
+
+License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Evergreen Landscape Solutions Inc](https://capoolbuilders.com/company/california/lodi/evergreen-landscape-solutions-inc-lodi/)Active
 
@@ -63,4 +65,4 @@ More builders nearby: [all of San Joaquin County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

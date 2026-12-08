@@ -1,6 +1,6 @@
-# Pool Builders in Irvine, CA (18 Licensed) | CA Pool Builders
+# Pool Builders in Irvine, CA (17 Licensed) | CA Pool Builders
 
-> 18 licensed C-53 pool contractors in Irvine, California, with license status, bond and workers' comp from CSLB records.
+> 17 licensed C-53 pool contractors in Irvine, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/irvine/
 
@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/irvine/
 
 # Pool Builders in Irvine, CA
 
-18 contractors with a CSLB C-53 Swimming Pool license list a business address in Irvine (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+17 contractors with a CSLB C-53 Swimming Pool license list a business address in Irvine (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Irvine at a glance.** 9 of 18 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Irvine at a glance.** 8 of 17 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Afshar Assl Mehdi Pool Construction](https://capoolbuilders.com/company/california/irvine/afshar-assl-mehdi-pool-construction-irvine/)Active
 
@@ -25,10 +25,6 @@ License #1078756 · C-53 · licensed since 2021 · Corporation
   * ### [Aquagreen Constructing](https://capoolbuilders.com/company/california/irvine/aquagreen-constructing-irvine/)Active
 
 License #1050594 · B, C-27, C-53 · licensed since 2019 · Corporation
-
-  * ### [Aquaterra Landscape Inc](https://capoolbuilders.com/company/california/irvine/aquaterra-landscape-inc-irvine/)Active
-
-License #1098622 · C-27, C-53 · licensed since 2022 · Corporation
 
   * ### [Artech Design & Construction Inc](https://capoolbuilders.com/company/california/irvine/artech-design-construction-inc-irvine/)Active
 
@@ -111,4 +107,4 @@ More builders nearby: [all of Orange County](https://capoolbuilders.com/director
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -1,6 +1,6 @@
 # Morales Jesse & Sons | Pool Contractor in Ontario, CA | License #618714
 
-> CSLB license record for Morales Jesse & Sons, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Morales Jesse & Sons, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/morales-jesse-sons-ontario/
 
@@ -55,7 +55,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [Paradise Pool Supplies & Repairs](https://capoolbuilders.com/company/california/ontario/paradise-pool-supplies-repairs-ontario/) · license #994024
   * [Tom's Concrete Inc](https://capoolbuilders.com/company/california/ontario/tom-s-concrete-inc-ontario/) · license #996477
-  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030
+  * [Bear Paw Landscape](https://capoolbuilders.com/company/california/ontario/bear-paw-landscape-ontario/) · license #1037030 · suspended
   * [Blue Haven Pools](https://capoolbuilders.com/company/california/ontario/blue-haven-pools-ontario/) · license #816057
 
 
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #618714 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=618714). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #618714 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=618714). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

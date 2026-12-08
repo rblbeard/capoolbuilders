@@ -1,6 +1,6 @@
 # Miller Charles S Construction | Pool Contractor in Calabasas, CA | License #659197
 
-> CSLB license record for Miller Charles S Construction, Calabasas: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Miller Charles S Construction, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/calabasas/miller-charles-s-construction-calabasas/
 
@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/calabasas/miller-charles-s
 
 Pool contractor in Calabasas, Los Angeles County · CSLB license #659197 Active
 
-License renewal is due November 30, 2026.
-
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
 ## License record
@@ -19,8 +17,8 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-36 Plumbing, C-53 Swimming Pool  
-First licensed| November 24, 1992 (33 years)  
-License expires| November 30, 2026  
+First licensed| November 24, 1992 (34 years)  
+License expires| November 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (818) 404-7340  
@@ -60,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #659197 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=659197). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #659197 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=659197). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

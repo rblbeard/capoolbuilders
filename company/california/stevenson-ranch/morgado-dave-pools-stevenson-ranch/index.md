@@ -1,6 +1,6 @@
 # Morgado Dave Pools | Pool Contractor in Stevenson Ranch, CA | License #910437
 
-> CSLB license record for Morgado Dave Pools, Stevenson Ranch: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Morgado Dave Pools, Stevenson Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/stevenson-ranch/morgado-dave-pools-stevenson-ranch/
 
@@ -9,6 +9,8 @@ Source: https://capoolbuilders.com/company/california/stevenson-ranch/morgado-da
 # Morgado Dave Pools
 
 Pool contractor in Stevenson Ranch, Los Angeles County · CSLB license #910437 Active
+
+Contractor's bond is set to cancel December 31, 2026. Check the license again before you sign.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #910437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=910437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #910437 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=910437). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

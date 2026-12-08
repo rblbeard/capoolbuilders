@@ -1,6 +1,6 @@
 # Terra-con Inc | Pool Contractor in Livermore, CA | License #692499
 
-> CSLB license record for Terra-con Inc, Livermore: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Terra-con Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/livermore/terra-con-inc-livermore/
 
@@ -46,7 +46,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Livermore
 
-  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617
+  * [Vazquez Pools and Landscape Inc](https://capoolbuilders.com/company/california/livermore/vazquez-pools-and-landscape-inc-livermore/) · license #639617 · suspended
   * [California Pool Construction Inc](https://capoolbuilders.com/company/california/livermore/california-pool-construction-inc-livermore/) · license #831556
   * [California's Gunite & Pool Plastering Inc](https://capoolbuilders.com/company/california/livermore/california-s-gunite-pool-plastering-inc-livermore/) · license #724827
   * [Carefree Toland Pools Inc](https://capoolbuilders.com/company/california/livermore/carefree-toland-pools-inc-livermore/) · license #334958
@@ -73,4 +73,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #692499 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=692499). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #692499 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=692499). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

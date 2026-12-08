@@ -1,6 +1,6 @@
 # Vista General Engineering Company Inc | Pool Contractor in Los Angeles, CA | License #901030
 
-> CSLB license record for Vista General Engineering Company Inc, Los Angeles: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Vista General Engineering Company Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/los-angeles/vista-general-engineering-company-inc-los-angeles/
 
@@ -20,7 +20,7 @@ Licenses held| A General Engineering, B General Building, C-53 Swimming Pool, Ha
 First licensed| July 27, 2007 (19 years)  
 License expires| April 30, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
-Workers' comp| Leasing Firm, Temp Agency, etc, Ace American Insurance Company, through December 1, 2026  
+Workers' comp| Leasing Firm, Temp Agency, etc, Indemnity Insurance Company of North America, through December 1, 2027  
 Phone on file| (310) 876-0899  
   
 ## People on the license
@@ -59,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #901030 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=901030). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #901030 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=901030). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

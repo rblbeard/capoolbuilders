@@ -1,6 +1,6 @@
 # Mister Poolman | Pool Contractor in Sherman Oaks, CA | License #1050454
 
-> CSLB license record for Mister Poolman, Sherman Oaks: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Mister Poolman, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sherman-oaks/mister-poolman-sherman-oaks/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/sherman-oaks/mister-poolma
 
 Pool contractor in Sherman Oaks, Los Angeles County · CSLB license #1050454 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Lady Jane Cordero Lapa** : LLC Member
+  * **Ryan Christopher Lapa** : Qualifier (RMM) (C-35 Lathing and Plastering); Qualifier (RMM) (D-35 Pool and Spa Maintenance); Qualifier (RMM) (C-53 Swimming Pool)
 
 
 
@@ -76,4 +77,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1050454 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050454). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1050454 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1050454). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

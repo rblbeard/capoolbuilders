@@ -1,6 +1,6 @@
 # Pyrenees Pool and Spa | Pool Contractor in Bakersfield, CA | License #943908
 
-> CSLB license record for Pyrenees Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Pyrenees Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/bakersfield/pyrenees-pool-and-spa-bakersfield/
 
@@ -42,7 +42,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [Rock Bottom Inc](https://capoolbuilders.com/company/california/bakersfield/rock-bottom-inc-bakersfield/) · license #646895
   * [Skinny Dippers Corporation](https://capoolbuilders.com/company/california/bakersfield/skinny-dippers-corporation-bakersfield/) · license #1126122
   * [Tinoco Custom Pools & Spas](https://capoolbuilders.com/company/california/bakersfield/tinoco-custom-pools-spas-bakersfield/) · license #1082217
-  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778
+  * [Trademark Construction](https://capoolbuilders.com/company/california/bakersfield/trademark-construction-bakersfield/) · license #826778 · suspended
 
 
 
@@ -66,4 +66,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #943908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #943908 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=943908). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

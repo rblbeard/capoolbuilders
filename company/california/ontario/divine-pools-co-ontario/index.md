@@ -1,6 +1,6 @@
 # Divine Pools Co | Pool Contractor in Ontario, CA | License #1124656
 
-> CSLB license record for Divine Pools Co, Ontario: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Divine Pools Co, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ontario/divine-pools-co-ontario/
 
@@ -25,7 +25,8 @@ Phone on file| (909) 292-7050
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Stephanie Melissa Ulloa** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Luis Manuel Ulloa** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1124656 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124656). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1124656 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1124656). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

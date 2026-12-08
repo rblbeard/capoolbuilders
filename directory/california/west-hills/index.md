@@ -10,9 +10,9 @@ Source: https://capoolbuilders.com/directory/california/west-hills/
 
 9 contractors with a CSLB C-53 Swimming Pool license list a business address in West Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**West Hills at a glance.** 6 of 9 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 5 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**West Hills at a glance.** 6 of 9 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 5 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [3a Genius Remodeling Corp](https://capoolbuilders.com/company/california/west-hills/3a-genius-remodeling-corp-west-hills/)Active
 
@@ -71,4 +71,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

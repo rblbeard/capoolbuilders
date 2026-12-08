@@ -1,6 +1,6 @@
 # Under Juniper Inc | Pool Contractor in Rancho Cordova, CA | License #921428
 
-> CSLB license record for Under Juniper Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Under Juniper Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/rancho-cordova/under-juniper-inc-rancho-cordova/
 
@@ -19,7 +19,7 @@ Business type| Corporation
 Licenses held| A General Engineering, B General Building, C-27 Landscaping, C-53 Swimming Pool  
 First licensed| August 29, 2008 (18 years)  
 License expires| February 29, 2028  
-Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
+Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
 Phone on file| (916) 201-9821  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJC07KVeNl-mcRPnHZ03LWfW4)  
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #921428 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=921428). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #921428 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=921428). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

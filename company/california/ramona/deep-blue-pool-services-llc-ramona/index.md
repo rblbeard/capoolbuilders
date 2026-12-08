@@ -1,6 +1,6 @@
 # Deep Blue Pool Services LLC | Pool Contractor in Ramona, CA | License #1117904
 
-> CSLB license record for Deep Blue Pool Services LLC, Ramona: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Deep Blue Pool Services LLC, Ramona: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ramona/deep-blue-pool-services-llc-ramona/
 
@@ -25,7 +25,8 @@ Phone on file| (760) 522-1808
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Carl Duane Dixon** : Qualifier (RMM) (C-53 Swimming Pool)
+  * **Brandy Marie Dixon** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1117904 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117904). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1117904 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1117904). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # Silicon Valley Pool Builders Inc | Pool Contractor in Campbell, CA | License #1148586
 
-> CSLB license record for Silicon Valley Pool Builders Inc, Campbell: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Silicon Valley Pool Builders Inc, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/campbell/silicon-valley-pool-builders-inc-campbell/
 
@@ -29,7 +29,9 @@ Phone on file| (408) 482-4219
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ronald Jon Singley** : Chief Executive Officer/President
+  * **Tanya Meyer Singley** : Officer
+  * **Matthew Luke Bray** : Qualifier (RMO) (C-53 Swimming Pool)
 
 
 
@@ -62,4 +64,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1148586 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148586). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1148586 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1148586). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

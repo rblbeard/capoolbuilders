@@ -8,11 +8,11 @@ Source: https://capoolbuilders.com/directory/california/menifee/
 
 # Pool Builders in Menifee, CA
 
-12 contractors with a CSLB C-53 Swimming Pool license list a business address in Menifee (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+12 contractors with a CSLB C-53 Swimming Pool license list a business address in Menifee (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
 **Menifee at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [4K Pools](https://capoolbuilders.com/company/california/menifee/4k-pools-menifee/)Active
 
@@ -56,11 +56,9 @@ License #795820 · B, C-53 · licensed since 2001 · Corporation
 
 License #1068268 · C-8, C-53 · licensed since 2020 · Corporation
 
-  * ### [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/)Suspended
+  * ### [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/)Active
 
 License #563314 · C-53 · licensed since 1989 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Taylor Made Pools Inc](https://capoolbuilders.com/company/california/menifee/taylor-made-pools-inc-menifee/)Active
 
@@ -87,4 +85,4 @@ More builders nearby: [all of Riverside County](https://capoolbuilders.com/direc
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

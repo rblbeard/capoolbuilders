@@ -1,6 +1,6 @@
 # Klein Construction Inc | Pool Contractor in Valley Village, CA | License #1042456
 
-> CSLB license record for Klein Construction Inc, Valley Village: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Klein Construction Inc, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/valley-village/klein-construction-inc-valley-village/
 
@@ -27,7 +27,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Ludwig Klein** : Officer
+  * **Edward Paul Klein** : Qualifier (RMO), CEO/President (C-36 Plumbing); Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-10 Electrical); Qualifier (RMO), CEO/President (C-20 HVAC); Qualifier (RMO), CEO/President (C-46 Solar); Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-16 Fire Protection); Qualifier (RMO), CEO/President (C-15 Flooring); Qualifier (RMO), CEO/President (D28)
 
 
 
@@ -60,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1042456 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042456). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1042456 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1042456). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # United Concrete | Pool Contractor in El Cajon, CA | License #1032323
 
-> CSLB license record for United Concrete, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for United Concrete, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/united-concrete-el-cajon/
 
@@ -20,14 +20,15 @@ Licenses held| B General Building, C-8, C-53 Swimming Pool
 First licensed| October 31, 2017 (9 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
-Workers' comp| Workers' Compensation Insurance, State Farm General Insurance Company, through September 24, 2026  
+Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through November 24, 2027  
 Phone on file| (619) 454-9022  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJ1WmBy-Zb2YARnblHbmcRiCg)  
 Google listing matched to this license by the same phone number; check that it is the same company. We don't rate builders.  
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Thomas Molina** : Qualifier (RMO), CEO/President (C-8); Qualifier (RMO), CEO/President (B General Building); Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Cecilia Molina** : Officer
 
 
 
@@ -74,4 +75,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1032323 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032323). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1032323 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1032323). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

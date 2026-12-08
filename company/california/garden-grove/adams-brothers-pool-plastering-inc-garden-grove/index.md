@@ -1,6 +1,6 @@
 # Adams Brothers Pool Plastering Inc | Pool Contractor in Garden Grove, CA | License #550142
 
-> CSLB license record for Adams Brothers Pool Plastering Inc, Garden Grove: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Adams Brothers Pool Plastering Inc, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/garden-grove/adams-brothers-pool-plastering-inc-garden-grove/
 
@@ -10,6 +10,8 @@ Source: https://capoolbuilders.com/company/california/garden-grove/adams-brother
 
 Pool contractor in Garden Grove, Orange County · CSLB license #550142 Active
 
+License renewal is due February 28, 2027.
+
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -17,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 6, 1988 (37 years)  
+First licensed| December 6, 1988 (38 years)  
 License expires| February 28, 2027  
 Bond| $25,000 contractor's bond, Great American Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State National Insurance Company Inc, through October 1, 2027  
@@ -58,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #550142 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=550142). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #550142 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=550142). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

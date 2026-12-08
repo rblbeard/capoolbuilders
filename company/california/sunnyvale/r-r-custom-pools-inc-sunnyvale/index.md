@@ -1,10 +1,10 @@
 # R & R Custom Pools Inc | Pool Contractor in Sunnyvale, CA | License #1093857
 
-> CSLB license record for R & R Custom Pools Inc, Sunnyvale: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for R & R Custom Pools Inc, Sunnyvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sunnyvale/r-r-custom-pools-inc-sunnyvale/
 
-[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Santa Clara County](https://capoolbuilders.com/directory/california/santa-clara-county/) / [Sunnyvale](https://capoolbuilders.com/directory/california/santa-clara-county/) / R & R Custom Pools Inc
+[Home](https://capoolbuilders.com/) / [California](https://capoolbuilders.com/directory/california/) / [Santa Clara County](https://capoolbuilders.com/directory/california/santa-clara-county/) / [Sunnyvale](https://capoolbuilders.com/directory/california/sunnyvale/) / R & R Custom Pools Inc
 
 # R & R Custom Pools Inc
 
@@ -25,17 +25,19 @@ Phone on file| (408) 992-5339
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Noel Alonso Temores** : Officer
+  * **Anda Rodolfo Hurtado De** : Qualifier (RMO), CEO/President (C-53 Swimming Pool); Qualifier (RMO), CEO/President (C-8)
 
 
 
 ## Other pool builders in Sunnyvale
 
+  * [Optimum Pools Inc](https://capoolbuilders.com/company/california/sunnyvale/optimum-pools-inc-sunnyvale/) · license #1164881
   * [Pro Tech Pool and Spa](https://capoolbuilders.com/company/california/sunnyvale/pro-tech-pool-and-spa-sunnyvale/) · license #810417
 
 
 
-[All pool builders in Sunnyvale](https://capoolbuilders.com/directory/california/santa-clara-county/)
+[All pool builders in Sunnyvale](https://capoolbuilders.com/directory/california/sunnyvale/)
 
 ## What a pool contractor checks here
 
@@ -55,4 +57,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1093857 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093857). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1093857 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1093857). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

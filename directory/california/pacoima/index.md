@@ -1,6 +1,6 @@
-# Pool Builders in Pacoima, CA (20 Licensed) | CA Pool Builders
+# Pool Builders in Pacoima, CA (19 Licensed) | CA Pool Builders
 
-> 20 licensed C-53 pool contractors in Pacoima, California, with license status, bond and workers' comp from CSLB records.
+> 19 licensed C-53 pool contractors in Pacoima, California, with license status, bond and workers' comp from CSLB records.
 
 Source: https://capoolbuilders.com/directory/california/pacoima/
 
@@ -8,21 +8,19 @@ Source: https://capoolbuilders.com/directory/california/pacoima/
 
 # Pool Builders in Pacoima, CA
 
-20 contractors with a CSLB C-53 Swimming Pool license list a business address in Pacoima (Los Angeles County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
+19 contractors with a CSLB C-53 Swimming Pool license list a business address in Pacoima (Los Angeles County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Pacoima at a glance.** 10 of 20 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 7 for ten years or more, and 4 for less than two. 8 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Pacoima at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 7 for ten years or more, and 2 for less than two. 8 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
-CSLB data as of November 6, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
+CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
   * ### [Black Stallion Pools](https://capoolbuilders.com/company/california/pacoima/black-stallion-pools-pacoima/)Active
 
 License #999576 · C-53 · licensed since 2014 · Corporation
 
-  * ### [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/)Suspended
+  * ### [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/)Active
 
 License #1053050 · C-27, C-53 · licensed since 2019 · Sole Owner
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Champion Pools Inc](https://capoolbuilders.com/company/california/pacoima/champion-pools-inc-pacoima/)Active
 
@@ -62,9 +60,11 @@ License #1072425 · A, B, C-12, C-53, Hazardous · licensed since 2021 · Sole O
 
 License #538317 · C-53 · licensed since 1988 · Corporation
 
-  * ### [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/)Active
+  * ### [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/)Suspended
 
 License #898567 · B, C-27, C-53 · licensed since 2007 · Sole Owner
+
+License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Majestic Blue Pools Co](https://capoolbuilders.com/company/california/pacoima/majestic-blue-pools-co-pacoima/)Suspended
 
@@ -87,10 +87,6 @@ License #1058560 · B, C-53 · licensed since 2019 · Corporation
   * ### [Plascencia Pools & Landscaping](https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/)Active
 
 License #790546 · C-27, C-53 · licensed since 2001 · Sole Owner
-
-  * ### [R and D Pools](https://capoolbuilders.com/company/california/pacoima/r-and-d-pools-pacoima/)Active
-
-License #1129186 · C-53 · licensed since 2024 · Partnership
 
   * ### [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/)Active
 
@@ -121,4 +117,4 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 
 
 
-Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, November 6, 2026.
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

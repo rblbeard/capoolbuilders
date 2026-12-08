@@ -1,6 +1,6 @@
 # Coastal Concrete Concepts | Pool Contractor in El Cajon, CA | License #957531
 
-> CSLB license record for Coastal Concrete Concepts, El Cajon: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coastal Concrete Concepts, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/el-cajon/coastal-concrete-concepts-el-cajon/
 
@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/el-cajon/coastal-concrete-
 
 Pool contractor in El Cajon, San Diego County · CSLB license #957531 Active
 
-No flags in the CSLB record as of this date.
+License renewal is due February 28, 2027.
 
 ## License record
 
@@ -36,7 +36,7 @@ Google listing matched to this license by the same phone number; check that it i
   * [Crystal Vista Pool Tech Inc](https://capoolbuilders.com/company/california/el-cajon/crystal-vista-pool-tech-inc-el-cajon/) · license #1133720
   * [Custom Pools & Landscaping](https://capoolbuilders.com/company/california/el-cajon/custom-pools-landscaping-el-cajon/) · license #756254
   * [Del Valle Pools](https://capoolbuilders.com/company/california/el-cajon/del-valle-pools-el-cajon/) · license #1077355
-  * [Figueroa Inocencio](https://capoolbuilders.com/company/california/el-cajon/figueroa-inocencio-el-cajon/) · license #925241
+  * [Frank & Sons Landscape Construction Inc](https://capoolbuilders.com/company/california/el-cajon/frank-sons-landscape-construction-inc-el-cajon/) · license #735014
 
 
 
@@ -60,4 +60,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #957531 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=957531). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #957531 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=957531). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

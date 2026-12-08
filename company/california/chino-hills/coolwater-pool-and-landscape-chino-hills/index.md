@@ -1,6 +1,6 @@
 # Coolwater Pool and Landscape | Pool Contractor in Chino Hills, CA | License #756473
 
-> CSLB license record for Coolwater Pool and Landscape, Chino Hills: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Coolwater Pool and Landscape, Chino Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/chino-hills/coolwater-pool-and-landscape-chino-hills/
 
@@ -10,15 +10,15 @@ Source: https://capoolbuilders.com/company/california/chino-hills/coolwater-pool
 
 Pool contractor in Chino Hills, San Bernardino County · CSLB license #756473 Active
 
-License renewal is due December 31, 2026.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| November 23, 1998 (27 years)  
-License expires| December 31, 2026  
+First licensed| November 23, 1998 (28 years)  
+License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 1, 2027  
 Phone on file| (714) 709-9559  
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #756473 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=756473). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #756473 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=756473). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

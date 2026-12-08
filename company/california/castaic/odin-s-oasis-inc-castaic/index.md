@@ -1,6 +1,6 @@
 # Odin's Oasis Inc | Pool Contractor in Castaic, CA | License #1083694
 
-> CSLB license record for Odin's Oasis Inc, Castaic: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Odin's Oasis Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/castaic/odin-s-oasis-inc-castaic/
 
@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-10 Electrical, C-36 Plumbing, C-53 Swimming Pool  
-First licensed| November 12, 2021 (4 years)  
+First licensed| November 12, 2021 (5 years)  
 License expires| November 30, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  
@@ -25,7 +25,8 @@ Phone on file| (661) 383-9314
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Timothy Robert Melville** : Qualifier (RMO) (C-10 Electrical); Qualifier (RMO) (C-36 Plumbing); Qualifier (RMO) (C-53 Swimming Pool)
+  * **Timothy Robert JR Melville** : Officer
 
 
 
@@ -58,4 +59,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1083694 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083694). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1083694 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1083694). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

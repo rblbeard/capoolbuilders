@@ -1,6 +1,6 @@
 # Aquawolf Pools | Pool Contractor in Norco, CA | License #1123195
 
-> CSLB license record for Aquawolf Pools, Norco: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aquawolf Pools, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/norco/aquawolf-pools-norco/
 
@@ -29,14 +29,14 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Anthony Rudy Garcia** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
 
 
 
 ## Other pool builders in Norco
 
   * [Orange County Pools Inc](https://capoolbuilders.com/company/california/norco/orange-county-pools-inc-norco/) · license #839719
-  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414 · suspended
+  * [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/) · license #800414
   * [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/) · license #1087262
   * [Rumac Engineering & Designs](https://capoolbuilders.com/company/california/norco/rumac-engineering-designs-norco/) · license #948509 · suspended
 
@@ -62,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1123195 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123195). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1123195 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1123195). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

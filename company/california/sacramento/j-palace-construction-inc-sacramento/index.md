@@ -1,6 +1,6 @@
 # J Palace Construction Inc | Pool Contractor in Sacramento, CA | License #980004
 
-> CSLB license record for J Palace Construction Inc, Sacramento: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J Palace Construction Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/sacramento/j-palace-construction-inc-sacramento/
 
@@ -20,7 +20,7 @@ Licenses held| B General Building, C-53 Swimming Pool
 First licensed| January 9, 2013 (13 years)  
 License expires| January 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
-Workers' comp| Workers' Compensation Insurance, Carolina Casualty Insurance Company, through November 19, 2026  
+Workers' comp| Workers' Compensation Insurance, Carolina Casualty Insurance Company, through November 19, 2027  
 Phone on file| (916) 201-5852  
 Online reviews| [Read this business's Google reviews](https://www.google.com/maps/place/?q=place_id:ChIJMyvoeAjHmoARztJwQVPYlFg)  
 Google listing matched to this license by the same name and city; check that it is the same company. We don't rate builders.  
@@ -54,8 +54,8 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
   * [JC&J Pools LLC](https://capoolbuilders.com/company/california/sacramento/jc-j-pools-llc-sacramento/) · license #1125964
   * [Legacy Pool & Spa Repair](https://capoolbuilders.com/company/california/sacramento/legacy-pool-spa-repair-sacramento/) · license #1087743
+  * [New Generation - Pool Construction & Pool Remodeling](https://capoolbuilders.com/company/california/sacramento/new-generation-pool-construction-pool-remodeling-sacramento/) · license #814159
   * [Pato Steel Pools Construction Inc](https://capoolbuilders.com/company/california/sacramento/pato-steel-pools-construction-inc-sacramento/) · license #1092435
-  * [Proscapes Design Pool Landscape](https://capoolbuilders.com/company/california/sacramento/proscapes-design-pool-landscape-sacramento/) · license #852590
 
 
 
@@ -79,4 +79,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #980004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=980004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #980004 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=980004). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

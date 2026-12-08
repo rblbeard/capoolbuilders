@@ -1,6 +1,6 @@
 # Next World Pools & Landscapes | Pool Contractor in National City, CA | License #828519
 
-> CSLB license record for Next World Pools & Landscapes, National City: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Next World Pools & Landscapes, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/national-city/next-world-pools-landscapes-national-city/
 
@@ -8,11 +8,7 @@ Source: https://capoolbuilders.com/company/california/national-city/next-world-p
 
 # Next World Pools & Landscapes
 
-Pool contractor in National City, San Diego County · CSLB license #828519 Suspended
-
-License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
-
-Contractor's bond cancelled September 30, 2026.
+Pool contractor in National City, San Diego County · CSLB license #828519 Active
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
 
@@ -62,4 +58,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #828519 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=828519). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #828519 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=828519). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

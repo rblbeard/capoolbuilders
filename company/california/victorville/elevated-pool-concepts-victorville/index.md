@@ -1,6 +1,6 @@
 # Elevated Pool Concepts | Pool Contractor in Victorville, CA | License #1094567
 
-> CSLB license record for Elevated Pool Concepts, Victorville: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Elevated Pool Concepts, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/victorville/elevated-pool-concepts-victorville/
 
@@ -29,7 +29,8 @@ Google listing matched to this license by the same phone number; check that it i
   
 ## People on the license
 
-  * Not in this data set. The CSLB license page lists the qualifier and officers.
+  * **Jose Roland Duran** : Qualifier (RMO), CEO/President (C-53 Swimming Pool)
+  * **Cristal Duran** : Officer
 
 
 
@@ -52,7 +53,7 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 
 ## Other pool builders in Victorville
 
-  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611 · suspended
+  * [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/) · license #1056611
   * [Rivas Curb 4 Less Landscaping](https://capoolbuilders.com/company/california/victorville/rivas-curb-4-less-landscaping-victorville/) · license #1018564
   * [S B C Pool](https://capoolbuilders.com/company/california/victorville/s-b-c-pool-victorville/) · license #933027
   * [W & W Pool & Spas Inc](https://capoolbuilders.com/company/california/victorville/w-w-pool-spas-inc-victorville/) · license #1036943
@@ -79,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1094567 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1094567). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1094567 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1094567). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

@@ -1,6 +1,6 @@
 # M J_the Pool Guy | Pool Contractor in La Mirada, CA | License #1023178
 
-> CSLB license record for M J_the Pool Guy, La Mirada: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for M J_the Pool Guy, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/la-mirada/m-j-the-pool-guy-la-mirada/
 
@@ -36,6 +36,7 @@ Phone on file| (562) 334-5597
 ## Other pool builders in La Mirada
 
   * [Modul Inc](https://capoolbuilders.com/company/california/la-mirada/modul-inc-la-mirada/) · license #1149959
+  * [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/la-mirada/pacific-breeze-building-solutions-inc-la-mirada/) · license #1019675
   * [A To Z Pools](https://capoolbuilders.com/company/california/la-mirada/a-to-z-pools-la-mirada/) · license #1067185
   * [Fonseca Pool Builders](https://capoolbuilders.com/company/california/la-mirada/fonseca-pool-builders-la-mirada/) · license #916008
 
@@ -61,4 +62,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #1023178 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023178). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #1023178 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1023178). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

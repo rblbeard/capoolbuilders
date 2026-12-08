@@ -1,6 +1,6 @@
 # F M Pool Construction Inc | Pool Contractor in Jurupa Valley, CA | License #873721
 
-> CSLB license record for F M Pool Construction Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for F M Pool Construction Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/jurupa-valley/f-m-pool-construction-inc-jurupa-valley/
 
@@ -82,4 +82,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #873721 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=873721). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #873721 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=873721). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

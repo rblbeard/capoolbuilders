@@ -1,6 +1,6 @@
 # Aqua Creations | Pool Contractor in Ventura, CA | License #640625
 
-> CSLB license record for Aqua Creations, Ventura: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Aqua Creations, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/ventura/aqua-creations-ventura/
 
@@ -54,9 +54,9 @@ Read from the builder's own website on November 9, 2026. A service listed here m
 ## Other pool builders in Ventura
 
   * [Azure Kai Pools Inc](https://capoolbuilders.com/company/california/ventura/azure-kai-pools-inc-ventura/) · license #405468
+  * [California Pools](https://capoolbuilders.com/company/california/ventura/california-pools-ventura/) · license #1097674
   * [Coastal Pools and Spas](https://capoolbuilders.com/company/california/ventura/coastal-pools-and-spas-ventura/) · license #544542
   * [Epik Masonry & Concrete Inc](https://capoolbuilders.com/company/california/ventura/epik-masonry-concrete-inc-ventura/) · license #948281
-  * [Giles Pool & Spa Inc](https://capoolbuilders.com/company/california/ventura/giles-pool-spa-inc-ventura/) · license #1001658
 
 
 
@@ -80,4 +80,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #640625 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=640625). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #640625 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=640625). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

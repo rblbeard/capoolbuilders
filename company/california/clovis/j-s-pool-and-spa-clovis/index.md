@@ -1,6 +1,6 @@
 # J & S Pool and Spa | Pool Contractor in Clovis, CA | License #846013
 
-> CSLB license record for J & S Pool and Spa, Clovis: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for J & S Pool and Spa, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/clovis/j-s-pool-and-spa-clovis/
 
@@ -78,4 +78,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #846013 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=846013). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #846013 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=846013). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).

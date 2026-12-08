@@ -1,6 +1,6 @@
 # Art's Pool Plastering & Remodeling Inc | Pool Contractor in Pico Rivera, CA | License #906751
 
-> CSLB license record for Art's Pool Plastering & Remodeling Inc, Pico Rivera: status, classifications, bond and workers' comp, as of November 6, 2026.
+> CSLB license record for Art's Pool Plastering & Remodeling Inc, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 
 Source: https://capoolbuilders.com/company/california/pico-rivera/art-s-pool-plastering-remodeling-inc-pico-rivera/
 
@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| November 19, 2007 (18 years)  
+First licensed| November 19, 2007 (19 years)  
 License expires| June 30, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Amtrust Insurance Company, through June 22, 2027  
@@ -35,7 +35,7 @@ Google listing matched to this license by the same phone number; check that it i
 
 ## Other pool builders in Pico Rivera
 
-  * [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/) · license #990127
+  * [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/) · license #990127 · suspended
   * [L E O S Pool Plasters Inc](https://capoolbuilders.com/company/california/pico-rivera/l-e-o-s-pool-plasters-inc-pico-rivera/) · license #1161199
   * [Pools By Franco](https://capoolbuilders.com/company/california/pico-rivera/pools-by-franco-pico-rivera/) · license #953577
 
@@ -61,4 +61,4 @@ Before you sign: confirm the license is active on that day, that the business na
 
 
 
-Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of November 6, 2026. Status can change at any time: [check license #906751 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=906751). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
+Source: Contractors State License Board, Statewide Public Database Files (License Master and Personnel), as of December 8, 2026. Status can change at any time: [check license #906751 live at CSLB](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=906751). Something wrong on this page? [Request a correction](https://capoolbuilders.com/corrections/).
