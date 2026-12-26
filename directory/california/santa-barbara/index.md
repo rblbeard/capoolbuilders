@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/santa-barbara/
 
 25 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Barbara (Santa Barbara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 20 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 11 of these builders: 1 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 20 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 11 of these builders: 1 mentions gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -60,7 +60,7 @@ Phone on file: (805) 705-5759
 
 License #797029 · A, B, C-27, C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [davidchaseconstruction.com](http://www.davidchaseconstruction.com/) · Phone on file: (805) 451-1461
 
@@ -118,7 +118,7 @@ Phone on file: (805) 451-2169
 
 License #933765 · C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [perfectpoolsinc.com](https://www.perfectpoolsinc.com/) · Phone on file: (805) 896-6886
 
@@ -126,7 +126,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #1076958 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [pureaquaticsolutions.com](https://pureaquaticsolutions.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=883171233502476391) · Phone on file: (805) 448-3288
 
@@ -148,7 +148,7 @@ Contractor's bond cancelled December 30, 2004.
 
 License #973190 · C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [santabarbarapoolservice.com](https://www.santabarbarapoolservice.com/) · Phone on file: (805) 252-3983
 
@@ -156,7 +156,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #1129965 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [santabarbarapoolsca.com](https://www.santabarbarapoolsca.com/?utm_source=gbp&utm_medium=organic) · Phone on file: (631) 276-1783
 
@@ -184,7 +184,7 @@ Phone on file: (805) 895-3350
 
 License #342321 · C-53 · licensed since 1977 · Corporation
 
-Its website mentions: remodels and replastering, spas and hot tubs, mentions a warranty.
+Its website mentions: remodels and replastering, spas and hot tubs, a warranty.
 
 [sbvillagepoolsupply.com](http://www.sbvillagepoolsupply.com/) · Phone on file: (805) 963-4747
 

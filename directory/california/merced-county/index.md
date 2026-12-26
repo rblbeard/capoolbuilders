@@ -54,7 +54,7 @@ Phone on file: (209) 648-4328
 
 License #960151 · C-53, D-35 · licensed since 2011 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [sunsetpoolpros.com](http://www.sunsetpoolpros.com/) · Phone on file: (209) 286-7665
 
@@ -67,7 +67,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #826612 · C-53, D-35 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [mercedpools.com](http://www.mercedpools.com/) · Phone on file: (209) 384-7425
 

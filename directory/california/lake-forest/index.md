@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lake-forest/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Forest (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Lake Forest at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 10 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 1 mention gunite or shotcrete pools, 1 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Lake Forest at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 10 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -42,7 +42,7 @@ License #831942 · C-10, C-53, D-35 · licensed since 2004 · Sole Owner
 
 License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, a warranty, commercial pool work.
 
 [likenuconcrete.com](https://www.likenuconcrete.com/) · Phone on file: (949) 333-4230
 
@@ -78,7 +78,7 @@ Its website mentions: water and fire features.
 
 License #904326 · C-8, C-27, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [reidconcrete.com](http://reidconcrete.com/) · Phone on file: (949) 350-8033
 
@@ -86,7 +86,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #990474 · C-53, D-35 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment, offers financing.
+Its website mentions: new pools, repairs and equipment, financing.
 
 [southocpools.com](https://southocpools.com/) · Phone on file: (949) 243-4312
 

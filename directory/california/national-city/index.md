@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/national-city/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in National City (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**National City at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing, 3 mention commercial pool work.
+**National City at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 3 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1023407 · C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [catalinapoolsinc.com](https://catalinapoolsinc.com/) · Phone on file: (619) 821-2086
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1026427 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [estradaspools.com](https://estradaspools.com/?utm_campaign=gmb) · Phone on file: (619) 964-1540
 
@@ -42,7 +42,7 @@ Its website mentions: repairs and equipment.
 
 License #932235 · C-53 · licensed since 2009 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [bellamysignaturepools.com](https://www.bellamysignaturepools.com/) · Phone on file: (619) 439-9033
 
@@ -52,7 +52,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1118545 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, commercial pool work.
 
 [lajollapools.com](https://www.lajollapools.com/) · Phone on file: (858) 483-4500
 

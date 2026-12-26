@@ -36,7 +36,7 @@ Phone on file: (858) 922-6113
 
 License #1008415 · C-53 · licensed since 2015 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, a warranty.
 
 [mv-dream-pools.com](https://mv-dream-pools.com/) · Phone on file: (858) 382-8982
 
@@ -44,7 +44,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1130773 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [portfoliopools.com](https://www.portfoliopools.com/) · Phone on file: (858) 722-5572
 

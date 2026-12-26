@@ -37,7 +37,7 @@ Phone on file: (707) 357-4150
 
 License #1067285 · C-53 · licensed since 2020 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [aquaticsconnect.com](https://www.aquaticsconnect.com/ukiah/services-vendors/aqua-pool-co-pool-spa) · Phone on file: (707) 463-3999
 

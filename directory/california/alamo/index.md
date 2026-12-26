@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #389928 · C-27, C-53 · licensed since 1980 · Corporation
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [creativenvironments.com](http://creativenvironments.com/) · Phone on file: (925) 765-1368
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, water and fire features.
 
 License #1130951 · C-53 · licensed since 2024 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [quicksolutionpools.com](http://quicksolutionpools.com/) · Phone on file: (925) 316-9402
 

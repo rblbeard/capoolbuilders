@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/campbell/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Campbell (Santa Clara County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Campbell at a glance.** 5 of 6 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 5 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention spas and hot tubs.
+**Campbell at a glance.** 5 of 6 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 5 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 

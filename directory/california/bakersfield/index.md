@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/bakersfield/
 
 59 contractors with a CSLB C-53 Swimming Pool license list a business address in Bakersfield (Kern County). 4 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Bakersfield at a glance.** 37 of 59 carry workers' compensation insurance; the other 22 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 40 for ten years or more, and 4 for less than two. 17 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 18 of these builders: 6 mention gunite or shotcrete pools, 1 mention fiberglass pools, 13 mention remodels and replastering, 7 mention spas and hot tubs, 13 mention offers financing, 1 mention commercial pool work.
+**Bakersfield at a glance.** 37 of 59 carry workers' compensation insurance; the other 22 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 40 for ten years or more, and 4 for less than two. 17 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 18 of these builders: 6 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 13 mention remodels and replastering, 7 mention spas and hot tubs, 13 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (661) 391-9800
 
 License #491122 · B, C-8, C-53, D-06 · licensed since 1986 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [alohapoolsbakersfield.com](http://alohapoolsbakersfield.com/) · Phone on file: (661) 397-9689
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1033382 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [americanpoolandspas.com](https://www.americanpoolandspas.com/) · Phone on file: (661) 345-1272
 
@@ -40,7 +40,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #952455 · C-53 · licensed since 2010 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [andespools.com](https://www.andespools.com/) · Phone on file: (661) 203-7549
 
@@ -66,7 +66,7 @@ Phone on file: (661) 577-6948
 
 License #936175 · C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, repairs and equipment, commercial pool work.
+Its website mentions: new pools, spas and hot tubs, repairs and equipment, commercial pool work.
 
 [atlaspoolcare.com](https://atlaspoolcare.com/) · Phone on file: (661) 587-3573
 
@@ -86,7 +86,7 @@ Phone on file: (661) 588-9411
 
 License #350767 · C-53 · licensed since 1978 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, a warranty.
 
 [bakersfieldpoolplastering.com](https://www.bakersfieldpoolplastering.com/) · Phone on file: (661) 588-1688
 
@@ -100,7 +100,7 @@ Phone on file: (661) 979-0026
 
 License #857381 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [bakersfieldpoolsupply.com](http://bakersfieldpoolsupply.com/) · Phone on file: (661) 978-7665
 
@@ -114,7 +114,7 @@ Phone on file: (661) 903-2040
 
 License #1068690 · B, C-8, C-53, D-06 · licensed since 2020 · Partnership
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing.
 
 [bluediamondpoolsandspas.com](http://www.bluediamondpoolsandspas.com/) · Phone on file: (661) 330-3284
 
@@ -148,7 +148,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #295378 · C-53 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, water and fire features, financing, a warranty.
 
 [crystalpoolsbakersfield.com](http://crystalpoolsbakersfield.com/) · Phone on file: (661) 374-4912
 
@@ -192,7 +192,7 @@ Phone on file: (661) 978-1084
 
 License #871523 · C-8, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [greecianpools.com](http://www.greecianpools.com/) · Phone on file: (661) 832-0991
 
@@ -218,7 +218,7 @@ Phone on file: (661) 864-1701
 
 License #1077641 · C-12, C-53, D-06 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [kalicustompools.com](https://www.kalicustompools.com/) · Phone on file: (661) 808-7982
 
@@ -226,7 +226,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1141894 · C-35, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing, a warranty.
 
 [kerncountypoolplastering.com](http://www.kerncountypoolplastering.com/) · Phone on file: (661) 637-3900
 
@@ -240,7 +240,7 @@ Phone on file: (661) 979-6436
 
 License #990026 · C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [kernpools.com](http://www.kernpools.com/) · Phone on file: (661) 979-0882
 
@@ -260,7 +260,7 @@ Phone on file: (661) 342-1660
 
 License #1105985 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [masterpoolsplastering.com](http://www.masterpoolsplastering.com/) · Phone on file: (559) 930-6901
 
@@ -288,7 +288,7 @@ License suspended: the LLC's required liability insurance lapsed. A suspended co
 
 License #525512 · C-27, C-53, D03 · licensed since 1988 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [monjilandscape.com](https://www.monjilandscape.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) · Phone on file: (661) 588-8067
 
@@ -314,7 +314,7 @@ Phone on file: (661) 588-7850
 
 License #767549 · C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [paradisepoolsbakersfield.com](https://paradisepoolsbakersfield.com/) · Phone on file: (661) 599-6404
 
@@ -322,7 +322,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1007752 · C-53, D-35 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [pooltekcorp.com](https://www.pooltekcorp.com/) · Phone on file: (661) 817-7909
 
@@ -354,7 +354,7 @@ Phone on file: (661) 859-1700
 
 License #1126122 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty.
 
 [bakersfieldpoolpros.com](https://bakersfieldpoolpros.com/) · Phone on file: (661) 302-5603
 
@@ -394,7 +394,7 @@ Phone on file: (661) 662-9004
 
 License #957654 · C-27, C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [wclandscapesinc.com](http://www.wclandscapesinc.com/) · Phone on file: (661) 490-6952
 

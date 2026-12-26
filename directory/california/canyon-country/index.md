@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/canyon-country/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Canyon Country (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Canyon Country at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 6 for ten years or more, and 4 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention commercial pool work.
+**Canyon Country at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 6 for ten years or more, and 4 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #740182 · C-36, C-53, D64 · licensed since 1997 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [ap1leakdetection.net](http://www.ap1leakdetection.net/) · Phone on file: (818) 675-2135
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #924191 · B, C-10, C-20, C-27, C-29, C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [bluejayconstruct.com](http://www.bluejayconstruct.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=12538234444685746780) · Phone on file: (661) 298-0568
 

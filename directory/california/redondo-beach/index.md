@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/redondo-beach/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Redondo Beach (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Redondo Beach at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention commercial pool work.
+**Redondo Beach at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions fiberglass pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Its website mentions: fiberglass pools, remodels and replastering, commercial po
 
 License #877737 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features.
+Its website mentions: new pools, spas and hot tubs, water and fire features.
 
 [dynamicpoolandspa.com](http://dynamicpoolandspa.com/) · Phone on file: (310) 379-1950
 
@@ -46,7 +46,7 @@ Phone on file: (310) 328-5508
 
 License #850090 · C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [socalpools.net](http://www.socalpools.net/) · Phone on file: (424) 241-6667
 

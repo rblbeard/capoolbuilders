@@ -36,7 +36,7 @@ Phone on file: (661) 312-8532
 
 License #1105559 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [jmpoolconstruction.com](http://jmpoolconstruction.com/) · Phone on file: (661) 904-4060
 
@@ -50,7 +50,7 @@ Phone on file: (805) 490-1888
 
 License #866151 · C-35, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: remodels and replastering, mentions a warranty.
+Its website mentions: remodels and replastering, a warranty.
 
 [rainbowpoolplaster.com](https://rainbowpoolplaster.com/) · Phone on file: (818) 890-3249
 

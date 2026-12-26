@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lake-elsinore/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Elsinore (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lake Elsinore at a glance.** 7 of 14 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 8 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention offers financing.
+**Lake Elsinore at a glance.** 7 of 14 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 8 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (951) 830-0257
 
 License #668826 · C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, offers financing, mentions a warranty.
+Its website mentions: new pools, financing, a warranty.
 
 [alohaleisurecompany.com](https://www.alohaleisurecompany.com/) · Phone on file: (951) 674-3320
 
@@ -38,7 +38,7 @@ Its website mentions: builds new pools, offers financing, mentions a warranty.
 
 License #951026 · C-27, C-53 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [bellapiedras.com](http://bellapiedras.com/) · Phone on file: (951) 245-5900
 
@@ -64,7 +64,7 @@ Phone on file: (619) 755-8733
 
 License #1061887 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [liquidrenovationsca.com](https://liquidrenovationsca.com/) · Phone on file: (951) 805-5241
 

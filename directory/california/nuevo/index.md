@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1105262 · C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [innopools.com](http://innopools.com/) · Phone on file: (951) 992-8405
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/encinitas/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Encinitas (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Encinitas at a glance.** 7 of 13 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
+**Encinitas at a glance.** 7 of 13 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (949) 945-8362
 
 License #1088075 · B, C-53, D-35 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [delranchopools.com](http://www.delranchopools.com/) · Phone on file: (760) 753-6369
 
@@ -68,7 +68,7 @@ Its website mentions: spas and hot tubs, decks, hardscape and outdoor kitchens, 
 
 License #1081112 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [lerichepoolandspa.com](http://lerichepoolandspa.com/) · Phone on file: (916) 220-2175
 

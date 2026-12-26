@@ -62,7 +62,7 @@ Phone on file: (540) 295-4417
 
 License #1044957 · C-27, C-53 · licensed since 2018 · Limited Liability
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [sxspools.com](http://www.sxspools.com/) · Phone on file: (949) 910-6125
 

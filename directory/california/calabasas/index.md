@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/calabasas/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Calabasas (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Calabasas at a glance.** 4 of 8 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 36 years; 6 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention spas and hot tubs.
+**Calabasas at a glance.** 4 of 8 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 36 years; 6 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mentions spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1111515 · A, B, C-29, C-47, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [alohacoinc.com](https://alohacoinc.com/) · Phone on file: (323) 302-1119
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #697943 · B, C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features.
 
 [coastalaquaticcreations.com](https://www.coastalaquaticcreations.com/) · Phone on file: (310) 393-3831
 

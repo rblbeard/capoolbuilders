@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/temecula/
 
 33 contractors with a CSLB C-53 Swimming Pool license list a business address in Temecula (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Temecula at a glance.** 13 of 33 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 19 for ten years or more, and 4 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 16 of these builders: 3 mention gunite or shotcrete pools, 9 mention remodels and replastering, 4 mention spas and hot tubs, 6 mention offers financing, 4 mention commercial pool work.
+**Temecula at a glance.** 13 of 33 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 19 for ten years or more, and 4 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 16 of these builders: 3 mention gunite or shotcrete pools, 9 mention remodels and replastering, 4 mention spas and hot tubs, 6 mention financing, 4 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -42,7 +42,7 @@ Phone on file: (914) 454-0549
 
 License #309436 · C-53 · licensed since 1975 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [bellavistapools.com](http://www.bellavistapools.com/) · Phone on file: (949) 751-8873
 
@@ -50,7 +50,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #1090306 · C-53 · licensed since 2022 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [bluehaven.com](https://www.bluehaven.com/temecula-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=swriverside) · Phone on file: (951) 400-5494
 
@@ -90,7 +90,7 @@ Phone on file: (760) 420-8938
 
 License #979766 · B, C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [elementpoolsandspas.com](https://www.elementpoolsandspas.com/temecula-ca?utm_source=google&utm_medium=gbp) · Phone on file: (951) 719-3772
 
@@ -112,7 +112,7 @@ Phone on file: (951) 677-9494
 
 License #891370 · C-53, D-35 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [infinitypoolandspa.com](http://www.infinitypoolandspa.com/) · Phone on file: (714) 262-9164
 
@@ -126,7 +126,7 @@ License #790301 · C-53 · licensed since 2001 · Corporation
 
 License #932872 · C-53 · licensed since 2009 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [jmuneekpools.com](http://jmuneekpools.com/) · Phone on file: (951) 310-0393
 
@@ -158,7 +158,7 @@ Phone on file: (951) 764-4046
 
 License #1048023 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [pacificclear.com](https://pacificclear.com/) · Phone on file: (951) 290-1548
 
@@ -166,7 +166,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1131791 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [pacificpoolsspa.com](https://pacificpoolsspa.com/) · Phone on file: (951) 795-6059
 
@@ -182,7 +182,7 @@ Its website mentions: gunite or shotcrete pools, water and fire features.
 
 License #1154060 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [paradinedesign.com](https://paradinedesign.com/) · Phone on file: (619) 569-4638
 
@@ -232,7 +232,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #987517 · B, C-8, C-27, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [ssdynastyinc.com](https://ssdynastyinc.com/) · Phone on file: (951) 514-8616
 

@@ -36,7 +36,7 @@ Phone on file: (909) 643-9347
 
 License #568991 · A, B, C-10, C-27, C-29, C-53 · licensed since 1989 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [larapools.com](http://www.larapools.com/) · Phone on file: (909) 957-5229
 

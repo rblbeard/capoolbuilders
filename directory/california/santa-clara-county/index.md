@@ -49,7 +49,7 @@ Phone on file: (408) 262-0541
 
 License #877235 · A, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: repairs and equipment, mentions a warranty.
+Its website mentions: repairs and equipment, a warranty.
 
 [cleanwater1.com](http://www.cleanwater1.com/) · Phone on file: (408) 370-6540
 
@@ -73,7 +73,7 @@ Phone on file: (408) 858-9910
 
 License #690545 · C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, a warranty.
 
 [blue-waterpools.com](http://www.blue-waterpools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) · Phone on file: (650) 864-9000
 

@@ -24,7 +24,7 @@ Phone on file: (714) 624-0594
 
 License #473735 · C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [sunsetpoolsandspas.com](https://sunsetpoolsandspas.com/) · Phone on file: (714) 538-4398
 

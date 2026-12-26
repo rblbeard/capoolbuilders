@@ -57,7 +57,7 @@ Phone on file: (805) 722-8210
 
 License #840618 · B, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, mentions a warranty.
+Its website mentions: new pools, spas and hot tubs, water and fire features, a warranty.
 
 [dakaripools.com](http://dakaripools.com/) · Phone on file: (805) 886-9454
 
@@ -104,7 +104,7 @@ Phone on file: (805) 895-3498
 
 License #1053788 · C-53, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, mentions a warranty.
+Its website mentions: new pools, a warranty.
 
 [turnerpools.com](https://www.turnerpools.com/) · Phone on file: (805) 453-1205
 

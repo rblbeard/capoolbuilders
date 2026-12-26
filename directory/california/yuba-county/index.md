@@ -32,7 +32,7 @@ Phone on file: (530) 682-3472
 
 License #1010363 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [westernpoolsinc.com](http://westernpoolsinc.com/) · Phone on file: (530) 632-4895
 

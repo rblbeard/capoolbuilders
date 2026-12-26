@@ -49,7 +49,7 @@ Phone on file: (530) 878-2399
 
 License #636145 · B, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [trademarkpools.com](http://www.trademarkpools.com/) · Phone on file: (916) 479-3091
 
@@ -62,7 +62,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #558555 · B, C-29, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sundance-pools.com](http://www.sundance-pools.com/) · Phone on file: (916) 882-1303
 
@@ -81,7 +81,7 @@ Phone on file: (916) 797-3000
 
 License #633803 · C-53, D-35 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing.
 
 [sunfarepools.com](http://www.sunfarepools.com/) · Phone on file: (916) 344-1084
 
@@ -94,7 +94,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #585004 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [jimchandlerpools.com](https://jimchandlerpools.com/) · Phone on file: (916) 624-5296
 
@@ -102,7 +102,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #871876 · B, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [norcalpoolproductions.com](https://www.norcalpoolproductions.com/) · Phone on file: (916) 812-5353
 

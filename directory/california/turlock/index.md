@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/turlock/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Turlock (Stanislaus County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Turlock at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Turlock at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Its website mentions: remodels and replastering, water and fire features, repair
 
 License #1134057 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [norcalpoolsinc.com](https://norcalpoolsinc.com/) · Phone on file: (209) 808-4947
 
@@ -52,7 +52,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #851706 · C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [pearsonpools.com](http://pearsonpools.com/) · Phone on file: (209) 632-6682
 

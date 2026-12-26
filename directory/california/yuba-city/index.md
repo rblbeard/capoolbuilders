@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1138015 · C-8, C-27, C-53 · licensed since 2025 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [asconcrete.org](https://www.asconcrete.org/) · Phone on file: (916) 822-7617
 
@@ -56,7 +56,7 @@ Phone on file: (530) 674-1412
 
 License #1026957 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [gordospoolplastering.squarespace.com](http://gordospoolplastering.squarespace.com/) · Phone on file: (916) 955-7402
 

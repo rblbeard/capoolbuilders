@@ -81,7 +81,7 @@ Phone on file: (925) 207-8810
 
 License #1148130 · C-27, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: mentions a warranty.
+Its website mentions: a warranty.
 
 [summitld.com](http://summitld.com/) · Phone on file: (925) 229-4779
 
@@ -94,7 +94,7 @@ Its website mentions: mentions a warranty.
 
 License #702845 · C-27, C-53 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [gardenlightslandscape.com](http://gardenlightslandscape.com/) · Phone on file: (925) 254-4797
 
@@ -107,7 +107,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #454213 · B, C-53, D-35 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [hawkinspools.com](https://hawkinspools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) · Phone on file: (925) 415-5243
 
@@ -126,7 +126,7 @@ Phone on file: (925) 382-6042
 
 License #1132541 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [tidewavepools.com](https://www.tidewavepools.com/) · Phone on file: (510) 990-1808
 
@@ -141,7 +141,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1096971 · B, C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [elitepoolsbayarea.com](https://www.elitepoolsbayarea.com/) · Phone on file: (925) 446-1242
 

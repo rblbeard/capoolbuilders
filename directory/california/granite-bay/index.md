@@ -36,7 +36,7 @@ Phone on file: (916) 223-0421
 
 License #1131871 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [synergy-pools.com](https://www.synergy-pools.com/) · Phone on file: (530) 350-9024
 
@@ -44,7 +44,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #426577 · B, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, a warranty.
 
 [ubuilditswimmingpools.com](http://ubuilditswimmingpools.com/) · Phone on file: (916) 789-1376
 

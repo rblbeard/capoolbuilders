@@ -30,7 +30,7 @@ Phone on file: (714) 329-3637
 
 License #1072732 · C-53 · licensed since 2021 · Partnership
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [california-poolman.com](https://www.california-poolman.com/) · Phone on file: (562) 383-8889
 

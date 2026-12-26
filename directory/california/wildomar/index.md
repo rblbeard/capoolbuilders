@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/wildomar/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Wildomar (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Wildomar at a glance.** 0 of 6 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
+**Wildomar at a glance.** 0 of 6 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #426476 · B, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [20thcenturypools.com](http://20thcenturypools.com/) · Phone on file: (951) 757-2347
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #899938 · B, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [allfamilypools.com](https://allfamilypools.com/) · Phone on file: (951) 392-6521
 
@@ -42,7 +42,7 @@ License suspended: a claim was paid from the bond and not repaid. A suspended co
 
 License #1148891 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [integritypoolcareca.com](http://integritypoolcareca.com/) · Phone on file: (951) 444-7150
 

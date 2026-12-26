@@ -26,7 +26,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #958067 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [hansenwaterscapes.com](https://hansenwaterscapes.com/about-us) · Phone on file: (805) 603-0269
 

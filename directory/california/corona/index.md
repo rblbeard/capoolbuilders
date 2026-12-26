@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/corona/
 
 30 contractors with a CSLB C-53 Swimming Pool license list a business address in Corona (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Corona at a glance.** 20 of 30 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 16 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Corona at a glance.** 20 of 30 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 16 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 4 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Its website mentions: remodels and replastering, water and fire features, repair
 
 License #963719 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
 
 [aquaticsocal.com](http://www.aquaticsocal.com/) · Phone on file: (951) 454-9405
 
@@ -46,7 +46,7 @@ Phone on file: (951) 475-0120
 
 License #854574 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [aquascapesinc.com](http://www.aquascapesinc.com/) · Phone on file: (951) 735-5515
 
@@ -54,7 +54,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1108765 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [baymardesign.com](https://www.baymardesign.com/) · Phone on file: (951) 901-3014
 
@@ -74,7 +74,7 @@ Phone on file: (949) 371-4346
 
 License #1044680 · A, C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [dreamscapedg.com](https://dreamscapedg.com/) · Phone on file: (951) 281-7360
 
@@ -140,7 +140,7 @@ Phone on file: (714) 805-1638
 
 License #990170 · C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [palazzo-pools.com](http://www.palazzo-pools.com/) · Phone on file: (714) 331-9575
 
@@ -154,7 +154,7 @@ Phone on file: (949) 629-4841
 
 License #733737 · B, C-53, D-35 · licensed since 1997 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [coronapoolguy.com](http://www.coronapoolguy.com/) · Phone on file: (951) 817-9437
 
@@ -174,7 +174,7 @@ Phone on file: (951) 847-1706
 
 License #1055874 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [rancheropools.com](https://rancheropools.com/) · Phone on file: (909) 964-8125
 
@@ -182,7 +182,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #785277 · C-27, C-53 · licensed since 2000 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [rockofagespools.com](https://www.rockofagespools.com/) · Phone on file: (951) 340-0416
 

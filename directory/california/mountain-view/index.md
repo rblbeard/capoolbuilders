@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/mountain-view/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Mountain View (Santa Clara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Mountain View at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 1 mention fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention commercial pool work.
+**Mountain View at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1046571 · B, C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [bayscenery.com](https://bayscenery.com/) · Phone on file: (408) 768-6449
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #806797 · C-53 · licensed since 2002 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, repairs and equipment, commercial pool work.
 
 [cervantespool.com](http://www.cervantespool.com/) · Phone on file: (650) 965-7946
 

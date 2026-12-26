@@ -53,7 +53,7 @@ Phone on file: (916) 339-7008
 
 License #940786 · C-53, D-35 · licensed since 2009 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [aquasource.com](http://www.aquasource.com/) · Phone on file: (209) 745-6401
 
@@ -72,7 +72,7 @@ Phone on file: (209) 251-8172
 
 License #581822 · B, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [majesticbuilders-ca.com](http://www.majesticbuilders-ca.com/) · Phone on file: (916) 257-5224
 
@@ -91,7 +91,7 @@ Phone on file: (916) 601-8600
 
 License #1101004 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [modernpools.online](http://www.modernpools.online/) · Phone on file: (916) 892-7267
 
@@ -104,7 +104,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1117656 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [customskillfulpools.com](https://customskillfulpools.com/) · Phone on file: (916) 634-3699
 

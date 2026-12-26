@@ -36,7 +36,7 @@ Phone on file: (831) 402-4802
 
 License #1079748 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, commercial pool work.
 
 [supremepoolsinc.com](http://supremepoolsinc.com/) · Phone on file: (831) 998-1779
 

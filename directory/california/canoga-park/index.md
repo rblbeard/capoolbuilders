@@ -24,7 +24,7 @@ Phone on file: (818) 963-8842
 
 License #1091988 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: mentions a warranty.
+Its website mentions: a warranty.
 
 [mycherrytree.com](https://mycherrytree.com/) · Phone on file: (818) 459-9555
 
@@ -32,7 +32,7 @@ Its website mentions: mentions a warranty.
 
 License #729376 · C-53, D-35 · licensed since 1996 · Sole Owner
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [swimming-pool-information.com](http://www.swimming-pool-information.com/) · Phone on file: (818) 345-7665
 

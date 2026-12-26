@@ -38,7 +38,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #763003 · B, C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [poolconceptsinc.com](http://poolconceptsinc.com/) · Phone on file: (909) 593-3377
 
@@ -46,7 +46,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #836351 · C-53, D-35 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [poolsystemsplus.com](https://poolsystemsplus.com/) · Phone on file: (951) 232-9902
 

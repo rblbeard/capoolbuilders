@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/hemet/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Hemet (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Hemet at a glance.** 4 of 10 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 3 mention remodels and replastering, 2 mention offers financing, 1 mention commercial pool work.
+**Hemet at a glance.** 4 of 10 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions fiberglass pools, 3 mention remodels and replastering, 2 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -54,7 +54,7 @@ Phone on file: (951) 292-1396
 
 License #955482 · C-53 · licensed since 2010 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing.
 
 [malibupoolsusa.com](https://malibupoolsusa.com/) · Phone on file: (951) 232-6451
 
@@ -62,7 +62,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1111983 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, offers financing, mentions a warranty.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, financing, a warranty.
 
 [qualityfiberglasspools.com](http://qualityfiberglasspools.com/) · Phone on file: (951) 926-6060
 

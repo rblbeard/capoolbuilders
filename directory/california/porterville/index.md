@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #887148 · C-8, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [blackdiamondpoolsandconcrete.com](http://www.blackdiamondpoolsandconcrete.com/) · Phone on file: (559) 789-7970
 

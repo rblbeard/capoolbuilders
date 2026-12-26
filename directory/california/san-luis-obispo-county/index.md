@@ -35,7 +35,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #480956 · C-27, C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [paradiseenvironments.com](http://www.paradiseenvironments.com/) · Phone on file: (805) 473-1181
 
@@ -124,7 +124,7 @@ CSLB record: a disciplinary bond is on this license since January 28, 2026 (CSLB
 
 License #1073966 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, financing, commercial pool work.
 
 [carecraftpools.com](https://carecraftpools.com/) · Phone on file: (805) 439-3040
 

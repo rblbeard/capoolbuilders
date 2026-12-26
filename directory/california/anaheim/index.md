@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/anaheim/
 
 29 contractors with a CSLB C-53 Swimming Pool license list a business address in Anaheim (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Anaheim at a glance.** 22 of 29 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 16 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 1 mention gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 5 mention offers financing, 4 mention commercial pool work.
+**Anaheim at a glance.** 22 of 29 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 16 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 1 mentions gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 5 mention financing, 4 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -36,7 +36,7 @@ Phone on file: (714) 388-4324
 
 License #956568 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [angelspoolsinc.com](https://angelspoolsinc.com/) · Phone on file: (714) 520-0004
 
@@ -44,7 +44,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #430347 · B, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [bayrichconstruction.com](http://bayrichconstruction.com/) · Phone on file: (714) 578-5760
 
@@ -70,7 +70,7 @@ Phone on file: (714) 655-4761
 
 License #1032591 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [galligarspoolsandspas.com](http://www.galligarspoolsandspas.com/) · Phone on file: (714) 227-1460
 
@@ -84,7 +84,7 @@ Phone on file: (714) 240-9607
 
 License #1085331 · C-27, C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features.
+Its website mentions: new pools, spas and hot tubs, water and fire features.
 
 [influenceoutdoors.com](https://influenceoutdoors.com/) · Phone on file: (949) 285-2471
 
@@ -130,7 +130,7 @@ Phone on file: (949) 633-1547
 
 License #1146158 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [oasisblupools.com](https://www.oasisblupools.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1141902289378932767) · Phone on file: (562) 217-8642
 
@@ -170,7 +170,7 @@ CSLB record: a disciplinary bond is on this license since May 4, 2026 (CSLB case
 
 License #1058518 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [pooleffectsinc.com](http://www.pooleffectsinc.com/) · Phone on file: (714) 406-8686
 
@@ -178,7 +178,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1077783 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [poolicons.com](https://poolicons.com/) · Phone on file: (949) 401-0051
 
@@ -198,7 +198,7 @@ Phone on file: (714) 630-1443
 
 License #976169 · C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [victorypoolsinc.com](https://www.victorypoolsinc.com/about) · Phone on file: (949) 501-1379
 

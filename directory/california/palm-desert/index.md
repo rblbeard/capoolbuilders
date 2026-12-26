@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/palm-desert/
 
 27 contractors with a CSLB C-53 Swimming Pool license list a business address in Palm Desert (Riverside County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palm Desert at a glance.** 18 of 27 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 22 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 3 mention gunite or shotcrete pools, 6 mention remodels and replastering, 5 mention spas and hot tubs, 3 mention offers financing, 2 mention commercial pool work.
+**Palm Desert at a glance.** 18 of 27 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 22 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 3 mention gunite or shotcrete pools, 6 mention remodels and replastering, 5 mention spas and hot tubs, 3 mention financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (760) 880-6606
 
 License #995620 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, commercial pool work.
 
 [anpoolsinc.com](http://anpoolsinc.com/) · Phone on file: (760) 340-2404
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #770913 · B, C-8, C-20, C-27, C-36, C-53 · licensed since 1999 · Sole Owner
 
-Its website mentions: repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: repairs and equipment, financing, a warranty.
 
 [coachellavalleywaterheaterrepair.com](https://www.coachellavalleywaterheaterrepair.com/) · Phone on file: (760) 660-7256
 
@@ -60,7 +60,7 @@ Phone on file: (760) 250-8897
 
 License #802919 · C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [azurepoolsandspas.com](http://www.azurepoolsandspas.com/) · Phone on file: (760) 322-7665
 
@@ -80,7 +80,7 @@ Phone on file: (760) 408-8737
 
 License #979450 · C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, a warranty.
 
 [californiapoolmasters.com](https://californiapoolmasters.com/) · Phone on file: (760) 275-9779
 
@@ -136,7 +136,7 @@ Phone on file: (760) 636-1037
 
 License #920450 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [jjbpools.com](http://www.jjbpools.com/) · Phone on file: (760) 322-1515
 
@@ -150,7 +150,7 @@ Phone on file: (760) 275-4647
 
 License #879317 · C-53, D-06 · licensed since 2006 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, a warranty.
 
 [monacoconcepts.com](https://monacoconcepts.com/) · Phone on file: (760) 772-0280
 
@@ -164,7 +164,7 @@ Phone on file: (760) 200-7066
 
 License #1153248 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, water and fire features, mentions a warranty.
+Its website mentions: new pools, water and fire features, a warranty.
 
 [pivotcustompools.com](https://pivotcustompools.com/) · Phone on file: (760) 606-5138
 
@@ -174,7 +174,7 @@ License suspended: an employee worker bond issue. A suspended contractor may not
 
 License #1101573 · C-53 · licensed since 2023 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
 
 [rb-pools.com](http://rb-pools.com/) · Phone on file: (760) 397-5141
 

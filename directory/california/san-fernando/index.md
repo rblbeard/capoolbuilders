@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #927262 · C-35, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [americanpoolplastering.com](https://americanpoolplastering.com/) · Phone on file: (818) 361-6700
 
@@ -38,7 +38,7 @@ Phone on file: (805) 750-7081
 
 License #993791 · C-8, C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, a warranty.
 
 [inspirationpoolplastering.com](https://inspirationpoolplastering.com/) · Phone on file: (818) 447-5769
 

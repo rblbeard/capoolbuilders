@@ -64,7 +64,7 @@ Phone on file: (310) 717-0170
 
 License #1005054 · B, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, a warranty.
 
 [sunsetbuilt.com](http://sunsetbuilt.com/) · Phone on file: (213) 663-1207
 

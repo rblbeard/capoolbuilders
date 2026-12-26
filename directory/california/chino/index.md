@@ -48,7 +48,7 @@ Phone on file: (909) 600-8784
 
 License #301170 · C-53 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [malinspoolandpatio.com](http://malinspoolandpatio.com/) · Phone on file: (909) 628-0038
 
@@ -74,7 +74,7 @@ Phone on file: (909) 636-2847
 
 License #784292 · B, C-27, C-53 · licensed since 2000 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [gotsplash.com](http://gotsplash.com/) · Phone on file: (909) 614-1333
 

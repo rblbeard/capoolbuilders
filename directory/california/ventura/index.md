@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/ventura/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Ventura (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Ventura at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 8 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 2 mention fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Ventura at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 8 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 2 mention fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (805) 798-7507
 
 License #640625 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, commercial pool work.
 
 [aquacreations.com](http://www.aquacreations.com/) · Phone on file: (805) 672-1695
 
@@ -44,7 +44,7 @@ Phone on file: (888) 659-9641
 
 License #544542 · C-53 · licensed since 1988 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [coastalpoolsny.com](https://www.coastalpoolsny.com/) · Phone on file: (805) 901-7989
 

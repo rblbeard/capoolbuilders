@@ -24,7 +24,7 @@ Phone on file: (408) 515-2860
 
 License #1131194 · C-53, D-35 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [greggspoolworks.com](http://www.greggspoolworks.com/) · Phone on file: (916) 933-7799
 
@@ -38,7 +38,7 @@ Phone on file: (916) 296-4358
 
 License #816141 · C-27, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, offers financing.
+Its website mentions: remodels and replastering, water and fire features, financing.
 
 [nimbuspond.net](http://nimbuspond.net/) · Phone on file: (916) 417-6825
 

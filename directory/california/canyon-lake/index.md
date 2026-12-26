@@ -38,7 +38,7 @@ Phone on file: (951) 746-6046
 
 License #1070927 · C-53 · licensed since 2020 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [holterpools.com](https://holterpools.com/) · Phone on file: (951) 433-0883
 

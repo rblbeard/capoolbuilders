@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/clayton/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Clayton (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Clayton at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 5 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Clayton at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 5 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Its website mentions: remodels and replastering, commercial pool work.
 
 License #373538 · B, C-8, C-27, C-53 · licensed since 1979 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [majestic-poolsandlandscapes.com](https://www.majestic-poolsandlandscapes.com/) · Phone on file: (925) 676-1545
 
@@ -40,7 +40,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #987689 · B, C-27, C-53 · licensed since 2013 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [pachecolandscapeandpool.com](http://www.pachecolandscapeandpool.com/) · Phone on file: (925) 276-2106
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/mission-viejo/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Mission Viejo (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Mission Viejo at a glance.** 6 of 17 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 11 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Mission Viejo at a glance.** 6 of 17 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 11 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #923454 · C-27, C-53, D-06 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features.
 
 [bluepacificpools.com](https://www.bluepacificpools.com/) · Phone on file: (949) 367-9710
 
@@ -32,7 +32,7 @@ Phone on file: (949) 929-1083
 
 License #906940 · C-27, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [correllcustompools.com](http://www.correllcustompools.com/) · Phone on file: (714) 528-5571
 
@@ -60,7 +60,7 @@ Phone on file: (949) 294-4235
 
 License #621490 · C-35, C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [lillywhitepools.com](http://www.lillywhitepools.com/) · Phone on file: (714) 900-5708
 
@@ -80,7 +80,7 @@ Phone on file: (949) 322-9388
 
 License #1047873 · C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [premierconstructionunlimited.com](http://premierconstructionunlimited.com/) · Phone on file: (949) 269-3060
 

@@ -50,7 +50,7 @@ Phone on file: (951) 453-9334
 
 License #1062672 · C-53, D-35 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [dyepoolcompany.com](https://dyepoolcompany.com/) · Phone on file: (909) 810-9623
 
@@ -82,7 +82,7 @@ Phone on file: (951) 807-2172
 
 License #830303 · C-29, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, financing.
 
 [tropicalbreezepools.com](http://tropicalbreezepools.com/) · Phone on file: (951) 242-4548
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/thousand-oaks/
 
 16 contractors with a CSLB C-53 Swimming Pool license list a business address in Thousand Oaks (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Thousand Oaks at a glance.** 9 of 16 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 12 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Thousand Oaks at a glance.** 9 of 16 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 12 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #377945 · C-53 · licensed since 1979 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, a warranty.
 
 [allstatepools.com](https://www.allstatepools.com/) · Phone on file: (818) 889-2321
 
@@ -50,7 +50,7 @@ Phone on file: (805) 732-4259
 
 License #586825 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [stevedavispools.com](https://www.stevedavispools.com/) · Phone on file: (805) 373-0218
 
@@ -100,7 +100,7 @@ Phone on file: (805) 443-6920
 
 License #1069031 · C-53, D-35 · licensed since 2020 · Limited Liability
 
-Its website mentions: repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: repairs and equipment, a warranty, commercial pool work.
 
 [mysnpr.com](https://www.mysnpr.com/) · Phone on file: (805) 341-5476
 
@@ -114,7 +114,7 @@ Phone on file: (805) 402-4357
 
 License #850915 · B, C-27, C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [waterfallsetc.com](https://waterfallsetc.com/) · Phone on file: (805) 813-0220
 

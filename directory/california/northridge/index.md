@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/northridge/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Northridge (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Northridge at a glance.** 5 of 10 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 6 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention commercial pool work.
+**Northridge at a glance.** 5 of 10 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 22 years; 6 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Its website mentions: remodels and replastering, repairs and equipment.
 
 License #975264 · B, C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [eliteremodelingusa.com](https://eliteremodelingusa.com/) · Phone on file: (818) 678-9087
 
@@ -34,7 +34,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #817094 · C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [goldcoastpoolremodeling.com](https://www.goldcoastpoolremodeling.com/) · Phone on file: (818) 243-5415
 
@@ -54,7 +54,7 @@ Phone on file: (818) 360-9892
 
 License #1089412 · B, C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [smartswimpc.com](http://www.smartswimpc.com/) · Phone on file: (818) 747-0087
 
@@ -62,7 +62,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #618217 · C-27, C-53, D-35 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [socalpools.com](https://www.socalpools.com/) · Phone on file: (818) 832-0067
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/sylmar/
 
 46 contractors with a CSLB C-53 Swimming Pool license list a business address in Sylmar (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sylmar at a glance.** 25 of 46 carry workers' compensation insurance; the other 21 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 26 for ten years or more, and 6 for less than two. 11 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 8 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Sylmar at a glance.** 25 of 46 carry workers' compensation insurance; the other 21 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 26 for ten years or more, and 6 for less than two. 11 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 8 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -124,7 +124,7 @@ Phone on file: (818) 364-5000
 
 License #823980 · C-53 · licensed since 2003 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [gonzalezpools.com](https://www.gonzalezpools.com/) · Phone on file: (818) 257-3123
 
@@ -162,7 +162,7 @@ Phone on file: (818) 721-6806
 
 License #855861 · A, B, C-8, C-12, C-21, C-31, C-53, Hazardous · licensed since 2005 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [martinezexcavatingandengineersinc.com](https://martinezexcavatingandengineersinc.com/) · Phone on file: (818) 652-2020
 
@@ -194,7 +194,7 @@ Phone on file: (818) 894-0258
 
 License #963509 · A, B, C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [nationalpoolsconstruction.com](http://www.nationalpoolsconstruction.com/) · Phone on file: (818) 367-9340
 
@@ -214,7 +214,7 @@ Phone on file: (818) 469-6930
 
 License #990772 · B, C-8, C-27, C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [picturebuild.com](https://www.picturebuild.com/?utm_campaign=gmb) · Phone on file: (818) 751-2690
 
@@ -236,7 +236,7 @@ Phone on file: (818) 335-0067
 
 License #939545 · A, B, C-8, C-27, C-29, C-36, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [poolandspabuildersinc.com](http://poolandspabuildersinc.com/) · Phone on file: (888) 234-7665
 
@@ -244,7 +244,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #373908 · C-35, C-53 · licensed since 1979 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, commercial pool work.
 
 [mppoolfinish.com](http://www.mppoolfinish.com/) · Phone on file: (818) 361-1600
 
@@ -254,7 +254,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #625132 · C-35, C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [premierpoolplastering.com](http://www.premierpoolplastering.com/) · Phone on file: (818) 362-2228
 

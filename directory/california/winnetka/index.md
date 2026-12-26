@@ -36,7 +36,7 @@ Phone on file: (818) 644-1442
 
 License #1143895 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [spearpoolrepair.com](https://spearpoolrepair.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) · Phone on file: (818) 719-9059
 
@@ -50,7 +50,7 @@ Phone on file: (818) 455-1755
 
 License #1114844 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [xidesignbuild.net](https://xidesignbuild.net/) · Phone on file: (747) 373-1617
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/danville/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Danville (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Danville at a glance.** 6 of 10 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 9 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Danville at a glance.** 6 of 10 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 9 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #977864 · C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [altaamericanpools.com](https://altaamericanpools.com/) · Phone on file: (925) 766-2269
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools.
 
 License #980396 · C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [aquadreampools.net](http://aquadreampools.net/) · Phone on file: (925) 584-2112
 
@@ -40,7 +40,7 @@ Phone on file: (925) 372-7145
 
 License #1132113 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [atlantispoolsdanville.com](http://www.atlantispoolsdanville.com/) · Phone on file: (925) 736-0447
 
@@ -72,7 +72,7 @@ Phone on file: (925) 260-1017
 
 License #449582 · C-53 · licensed since 1983 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features.
 
 [poolsbyriviera.com](https://www.poolsbyriviera.com/) · Phone on file: (925) 736-3800
 
@@ -80,7 +80,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, water and fir
 
 License #824929 · B, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [uniquepool.com](https://www.uniquepool.com/) · Phone on file: (925) 513-3800
 

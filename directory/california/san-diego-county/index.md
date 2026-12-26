@@ -70,7 +70,7 @@ Phone on file: (760) 815-6733
 
 License #446405 · B, C-53 · licensed since 1983 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [islandconstructioncorp.com](http://islandconstructioncorp.com/) · Phone on file: (619) 339-7627
 
@@ -78,7 +78,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #669156 · B, C-27, C-46, C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [landscapeartistry.com](http://www.landscapeartistry.com/contact.php) · Phone on file: (858) 483-5030
 
@@ -113,7 +113,7 @@ Phone on file: (858) 717-2815
 
 License #890633 · B, C-8, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [ssquaredsd.com](https://www.ssquaredsd.com/) · Phone on file: (619) 869-9657
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/modesto/
 
 22 contractors with a CSLB C-53 Swimming Pool license list a business address in Modesto (Stanislaus County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Modesto at a glance.** 10 of 22 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 13 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 2 mention fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention offers financing, 1 mention commercial pool work.
+**Modesto at a glance.** 10 of 22 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 13 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention gunite or shotcrete pools, 2 mention fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -88,7 +88,7 @@ Phone on file: (408) 830-4070
 
 License #1134161 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [pooldawgconstruction.com](https://www.pooldawgconstruction.com/) · Phone on file: (209) 556-8638
 
@@ -114,7 +114,7 @@ Phone on file: (209) 204-8676
 
 License #1101803 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [salaspools.com](https://salaspools.com/) · Phone on file: (209) 424-7638
 
@@ -142,7 +142,7 @@ Phone on file: (209) 605-2444
 
 License #498967 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [ultimatepoolsbyfetter.com](http://www.ultimatepoolsbyfetter.com/) · Phone on file: (209) 545-3002
 

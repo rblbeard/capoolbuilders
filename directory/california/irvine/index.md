@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/irvine/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Irvine (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Irvine at a glance.** 8 of 17 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mention gunite or shotcrete pools, 5 mention remodels and replastering, 1 mention spas and hot tubs.
+**Irvine at a glance.** 8 of 17 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mentions gunite or shotcrete pools, 5 mention remodels and replastering, 1 mentions spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -80,7 +80,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #725317 · B, C-10, C-27, C-36, C-53 · licensed since 1996 · Sole Owner
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [landmarkcustomlandscape.com](https://www.landmarkcustomlandscape.com/) · Phone on file: (714) 669-8882
 
@@ -88,7 +88,7 @@ Its website mentions: remodels and replastering, water and fire features, decks,
 
 License #950714 · C-27, C-53 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [richardlusk.com](https://richardlusk.com/) · Phone on file: (800) 808-7510
 
@@ -96,7 +96,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1085859 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [masonpoolco.com](https://masonpoolco.com/) · Phone on file: (949) 677-8169
 

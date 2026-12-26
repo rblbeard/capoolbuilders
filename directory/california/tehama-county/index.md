@@ -32,7 +32,7 @@ Phone on file: (530) 209-5367
 
 License #719707 · C-53 · licensed since 1996 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features.
 
 [jwaddellpools.com](http://jwaddellpools.com/) · Phone on file: (530) 200-2483
 

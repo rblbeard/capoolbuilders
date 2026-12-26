@@ -53,7 +53,7 @@ License #1159719 · A, B, C-8, C-27, C-29, C-47, C-53 · licensed since 2026 · 
 
 License #572235 · C-53 · licensed since 1989 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [labellaspoolservice.com](https://labellaspoolservice.com/) · Phone on file: (510) 886-3020
 

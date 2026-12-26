@@ -24,7 +24,7 @@ Phone on file: (650) 368-7946
 
 License #859925 · C-53, D-35 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs.
 
 [serenitypoolsinc.com](http://www.serenitypoolsinc.com/) · Phone on file: (650) 593-2300
 

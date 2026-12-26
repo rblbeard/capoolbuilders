@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/los-angeles/
 
 35 contractors with a CSLB C-53 Swimming Pool license list a business address in Los Angeles (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Los Angeles at a glance.** 23 of 35 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 25 for ten years or more, and 4 for less than two. 14 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 5 mention remodels and replastering, 1 mention offers financing.
+**Los Angeles at a glance.** 23 of 35 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 25 for ten years or more, and 4 for less than two. 14 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 5 mention remodels and replastering, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -122,7 +122,7 @@ Phone on file: (323) 552-8222
 
 License #857866 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [lapoolbuilders.com](http://www.lapoolbuilders.com/) · Phone on file: (310) 295-9959
 
@@ -144,7 +144,7 @@ Phone on file: (310) 365-1029
 
 License #362205 · C-53, D-35 · licensed since 1978 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty.
 
 [olympicpoolspa.com](http://www.olympicpoolspa.com/) · Phone on file: (323) 933-1134
 
@@ -192,7 +192,7 @@ Its website mentions: remodels and replastering.
 
 License #1065345 · B, C-8, C-39, C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [sevenseascon.com](http://www.sevenseascon.com/) · Phone on file: (855) 577-7327
 

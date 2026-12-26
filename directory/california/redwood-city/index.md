@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1051260 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [aquatechswimmingpoolsinc.com](http://aquatechswimmingpoolsinc.com/) · Phone on file: (650) 315-2523
 

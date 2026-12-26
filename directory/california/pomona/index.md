@@ -30,7 +30,7 @@ Phone on file: (626) 471-1488
 
 License #1151293 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [ingenuity-pools.com](http://ingenuity-pools.com/) · Phone on file: (909) 278-0751
 

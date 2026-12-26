@@ -44,7 +44,7 @@ Phone on file: (310) 466-1428
 
 License #989150 · C-53, D-35 · licensed since 2013 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, a warranty, commercial pool work.
 
 [ipoolsinc.com](http://www.ipoolsinc.com/) · Phone on file: (562) 673-3183
 
@@ -58,7 +58,7 @@ License #1032570 · B, C-8, C-53 · licensed since 2017 · Corporation
 
 License #1030660 · C-53 · licensed since 2017 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [poolsolutionsllc.biz](https://poolsolutionsllc.biz/) · Phone on file: (310) 602-7582
 

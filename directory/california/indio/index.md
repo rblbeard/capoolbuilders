@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/indio/
 
 52 contractors with a CSLB C-53 Swimming Pool license list a business address in Indio (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Indio at a glance.** 32 of 52 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 24 for ten years or more, and 7 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 2 mention gunite or shotcrete pools, 1 mention fiberglass pools, 11 mention remodels and replastering, 3 mention spas and hot tubs, 4 mention offers financing, 4 mention commercial pool work.
+**Indio at a glance.** 32 of 52 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 24 for ten years or more, and 7 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 2 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 11 mention remodels and replastering, 3 mention spas and hot tubs, 4 mention financing, 4 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -36,7 +36,7 @@ Phone on file: (760) 296-2064
 
 License #1023986 · C-53, D-35 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [bellabluewater.com](https://www.bellabluewater.com/) · Phone on file: (760) 851-9577
 
@@ -62,7 +62,7 @@ Phone on file: (760) 574-3711
 
 License #737763 · B, C-27, C-53 · licensed since 1997 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [desertislesinc.com](http://www.desertislesinc.com/) · Phone on file: (760) 345-3585
 
@@ -70,7 +70,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1060185 · C-53, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [desertluxurypools.com](https://desertluxurypools.com/) · Phone on file: (760) 289-7844
 
@@ -172,7 +172,7 @@ Phone on file: (760) 910-8043
 
 License #818149 · C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [lagunafallspools.com](http://lagunafallspools.com/) · Phone on file: (760) 347-8977
 
@@ -198,7 +198,7 @@ Phone on file: (760) 275-6403
 
 License #614611 · C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [mcintyrepools.com](http://mcintyrepools.com/) · Phone on file: (760) 342-3612
 
@@ -212,7 +212,7 @@ Phone on file: (760) 702-1931
 
 License #238947 · C-53 · licensed since 1965 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty, commercial pool work.
 
 [masterpools.com](https://www.masterpools.com/) · Phone on file: (760) 346-6115
 
@@ -282,7 +282,7 @@ Phone on file: (760) 285-1475
 
 License #921709 · C-8, C-27, C-53, C-54 · licensed since 2008 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [sanchoslandscape.com](https://sanchoslandscape.com/) · Phone on file: (760) 777-0208
 
@@ -290,7 +290,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #891251 · C-27, C-53, D-06, D-12 · licensed since 2007 · Corporation
 
-Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sandstogreens.com](http://www.sandstogreens.com/) · Phone on file: (760) 347-5022
 
@@ -330,7 +330,7 @@ Phone on file: (760) 343-8616
 
 License #856835 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [vacationpoolsinc.com](http://vacationpoolsinc.com/) · Phone on file: (760) 275-7453
 
@@ -344,7 +344,7 @@ Phone on file: (760) 799-1261
 
 License #1110391 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [wateristicpoolsandspas.com](https://wateristicpoolsandspas.com/) · Phone on file: (760) 880-7199
 
@@ -352,7 +352,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1070209 · C-53 · licensed since 2020 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [williamspoolspecialist.com](http://www.williamspoolspecialist.com/) · Phone on file: (760) 578-0033
 

@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1130535 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [apexpoolssd.com](https://apexpoolssd.com/) · Phone on file: (619) 247-5830
 
@@ -34,7 +34,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #746990 · C-53 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sdpooldoctor.com](http://www.sdpooldoctor.com/) · Phone on file: (619) 445-4977
 

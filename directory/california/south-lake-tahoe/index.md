@@ -30,7 +30,7 @@ Phone on file: (530) 307-2818
 
 License #1001408 · C-10, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty.
 
 [tahoepoolandspa.com](http://www.tahoepoolandspa.com/) · Phone on file: (530) 541-4958
 

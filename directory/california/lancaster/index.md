@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lancaster/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Lancaster (Los Angeles County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lancaster at a glance.** 5 of 17 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 9 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing.
+**Lancaster at a glance.** 5 of 17 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 9 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (805) 990-9045
 
 License #1007202 · C-8, C-36, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [barajaspoolsandspas.com](http://barajaspoolsandspas.com/) · Phone on file: (661) 992-5474
 
@@ -102,7 +102,7 @@ Phone on file: (661) 722-8696
 
 License #667184 · C-35, C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, a warranty.
 
 [reyespoolplastering.com](http://www.reyespoolplastering.com/) · Phone on file: (661) 948-4580
 
@@ -110,7 +110,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1100954 · B, C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [smc-poolsconstruction.com](https://smc-poolsconstruction.com/) · Phone on file: (661) 816-1488
 

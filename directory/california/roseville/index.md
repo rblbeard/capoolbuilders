@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/roseville/
 
 21 contractors with a CSLB C-53 Swimming Pool license list a business address in Roseville (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Roseville at a glance.** 11 of 21 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 4 mention offers financing, 1 mention commercial pool work.
+**Roseville at a glance.** 11 of 21 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 4 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -50,7 +50,7 @@ Phone on file: (916) 628-1632
 
 License #1066190 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, offers financing.
+Its website mentions: new pools, spas and hot tubs, financing.
 
 [diamondpools916.com](https://www.diamondpools916.com/) · Phone on file: (916) 532-4068
 
@@ -58,7 +58,7 @@ Its website mentions: builds new pools, spas and hot tubs, offers financing.
 
 License #884458 · C-53 · licensed since 2006 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, offers financing.
+Its website mentions: new pools, spas and hot tubs, financing.
 
 [diamondpools916.com](https://www.diamondpools916.com/) · Phone on file: (916) 532-4068
 
@@ -102,7 +102,7 @@ Phone on file: (916) 872-7835
 
 License #1006199 · B, C-27, C-39, C-46, C-53, D49, D59 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [landscapetreeco.com](https://landscapetreeco.com/) · Phone on file: (916) 246-9987
 
@@ -146,7 +146,7 @@ Phone on file: (530) 785-5442
 
 License #1153337 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [truclearpools.com](https://www.truclearpools.com/) · Phone on file: (916) 260-8652
 

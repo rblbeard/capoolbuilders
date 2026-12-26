@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/murrieta/
 
 16 contractors with a CSLB C-53 Swimming Pool license list a business address in Murrieta (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Murrieta at a glance.** 6 of 16 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more, and 2 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention offers financing, 1 mention commercial pool work.
+**Murrieta at a glance.** 6 of 16 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more, and 2 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -62,7 +62,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1067431 · C-53, D-06 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [huskypools.com](https://www.huskypools.com/) · Phone on file: (951) 348-7710
 
@@ -94,7 +94,7 @@ Phone on file: (619) 921-9535
 
 License #1090802 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [phase1pc.com](https://www.phase1pc.com/) · Phone on file: (760) 450-6429
 
@@ -102,7 +102,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #976676 · B, C-36, C-53 · licensed since 2012 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [probrightconstructioninc.com](https://www.probrightconstructioninc.com/) · Phone on file: (760) 812-9070
 
@@ -116,7 +116,7 @@ Phone on file: (951) 323-8417
 
 License #1148524 · C-53 · licensed since 2026 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [webberpool.com](https://webberpool.com/) · Phone on file: (951) 837-1466
 

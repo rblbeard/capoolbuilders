@@ -42,7 +42,7 @@ Phone on file: (209) 521-7381
 
 License #777964 · C-36, C-53 · licensed since 2000 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, water and fire features, repairs and equipment, commercial pool work.
 
 [poolpowerservices.com](https://www.poolpowerservices.com/) · Phone on file: (209) 604-5974
 

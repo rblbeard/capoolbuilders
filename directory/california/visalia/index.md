@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/visalia/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Visalia (Tulare County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Visalia at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 6 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 4 mention offers financing.
+**Visalia at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 6 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 4 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (559) 620-1411
 
 License #1034412 · C-8, C-27, C-53, D63 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [aaalandscapeandpools.com](http://aaalandscapeandpools.com/) · Phone on file: (559) 789-1461
 
@@ -52,7 +52,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #889441 · C-27, C-53 · licensed since 2007 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
 
@@ -62,7 +62,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1101655 · C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
 
@@ -70,7 +70,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #877307 · C-53, D-35 · licensed since 2006 · Corporation
 
-Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, a warranty.
 
 [oasispoolandspavisalia.com](https://oasispoolandspavisalia.com/) · Phone on file: (559) 732-5559
 
@@ -78,7 +78,7 @@ Its website mentions: remodels and replastering, spas and hot tubs, repairs and 
 
 License #642561 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [paradisepool.com](http://www.paradisepool.com/) · Phone on file: (559) 635-9637
 
@@ -94,7 +94,7 @@ Its website mentions: gunite or shotcrete pools, remodels and replastering, wate
 
 License #1032342 · C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [aquaticsconnect.com](https://www.aquaticsconnect.com/visalia/services-vendors/precision-pools-spas) · Phone on file: (559) 553-5891
 
@@ -102,7 +102,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1040840 · C-53 · licensed since 2018 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [pristinepools62.com](http://www.pristinepools62.com/) · Phone on file: (559) 679-1075
 

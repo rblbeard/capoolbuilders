@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tarzana/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Tarzana (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Tarzana at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Tarzana at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1067173 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [allcountypoolsandspa.com](https://allcountypoolsandspa.com/) · Phone on file: (818) 720-3316
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #830886 · C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [amazonpoolsandspas.com](https://amazonpoolsandspas.com/) · Phone on file: (818) 757-7633
 
@@ -58,7 +58,7 @@ Phone on file: (818) 472-8100
 
 License #419698 · B, C-8, C-27, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [aquaconcepts.com](https://aquaconcepts.com/) · Phone on file: (818) 705-2233
 

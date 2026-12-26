@@ -30,7 +30,7 @@ Phone on file: (818) 642-2235
 
 License #542596 · C-53, D-35 · licensed since 1988 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, commercial pool work.
 
 [stevespoolandspa.com](http://www.stevespoolandspa.com/) · Phone on file: (818) 886-1197
 

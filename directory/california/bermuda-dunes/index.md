@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1098611 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [atlantispoolsandoutdoorsinc.com](https://www.atlantispoolsandoutdoorsinc.com/) · Phone on file: (760) 870-8468
 
@@ -52,7 +52,7 @@ Phone on file: (760) 899-7540
 
 License #1039675 · C-53, D-35 · licensed since 2018 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, a warranty.
 
 [handelspoolservice.com](https://handelspoolservice.com/) · Phone on file: (760) 427-9422
 

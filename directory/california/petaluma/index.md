@@ -48,7 +48,7 @@ Phone on file: (707) 338-3215
 
 License #1070876 · C-53, D-35 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [mantaraypools.net](http://www.mantaraypools.net/) · Phone on file: (707) 243-3092
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/castaic/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Castaic (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Castaic at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 6 for ten years or more, and 3 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention offers financing, 1 mention commercial pool work.
+**Castaic at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 6 for ten years or more, and 3 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Its website mentions: water and fire features.
 
 License #1141966 · C-53, D-35 · licensed since 2025 · Corporation
 
-Its website mentions: repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: repairs and equipment, a warranty, commercial pool work.
 
 [betterbuypoolsupply.com](https://betterbuypoolsupply.com/) · Phone on file: (818) 918-1261
 
@@ -70,7 +70,7 @@ Phone on file: (805) 358-6456
 
 License #799849 · B, C-8, C-27, C-53, D-06 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, decks, hardscape and outdoor kitchens, financing.
 
 [superiorpavers.com](https://www.superiorpavers.com/free-estimate-index) · Phone on file: (818) 838-0833
 

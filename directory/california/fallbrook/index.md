@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #927017 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [bpwaterconcepts.com](https://www.bpwaterconcepts.com/) · Phone on file: (760) 695-6624
 
@@ -38,7 +38,7 @@ Phone on file: (619) 916-6996
 
 License #466740 · B, C-53 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [kendallconstructioninc.com](http://kendallconstructioninc.com/) · Phone on file: (760) 519-0207
 

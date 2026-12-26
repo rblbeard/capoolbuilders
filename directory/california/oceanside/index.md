@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/oceanside/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in Oceanside (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Oceanside at a glance.** 11 of 15 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 7 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing.
+**Oceanside at a glance.** 11 of 15 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions fiberglass pools, 7 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (760) 216-3762
 
 License #1017744 · C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [cbcustompools.com](https://cbcustompools.com/) · Phone on file: (714) 612-8785
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1152726 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, a warranty.
 
 [coecrewpools.com](https://www.coecrewpools.com/) · Phone on file: (760) 500-3844
 
@@ -46,7 +46,7 @@ Phone on file: (760) 521-6399
 
 License #1016862 · C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [daksustainable.com](http://www.daksustainable.com/) · Phone on file: (858) 997-4686
 
@@ -60,7 +60,7 @@ Phone on file: (760) 500-9863
 
 License #920336 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [extremeswimmingpools.com](https://www.extremeswimmingpools.com/?utm_source=google-listing&utm_medium=organic&utm_campaign=profile-link) · Phone on file: (760) 681-8019
 
@@ -68,7 +68,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #842383 · C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [fusionpoolandspa.com](http://www.fusionpoolandspa.com/) · Phone on file: (855) 562-7665
 
@@ -82,7 +82,7 @@ Phone on file: (760) 519-0135
 
 License #943043 · C-53 · licensed since 2010 · Corporation
 
-Its website mentions: decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [sdleaktech.com](http://www.sdleaktech.com/) · Phone on file: (760) 419-1348
 
@@ -110,7 +110,7 @@ Phone on file: (760) 567-5512
 
 License #726487 · C-53, D-35 · licensed since 1996 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [waterworkspoolconcepts.com](http://www.waterworkspoolconcepts.com/) · Phone on file: (760) 966-1036
 

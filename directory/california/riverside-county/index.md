@@ -129,7 +129,7 @@ Phone on file: (951) 703-5097
 
 License #492871 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [poolsbydynasty.com](https://poolsbydynasty.com/) · Phone on file: (951) 244-2994
 

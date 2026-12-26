@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/dana-point/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Dana Point (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Dana Point at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 31 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 1 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Dana Point at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 31 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Its website mentions: water and fire features.
 
 License #1108495 · B, C-15, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [linkprobuilders.com](https://linkprobuilders.com/) · Phone on file: (949) 491-5688
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/westlake-village/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Westlake Village (Ventura County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Westlake Village at a glance.** 6 of 14 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 5 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Westlake Village at a glance.** 6 of 14 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 5 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Its website mentions: decks, hardscape and outdoor kitchens.
 
 License #772516 · C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, a warranty.
 
 [newpools.biz](https://newpools.biz/) · Phone on file: (818) 501-3759
 
@@ -34,7 +34,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1089430 · C-53, D-35 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [clearconceptz.com](https://clearconceptz.com/) · Phone on file: (805) 200-8360
 
@@ -48,7 +48,7 @@ Phone on file: (805) 558-2284
 
 License #1014393 · B, C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [buildelemental.com](http://www.buildelemental.com/) · Phone on file: (805) 499-7665
 
@@ -68,7 +68,7 @@ Phone on file: (818) 254-7037
 
 License #872089 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [mulhollandpoolandspa.com](http://www.mulhollandpoolandspa.com/) · Phone on file: (818) 597-0310
 
@@ -88,7 +88,7 @@ Phone on file: (714) 227-9146
 
 License #943561 · C-8, C-53 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, decks, hardscape and outdoor kitchens.
 
 [suttonpoolsandhardscape.com](http://suttonpoolsandhardscape.com/) · Phone on file: (805) 338-4144
 

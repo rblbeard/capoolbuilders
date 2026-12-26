@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/menifee/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Menifee (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Menifee at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing.
+**Menifee at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (951) 522-3816
 
 License #672202 · B, C-27, C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty.
 
 [acutabovepools.com](http://acutabovepools.com/) · Phone on file: (951) 244-7754
 
@@ -52,7 +52,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1061641 · C-53, D-35 · licensed since 2019 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [goodlivingpools.com](http://www.goodlivingpools.com/) · Phone on file: (760) 672-1626
 
@@ -72,7 +72,7 @@ Phone on file: (951) 795-5493
 
 License #795820 · B, C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [qualitycustompools.com](http://www.qualitycustompools.com/) · Phone on file: (951) 679-9732
 

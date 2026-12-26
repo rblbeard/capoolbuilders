@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/huntington-beach/
 
 23 contractors with a CSLB C-53 Swimming Pool license list a business address in Huntington Beach (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Huntington Beach at a glance.** 10 of 23 carry workers' compensation insurance; the other 13 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 18 for ten years or more, and 1 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 3 mention gunite or shotcrete pools, 1 mention fiberglass pools, 6 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing.
+**Huntington Beach at a glance.** 10 of 23 carry workers' compensation insurance; the other 13 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 18 for ten years or more, and 1 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 3 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 6 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #530566 · B, C-53, D-35 · licensed since 1988 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [aquapurepools.com](https://aquapurepools.com/) · Phone on file: (714) 960-6292
 
@@ -38,7 +38,7 @@ Phone on file: (714) 321-5108
 
 License #867770 · B, C-53, D-35 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [crystal-pools.com](http://www.crystal-pools.com/contact-us.html) · Phone on file: (714) 420-5473
 
@@ -64,7 +64,7 @@ Phone on file: (949) 395-2686
 
 License #509462 · C-27, C-53 · licensed since 1987 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [gentilicustompools.com](https://www.gentilicustompools.com/) · Phone on file: (714) 848-1007
 
@@ -134,7 +134,7 @@ Phone on file: (562) 508-0296
 
 License #820869 · B, C-27, C-53 · licensed since 2003 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [quickshotpools.com](http://www.quickshotpools.com/) · Phone on file: (714) 717-0690
 
@@ -142,7 +142,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #1141629 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools.
+Its website mentions: new pools, gunite or shotcrete pools.
 
 [rhinopoolsinc.com](https://rhinopoolsinc.com/) · Phone on file: (951) 427-9484
 
@@ -156,7 +156,7 @@ Phone on file: (714) 655-8304
 
 License #980007 · B, C-27, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [stoutdesignbuild.com](http://www.stoutdesignbuild.com/) · Phone on file: (310) 853-0332
 

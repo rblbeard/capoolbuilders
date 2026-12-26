@@ -36,7 +36,7 @@ Phone on file: (951) 735-5908
 
 License #1087262 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [rocknconceptspr.com](http://www.rocknconceptspr.com/) · Phone on file: (714) 863-4242
 
@@ -52,7 +52,7 @@ License suspended: a claim was paid from the bond and not repaid. A suspended co
 
 License #710897 · C-53, D-34 · licensed since 1995 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [seawestcustoms.com](http://www.seawestcustoms.com/) · Phone on file: (951) 227-5028
 

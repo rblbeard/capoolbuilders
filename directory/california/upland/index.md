@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/upland/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Upland (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Upland at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 11 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention commercial pool work.
+**Upland at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 11 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 2 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -78,7 +78,7 @@ Phone on file: (909) 982-9962
 
 License #477968 · C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty, commercial pool work.
 
 [swanpools.com](https://swanpools.com/pool-builder-in-covina/?utm_source=google&utm_medium=organic&utm_campaign=gbp_west_covina) · Phone on file: (909) 843-0213
 

@@ -42,7 +42,7 @@ Phone on file: (626) 991-3823
 
 License #1132464 · B, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [jetaquatics.com](http://www.jetaquatics.com/) · Phone on file: (714) 730-1610
 
@@ -50,7 +50,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1037946 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [rosalespoolandspaconstruction.com](https://www.rosalespoolandspaconstruction.com/) · Phone on file: (714) 296-0644
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/san-marcos/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in San Marcos (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**San Marcos at a glance.** 9 of 15 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 12 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 5 mention remodels and replastering, 4 mention offers financing, 1 mention commercial pool work.
+**San Marcos at a glance.** 9 of 15 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 12 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 5 mention remodels and replastering, 4 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #624933 · B, C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [amazingpoolsandspas.com](http://amazingpoolsandspas.com/contact/) · Phone on file: (760) 877-0557
 
@@ -34,7 +34,7 @@ Its website mentions: remodels and replastering, repairs and equipment.
 
 License #938676 · C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools.
+Its website mentions: new pools, gunite or shotcrete pools.
 
 [blackrockpools.com](http://www.blackrockpools.com/contact-black-rock-pools.html) · Phone on file: (760) 802-6359
 
@@ -48,7 +48,7 @@ Phone on file: (760) 591-3625
 
 License #1122790 · C-53, D-35 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [cecommercialpools.com](https://cecommercialpools.com/) · Phone on file: (760) 290-3427
 
@@ -62,7 +62,7 @@ Phone on file: (760) 290-3415
 
 License #859344 · C-8, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [concretecreation.com](https://www.concretecreation.com/) · Phone on file: (760) 744-1002
 
@@ -70,7 +70,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #726256 · C-53, D-35 · licensed since 1996 · Sole Owner
 
-Its website mentions: builds new pools, repairs and equipment.
+Its website mentions: new pools, repairs and equipment.
 
 [jasonspoolservice.com](http://www.jasonspoolservice.com/) · Phone on file: (760) 299-4150
 
@@ -98,7 +98,7 @@ Phone on file: (760) 703-4880
 
 License #1100373 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [redfordpoolscapes.com](http://redfordpoolscapes.com/) · Phone on file: (760) 613-4171
 
@@ -112,7 +112,7 @@ Phone on file: (760) 803-9747
 
 License #592071 · C-12, C-27, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [westernpavers.com](https://westernpavers.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb_wp) · Phone on file: (800) 779-8191
 
@@ -120,7 +120,7 @@ Its website mentions: remodels and replastering, water and fire features, decks,
 
 License #996589 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, financing.
 
 [zierpools.com](https://zierpools.com/) · Phone on file: (760) 290-4147
 

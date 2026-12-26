@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/santa-rosa/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Rosa (Sonoma County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Rosa at a glance.** 8 of 14 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 27 years; 12 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 2 mention fiberglass pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Santa Rosa at a glance.** 8 of 14 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 27 years; 12 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 2 mention fiberglass pools, 2 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -42,7 +42,7 @@ Phone on file: (707) 541-8418
 
 License #790949 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, commercial pool work.
+Its website mentions: new pools, commercial pool work.
 
 [holidaypoolcreations.com](http://www.holidaypoolcreations.com/) · Phone on file: (707) 542-7665
 
@@ -50,7 +50,7 @@ Its website mentions: builds new pools, commercial pool work.
 
 License #836369 · B, C-39, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [howardconstructioninc.com](http://www.howardconstructioninc.com/) · Phone on file: (707) 578-6565
 
@@ -64,7 +64,7 @@ Phone on file: (707) 486-1806
 
 License #480620 · B, C-36, C-53 · licensed since 1985 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [redrockpoolbuilders.com](https://www.redrockpoolbuilders.com/) · Phone on file: (707) 694-4217
 
@@ -94,7 +94,7 @@ Contractor's bond cancelled December 16, 2026.
 
 License #462729 · A, C-53, D21 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, financing, a warranty.
 
 [westcoastfiberglasspools.com](https://www.westcoastfiberglasspools.com/) · Phone on file: (707) 349-2880
 

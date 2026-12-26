@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tustin/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Tustin (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Tustin at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 7 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention fiberglass pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Tustin at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 7 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions fiberglass pools, 2 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -46,7 +46,7 @@ Phone on file: (714) 746-6154
 
 License #423815 · B, C-53, D-06 · licensed since 1982 · Limited Liability
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [orangecountypoolsandspas.com](http://orangecountypoolsandspas.com/) · Phone on file: (714) 280-3118
 

@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #995251 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [paulandersonspools.com](https://www.paulandersonspools.com/) · Phone on file: (530) 274-1004
 
@@ -38,7 +38,7 @@ Phone on file: (323) 309-2301
 
 License #917173 · C-53 · licensed since 2008 · Limited Liability
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [yubariverswimmingholesandpools.com](http://yubariverswimmingholesandpools.com/) · Phone on file: (530) 852-1888
 

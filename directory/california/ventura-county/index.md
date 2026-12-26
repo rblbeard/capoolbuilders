@@ -76,7 +76,7 @@ Phone on file: (805) 455-9545
 
 License #886776 · B, C-53, D-35 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, a warranty.
 
 [californianaturalpools.com](https://californianaturalpools.com/our-store/) · Phone on file: (805) 640-1288
 

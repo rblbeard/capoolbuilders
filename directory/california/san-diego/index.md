@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/san-diego/
 
 50 contractors with a CSLB C-53 Swimming Pool license list a business address in San Diego (San Diego County). 4 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**San Diego at a glance.** 23 of 50 carry workers' compensation insurance; the other 27 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 30 for ten years or more, and 7 for less than two. 10 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 16 of these builders: 6 mention gunite or shotcrete pools, 1 mention fiberglass pools, 11 mention remodels and replastering, 5 mention spas and hot tubs, 5 mention offers financing, 3 mention commercial pool work.
+**San Diego at a glance.** 23 of 50 carry workers' compensation insurance; the other 27 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 30 for ten years or more, and 7 for less than two. 10 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 16 of these builders: 6 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 11 mention remodels and replastering, 5 mention spas and hot tubs, 5 mention financing, 3 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (858) 335-8245
 
 License #789006 · C-53 · licensed since 2000 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [aquaspecpools.com](https://aquaspecpools.com/) · Phone on file: (619) 741-9104
 
@@ -44,7 +44,7 @@ Phone on file: (858) 569-7198
 
 License #1011748 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [bluehaven.com](https://www.bluehaven.com/san-diego-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=san-diego) · Phone on file: (760) 738-9322
 
@@ -72,7 +72,7 @@ Phone on file: (619) 665-7665
 
 License #1054690 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [cherrypoolservices.com](http://cherrypoolservices.com/) · Phone on file: (858) 999-1004
 
@@ -86,7 +86,7 @@ Phone on file: (858) 566-6280
 
 License #416003 · B, C-53 · licensed since 1981 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs.
+Its website mentions: new pools, spas and hot tubs.
 
 [rickenglish.org](http://rickenglish.org/) · Phone on file: (619) 818-3052
 
@@ -94,7 +94,7 @@ Its website mentions: builds new pools, spas and hot tubs.
 
 License #1118419 · B, C-27, C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [everlastingpl.com](https://everlastingpl.com/) · Phone on file: (858) 250-3233
 
@@ -126,7 +126,7 @@ Phone on file: (858) 221-0568
 
 License #932159 · C-53 · licensed since 2009 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, repairs and equipment.
+Its website mentions: new pools, water and fire features, repairs and equipment.
 
 [hewittwatershapes.com](http://hewittwatershapes.com/) · Phone on file: (858) 488-9879
 
@@ -140,7 +140,7 @@ Phone on file: (858) 864-8742
 
 License #1157499 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [hotspringpoolsservice.com](https://hotspringpoolsservice.com/) · Phone on file: (619) 381-1280
 
@@ -182,7 +182,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #973388 · C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [majesticpools.net](https://www.majesticpools.net/?utm_source=google&utm_medium=GBP) · Phone on file: (858) 790-9919
 
@@ -222,7 +222,7 @@ Phone on file: (760) 201-6461
 
 License #258572 · C-27, C-53 · licensed since 1969 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [pacificsunpoolandspa.com](http://pacificsunpoolandspa.com/) · Phone on file: (858) 271-8822
 
@@ -236,7 +236,7 @@ Phone on file: (619) 536-5751
 
 License #1095012 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [ramosandsonspool.co](https://www.ramosandsonspool.co/) · Phone on file: (619) 346-8316
 
@@ -276,7 +276,7 @@ Phone on file: (888) 737-6657
 
 License #703906 · C-53, D-35 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [southlandpoolsandspas.com](http://southlandpoolsandspas.com/) · Phone on file: (619) 787-3236
 
@@ -296,7 +296,7 @@ Phone on file: (619) 933-5213
 
 License #1112168 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [sunsplash-pools.com](https://sunsplash-pools.com/) · Phone on file: (760) 481-2907
 
@@ -322,7 +322,7 @@ License #495376 · B, C-8, C-12, C-27, C-33, C-53 · licensed since 1986 · Corp
 
 License #1014488 · A, B, C-53, D-34 · licensed since 2016 · Corporation
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [traycons.com](https://traycons.com/) · Phone on file: (619) 925-6228
 
@@ -348,7 +348,7 @@ Phone on file: (619) 583-2357
 
 License #840976 · A, B, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [watershape.org](http://www.watershape.org/) · Phone on file: (858) 720-1001
 

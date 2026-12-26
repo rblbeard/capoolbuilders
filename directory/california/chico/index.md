@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/chico/
 
 18 contractors with a CSLB C-53 Swimming Pool license list a business address in Chico (Butte County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Chico at a glance.** 14 of 18 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 11 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 2 mention gunite or shotcrete pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing, 5 mention commercial pool work.
+**Chico at a glance.** 14 of 18 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 11 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 2 mention gunite or shotcrete pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 5 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (530) 514-7665
 
 License #934975 · C-10, C-36, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [bluehaven.com](https://www.bluehaven.com/chico-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=chico) · Phone on file: (530) 899-8445
 
@@ -40,7 +40,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #929978 · C-8, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [bowenpools.com](http://www.bowenpools.com/) · Phone on file: (530) 345-2503
 
@@ -84,7 +84,7 @@ Phone on file: (530) 521-5056
 
 License #1001942 · C-53 · licensed since 2015 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [mccullochpoolconstruction.com](https://www.mccullochpoolconstruction.com/) · Phone on file: (707) 954-5280
 
@@ -106,7 +106,7 @@ Phone on file: (530) 965-1374
 
 License #566654 · C-10, C-27, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [perfectionpoolsandspas.com](http://www.perfectionpoolsandspas.com/) · Phone on file: (530) 895-0437
 
@@ -120,7 +120,7 @@ Phone on file: (530) 680-2643
 
 License #1102609 · C-8, C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [riveraconcrete.com](https://riveraconcrete.com/) · Phone on file: (530) 680-2643
 
@@ -136,7 +136,7 @@ Phone on file: (530) 673-2677
 
 License #1092522 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [sierrapoolsinc.com](http://sierrapoolsinc.com/) · Phone on file: (530) 514-4369
 

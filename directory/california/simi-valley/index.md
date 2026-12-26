@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/simi-valley/
 
 41 contractors with a CSLB C-53 Swimming Pool license list a business address in Simi Valley (Ventura County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Simi Valley at a glance.** 21 of 41 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 33 for ten years or more, and 1 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 14 of these builders: 2 mention gunite or shotcrete pools, 8 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing, 2 mention commercial pool work.
+**Simi Valley at a glance.** 21 of 41 carry workers' compensation insurance; the other 20 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 33 for ten years or more, and 1 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 14 of these builders: 2 mention gunite or shotcrete pools, 8 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Its website mentions: water and fire features, repairs and equipment.
 
 License #1001751 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [allamericanpoolspa.com](http://allamericanpoolspa.com/) · Phone on file: (805) 390-5333
 
@@ -40,7 +40,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #524861 · C-53 · licensed since 1988 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [andersonandsonspools.com](https://www.andersonandsonspools.com/) · Phone on file: (805) 492-3783
 
@@ -66,7 +66,7 @@ Phone on file: (805) 857-9935
 
 License #1048881 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [catakpools.com](https://catakpools.com/) · Phone on file: (805) 317-6484
 
@@ -86,7 +86,7 @@ Phone on file: (805) 217-1899
 
 License #460741 · B, C-53 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [conquestgbc.com](https://conquestgbc.com/) · Phone on file: (805) 520-7803
 
@@ -94,7 +94,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #977981 · B, C-29, C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [ohanapoolscapes.com](https://www.ohanapoolscapes.com/) · Phone on file: (805) 529-6677
 
@@ -108,7 +108,7 @@ Phone on file: (661) 250-4900
 
 License #852730 · C-27, C-53 · licensed since 2005 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [donsprattlandscape.com](https://www.donsprattlandscape.com/) · Phone on file: (805) 857-9806
 
@@ -146,7 +146,7 @@ Phone on file: (805) 416-6736
 
 License #679356 · C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [michaelspoolrepairs.com](https://michaelspoolrepairs.com/) · Phone on file: (805) 432-6088
 
@@ -216,7 +216,7 @@ Phone on file: (310) 703-8109
 
 License #871220 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [southcoastpool.com](http://www.southcoastpool.com/) · Phone on file: (805) 582-1087
 
@@ -274,7 +274,7 @@ License #310770 · A, B, C-10, C-20, C-36, C-53, Hazardous · licensed since 197
 
 License #936380 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [simivalleypools.com](https://www.simivalleypools.com/) · Phone on file: (805) 500-3146
 
@@ -282,7 +282,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #909336 · B, C-53, D-35 · licensed since 2008 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [yeagerpools.mydurable.com](http://yeagerpools.mydurable.com/) · Phone on file: (888) 700-0116
 

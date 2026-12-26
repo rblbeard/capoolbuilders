@@ -24,7 +24,7 @@ Phone on file: (650) 347-7516
 
 License #387590 · C-53, D-35 · licensed since 1980 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [hillspoolservice.com](https://www.hillspoolservice.com/) · Phone on file: (650) 342-2484
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #858963 · C-53, D-35 · licensed since 2005 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [kirbyspools.net](https://kirbyspools.net/) · Phone on file: (650) 921-8288
 

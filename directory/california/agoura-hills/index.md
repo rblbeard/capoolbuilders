@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/agoura-hills/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Agoura Hills (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Agoura Hills at a glance.** 5 of 12 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 8 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention remodels and replastering, 1 mention spas and hot tubs.
+**Agoura Hills at a glance.** 5 of 12 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 8 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions remodels and replastering, 1 mentions spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1046612 · B, C-8, C-53, D50 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [apexpoolspa.com](http://apexpoolspa.com/) · Phone on file: (818) 464-5855
 
@@ -64,7 +64,7 @@ Phone on file: (818) 786-5211
 
 License #528696 · B, C-53 · licensed since 1988 · Sole Owner
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [marinopools.com](http://marinopools.com/) · Phone on file: (805) 807-7904
 
@@ -78,7 +78,7 @@ Phone on file: (818) 445-3385
 
 License #946647 · C-53 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [nogapools.com](https://nogapools.com/) · Phone on file: (888) 663-6642
 

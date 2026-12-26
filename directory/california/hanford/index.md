@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #793334 · C-8, C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1146929 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
 

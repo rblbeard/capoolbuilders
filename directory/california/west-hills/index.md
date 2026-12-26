@@ -24,7 +24,7 @@ Phone on file: (818) 267-7607
 
 License #1003213 · B, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [remodelingtrust.com](https://remodelingtrust.com/) · Phone on file: (818) 668-7252
 
@@ -50,7 +50,7 @@ Phone on file: (818) 617-1712
 
 License #474611 · C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [davescustomworks.com](https://www.davescustomworks.com/) · Phone on file: (818) 486-1629
 

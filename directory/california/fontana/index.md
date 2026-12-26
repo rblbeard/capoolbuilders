@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/fontana/
 
 19 contractors with a CSLB C-53 Swimming Pool license list a business address in Fontana (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Fontana at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 7 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing.
+**Fontana at a glance.** 10 of 19 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 7 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (909) 486-6102
 
 License #1059467 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [aquatichorizonpoolsandspas.com](http://www.aquatichorizonpoolsandspas.com/) · Phone on file: (626) 367-6571
 
@@ -88,7 +88,7 @@ Phone on file: (951) 217-2661
 
 License #1151599 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
 
 [swimmingpoolsvcca.com](https://swimmingpoolsvcca.com/) · Phone on file: (909) 278-6352
 
@@ -126,7 +126,7 @@ Phone on file: (909) 782-0666
 
 License #1124302 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [waterscapepoolsandspas.com](https://www.waterscapepoolsandspas.com/) · Phone on file: (909) 714-6966
 
@@ -134,7 +134,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #1119790 · B, C-53 · licensed since 2024 · Corporation
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [wcoasthome.com](https://wcoasthome.com/) · Phone on file: (818) 538-3624
 

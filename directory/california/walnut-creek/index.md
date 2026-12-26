@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/walnut-creek/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Walnut Creek (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Walnut Creek at a glance.** 7 of 8 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 7 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 3 mention commercial pool work.
+**Walnut Creek at a glance.** 7 of 8 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 7 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mentions gunite or shotcrete pools, 1 mentions fiberglass pools, 5 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 3 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -40,7 +40,7 @@ Its website mentions: fiberglass pools, remodels and replastering, water and fir
 
 License #716930 · B, C-27, C-53 · licensed since 1996 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [petespools.com](http://petespools.com/) · Phone on file: (925) 640-2036
 
@@ -48,7 +48,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #719904 · C-53, D-35 · licensed since 1996 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [pppsinc.com](https://www.pppsinc.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb) · Phone on file: (925) 370-6675
 
@@ -56,7 +56,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1013439 · C-53, D-35 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [pinnaclepoolspa.com](https://pinnaclepoolspa.com/) · Phone on file: (925) 849-6545
 
@@ -64,7 +64,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #991318 · B, C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [qualitypoolnconstruction.com](https://www.qualitypoolnconstruction.com/) · Phone on file: (925) 303-2911
 

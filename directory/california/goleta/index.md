@@ -24,7 +24,7 @@ Phone on file: (805) 729-0113
 
 License #592149 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [macalusopools.com](https://www.macalusopools.com/) · Phone on file: (805) 681-9559
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #991069 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
 
 [pacificpools-sb.com](http://www.pacificpools-sb.com/) · Phone on file: (805) 968-2401
 

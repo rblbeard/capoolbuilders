@@ -30,7 +30,7 @@ Phone on file: (805) 816-3530
 
 License #1045170 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: gunite or shotcrete pools, spas and hot tubs, mentions a warranty.
+Its website mentions: gunite or shotcrete pools, spas and hot tubs, a warranty.
 
 [whiteswanspas.com](http://whiteswanspas.com/) · Phone on file: (805) 981-8112
 

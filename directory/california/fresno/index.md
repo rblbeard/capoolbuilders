@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/fresno/
 
 21 contractors with a CSLB C-53 Swimming Pool license list a business address in Fresno (Fresno County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Fresno at a glance.** 13 of 21 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 14 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing.
+**Fresno at a glance.** 13 of 21 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 14 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #950877 · C-53 · licensed since 2010 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, a warranty.
 
 [artspoolsandspas.com](http://www.artspoolsandspas.com/) · Phone on file: (559) 977-9565
 
@@ -80,7 +80,7 @@ Phone on file: (559) 273-0995
 
 License #1086007 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [swimmingpoolusa.org](https://swimmingpoolusa.org/) · Phone on file: (559) 312-6327
 
@@ -120,7 +120,7 @@ Phone on file: (408) 685-5142
 
 License #423653 · B, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [sommertimepools.com](https://www.sommertimepools.com/) · Phone on file: (559) 434-2161
 
@@ -128,7 +128,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #995576 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, water and fire features, offers financing.
+Its website mentions: new pools, water and fire features, financing.
 
 [vopools.com](http://vopools.com/) · Phone on file: (559) 709-9940
 
@@ -142,7 +142,7 @@ Phone on file: (559) 903-5698
 
 License #1096515 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
 
 [aquaticsconnect.com](https://www.aquaticsconnect.com/fresno/services-vendors/valley-pool) · Phone on file: (559) 270-7244
 

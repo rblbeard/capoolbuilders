@@ -24,7 +24,7 @@ Phone on file: (925) 828-3100
 
 License #874273 · C-53 · licensed since 2006 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [diablooasispools.com](https://www.diablooasispools.com/) · Phone on file: (510) 919-0319
 

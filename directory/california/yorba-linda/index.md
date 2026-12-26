@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/yorba-linda/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Yorba Linda (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Yorba Linda at a glance.** 11 of 17 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 12 for ten years or more, and 4 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Yorba Linda at a glance.** 11 of 17 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 12 for ten years or more, and 4 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (714) 282-0300
 
 License #1040059 · B, C-27, C-53, D38 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [aroundthecastleinc.com](http://www.aroundthecastleinc.com/) · Phone on file: (714) 270-8308
 
@@ -62,7 +62,7 @@ Phone on file: (714) 331-8008
 
 License #630149 · A, B, C-53 · licensed since 1991 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [gegeneral.com](http://www.gegeneral.com/) · Phone on file: (714) 282-0300
 
@@ -70,7 +70,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #861146 · A, B, C-53, Hazardous · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [gegeneral.com](http://www.gegeneral.com/) · Phone on file: (714) 282-0300
 
@@ -86,7 +86,7 @@ License suspended: the LLC entity requirements were not met. A suspended contrac
 
 License #703073 · B, C-53 · licensed since 1995 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [izzylivingbuilders.com](http://www.izzylivingbuilders.com/) · Phone on file: (949) 836-4036
 
@@ -100,7 +100,7 @@ Phone on file: (714) 488-4954
 
 License #804110 · C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [masterpiecepoolsandspas.com](https://masterpiecepoolsandspas.com/) · Phone on file: (714) 692-1132
 
@@ -116,7 +116,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1017073 · B, C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [buildwithlucas.com](https://buildwithlucas.com/) · Phone on file: (714) 345-8338
 
@@ -124,7 +124,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #996915 · C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [schusterpoolsandconstruction.com](https://www.schusterpoolsandconstruction.com/) · Phone on file: (714) 318-0611
 

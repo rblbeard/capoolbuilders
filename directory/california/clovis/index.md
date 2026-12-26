@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/clovis/
 
 24 contractors with a CSLB C-53 Swimming Pool license list a business address in Clovis (Fresno County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Clovis at a glance.** 15 of 24 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 14 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 3 mention gunite or shotcrete pools, 1 mention fiberglass pools, 6 mention remodels and replastering, 5 mention spas and hot tubs, 7 mention offers financing, 1 mention commercial pool work.
+**Clovis at a glance.** 15 of 24 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 14 years; 14 for ten years or more, and 4 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 3 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 6 mention remodels and replastering, 5 mention spas and hot tubs, 7 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (559) 341-0535
 
 License #1134967 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty.
 
 [allegiantpool.com](http://www.allegiantpool.com/) · Phone on file: (559) 283-7697
 
@@ -32,7 +32,7 @@ Its website mentions: remodels and replastering, repairs and equipment, mentions
 
 License #882383 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [aquabritepools.com](http://www.aquabritepools.com/) · Phone on file: (559) 281-7588
 
@@ -52,7 +52,7 @@ Phone on file: (559) 346-8791
 
 License #374225 · C-53 · licensed since 1979 · Sole Owner
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [clearwaterpoolandspaclovis.com](http://www.clearwaterpoolandspaclovis.com/) · Phone on file: (559) 299-0464
 
@@ -66,7 +66,7 @@ Phone on file: (559) 292-2232
 
 License #438400 · C-53 · licensed since 1983 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [emeraldpools.com](http://www.emeraldpools.com/) · Phone on file: (559) 325-8344
 
@@ -74,7 +74,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #995901 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [aholidaypool.com](http://aholidaypool.com/?utm_source=ypcgbp) · Phone on file: (559) 291-5571
 
@@ -82,7 +82,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #1076372 · C-10, C-36, C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, financing.
 
 [icebergpoolscali.com](https://icebergpoolscali.com/) · Phone on file: (559) 258-4056
 
@@ -90,7 +90,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #846013 · C-53, D-35 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [jspool.com](https://jspool.com/) · Phone on file: (559) 297-7995
 
@@ -106,7 +106,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #692120 · C-53, D-35 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [lionpools.com](http://lionpools.com/) · Phone on file: (559) 298-8429
 
@@ -114,7 +114,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #906501 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, commercial pool work.
 
 [newimagepoolinteriors.com](http://www.newimagepoolinteriors.com/) · Phone on file: (559) 299-4900
 
@@ -154,7 +154,7 @@ Phone on file: (559) 840-2612
 
 License #986598 · C-8, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [signaturepoolsfresno.com](https://www.signaturepoolsfresno.com/) · Phone on file: (559) 292-9099
 
@@ -180,7 +180,7 @@ Phone on file: (559) 974-9690
 
 License #700665 · C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [vineyardpools.com](http://www.vineyardpools.com/) · Phone on file: (559) 299-6044
 

@@ -36,7 +36,7 @@ Phone on file: (805) 493-1920
 
 License #1105851 · B, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, water and fire features, repairs and equipment.
+Its website mentions: new pools, water and fire features, repairs and equipment.
 
 [certifiedpoolinspections.com](https://www.certifiedpoolinspections.com/contact-us/) · Phone on file: (818) 843-7665
 
@@ -70,7 +70,7 @@ Phone on file: (818) 635-4843
 
 License #1083167 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [liquidforcepools.com](http://www.liquidforcepools.com/) · Phone on file: (805) 857-0373
 
@@ -108,7 +108,7 @@ Phone on file: (805) 490-9607
 
 License #1155937 · C-53, D-35 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [millerpoolandspausa.com](http://millerpoolandspausa.com/) · Phone on file: (805) 492-6991
 

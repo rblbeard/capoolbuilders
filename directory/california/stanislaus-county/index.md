@@ -51,7 +51,7 @@ License #772125 · C-53 · licensed since 1999 · Corporation
 
 License #1132951 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [manzerapools.com](https://www.manzerapools.com/) · Phone on file: (209) 737-5458
 

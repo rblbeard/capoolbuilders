@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/san-dimas/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in San Dimas (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**San Dimas at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing.
+**San Dimas at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 4 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1114970 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [bahamapoolco.com](https://bahamapoolco.com/) · Phone on file: (909) 896-8097
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1135481 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [carlospsg.com](https://www.carlospsg.com/) · Phone on file: (626) 332-8731
 
@@ -40,7 +40,7 @@ Phone on file: (626) 825-6092
 
 License #985267 · C-53, D-35 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [huntingtonpools.com](https://www.huntingtonpools.com/index.php) · Phone on file: (626) 332-1527
 

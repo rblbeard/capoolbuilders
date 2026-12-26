@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/la-quinta/
 
 21 contractors with a CSLB C-53 Swimming Pool license list a business address in La Quinta (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**La Quinta at a glance.** 9 of 21 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 3 mention gunite or shotcrete pools, 8 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing, 2 mention commercial pool work.
+**La Quinta at a glance.** 9 of 21 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 10 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 3 mention gunite or shotcrete pools, 8 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (760) 219-9208
 
 License #916827 · C-53 · licensed since 2008 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [competitivewestpools.com](http://www.competitivewestpools.com/) · Phone on file: (760) 345-9700
 
@@ -40,7 +40,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1010403 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [competitivewestpools.com](http://www.competitivewestpools.com/) · Phone on file: (760) 345-9700
 
@@ -50,7 +50,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1050039 · C-27, C-53 · licensed since 2019 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [houzz.com](https://www.houzz.com/professionals/landscape-architects-and-landscape-designers/garza-concepts-pfvwus-pf~1954964329) · Phone on file: (760) 698-3456
 
@@ -66,7 +66,7 @@ Phone on file: (760) 578-2952
 
 License #1062734 · C-53, D-35 · licensed since 2020 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [innovativepoolmanagement.com](http://www.innovativepoolmanagement.com/) · Phone on file: (760) 760-7211
 
@@ -74,7 +74,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1062880 · C-53 · licensed since 2020 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [luxpooldesign.com](https://www.luxpooldesign.com/) · Phone on file: (442) 400-3070
 
@@ -112,7 +112,7 @@ Phone on file: (442) 202-9244
 
 License #859702 · C-27, C-53 · licensed since 2005 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [ojedapools.com](https://ojedapools.com/) · Phone on file: (760) 404-9390
 
@@ -160,7 +160,7 @@ Phone on file: (760) 578-2952
 
 License #656128 · C-8, C-10, C-27, C-29, C-53, D-12 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [teserraoutdoors.com](http://www.teserraoutdoors.com/) · Phone on file: (760) 340-9000
 

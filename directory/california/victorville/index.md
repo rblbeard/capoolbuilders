@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/victorville/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Victorville (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Victorville at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing.
+**Victorville at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (888) 293-8488
 
 License #1094567 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [elevatedpoolconcepts.com](http://elevatedpoolconcepts.com/) · Phone on file: (909) 905-0835
 
@@ -38,7 +38,7 @@ Phone on file: (909) 953-6366
 
 License #1018564 · C-27, C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: water and fire features, offers financing.
+Its website mentions: water and fire features, financing.
 
 [rivascurb4lesslandscaping.com](http://www.rivascurb4lesslandscaping.com/) · Phone on file: (760) 965-9421
 

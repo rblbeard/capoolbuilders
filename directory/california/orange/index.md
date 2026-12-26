@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/orange/
 
 23 contractors with a CSLB C-53 Swimming Pool license list a business address in Orange (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Orange at a glance.** 16 of 23 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 14 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 1 mention fiberglass pools, 4 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing, 2 mention commercial pool work.
+**Orange at a glance.** 16 of 23 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 14 for ten years or more, and 1 for less than two. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 4 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #918532 · C-53, D-35 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [advanceyourpool.com](https://www.advanceyourpool.com/) · Phone on file: (714) 319-6584
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #1051781 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, financing.
 
 [andyspoolsoc.com](http://www.andyspoolsoc.com/) · Phone on file: (714) 396-7929
 
@@ -34,7 +34,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #918877 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [angelespoolplastering.com](http://www.angelespoolplastering.com/) · Phone on file: (714) 296-6807
 
@@ -48,7 +48,7 @@ Phone on file: (949) 456-1195
 
 License #1103741 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [atgdevelopmentsinc.com](https://www.atgdevelopmentsinc.com/) · Phone on file: (714) 658-0660
 

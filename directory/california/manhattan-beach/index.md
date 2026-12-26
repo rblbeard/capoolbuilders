@@ -24,7 +24,7 @@ Phone on file: (626) 319-4554
 
 License #1047519 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [executivepoolsmb.com](https://executivepoolsmb.com/) · Phone on file: (310) 465-7925
 

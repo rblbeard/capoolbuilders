@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/perris/
 
 16 contractors with a CSLB C-53 Swimming Pool license list a business address in Perris (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Perris at a glance.** 7 of 16 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
+**Perris at a glance.** 7 of 16 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (951) 334-1983
 
 License #674213 · C-27, C-53 · licensed since 1993 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [baywaterpool.com](https://www.baywaterpool.com/) · Phone on file: (951) 278-2044
 
@@ -38,7 +38,7 @@ Phone on file: (909) 553-5524
 
 License #791743 · C-36, C-53, D03, D-12 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [dpcpoolandspaconstruction.com](https://dpcpoolandspaconstruction.com/) · Phone on file: (951) 503-2012
 
@@ -84,7 +84,7 @@ Phone on file: (951) 751-6807
 
 License #887072 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty.
 
 [naturescapepools.com](http://www.naturescapepools.com/) · Phone on file: (951) 378-7978
 
@@ -104,7 +104,7 @@ Phone on file: (714) 768-8781
 
 License #1110940 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
 
 [primepoolplastering.com](https://primepoolplastering.com/) · Phone on file: (951) 826-0643
 

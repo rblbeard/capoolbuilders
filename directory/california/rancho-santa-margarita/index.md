@@ -64,7 +64,7 @@ Phone on file: (949) 395-3035
 
 License #767612 · C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [shellseapoolsandspas.com](https://shellseapoolsandspas.com/) · Phone on file: (949) 235-7665
 

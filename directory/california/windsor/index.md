@@ -24,7 +24,7 @@ Phone on file: (707) 775-9586
 
 License #602946 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [johnsonpoolandspa.com](https://www.johnsonpoolandspa.com/?utm_source=moz-local&utm_medium=search&utm_campaign=jps-95492) · Phone on file: (707) 837-0604
 

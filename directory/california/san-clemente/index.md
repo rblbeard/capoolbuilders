@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #830602 · B, C-8, C-27, C-29, C-36, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [alderetesolar.com](https://alderetesolar.com/) · Phone on file: (714) 350-3814
 
@@ -62,7 +62,7 @@ Phone on file: (949) 702-0617
 
 License #1154370 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [poolspecs.com](http://www.poolspecs.com/) · Phone on file: (949) 441-8293
 

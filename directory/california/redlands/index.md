@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1123719 · C-53 · licensed since 2024 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [aguaazulpoolsinc.com](https://aguaazulpoolsinc.com/) · Phone on file: (909) 329-8668
 
@@ -76,7 +76,7 @@ Phone on file: (909) 583-3624
 
 License #1018768 · C-53 · licensed since 2016 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty.
 
 [sunsationalpoolsca.com](https://www.sunsationalpoolsca.com/?utm_source=google&utm_medium=business_profile&utm_campaign=website) · Phone on file: (951) 906-1531
 

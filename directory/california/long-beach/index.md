@@ -24,7 +24,7 @@ Phone on file: (562) 676-2747
 
 License #1083455 · B, C-27, C-39, C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: mentions a warranty, commercial pool work.
+Its website mentions: a warranty, commercial pool work.
 
 [broof.ca](http://broof.ca/) · Phone on file: (562) 256-5304
 
@@ -44,7 +44,7 @@ Phone on file: (562) 882-1864
 
 License #895770 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [eastlongbeachpool.com](http://eastlongbeachpool.com/) · Phone on file: (562) 420-6583
 

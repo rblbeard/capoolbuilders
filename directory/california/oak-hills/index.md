@@ -24,7 +24,7 @@ Phone on file: (760) 713-9004
 
 License #1031699 · C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [blueparadisecustompoolsinc.com](http://www.blueparadisecustompoolsinc.com/) · Phone on file: (909) 471-9229
 

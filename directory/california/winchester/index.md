@@ -30,7 +30,7 @@ Phone on file: (951) 733-5576
 
 License #655728 · C-35, C-53 · licensed since 1992 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [hamiltonpoolsinspections.com](https://hamiltonpoolsinspections.com/) · Phone on file: (951) 526-1898
 
@@ -44,7 +44,7 @@ Phone on file: (949) 375-6817
 
 License #758701 · C-27, C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [scpoolsandlandscapes.com](https://scpoolsandlandscapes.com/) · Phone on file: (951) 757-2644
 

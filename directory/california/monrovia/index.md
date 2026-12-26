@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/monrovia/
 
 9 contractors with a CSLB C-53 Swimming Pool license list a business address in Monrovia (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Monrovia at a glance.** 4 of 9 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
+**Monrovia at a glance.** 4 of 9 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -42,7 +42,7 @@ Phone on file: (626) 446-0592
 
 License #413300 · B, C-8, C-27, C-53 · licensed since 1981 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [garden-view.com](https://www.garden-view.com/) · Phone on file: (626) 303-4043
 
@@ -58,7 +58,7 @@ Its website mentions: water and fire features.
 
 License #474455 · C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs.
 
 [mountainviewpools.com](http://mountainviewpools.com/) · Phone on file: (626) 303-3758
 
@@ -72,7 +72,7 @@ Phone on file: (626) 485-6696
 
 License #1007156 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty.
 
 [svpoolspa.com](https://svpoolspa.com/) · Phone on file: (626) 244-5614
 

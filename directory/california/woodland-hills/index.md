@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/woodland-hills/
 
 20 contractors with a CSLB C-53 Swimming Pool license list a business address in Woodland Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Woodland Hills at a glance.** 9 of 20 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 3 for less than two. 13 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 3 mention commercial pool work.
+**Woodland Hills at a glance.** 9 of 20 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 3 for less than two. 13 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 3 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #402998 · C-53 · licensed since 1981 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [appealingpools.com](https://appealingpools.com/) · Phone on file: (818) 704-7525
 
@@ -44,7 +44,7 @@ Phone on file: (818) 940-5012
 
 License #1054239 · B, C-53, D-12 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [encorebuildersla.com](https://encorebuildersla.com/) · Phone on file: (818) 849-2902
 
@@ -76,7 +76,7 @@ Phone on file: (818) 523-6630
 
 License #937610 · B, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, commercial pool work.
+Its website mentions: new pools, remodels and replastering, commercial pool work.
 
 [lapoolguru.com](http://www.lapoolguru.com/) · Phone on file: (818) 635-3369
 
@@ -98,7 +98,7 @@ Contractor's bond cancelled September 22, 2005.
 
 License #1102152 · B, C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [modaoutdoorliving.com](https://modaoutdoorliving.com/) · Phone on file: (747) 463-3326
 
@@ -112,7 +112,7 @@ Phone on file: (818) 324-1402
 
 License #1079165 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [poolelegance.com](https://poolelegance.com/) · Phone on file: (818) 802-3003
 
@@ -126,7 +126,7 @@ Phone on file: (415) 283-6629
 
 License #1160798 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment, commercial pool work.
+Its website mentions: new pools, repairs and equipment, commercial pool work.
 
 [sabbatellapoolandspa.net](https://sabbatellapoolandspa.net/) · Phone on file: (818) 888-6088
 
@@ -140,7 +140,7 @@ Phone on file: (818) 300-6605
 
 License #1002561 · B, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [titanbuildersco.com](http://www.titanbuildersco.com/) · Phone on file: (800) 991-2674
 

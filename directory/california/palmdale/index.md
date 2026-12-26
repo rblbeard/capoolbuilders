@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/palmdale/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Palmdale (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 4 mention offers financing, 1 mention commercial pool work.
+**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 4 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (818) 523-1275
 
 License #304333 · B, C-53, D-35 · licensed since 1975 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [bjpoolsnspas.wixsite.com](https://bjpoolsnspas.wixsite.com/bjpoolsnspas) · Phone on file: (661) 547-7700
 
@@ -44,7 +44,7 @@ Phone on file: (818) 675-6202
 
 License #1086270 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [clearchoicepoolco.com](http://www.clearchoicepoolco.com/) · Phone on file: (661) 309-5890
 
@@ -52,7 +52,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #963087 · C-29, C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [encorepoolsla.com](https://www.encorepoolsla.com/) · Phone on file: (818) 934-1001
 
@@ -60,7 +60,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #1146221 · B, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: remodels and replastering, offers financing.
+Its website mentions: remodels and replastering, financing.
 
 [greencraftcreations.com](https://greencraftcreations.com/) · Phone on file: (818) 430-4673
 

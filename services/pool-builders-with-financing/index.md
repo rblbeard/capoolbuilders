@@ -28,7 +28,7 @@ Source: https://capoolbuilders.com/services/pool-builders-with-financing/
 
 License #1098611 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [atlantispoolsandoutdoorsinc.com](https://www.atlantispoolsandoutdoorsinc.com/) · Phone on file: (760) 870-8468
 
@@ -36,7 +36,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1070927 · C-53 · licensed since 2020 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [holterpools.com](https://holterpools.com/) · Phone on file: (951) 433-0883
 
@@ -44,7 +44,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #1055874 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [rancheropools.com](https://rancheropools.com/) · Phone on file: (909) 964-8125
 
@@ -52,7 +52,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #1053509 · C-53, D-06, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
 
@@ -60,7 +60,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #920435 · C-53, D-06, D-35 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
 
@@ -68,7 +68,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1132464 · B, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [jetaquatics.com](http://www.jetaquatics.com/) · Phone on file: (714) 730-1610
 
@@ -76,7 +76,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #955482 · C-53 · licensed since 2010 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing.
 
 [malibupoolsusa.com](https://malibupoolsusa.com/) · Phone on file: (951) 232-6451
 
@@ -84,7 +84,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1111983 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, offers financing, mentions a warranty.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, financing, a warranty.
 
 [qualityfiberglasspools.com](http://qualityfiberglasspools.com/) · Phone on file: (951) 926-6060
 
@@ -92,7 +92,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #1023986 · C-53, D-35 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [bellabluewater.com](https://www.bellabluewater.com/) · Phone on file: (760) 851-9577
 
@@ -100,7 +100,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1060185 · C-53, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [desertluxurypools.com](https://desertluxurypools.com/) · Phone on file: (760) 289-7844
 
@@ -108,7 +108,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #891251 · C-27, C-53, D-06, D-12 · licensed since 2007 · Corporation
 
-Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sandstogreens.com](http://www.sandstogreens.com/) · Phone on file: (760) 347-5022
 
@@ -116,7 +116,7 @@ Its website mentions: water and fire features, decks, hardscape and outdoor kitc
 
 License #856835 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [vacationpoolsinc.com](http://vacationpoolsinc.com/) · Phone on file: (760) 275-7453
 
@@ -124,7 +124,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #873721 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [fmpoolsca.com](https://fmpoolsca.com/) · Phone on file: (909) 631-6815
 
@@ -132,7 +132,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1062880 · C-53 · licensed since 2020 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [luxpooldesign.com](https://www.luxpooldesign.com/) · Phone on file: (442) 400-3070
 
@@ -140,7 +140,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #656128 · C-8, C-10, C-27, C-29, C-53, D-12 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [teserraoutdoors.com](http://www.teserraoutdoors.com/) · Phone on file: (760) 340-9000
 
@@ -148,7 +148,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #668826 · C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, offers financing, mentions a warranty.
+Its website mentions: new pools, financing, a warranty.
 
 [alohaleisurecompany.com](https://www.alohaleisurecompany.com/) · Phone on file: (951) 674-3320
 
@@ -156,7 +156,7 @@ Its website mentions: builds new pools, offers financing, mentions a warranty.
 
 License #672202 · B, C-27, C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty.
 
 [acutabovepools.com](http://acutabovepools.com/) · Phone on file: (951) 244-7754
 
@@ -164,7 +164,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #795820 · B, C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [qualitycustompools.com](http://www.qualitycustompools.com/) · Phone on file: (951) 679-9732
 
@@ -172,7 +172,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #830303 · C-29, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, financing.
 
 [tropicalbreezepools.com](http://tropicalbreezepools.com/) · Phone on file: (951) 242-4548
 
@@ -180,7 +180,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1067431 · C-53, D-06 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [huskypools.com](https://www.huskypools.com/) · Phone on file: (951) 348-7710
 
@@ -188,7 +188,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1090802 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [phase1pc.com](https://www.phase1pc.com/) · Phone on file: (760) 450-6429
 
@@ -196,7 +196,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1148524 · C-53 · licensed since 2026 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [webberpool.com](https://webberpool.com/) · Phone on file: (951) 837-1466
 
@@ -204,7 +204,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #710897 · C-53, D-34 · licensed since 1995 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [seawestcustoms.com](http://www.seawestcustoms.com/) · Phone on file: (951) 227-5028
 
@@ -212,7 +212,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1105262 · C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [innopools.com](http://innopools.com/) · Phone on file: (951) 992-8405
 
@@ -220,7 +220,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #770913 · B, C-8, C-20, C-27, C-36, C-53 · licensed since 1999 · Sole Owner
 
-Its website mentions: repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: repairs and equipment, financing, a warranty.
 
 [coachellavalleywaterheaterrepair.com](https://www.coachellavalleywaterheaterrepair.com/) · Phone on file: (760) 660-7256
 
@@ -228,7 +228,7 @@ Its website mentions: repairs and equipment, offers financing, mentions a warran
 
 License #802919 · C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [azurepoolsandspas.com](http://www.azurepoolsandspas.com/) · Phone on file: (760) 322-7665
 
@@ -236,7 +236,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #979450 · C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, a warranty.
 
 [californiapoolmasters.com](https://californiapoolmasters.com/) · Phone on file: (760) 275-9779
 
@@ -244,7 +244,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #887072 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty.
 
 [naturescapepools.com](http://www.naturescapepools.com/) · Phone on file: (951) 378-7978
 
@@ -252,7 +252,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #492871 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [poolsbydynasty.com](https://poolsbydynasty.com/) · Phone on file: (951) 244-2994
 
@@ -260,7 +260,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #745278 · C-27, C-53, D-06 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [commongroundswimmingpools.com](http://www.commongroundswimmingpools.com/) · Phone on file: (760) 799-9174
 
@@ -268,7 +268,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #275843 · C-53 · licensed since 1972 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [bognerpools.com](https://www.bognerpools.com/) · Phone on file: (951) 688-5543
 
@@ -276,7 +276,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1018440 · C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [executivepools.org](https://www.executivepools.org/) · Phone on file: (909) 685-1069
 
@@ -284,7 +284,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #858505 · B, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [infinitepools.com](https://www.infinitepools.com/) · Phone on file: (951) 354-9888
 
@@ -292,7 +292,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #652876 · B, C-8, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [pacificpoolsandpatios.com](http://www.pacificpoolsandpatios.com/) · Phone on file: (951) 776-2002
 
@@ -300,7 +300,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #309436 · C-53 · licensed since 1975 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [bellavistapools.com](http://www.bellavistapools.com/) · Phone on file: (949) 751-8873
 
@@ -308,7 +308,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #1090306 · C-53 · licensed since 2022 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [bluehaven.com](https://www.bluehaven.com/temecula-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=swriverside) · Phone on file: (951) 400-5494
 
@@ -316,7 +316,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #979766 · B, C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [elementpoolsandspas.com](https://www.elementpoolsandspas.com/temecula-ca?utm_source=google&utm_medium=gbp) · Phone on file: (951) 719-3772
 
@@ -324,7 +324,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1048023 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [pacificclear.com](https://pacificclear.com/) · Phone on file: (951) 290-1548
 
@@ -332,7 +332,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1131791 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [pacificpoolsspa.com](https://pacificpoolsspa.com/) · Phone on file: (951) 795-6059
 
@@ -340,7 +340,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #987517 · B, C-8, C-27, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [ssdynastyinc.com](https://ssdynastyinc.com/) · Phone on file: (951) 514-8616
 
@@ -348,7 +348,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #899938 · B, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [allfamilypools.com](https://allfamilypools.com/) · Phone on file: (951) 392-6521
 
@@ -361,7 +361,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #799849 · B, C-8, C-27, C-53, D-06 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, decks, hardscape and outdoor kitchens, financing.
 
 [superiorpavers.com](https://www.superiorpavers.com/free-estimate-index) · Phone on file: (818) 838-0833
 
@@ -369,7 +369,7 @@ Its website mentions: builds new pools, decks, hardscape and outdoor kitchens, o
 
 License #1086707 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [designercustompools.net](http://www.designercustompools.net/) · Phone on file: (626) 529-3030
 
@@ -377,7 +377,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1094298 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, offers financing.
+Its website mentions: remodels and replastering, repairs and equipment, financing.
 
 [calicoastpools.com](http://calicoastpools.com/) · Phone on file: (626) 221-6391
 
@@ -385,7 +385,7 @@ Its website mentions: remodels and replastering, repairs and equipment, offers f
 
 License #478840 · C-53 · licensed since 1985 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, financing.
 
 [baccaropool.com](http://baccaropool.com/) · Phone on file: (909) 869-9427
 
@@ -393,7 +393,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1072732 · C-53 · licensed since 2021 · Partnership
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [california-poolman.com](https://www.california-poolman.com/) · Phone on file: (562) 383-8889
 
@@ -401,7 +401,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [pbbuildingsolutions.com](https://pbbuildingsolutions.com/) · Phone on file: (714) 379-0744
 
@@ -409,7 +409,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1007202 · C-8, C-36, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [barajaspoolsandspas.com](http://barajaspoolsandspas.com/) · Phone on file: (661) 992-5474
 
@@ -417,7 +417,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1100954 · B, C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [smc-poolsconstruction.com](https://smc-poolsconstruction.com/) · Phone on file: (661) 816-1488
 
@@ -425,7 +425,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #895770 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [eastlongbeachpool.com](http://eastlongbeachpool.com/) · Phone on file: (562) 420-6583
 
@@ -433,7 +433,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1065345 · B, C-8, C-39, C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [sevenseascon.com](http://www.sevenseascon.com/) · Phone on file: (855) 577-7327
 
@@ -441,7 +441,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1047519 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [executivepoolsmb.com](https://executivepoolsmb.com/) · Phone on file: (310) 465-7925
 
@@ -449,7 +449,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #413300 · B, C-8, C-27, C-53 · licensed since 1981 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [garden-view.com](https://www.garden-view.com/) · Phone on file: (626) 303-4043
 
@@ -457,7 +457,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #304333 · B, C-53, D-35 · licensed since 1975 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [bjpoolsnspas.wixsite.com](https://bjpoolsnspas.wixsite.com/bjpoolsnspas) · Phone on file: (661) 547-7700
 
@@ -465,7 +465,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1086270 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [clearchoicepoolco.com](http://www.clearchoicepoolco.com/) · Phone on file: (661) 309-5890
 
@@ -473,7 +473,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #963087 · C-29, C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [encorepoolsla.com](https://www.encorepoolsla.com/) · Phone on file: (818) 934-1001
 
@@ -481,7 +481,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #1146221 · B, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: remodels and replastering, offers financing.
+Its website mentions: remodels and replastering, financing.
 
 [greencraftcreations.com](https://greencraftcreations.com/) · Phone on file: (818) 430-4673
 
@@ -489,7 +489,7 @@ Its website mentions: remodels and replastering, offers financing.
 
 License #1034048 · C-8, C-27, C-53, D49 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [rosewoodlandscape.com](https://www.rosewoodlandscape.com/) · Phone on file: (424) 567-2661
 
@@ -497,7 +497,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #1124173 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [socalpoolboys.com](http://socalpoolboys.com/) · Phone on file: (626) 999-7048
 
@@ -505,7 +505,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #767683 · B, C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [flexitechcontracting.com](http://www.flexitechcontracting.com/) · Phone on file: (818) 654-9077
 
@@ -513,7 +513,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #928527 · C-53, D-35 · licensed since 2009 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [tcpoolservice.com](http://tcpoolservice.com/) · Phone on file: (310) 941-1187
 
@@ -521,7 +521,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1114970 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [bahamapoolco.com](https://bahamapoolco.com/) · Phone on file: (909) 896-8097
 
@@ -529,7 +529,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1135481 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [carlospsg.com](https://www.carlospsg.com/) · Phone on file: (626) 332-8731
 
@@ -537,7 +537,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #838031 · C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [poseidonpools.us](https://www.poseidonpools.us/) · Phone on file: (855) 661-7665
 
@@ -545,7 +545,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1098868 · C-53 · licensed since 2022 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [cprpool.com](https://cprpool.com/) · Phone on file: (818) 792-5020
 
@@ -553,7 +553,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1146494 · B, C-10, C-39, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [wildoakconstruction.com](https://wildoakconstruction.com/) · Phone on file: (818) 755-5577
 
@@ -561,7 +561,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #715731 · B, C-27, C-53, D-06 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [pacificoutdoorliving.com](https://pacificoutdoorliving.com/) · Phone on file: (818) 244-4000
 
@@ -569,7 +569,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #990772 · B, C-8, C-27, C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [picturebuild.com](https://www.picturebuild.com/?utm_campaign=gmb) · Phone on file: (818) 751-2690
 
@@ -577,7 +577,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #419698 · B, C-8, C-27, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [aquaconcepts.com](https://aquaconcepts.com/) · Phone on file: (818) 705-2233
 
@@ -585,7 +585,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #926847 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, a warranty.
 
 [paradisepools.biz](http://www.paradisepools.biz/) · Phone on file: (310) 370-2144
 
@@ -593,7 +593,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #651082 · B, C-27, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: decks, hardscape and outdoor kitchens, financing.
 
 [adconstruction.org](https://adconstruction.org/) · Phone on file: (661) 247-9498
 
@@ -601,7 +601,7 @@ Its website mentions: decks, hardscape and outdoor kitchens, offers financing.
 
 License #974163 · B, C-27, C-53, C-54 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [gwpservicesinc.com](http://gwpservicesinc.com/) · Phone on file: (888) 515-4488
 
@@ -609,7 +609,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #938120 · C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, financing, a warranty.
 
 [jdesigns.com](https://www.jdesigns.com/) · Phone on file: (866) 636-3059
 
@@ -617,7 +617,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1054239 · B, C-53, D-12 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [encorebuildersla.com](https://encorebuildersla.com/) · Phone on file: (818) 849-2902
 
@@ -630,7 +630,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #746990 · C-53 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sdpooldoctor.com](http://www.sdpooldoctor.com/) · Phone on file: (619) 445-4977
 
@@ -638,7 +638,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #998001 · C-53, D-35 · licensed since 2014 · Sole Owner
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [sunsetpoolco.com](http://www.sunsetpoolco.com/) · Phone on file: (760) 917-0762
 
@@ -646,7 +646,7 @@ Its website mentions: remodels and replastering, decks, hardscape and outdoor ki
 
 License #1081112 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [lerichepoolandspa.com](http://lerichepoolandspa.com/) · Phone on file: (916) 220-2175
 
@@ -654,7 +654,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #326760 · B, C-53 · licensed since 1976 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty, commercial pool work.
 
 [missionpools.com](http://www.missionpools.com/) · Phone on file: (760) 743-2605
 
@@ -662,7 +662,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #927017 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [bpwaterconcepts.com](https://www.bpwaterconcepts.com/) · Phone on file: (760) 695-6624
 
@@ -670,7 +670,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #698310 · C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, financing.
 
 [gammonpools.com](http://www.gammonpools.com/) · Phone on file: (619) 593-4036
 
@@ -678,7 +678,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #494837 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [poolscapeunlimitedsd.com](https://poolscapeunlimitedsd.com/) · Phone on file: (619) 561-0555
 
@@ -686,7 +686,7 @@ Its website mentions: remodels and replastering, water and fire features, repair
 
 License #1023407 · C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [catalinapoolsinc.com](https://catalinapoolsinc.com/) · Phone on file: (619) 821-2086
 
@@ -694,7 +694,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1118545 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, commercial pool work.
 
 [lajollapools.com](https://www.lajollapools.com/) · Phone on file: (858) 483-4500
 
@@ -702,7 +702,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1016862 · C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [daksustainable.com](http://www.daksustainable.com/) · Phone on file: (858) 997-4686
 
@@ -710,7 +710,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1011748 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [bluehaven.com](https://www.bluehaven.com/san-diego-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=san-diego) · Phone on file: (760) 738-9322
 
@@ -718,7 +718,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1054690 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [cherrypoolservices.com](http://cherrypoolservices.com/) · Phone on file: (858) 999-1004
 
@@ -726,7 +726,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #973388 · C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [majesticpools.net](https://www.majesticpools.net/?utm_source=google&utm_medium=GBP) · Phone on file: (858) 790-9919
 
@@ -734,7 +734,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #258572 · C-27, C-53 · licensed since 1969 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [pacificsunpoolandspa.com](http://pacificsunpoolandspa.com/) · Phone on file: (858) 271-8822
 
@@ -742,7 +742,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1014488 · A, B, C-53, D-34 · licensed since 2016 · Corporation
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [traycons.com](https://traycons.com/) · Phone on file: (619) 925-6228
 
@@ -750,7 +750,7 @@ Its website mentions: remodels and replastering, decks, hardscape and outdoor ki
 
 License #1122790 · C-53, D-35 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [cecommercialpools.com](https://cecommercialpools.com/) · Phone on file: (760) 290-3427
 
@@ -758,7 +758,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #859344 · C-8, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [concretecreation.com](https://www.concretecreation.com/) · Phone on file: (760) 744-1002
 
@@ -766,7 +766,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #592071 · C-12, C-27, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [westernpavers.com](https://westernpavers.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb_wp) · Phone on file: (800) 779-8191
 
@@ -774,7 +774,7 @@ Its website mentions: remodels and replastering, water and fire features, decks,
 
 License #996589 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, financing.
 
 [zierpools.com](https://zierpools.com/) · Phone on file: (760) 290-4147
 
@@ -782,7 +782,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, offers financ
 
 License #713305 · C-53, D-35 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [paradisecustompools.com](http://www.paradisecustompools.com/) · Phone on file: (619) 449-6900
 
@@ -790,7 +790,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #890633 · B, C-8, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [ssquaredsd.com](https://www.ssquaredsd.com/) · Phone on file: (619) 869-9657
 
@@ -798,7 +798,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1028468 · C-27, C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [develoscapes.com](https://www.develoscapes.com/?utm_campaign=GBP_Listing&utm_source=Google&utm_medium=Organic&utm_content=Main_Location) · Phone on file: (760) 294-2666
 
@@ -806,7 +806,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1085109 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty.
 
 [oasispoolbuilderssd.com](https://www.oasispoolbuilderssd.com/) · Phone on file: (858) 377-7665
 
@@ -819,7 +819,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1032591 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [galligarspoolsandspas.com](http://www.galligarspoolsandspas.com/) · Phone on file: (714) 227-1460
 
@@ -827,7 +827,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1146158 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [oasisblupools.com](https://www.oasisblupools.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1141902289378932767) · Phone on file: (562) 217-8642
 
@@ -835,7 +835,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1058518 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [pooleffectsinc.com](http://www.pooleffectsinc.com/) · Phone on file: (714) 406-8686
 
@@ -843,7 +843,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1077783 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [poolicons.com](https://poolicons.com/) · Phone on file: (949) 401-0051
 
@@ -851,7 +851,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #976169 · C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [victorypoolsinc.com](https://www.victorypoolsinc.com/about) · Phone on file: (949) 501-1379
 
@@ -859,7 +859,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1019202 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [timelesspools.us](http://www.timelesspools.us/) · Phone on file: (714) 618-3326
 
@@ -867,7 +867,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, water and fir
 
 License #821323 · B, C-8, C-29, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [brianspoolplastering.com](https://brianspoolplastering.com/) · Phone on file: (714) 497-8675
 
@@ -875,7 +875,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #965927 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, decks, hardscape and outdoor kitchens, financing.
 
 [alohapooldesign.com](http://www.alohapooldesign.com/) · Phone on file: (951) 453-9728
 
@@ -883,7 +883,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #1108495 · B, C-15, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [linkprobuilders.com](https://linkprobuilders.com/) · Phone on file: (949) 491-5688
 
@@ -891,7 +891,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #820869 · B, C-27, C-53 · licensed since 2003 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [quickshotpools.com](http://www.quickshotpools.com/) · Phone on file: (714) 717-0690
 
@@ -899,7 +899,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #990474 · C-53, D-35 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment, offers financing.
+Its website mentions: new pools, repairs and equipment, financing.
 
 [southocpools.com](https://southocpools.com/) · Phone on file: (949) 243-4312
 
@@ -907,7 +907,7 @@ Its website mentions: builds new pools, repairs and equipment, offers financing.
 
 License #621490 · C-35, C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [lillywhitepools.com](http://www.lillywhitepools.com/) · Phone on file: (714) 900-5708
 
@@ -915,7 +915,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #919876 · B, C-27, C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [calimingo.com](https://calimingo.com/?utm_source=Google&utm_medium=MyBusiness&utm_campaign=150&utm_content=URL&utm_term=OC) · Phone on file: (714) 235-3294
 
@@ -923,7 +923,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #804132 · B, C-8, C-27, C-29, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [buildingdreamsoc.com](https://buildingdreamsoc.com/?utm_source=google&utm_medium=gbp&utm_campaign=organic) · Phone on file: (714) 380-5413
 
@@ -931,7 +931,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1051781 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, financing.
 
 [andyspoolsoc.com](http://www.andyspoolsoc.com/) · Phone on file: (714) 396-7929
 
@@ -939,7 +939,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #918877 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [angelespoolplastering.com](http://www.angelespoolplastering.com/) · Phone on file: (714) 296-6807
 
@@ -947,7 +947,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #968962 · B, C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [ocluxurypools.com](https://ocluxurypools.com/) · Phone on file: (714) 904-8575
 
@@ -955,7 +955,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #830602 · B, C-8, C-27, C-29, C-36, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [alderetesolar.com](https://alderetesolar.com/) · Phone on file: (714) 350-3814
 
@@ -963,7 +963,7 @@ Its website mentions: offers financing.
 
 License #423815 · B, C-53, D-06 · licensed since 1982 · Limited Liability
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [orangecountypoolsandspas.com](http://orangecountypoolsandspas.com/) · Phone on file: (714) 280-3118
 
@@ -971,7 +971,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #473735 · C-53 · licensed since 1985 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [sunsetpoolsandspas.com](https://sunsetpoolsandspas.com/) · Phone on file: (714) 538-4398
 
@@ -979,7 +979,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #804110 · C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [masterpiecepoolsandspas.com](https://masterpiecepoolsandspas.com/) · Phone on file: (714) 692-1132
 
@@ -992,7 +992,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1093119 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: repairs and equipment, offers financing.
+Its website mentions: repairs and equipment, financing.
 
 [mooreleaks.com](http://www.mooreleaks.com/) · Phone on file: (951) 255-2778
 
@@ -1000,7 +1000,7 @@ Its website mentions: repairs and equipment, offers financing.
 
 License #886221 · A, C-8, C-27, C-53 · licensed since 2006 · Limited Liability
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [exteriordesignlandscape.com](https://www.exteriordesignlandscape.com/) · Phone on file: (760) 247-9100
 
@@ -1008,7 +1008,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #929875 · C-53 · licensed since 2009 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [landaupoolconstruction.com](http://landaupoolconstruction.com/) · Phone on file: (909) 367-6122
 
@@ -1016,7 +1016,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #784292 · B, C-27, C-53 · licensed since 2000 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [gotsplash.com](http://gotsplash.com/) · Phone on file: (909) 614-1333
 
@@ -1024,7 +1024,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #756473 · C-27, C-53 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [coolwaterps.com](https://coolwaterps.com/) · Phone on file: (714) 709-9559
 
@@ -1032,7 +1032,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #1059467 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [aquatichorizonpoolsandspas.com](http://www.aquatichorizonpoolsandspas.com/) · Phone on file: (626) 367-6571
 
@@ -1042,7 +1042,7 @@ License suspended: a claim was paid from the bond and not repaid. A suspended co
 
 License #1119790 · B, C-53 · licensed since 2024 · Corporation
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [wcoasthome.com](https://wcoasthome.com/) · Phone on file: (818) 538-3624
 
@@ -1050,7 +1050,7 @@ Its website mentions: remodels and replastering, decks, hardscape and outdoor ki
 
 License #1161992 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [cncpoolco.com](https://www.cncpoolco.com/) · Phone on file: (951) 283-7983
 
@@ -1058,7 +1058,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #816057 · B, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [bluehavenpoolsinlandempire.com](https://bluehavenpoolsinlandempire.com/ontario-pool-builder/) · Phone on file: (909) 947-6474
 
@@ -1066,7 +1066,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #1080691 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [bluelinepoolconst.com](https://www.bluelinepoolconst.com/) · Phone on file: (909) 313-7911
 
@@ -1074,7 +1074,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #994024 · C-53, D-35 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, financing.
 
 [buildparadisepools.com](http://www.buildparadisepools.com/) · Phone on file: (909) 464-1846
 
@@ -1082,7 +1082,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #1000172 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [xtremepoolsca.com](https://www.xtremepoolsca.com/) · Phone on file: (855) 585-7665
 
@@ -1090,7 +1090,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1091657 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [hsbpools.com](http://www.hsbpools.com/) · Phone on file: (909) 965-9852
 
@@ -1098,7 +1098,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1143039 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [kgaquatics.com](https://www.kgaquatics.com/) · Phone on file: (949) 738-8790
 
@@ -1106,7 +1106,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1094567 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [elevatedpoolconcepts.com](http://elevatedpoolconcepts.com/) · Phone on file: (909) 905-0835
 
@@ -1114,7 +1114,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1018564 · C-27, C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: water and fire features, offers financing.
+Its website mentions: water and fire features, financing.
 
 [rivascurb4lesslandscaping.com](http://www.rivascurb4lesslandscaping.com/) · Phone on file: (760) 965-9421
 
@@ -1122,7 +1122,7 @@ Its website mentions: water and fire features, offers financing.
 
 License #798993 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [lacustompoolsandspas.com](http://www.lacustompoolsandspas.com/) · Phone on file: (909) 794-9772
 
@@ -1130,7 +1130,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #768711 · C-27, C-53 · licensed since 1999 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [proscapepools.com](https://proscapepools.com/) · Phone on file: (909) 335-0997
 
@@ -1143,7 +1143,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #636145 · B, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [trademarkpools.com](http://www.trademarkpools.com/) · Phone on file: (916) 479-3091
 
@@ -1151,7 +1151,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #1030793 · A, B, C-27, C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [goldenvalleydevelopment.com](https://goldenvalleydevelopment.com/) · Phone on file: (916) 671-0802
 
@@ -1159,7 +1159,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #654656 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [granitepoolspa.com](https://granitepoolspa.com/) · Phone on file: (916) 539-2255
 
@@ -1167,7 +1167,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #558555 · B, C-29, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sundance-pools.com](http://www.sundance-pools.com/) · Phone on file: (916) 882-1303
 
@@ -1175,7 +1175,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #633803 · C-53, D-35 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing.
 
 [sunfarepools.com](http://www.sunfarepools.com/) · Phone on file: (916) 344-1084
 
@@ -1183,7 +1183,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #585004 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [jimchandlerpools.com](https://jimchandlerpools.com/) · Phone on file: (916) 624-5296
 
@@ -1191,7 +1191,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1029058 · C-53, D-12 · licensed since 2017 · Corporation
 
-Its website mentions: decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [artificialturfbyfenix.com](https://artificialturfbyfenix.com/) · Phone on file: (916) 259-2477
 
@@ -1199,7 +1199,7 @@ Its website mentions: decks, hardscape and outdoor kitchens, offers financing, m
 
 License #1035511 · B, C-10, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [sacluxpools.com](https://sacluxpools.com/) · Phone on file: (916) 205-3530
 
@@ -1207,7 +1207,7 @@ Its website mentions: builds new pools, remodels and replastering, decks, hardsc
 
 License #1109912 · B, C-27, C-35, C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [916pools.com](https://www.916pools.com/) · Phone on file: (916) 926-8884
 
@@ -1215,7 +1215,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #798297 · C-53, D-35 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, offers financing.
+Its website mentions: new pools, water and fire features, financing.
 
 [robinsonpools.com](http://www.robinsonpools.com/) · Phone on file: (916) 259-4942
 
@@ -1223,7 +1223,7 @@ Its website mentions: builds new pools, water and fire features, offers financin
 
 License #1066190 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, offers financing.
+Its website mentions: new pools, spas and hot tubs, financing.
 
 [diamondpools916.com](https://www.diamondpools916.com/) · Phone on file: (916) 532-4068
 
@@ -1231,7 +1231,7 @@ Its website mentions: builds new pools, spas and hot tubs, offers financing.
 
 License #884458 · C-53 · licensed since 2006 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, offers financing.
+Its website mentions: new pools, spas and hot tubs, financing.
 
 [diamondpools916.com](https://www.diamondpools916.com/) · Phone on file: (916) 532-4068
 
@@ -1239,7 +1239,7 @@ Its website mentions: builds new pools, spas and hot tubs, offers financing.
 
 License #1006199 · B, C-27, C-39, C-46, C-53, D49, D59 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [landscapetreeco.com](https://landscapetreeco.com/) · Phone on file: (916) 246-9987
 
@@ -1247,7 +1247,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #1153337 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [truclearpools.com](https://www.truclearpools.com/) · Phone on file: (916) 260-8652
 
@@ -1260,7 +1260,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #491122 · B, C-8, C-53, D-06 · licensed since 1986 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [alohapoolsbakersfield.com](http://alohapoolsbakersfield.com/) · Phone on file: (661) 397-9689
 
@@ -1268,7 +1268,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1033382 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [americanpoolandspas.com](https://www.americanpoolandspas.com/) · Phone on file: (661) 345-1272
 
@@ -1276,7 +1276,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #857381 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [bakersfieldpoolsupply.com](http://bakersfieldpoolsupply.com/) · Phone on file: (661) 978-7665
 
@@ -1284,7 +1284,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1068690 · B, C-8, C-53, D-06 · licensed since 2020 · Partnership
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing.
 
 [bluediamondpoolsandspas.com](http://www.bluediamondpoolsandspas.com/) · Phone on file: (661) 330-3284
 
@@ -1292,7 +1292,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #295378 · C-53 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, water and fire features, financing, a warranty.
 
 [crystalpoolsbakersfield.com](http://crystalpoolsbakersfield.com/) · Phone on file: (661) 374-4912
 
@@ -1300,7 +1300,7 @@ Its website mentions: builds new pools, water and fire features, offers financin
 
 License #871523 · C-8, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [greecianpools.com](http://www.greecianpools.com/) · Phone on file: (661) 832-0991
 
@@ -1308,7 +1308,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #1077641 · C-12, C-53, D-06 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [kalicustompools.com](https://www.kalicustompools.com/) · Phone on file: (661) 808-7982
 
@@ -1316,7 +1316,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1141894 · C-35, C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, financing, a warranty.
 
 [kerncountypoolplastering.com](http://www.kerncountypoolplastering.com/) · Phone on file: (661) 637-3900
 
@@ -1324,7 +1324,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #990026 · C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [kernpools.com](http://www.kernpools.com/) · Phone on file: (661) 979-0882
 
@@ -1332,7 +1332,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #767549 · C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [paradisepoolsbakersfield.com](https://paradisepoolsbakersfield.com/) · Phone on file: (661) 599-6404
 
@@ -1340,7 +1340,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1007752 · C-53, D-35 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [pooltekcorp.com](https://www.pooltekcorp.com/) · Phone on file: (661) 817-7909
 
@@ -1348,7 +1348,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1126122 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty.
 
 [bakersfieldpoolpros.com](https://bakersfieldpoolpros.com/) · Phone on file: (661) 302-5603
 
@@ -1356,7 +1356,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #957654 · C-27, C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [wclandscapesinc.com](http://www.wclandscapesinc.com/) · Phone on file: (661) 490-6952
 
@@ -1369,7 +1369,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #892669 · C-8, C-27, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [pinnaclepoolslandscape.com](https://pinnaclepoolslandscape.com/) · Phone on file: (916) 604-1700
 
@@ -1377,7 +1377,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #295133 · B, C-53, D63 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [cookiecutterpools.com](https://www.cookiecutterpools.com/) · Phone on file: (916) 824-6899
 
@@ -1387,7 +1387,7 @@ CSLB record: a disciplinary bond is on this license since November 28, 2025 (CSL
 
 License #581822 · B, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [majesticbuilders-ca.com](http://www.majesticbuilders-ca.com/) · Phone on file: (916) 257-5224
 
@@ -1395,7 +1395,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #224222 · C-8, C-53, C-54 · licensed since 1964 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [centurypoolsov.com](https://centurypoolsov.com/?utm_source=gbp) · Phone on file: (916) 989-1995
 
@@ -1403,7 +1403,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #932283 · C-53 · licensed since 2009 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [hammerheadpoolworks.com](https://hammerheadpoolworks.com/) · Phone on file: (916) 753-5584
 
@@ -1411,7 +1411,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #453302 · B, C-10, C-20, C-36, C-46, C-53 · licensed since 1984 · Corporation
 
-Its website mentions: spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: spas and hot tubs, repairs and equipment, financing.
 
 [sierrapacifichome.com](https://www.sierrapacifichome.com/?utm_source=gbp&utm_medium=organic) · Phone on file: (916) 638-0543
 
@@ -1419,7 +1419,7 @@ Its website mentions: spas and hot tubs, repairs and equipment, offers financing
 
 License #890910 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [wellspools.com](https://wellspools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_profile) · Phone on file: (916) 752-9262
 
@@ -1427,7 +1427,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #902051 · C-53 · licensed since 2007 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [atlanticpoolsca.com](https://www.atlanticpoolsca.com/) · Phone on file: (916) 495-3307
 
@@ -1435,7 +1435,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1026560 · C-27, C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [sacramentodolphinpools.com](http://sacramentodolphinpools.com/) · Phone on file: (916) 640-4164
 
@@ -1443,7 +1443,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #191966 · C-53, D-06 · licensed since 1960 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment, financing, a warranty.
 
 [geremiapools.com](https://geremiapools.com/) · Phone on file: (916) 914-7800
 
@@ -1451,7 +1451,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #980004 · B, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [jpalaceconstruction.com](https://www.jpalaceconstruction.com/) · Phone on file: (916) 201-5852
 
@@ -1459,7 +1459,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #852590 · C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [proscapesdesigns.com](http://www.proscapesdesigns.com/) · Phone on file: (916) 638-1120
 
@@ -1472,7 +1472,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #882383 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [aquabritepools.com](http://www.aquabritepools.com/) · Phone on file: (559) 281-7588
 
@@ -1480,7 +1480,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #374225 · C-53 · licensed since 1979 · Sole Owner
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [clearwaterpoolandspaclovis.com](http://www.clearwaterpoolandspaclovis.com/) · Phone on file: (559) 299-0464
 
@@ -1488,7 +1488,7 @@ Its website mentions: offers financing.
 
 License #995901 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [aholidaypool.com](http://aholidaypool.com/?utm_source=ypcgbp) · Phone on file: (559) 291-5571
 
@@ -1496,7 +1496,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #1076372 · C-10, C-36, C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, financing.
 
 [icebergpoolscali.com](https://icebergpoolscali.com/) · Phone on file: (559) 258-4056
 
@@ -1504,7 +1504,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #692120 · C-53, D-35 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [lionpools.com](http://lionpools.com/) · Phone on file: (559) 298-8429
 
@@ -1512,7 +1512,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #906501 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, commercial pool work.
 
 [newimagepoolinteriors.com](http://www.newimagepoolinteriors.com/) · Phone on file: (559) 299-4900
 
@@ -1520,7 +1520,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #986598 · C-8, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [signaturepoolsfresno.com](https://www.signaturepoolsfresno.com/) · Phone on file: (559) 292-9099
 
@@ -1528,7 +1528,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #423653 · B, C-53 · licensed since 1982 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [sommertimepools.com](https://www.sommertimepools.com/) · Phone on file: (559) 434-2161
 
@@ -1536,7 +1536,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #995576 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, water and fire features, offers financing.
+Its website mentions: new pools, water and fire features, financing.
 
 [vopools.com](http://vopools.com/) · Phone on file: (559) 709-9940
 
@@ -1544,7 +1544,7 @@ Its website mentions: builds new pools, water and fire features, offers financin
 
 License #1062271 · B, C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [impeccablepools.com](http://www.impeccablepools.com/) · Phone on file: (559) 775-1100
 
@@ -1557,7 +1557,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1089426 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [gcpoolsinc.com](http://www.gcpoolsinc.com/) · Phone on file: (209) 214-5241
 
@@ -1565,7 +1565,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1120673 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [rigorouspoolandspa.com](https://rigorouspoolandspa.com/) · Phone on file: (209) 996-8633
 
@@ -1573,7 +1573,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1134161 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [pooldawgconstruction.com](https://www.pooldawgconstruction.com/) · Phone on file: (209) 556-8638
 
@@ -1581,7 +1581,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1101803 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [salaspools.com](https://salaspools.com/) · Phone on file: (209) 424-7638
 
@@ -1591,7 +1591,7 @@ License suspended: a claim was paid from the bond and not repaid. A suspended co
 
 License #498967 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [ultimatepoolsbyfetter.com](http://www.ultimatepoolsbyfetter.com/) · Phone on file: (209) 545-3002
 
@@ -1599,7 +1599,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #740038 · C-35, C-53 · licensed since 1997 · Partnership
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, financing, commercial pool work.
 
 [dcpoolplastering.com](https://www.dcpoolplastering.com/) · Phone on file: (800) 550-0647
 
@@ -1607,7 +1607,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1068846 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty, commercial pool work.
 
 [spartanpoolsandspa.com](https://spartanpoolsandspa.com/) · Phone on file: (209) 505-8523
 
@@ -1615,7 +1615,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #952093 · C-53 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [atrademarkpool.com](http://www.atrademarkpool.com/) · Phone on file: (209) 988-9388
 
@@ -1623,7 +1623,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #997586 · C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, commercial pool work.
 
 [atrademarkpool.com](http://www.atrademarkpool.com/) · Phone on file: (209) 988-9388
 
@@ -1631,7 +1631,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1134057 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [norcalpoolsinc.com](https://norcalpoolsinc.com/) · Phone on file: (209) 808-4947
 
@@ -1644,7 +1644,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #958067 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [hansenwaterscapes.com](https://hansenwaterscapes.com/about-us) · Phone on file: (805) 603-0269
 
@@ -1652,7 +1652,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1001751 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [allamericanpoolspa.com](http://allamericanpoolspa.com/) · Phone on file: (805) 390-5333
 
@@ -1660,7 +1660,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #524861 · C-53 · licensed since 1988 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [andersonandsonspools.com](https://www.andersonandsonspools.com/) · Phone on file: (805) 492-3783
 
@@ -1668,7 +1668,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #377945 · C-53 · licensed since 1979 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, a warranty.
 
 [allstatepools.com](https://www.allstatepools.com/) · Phone on file: (818) 889-2321
 
@@ -1676,7 +1676,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #640625 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, commercial pool work.
 
 [aquacreations.com](http://www.aquacreations.com/) · Phone on file: (805) 672-1695
 
@@ -1684,7 +1684,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #1014393 · B, C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [buildelemental.com](http://www.buildelemental.com/) · Phone on file: (805) 499-7665
 
@@ -1697,7 +1697,7 @@ Its website mentions: remodels and replastering, water and fire features, decks,
 
 License #994991 · C-53, D-35 · licensed since 2014 · Corporation
 
-Its website mentions: offers financing, mentions a warranty.
+Its website mentions: financing, a warranty.
 
 [atyourdoorpoolservice.com](http://www.atyourdoorpoolservice.com/) · Phone on file: (925) 584-1928
 
@@ -1705,7 +1705,7 @@ Its website mentions: offers financing, mentions a warranty.
 
 License #1045497 · B, C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [designedby.com](http://designedby.com/?utm_campaign=gmb) · Phone on file: (925) 428-0036
 
@@ -1715,7 +1715,7 @@ CSLB record: a disciplinary bond is on this license since November 24, 2025 (CSL
 
 License #866210 · C-8, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [prolandscapeeastbay.com](https://prolandscapeeastbay.com/) · Phone on file: (925) 679-0350
 
@@ -1723,7 +1723,7 @@ Its website mentions: gunite or shotcrete pools, remodels and replastering, spas
 
 License #373538 · B, C-8, C-27, C-53 · licensed since 1979 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [majestic-poolsandlandscapes.com](https://www.majestic-poolsandlandscapes.com/) · Phone on file: (925) 676-1545
 
@@ -1731,7 +1731,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #824929 · B, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [uniquepool.com](https://www.uniquepool.com/) · Phone on file: (925) 513-3800
 
@@ -1739,7 +1739,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1013439 · C-53, D-35 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [pinnaclepoolspa.com](https://pinnaclepoolspa.com/) · Phone on file: (925) 849-6545
 
@@ -1752,7 +1752,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #887148 · C-8, C-53 · licensed since 2006 · Corporation
 
-Its website mentions: offers financing.
+Its website mentions: financing.
 
 [blackdiamondpoolsandconcrete.com](http://www.blackdiamondpoolsandconcrete.com/) · Phone on file: (559) 789-7970
 
@@ -1760,7 +1760,7 @@ Its website mentions: offers financing.
 
 License #1034412 · C-8, C-27, C-53, D63 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [aaalandscapeandpools.com](http://aaalandscapeandpools.com/) · Phone on file: (559) 789-1461
 
@@ -1768,7 +1768,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #889441 · C-27, C-53 · licensed since 2007 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
 
@@ -1778,7 +1778,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1101655 · C-27, C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
 
@@ -1786,7 +1786,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #642561 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [paradisepool.com](http://www.paradisepool.com/) · Phone on file: (559) 635-9637
 
@@ -1799,7 +1799,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #596597 · B, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [shastapools.com](https://shastapools.com/phoenix-pool-builder) · Phone on file: (602) 532-3700
 
@@ -1809,7 +1809,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #818102 · B, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [artesianpoolsandspas.com](http://www.artesianpoolsandspas.com/) · Phone on file: (928) 539-9646
 
@@ -1817,7 +1817,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1052938 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, commercial pool work.
 
 [conradsincpoolandspa.com](http://www.conradsincpoolandspa.com/) · Phone on file: (928) 783-5009
 
@@ -1832,7 +1832,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #923575 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, financing, a warranty, commercial pool work.
 
 [diamondpools.net](https://diamondpools.net/) · Phone on file: (707) 372-4756
 
@@ -1840,7 +1840,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1065568 · C-53 · licensed since 2020 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, financing, a warranty, commercial pool work.
 
 [diamondpools.net](https://diamondpools.net/) · Phone on file: (707) 451-4748
 
@@ -1848,7 +1848,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #961222 · C-53, D-35 · licensed since 2011 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, offers financing.
+Its website mentions: remodels and replastering, repairs and equipment, financing.
 
 [professional-pools.com](https://professional-pools.com/) · Phone on file: (707) 447-6657
 
@@ -1861,7 +1861,7 @@ Its website mentions: remodels and replastering, repairs and equipment, offers f
 
 License #793334 · C-8, C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
 
@@ -1869,7 +1869,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1146929 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
 
@@ -1877,7 +1877,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #929670 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: remodels and replastering, offers financing.
+Its website mentions: remodels and replastering, financing.
 
 [allamericanpoolcompany.com](https://www.allamericanpoolcompany.com/) · Phone on file: (559) 924-4202
 
@@ -1890,7 +1890,7 @@ Its website mentions: remodels and replastering, offers financing.
 
 License #616827 · C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sonomabackyard.com](https://www.sonomabackyard.com/) · Phone on file: (707) 888-1227
 
@@ -1898,7 +1898,7 @@ Its website mentions: builds new pools, spas and hot tubs, water and fire featur
 
 License #462729 · A, C-53, D21 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, financing, a warranty.
 
 [westcoastfiberglasspools.com](https://www.westcoastfiberglasspools.com/) · Phone on file: (707) 349-2880
 
@@ -1906,7 +1906,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #602946 · C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing, commercial pool work.
 
 [johnsonpoolandspa.com](https://www.johnsonpoolandspa.com/?utm_source=moz-local&utm_medium=search&utm_campaign=jps-95492) · Phone on file: (707) 837-0604
 
@@ -1919,7 +1919,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #919199 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [backyardvisions.net](https://www.backyardvisions.net/) · Phone on file: (805) 466-5142
 
@@ -1927,7 +1927,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #1073966 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, financing, commercial pool work.
 
 [carecraftpools.com](https://carecraftpools.com/) · Phone on file: (805) 439-3040
 
@@ -1940,7 +1940,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1108867 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, offers financing.
+Its website mentions: new pools, remodels and replastering, financing.
 
 [aguilarpool.com](https://aguilarpool.com/) · Phone on file: (408) 796-2900
 
@@ -1948,7 +1948,7 @@ Its website mentions: builds new pools, remodels and replastering, offers financ
 
 License #294213 · C-53, D-06 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [norcalpoolconstruction.com](https://norcalpoolconstruction.com/) · Phone on file: (408) 362-9553
 
@@ -1961,7 +1961,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1131194 · C-53, D-35 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [greggspoolworks.com](http://www.greggspoolworks.com/) · Phone on file: (916) 933-7799
 
@@ -1969,7 +1969,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #816141 · C-27, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, offers financing.
+Its website mentions: remodels and replastering, water and fire features, financing.
 
 [nimbuspond.net](http://nimbuspond.net/) · Phone on file: (916) 417-6825
 
@@ -1984,7 +1984,7 @@ License suspended: a family support order. A suspended contractor may not contra
 
 License #863117 · C-53, D-35 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [perfectpool-spa.com](https://perfectpool-spa.com/) · Phone on file: (530) 515-1285
 
@@ -1992,7 +1992,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #401356 · C-53 · licensed since 1981 · Corporation
 
-Its website mentions: fiberglass pools, water and fire features, offers financing, mentions a warranty.
+Its website mentions: fiberglass pools, water and fire features, financing, a warranty.
 
 [vikingpoolsofredding.com](https://www.vikingpoolsofredding.com/) · Phone on file: (530) 244-0191
 
@@ -2005,7 +2005,7 @@ Its website mentions: fiberglass pools, water and fire features, offers financin
 
 License #934975 · C-10, C-36, C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [bluehaven.com](https://www.bluehaven.com/chico-swimming-pool-builder/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=chico) · Phone on file: (530) 899-8445
 
@@ -2013,7 +2013,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #566654 · C-10, C-27, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [perfectionpoolsandspas.com](http://www.perfectionpoolsandspas.com/) · Phone on file: (530) 895-0437
 
@@ -2026,7 +2026,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot 
 
 License #724827 · C-35, C-53 · licensed since 1996 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, financing.
 
 [californiasgunite.com](https://californiasgunite.com/) · Phone on file: (925) 960-9500
 
@@ -2036,7 +2036,7 @@ Contractor's bond cancelled May 10, 2000.
 
 License #743032 · C-27, C-53 · licensed since 1997 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [exteriordesignslandscape.org](https://www.exteriordesignslandscape.org/) · Phone on file: (925) 606-6312
 
@@ -2049,7 +2049,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, water and fir
 
 License #1052913 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [calwestpool.com](https://calwestpool.com/?UTM_source=GMB_listing&UTM_medium=organic) · Phone on file: (209) 465-3139
 
@@ -2062,7 +2062,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1129965 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [santabarbarapoolsca.com](https://www.santabarbarapoolsca.com/?utm_source=gbp&utm_medium=organic) · Phone on file: (631) 276-1783
 
@@ -2075,7 +2075,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1138015 · C-8, C-27, C-53 · licensed since 2025 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [asconcrete.org](https://www.asconcrete.org/) · Phone on file: (916) 822-7617
 
@@ -2088,7 +2088,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1138570 · C-53 · licensed since 2025 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [elitedreampools.com](https://elitedreampools.com/) · Phone on file: (707) 805-6135
 
@@ -2101,7 +2101,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #445664 · C-53 · licensed since 1983 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [poolsbyricketts.com](https://poolsbyricketts.com/) · Phone on file: (559) 673-2249
 
@@ -2114,7 +2114,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #826612 · C-53, D-35 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [mercedpools.com](http://www.mercedpools.com/) · Phone on file: (209) 384-7425
 

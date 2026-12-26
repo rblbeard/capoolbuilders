@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/brentwood/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in Brentwood (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Brentwood at a glance.** 10 of 15 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 12 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention offers financing, 1 mention commercial pool work.
+**Brentwood at a glance.** 10 of 15 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 12 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (925) 628-0594
 
 License #994991 · C-53, D-35 · licensed since 2014 · Corporation
 
-Its website mentions: offers financing, mentions a warranty.
+Its website mentions: financing, a warranty.
 
 [atyourdoorpoolservice.com](http://www.atyourdoorpoolservice.com/) · Phone on file: (925) 584-1928
 
@@ -44,7 +44,7 @@ Phone on file: (925) 809-0486
 
 License #1062244 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [diversescapepoolsandspas.com](http://www.diversescapepoolsandspas.com/) · Phone on file: (925) 431-9500
 
@@ -84,7 +84,7 @@ Phone on file: (925) 820-8567
 
 License #1045497 · B, C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [designedby.com](http://designedby.com/?utm_campaign=gmb) · Phone on file: (925) 428-0036
 
@@ -100,7 +100,7 @@ Phone on file: (888) 234-1231
 
 License #866210 · C-8, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [prolandscapeeastbay.com](https://prolandscapeeastbay.com/) · Phone on file: (925) 679-0350
 

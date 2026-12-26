@@ -30,7 +30,7 @@ Phone on file: (916) 769-3450
 
 License #934321 · C-53 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, a warranty.
 
 [mmpoolconstruction.com](http://mmpoolconstruction.com/) · Phone on file: (916) 484-2042
 

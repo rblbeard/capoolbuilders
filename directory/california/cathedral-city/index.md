@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/cathedral-city/
 
 25 contractors with a CSLB C-53 Swimming Pool license list a business address in Cathedral City (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Cathedral City at a glance.** 9 of 25 carry workers' compensation insurance; the other 16 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 8 for ten years or more, and 4 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention commercial pool work.
+**Cathedral City at a glance.** 9 of 25 carry workers' compensation insurance; the other 16 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 8 for ten years or more, and 4 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (760) 992-1319
 
 License #1121232 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [amppoolandspa.com](http://amppoolandspa.com/) · Phone on file: (760) 905-6749
 
@@ -92,7 +92,7 @@ Phone on file: (760) 272-5475
 
 License #1142244 · C-53 · licensed since 2025 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [jpscv.com](http://www.jpscv.com/) · Phone on file: (760) 376-7977
 
@@ -112,7 +112,7 @@ Phone on file: (760) 660-2722
 
 License #1090935 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [livingwaterpoolsandoutdoor.com](https://livingwaterpoolsandoutdoor.com/contact/) · Phone on file: (760) 641-6238
 
@@ -150,7 +150,7 @@ Phone on file: (760) 898-4109
 
 License #1053075 · C-53, D-06 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs.
 
 [norlanspoolservices.com](http://norlanspoolservices.com/) · Phone on file: (760) 898-8393
 
@@ -170,7 +170,7 @@ Phone on file: (760) 851-1366
 
 License #1126915 · C-53 · licensed since 2024 · Sole Owner
 
-Its website mentions: builds new pools, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, decks, hardscape and outdoor kitchens.
 
 [poolcopools.com](https://poolcopools.com/) · Phone on file: (760) 409-0843
 

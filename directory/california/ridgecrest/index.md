@@ -32,7 +32,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #750827 · C-27, C-53 · licensed since 1998 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [oasispoolsridgecrest.com](https://oasispoolsridgecrest.com/) · Phone on file: (760) 446-1955
 

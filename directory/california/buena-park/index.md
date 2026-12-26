@@ -36,7 +36,7 @@ Phone on file: (714) 443-9630
 
 License #821323 · B, C-8, C-29, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [brianspoolplastering.com](https://brianspoolplastering.com/) · Phone on file: (714) 497-8675
 

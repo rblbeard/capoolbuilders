@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/rancho-cordova/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cordova (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rancho Cordova at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 11 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 3 mention spas and hot tubs, 3 mention offers financing, 3 mention commercial pool work.
+**Rancho Cordova at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 11 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 3 mention spas and hot tubs, 3 mention financing, 3 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -36,7 +36,7 @@ Phone on file: (916) 361-7592
 
 License #932283 · C-53 · licensed since 2009 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [hammerheadpoolworks.com](https://hammerheadpoolworks.com/) · Phone on file: (916) 753-5584
 
@@ -44,7 +44,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1052415 · C-53 · licensed since 2019 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [oasispooltilecleaning.com](https://www.oasispooltilecleaning.com/) · Phone on file: (916) 831-7665
 
@@ -66,7 +66,7 @@ Its website mentions: repairs and equipment.
 
 License #453302 · B, C-10, C-20, C-36, C-46, C-53 · licensed since 1984 · Corporation
 
-Its website mentions: spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: spas and hot tubs, repairs and equipment, financing.
 
 [sierrapacifichome.com](https://www.sierrapacifichome.com/?utm_source=gbp&utm_medium=organic) · Phone on file: (916) 638-0543
 
@@ -74,7 +74,7 @@ Its website mentions: spas and hot tubs, repairs and equipment, offers financing
 
 License #754506 · A, B, C-8, C-10, C-53 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, commercial pool work.
 
 [triconaquatics.com](http://www.triconaquatics.com/) · Phone on file: (916) 638-9866
 
@@ -84,7 +84,7 @@ CSLB record: a disciplinary bond is on this license since March 12, 2019 (CSLB c
 
 License #1004055 · C-8, C-53, D-06 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, commercial pool work.
 
 [triplegguniteinc.com](http://www.triplegguniteinc.com/) · Phone on file: (916) 272-2108
 
@@ -104,7 +104,7 @@ Phone on file: (916) 631-0114
 
 License #890910 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [wellspools.com](https://wellspools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_profile) · Phone on file: (916) 752-9262
 

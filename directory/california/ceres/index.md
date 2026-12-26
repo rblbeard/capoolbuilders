@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/ceres/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Ceres (Stanislaus County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Ceres at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention offers financing.
+**Ceres at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (209) 810-5763
 
 License #1076935 · B, C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [diamondbriteswimmingpools.com](http://diamondbriteswimmingpools.com/) · Phone on file: (209) 771-5392
 
@@ -40,7 +40,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1089426 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [gcpoolsinc.com](http://www.gcpoolsinc.com/) · Phone on file: (209) 214-5241
 
@@ -54,7 +54,7 @@ Phone on file: (916) 926-8884
 
 License #1120673 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [rigorouspoolandspa.com](https://rigorouspoolandspa.com/) · Phone on file: (209) 996-8633
 

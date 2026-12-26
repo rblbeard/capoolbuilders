@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/valencia/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in Valencia (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Valencia at a glance.** 10 of 15 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 11 for ten years or more. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 4 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Valencia at a glance.** 10 of 15 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 11 for ten years or more. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 4 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #651082 · B, C-27, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: decks, hardscape and outdoor kitchens, financing.
 
 [adconstruction.org](https://adconstruction.org/) · Phone on file: (661) 247-9498
 
@@ -32,7 +32,7 @@ Phone on file: (818) 299-1188
 
 License #422324 · B, C-8, C-10, C-27, C-39, C-53 · licensed since 1982 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [ancodb.com](http://ancodb.com/) · Phone on file: (818) 299-1188
 
@@ -84,7 +84,7 @@ Phone on file: (323) 601-1160
 
 License #645977 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, a warranty.
 
 [macspoolsinc.com](https://macspoolsinc.com/) · Phone on file: (661) 255-5468
 
@@ -92,7 +92,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #862353 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [modernopools.com](https://modernopools.com/) · Phone on file: (818) 535-0547
 
@@ -108,7 +108,7 @@ Phone on file: (661) 208-0248
 
 License #626236 · C-53, D-35 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [rccustompool.com](http://www.rccustompool.com/) · Phone on file: (818) 772-7665
 
@@ -116,7 +116,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1097948 · C-53 · licensed since 2022 · Limited Liability
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [rjpoolsandspas.net](http://rjpoolsandspas.net/) · Phone on file: (661) 713-1554
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/sun-valley/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Sun Valley (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sun Valley at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Sun Valley at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -36,7 +36,7 @@ Phone on file: (818) 674-6789
 
 License #715731 · B, C-27, C-53, D-06 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [pacificoutdoorliving.com](https://pacificoutdoorliving.com/) · Phone on file: (818) 244-4000
 
@@ -50,7 +50,7 @@ Phone on file: (818) 362-7665
 
 License #960525 · C-53, D-35 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [sbwpools.com](https://www.sbwpools.com/?utm_source=Google+Business+Profile&utm_campaign=Pool+Builder&utm_id=SBW+Pools) · Phone on file: (818) 339-6384
 
@@ -58,7 +58,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1027701 · C-53, D-35 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [sbwpools.com](https://www.sbwpools.com/?utm_source=Google+Business+Profile&utm_campaign=Pool+Builder&utm_id=SBW+Pools) · Phone on file: (818) 339-6384
 

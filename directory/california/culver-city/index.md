@@ -36,7 +36,7 @@ Phone on file: (650) 333-6588
 
 License #1125019 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [rdpools.com](https://www.rdpools.com/) · Phone on file: (310) 392-3738
 
@@ -44,7 +44,7 @@ Its website mentions: remodels and replastering, spas and hot tubs, water and fi
 
 License #845535 · C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [rivierapoolsandspas.com](https://rivierapoolsandspas.com/) · Phone on file: (310) 437-4290
 

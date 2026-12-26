@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/malibu/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Malibu (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Malibu at a glance.** 0 of 5 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 0 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention commercial pool work.
+**Malibu at a glance.** 0 of 5 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 0 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions remodels and replastering, 1 mentions spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1100539 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment.
+Its website mentions: new pools, repairs and equipment.
 
 [457pool.com](https://www.457pool.com/) · Phone on file: (310) 457-7665
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, repairs and equipment.
 
 License #1094993 · C-53, D-35 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [beachfrontpools.com](http://beachfrontpools.com/) · Phone on file: (818) 606-4817
 

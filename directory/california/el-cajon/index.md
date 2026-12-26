@@ -30,7 +30,7 @@ Phone on file: (619) 244-0496
 
 License #1075078 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [calipooltech.com](http://calipooltech.com/) · Phone on file: (619) 707-9348
 
@@ -44,7 +44,7 @@ Phone on file: (858) 202-9546
 
 License #1133720 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [crystalvistapooltech.com](https://crystalvistapooltech.com/) · Phone on file: (619) 245-9977
 
@@ -58,7 +58,7 @@ Phone on file: (619) 300-2443
 
 License #1077355 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [delvallepools.com](https://delvallepools.com/) · Phone on file: (619) 875-7788
 
@@ -92,7 +92,7 @@ Its website mentions: remodels and replastering, repairs and equipment.
 
 License #738950 · C-53, D-35 · licensed since 1997 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty, commercial pool work.
 
 [payanpools.com](http://payanpools.com/santee) · Phone on file: (619) 449-1392
 
@@ -118,7 +118,7 @@ Phone on file: (619) 843-9460
 
 License #1098164 · C-33, C-53, D-06 · licensed since 2022 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [qualitypoolsandpavers.com](https://www.qualitypoolsandpavers.com/) · Phone on file: (619) 458-5858
 
@@ -140,7 +140,7 @@ Phone on file: (619) 740-9639
 
 License #1003193 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [solpacificpools.com](https://www.solpacificpools.com/) · Phone on file: (619) 499-5780
 
@@ -158,7 +158,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1149580 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [summer-pools.com](https://summer-pools.com/) · Phone on file: (619) 900-8936
 

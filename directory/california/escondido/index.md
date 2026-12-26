@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/escondido/
 
 25 contractors with a CSLB C-53 Swimming Pool license list a business address in Escondido (San Diego County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Escondido at a glance.** 13 of 25 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mention offers financing, 1 mention commercial pool work.
+**Escondido at a glance.** 13 of 25 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 9 for ten years or more, and 2 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mentions gunite or shotcrete pools, 4 mention remodels and replastering, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -66,7 +66,7 @@ Phone on file: (760) 294-6310
 
 License #1001306 · B, C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [earthtekconstruction.com](http://earthtekconstruction.com/) · Phone on file: (619) 820-7086
 
@@ -74,7 +74,7 @@ Its website mentions: builds new pools, remodels and replastering.
 
 License #1145783 · C-53, D-35 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, a warranty.
 
 [escondidofinepools.pro](https://escondidofinepools.pro/) · Phone on file: (619) 633-0346
 
@@ -100,7 +100,7 @@ Phone on file: (760) 580-8774
 
 License #326760 · B, C-53 · licensed since 1976 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty, commercial pool work.
 
 [missionpools.com](http://www.missionpools.com/) · Phone on file: (760) 743-2605
 
@@ -168,7 +168,7 @@ Phone on file: (760) 807-4034
 
 License #995967 · C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [sundancerpools.com](http://www.sundancerpools.com/) · Phone on file: (760) 489-5850
 

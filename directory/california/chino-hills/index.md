@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/chino-hills/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Chino Hills (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Chino Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Chino Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (909) 516-4898
 
 License #756473 · C-27, C-53 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [coolwaterps.com](https://coolwaterps.com/) · Phone on file: (714) 709-9559
 
@@ -38,7 +38,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #893096 · C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty.
 
 [grgpoolandspa.com](http://www.grgpoolandspa.com/) · Phone on file: (909) 606-6042
 
@@ -46,7 +46,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1049418 · C-53 · licensed since 2019 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [refreshpoolsandspas.com](https://refreshpoolsandspas.com/) · Phone on file: (909) 499-8901
 

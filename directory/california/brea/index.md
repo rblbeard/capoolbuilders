@@ -24,7 +24,7 @@ Phone on file: (909) 577-5274
 
 License #1019202 · C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [timelesspools.us](http://www.timelesspools.us/) · Phone on file: (714) 618-3326
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/riverside/
 
 38 contractors with a CSLB C-53 Swimming Pool license list a business address in Riverside (Riverside County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Riverside at a glance.** 24 of 38 carry workers' compensation insurance; the other 14 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 24 for ten years or more, and 2 for less than two. 14 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 13 of these builders: 4 mention gunite or shotcrete pools, 9 mention remodels and replastering, 3 mention spas and hot tubs, 4 mention offers financing, 1 mention commercial pool work.
+**Riverside at a glance.** 24 of 38 carry workers' compensation insurance; the other 14 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 24 for ten years or more, and 2 for less than two. 14 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 13 of these builders: 4 mention gunite or shotcrete pools, 9 mention remodels and replastering, 3 mention spas and hot tubs, 4 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (323) 447-7309
 
 License #275843 · C-53 · licensed since 1972 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty.
 
 [bognerpools.com](https://www.bognerpools.com/) · Phone on file: (951) 688-5543
 
@@ -74,7 +74,7 @@ Phone on file: (951) 314-8376
 
 License #1118645 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [elephantpoolsllc.com](https://www.elephantpoolsllc.com/) · Phone on file: (951) 722-0129
 
@@ -82,7 +82,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #848437 · B, C-27, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [emlandscape.com](http://www.emlandscape.com/) · Phone on file: (909) 831-2518
 
@@ -90,7 +90,7 @@ Its website mentions: builds new pools, water and fire features, decks, hardscap
 
 License #1018440 · C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [executivepools.org](https://www.executivepools.org/) · Phone on file: (909) 685-1069
 
@@ -98,7 +98,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #635365 · A, B, C-12, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [ibarrageneralengineering.com](http://ibarrageneralengineering.com/) · Phone on file: (909) 342-8447
 
@@ -106,7 +106,7 @@ Its website mentions: builds new pools.
 
 License #858505 · B, C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [infinitepools.com](https://www.infinitepools.com/) · Phone on file: (951) 354-9888
 
@@ -164,7 +164,7 @@ Phone on file: (951) 207-5210
 
 License #652876 · B, C-8, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [pacificpoolsandpatios.com](http://www.pacificpoolsandpatios.com/) · Phone on file: (951) 776-2002
 
@@ -222,7 +222,7 @@ Phone on file: (949) 929-4416
 
 License #1077913 · C-53, D-35 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [supremepoolspas.com](https://supremepoolspas.com/) · Phone on file: (657) 657-3978
 
@@ -236,7 +236,7 @@ Phone on file: (909) 573-6953
 
 License #897570 · C-53, D-35 · licensed since 2007 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [trinitycustompools.com](https://trinitycustompools.com/) · Phone on file: (951) 236-0725
 

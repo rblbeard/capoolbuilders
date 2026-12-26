@@ -32,7 +32,7 @@ Phone on file: (949) 678-5025
 
 License #888407 · B, C-27, C-53, D-06 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [homeprorc.com](https://www.homeprorc.com/) · Phone on file: (877) 878-5668
 

@@ -30,7 +30,7 @@ Phone on file: (760) 835-0470
 
 License #745278 · C-27, C-53, D-06 · licensed since 1998 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [commongroundswimmingpools.com](http://www.commongroundswimmingpools.com/) · Phone on file: (760) 799-9174
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/reseda/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Reseda (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Reseda at a glance.** 3 of 8 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Reseda at a glance.** 3 of 8 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Phone on file: (818) 721-1372
 
 License #767683 · B, C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [flexitechcontracting.com](http://www.flexitechcontracting.com/) · Phone on file: (818) 654-9077
 
@@ -58,7 +58,7 @@ Phone on file: (818) 632-6202
 
 License #1150411 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment, commercial pool work.
+Its website mentions: new pools, repairs and equipment, commercial pool work.
 
 [popspoolservice.com](https://popspoolservice.com/?utm_source=GMBmain&utm_medium=organic\)) · Phone on file: (818) 600-4854
 

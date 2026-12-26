@@ -24,7 +24,7 @@ Phone on file: (818) 818-2768
 
 License #1056975 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [h-h-pools-and-spas-inc.ueniweb.com](https://h-h-pools-and-spas-inc.ueniweb.com/?utm_campaign=gmb) · Phone on file: (818) 579-3003
 
@@ -50,7 +50,7 @@ Phone on file: (818) 400-6295
 
 License #1065151 · B, C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [yakuconstruction.com](https://yakuconstruction.com/) · Phone on file: (818) 419-3018
 

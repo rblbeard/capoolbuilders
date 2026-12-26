@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tracy/
 
 11 contractors with a CSLB C-53 Swimming Pool license list a business address in Tracy (San Joaquin County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Tracy at a glance.** 3 of 11 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 1 for ten years or more, and 5 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention commercial pool work.
+**Tracy at a glance.** 3 of 11 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 1 for ten years or more, and 5 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (209) 627-7120
 
 License #1148675 · C-53 · licensed since 2026 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [elevationpoolsdesign.com](https://www.elevationpoolsdesign.com/) · Phone on file: (209) 229-0297
 
@@ -66,7 +66,7 @@ Phone on file: (209) 566-3703
 
 License #1036785 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: water and fire features, mentions a warranty, commercial pool work.
+Its website mentions: water and fire features, a warranty, commercial pool work.
 
 [liquiddesignacc.com](http://liquiddesignacc.com/) · Phone on file: (209) 597-5277
 
@@ -74,7 +74,7 @@ Its website mentions: water and fire features, mentions a warranty, commercial p
 
 License #1041196 · C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [mountainpoolandspa.com](http://mountainpoolandspa.com/) · Phone on file: (209) 835-7665
 

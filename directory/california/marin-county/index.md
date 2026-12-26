@@ -57,7 +57,7 @@ Phone on file: (707) 529-9432
 
 License #536713 · C-53 · licensed since 1988 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs.
 
 [hendricksonpools.com](http://hendricksonpools.com/) · Phone on file: (415) 720-7764
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/pasadena/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Pasadena (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Pasadena at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Pasadena at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -38,7 +38,7 @@ Its website mentions: remodels and replastering.
 
 License #214554 · A, B, C-36, C-53 · licensed since 1963 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [nadarinc.com](https://www.nadarinc.com/) · Phone on file: (626) 791-9751
 
@@ -58,7 +58,7 @@ Phone on file: (818) 822-3224
 
 License #1124173 · C-53 · licensed since 2024 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing.
 
 [socalpoolboys.com](http://socalpoolboys.com/) · Phone on file: (626) 999-7048
 

@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #919398 · C-53 · licensed since 2008 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, a warranty.
 
 [rainbowpoolandspa.net](http://www.rainbowpoolandspa.net/) · Phone on file: (626) 608-8881
 

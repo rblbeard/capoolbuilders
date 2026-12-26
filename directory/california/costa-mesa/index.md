@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/costa-mesa/
 
 11 contractors with a CSLB C-53 Swimming Pool license list a business address in Costa Mesa (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Costa Mesa at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 29 years; 8 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 3 mention spas and hot tubs.
+**Costa Mesa at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 29 years; 8 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 3 mention spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Phone on file: (949) 554-9429
 
 License #694588 · C-27, C-29, C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [dreamscapesbymgr.com](https://dreamscapesbymgr.com/) · Phone on file: (949) 999-2041
 
@@ -52,7 +52,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #1097736 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [ewpools.com](https://ewpools.com/) · Phone on file: (949) 872-0450
 
@@ -86,7 +86,7 @@ Phone on file: (949) 574-9177
 
 License #494601 · A, B, C-27, C-53, Hazardous · licensed since 1986 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [tuscany1.com](https://www.tuscany1.com/) · Phone on file: (949) 548-3355
 

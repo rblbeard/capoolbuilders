@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/orangevale/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Orangevale (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Orangevale at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Orangevale at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -26,7 +26,7 @@ Contractor's bond cancelled December 23, 2026.
 
 License #224222 · C-8, C-53, C-54 · licensed since 1964 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [centurypoolsov.com](https://centurypoolsov.com/?utm_source=gbp) · Phone on file: (916) 989-1995
 
@@ -52,7 +52,7 @@ Phone on file: (916) 412-6765
 
 License #454666 · C-27, C-53 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [rusticpools.com](https://rusticpools.com/) · Phone on file: (916) 989-6630
 
@@ -60,7 +60,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #936623 · C-53, D-35, D64 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [sacvalleypoolservice.com](http://www.sacvalleypoolservice.com/) · Phone on file: (916) 983-7665
 

@@ -32,7 +32,7 @@ Phone on file: (909) 289-3914
 
 License #1011255 · C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [tonyslandscapeinc.com](https://tonyslandscapeinc.com/) · Phone on file: (909) 838-7823
 

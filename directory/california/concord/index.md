@@ -26,7 +26,7 @@ Its website mentions: remodels and replastering, repairs and equipment.
 
 License #702710 · C-53, D-35 · licensed since 1995 · Corporation
 
-Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, repairs and equipment, a warranty.
 
 [allclearpoolsandspas.com](http://www.allclearpoolsandspas.com/) · Phone on file: (925) 283-1087
 
@@ -46,7 +46,7 @@ Phone on file: (925) 234-8087
 
 License #681549 · C-36, C-53 · licensed since 1993 · Limited Liability
 
-Its website mentions: builds new pools, water and fire features, repairs and equipment.
+Its website mentions: new pools, water and fire features, repairs and equipment.
 
 [indepthleakdetection.com](http://www.indepthleakdetection.com/) · Phone on file: (925) 934-1500
 

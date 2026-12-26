@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/whittier/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Whittier (Los Angeles County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Whittier at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 11 for ten years or more. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention commercial pool work.
+**Whittier at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 11 for ten years or more. 6 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -68,7 +68,7 @@ Phone on file: (562) 400-6102
 
 License #1083520 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [mattswimmingpoolconstruction.com](http://www.mattswimmingpoolconstruction.com/) · Phone on file: (818) 851-8102
 
@@ -76,7 +76,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1036765 · C-53 · licensed since 2018 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [nxpools.com](http://nxpools.com/) · Phone on file: (562) 446-6522
 
@@ -124,7 +124,7 @@ Phone on file: (626) 274-8080
 
 License #1099606 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, water and fire features, a warranty, commercial pool work.
 
 [whittiervillagepools.com](http://www.whittiervillagepools.com/) · Phone on file: (562) 693-9464
 

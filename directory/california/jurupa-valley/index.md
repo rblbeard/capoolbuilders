@@ -30,7 +30,7 @@ Phone on file: (909) 609-8918
 
 License #873721 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [fmpoolsca.com](https://fmpoolsca.com/) · Phone on file: (909) 631-6815
 
@@ -44,7 +44,7 @@ Phone on file: (909) 408-9686
 
 License #1158297 · C-53 · licensed since 2026 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [mrjosepoolsandspa.com](https://mrjosepoolsandspa.com/) · Phone on file: (909) 670-4767
 

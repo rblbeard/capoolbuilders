@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/elk-grove/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Elk Grove (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Elk Grove at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
+**Elk Grove at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -30,7 +30,7 @@ Phone on file: (916) 682-9491
 
 License #1056109 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [familytimepools.com](https://www.familytimepools.com/aboutus) · Phone on file: (916) 747-8210
 
@@ -46,7 +46,7 @@ Its website mentions: remodels and replastering, decks, hardscape and outdoor ki
 
 License #1097208 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [marquezpools.com](http://marquezpools.com/) · Phone on file: (916) 205-1216
 
@@ -54,7 +54,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1091449 · C-53, D-35 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment.
+Its website mentions: new pools, repairs and equipment.
 
 [poolsolarworks.com](https://poolsolarworks.com/) · Phone on file: (916) 475-9463
 
@@ -62,7 +62,7 @@ Its website mentions: builds new pools, repairs and equipment.
 
 License #892669 · C-8, C-27, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [pinnaclepoolslandscape.com](https://pinnaclepoolslandscape.com/) · Phone on file: (916) 604-1700
 

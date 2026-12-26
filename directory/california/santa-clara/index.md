@@ -30,7 +30,7 @@ Phone on file: (650) 704-8899
 
 License #791311 · C-53 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [danesswimmingpools.com](http://danesswimmingpools.com/) · Phone on file: (408) 640-9268
 

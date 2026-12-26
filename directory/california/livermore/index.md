@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/livermore/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Livermore (Alameda County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Livermore at a glance.** 14 of 17 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing, 1 mention commercial pool work.
+**Livermore at a glance.** 14 of 17 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 2 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (925) 872-8106
 
 License #724827 · C-35, C-53 · licensed since 1996 · Corporation
 
-Its website mentions: gunite or shotcrete pools, remodels and replastering, offers financing.
+Its website mentions: gunite or shotcrete pools, remodels and replastering, financing.
 
 [californiasgunite.com](https://californiasgunite.com/) · Phone on file: (925) 960-9500
 
@@ -34,7 +34,7 @@ Contractor's bond cancelled May 10, 2000.
 
 License #334958 · C-53 · licensed since 1977 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features.
 
 [carefreetolandpools.com](http://www.carefreetolandpools.com/) · Phone on file: (925) 462-1441
 
@@ -42,7 +42,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #743032 · C-27, C-53 · licensed since 1997 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [exteriordesignslandscape.org](https://www.exteriordesignslandscape.org/) · Phone on file: (925) 606-6312
 
@@ -114,7 +114,7 @@ Phone on file: (925) 292-8916
 
 License #1033996 · C-53, D-35 · licensed since 2017 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [sunpointeservices.com](https://www.sunpointeservices.com/) · Phone on file: (925) 724-7669
 

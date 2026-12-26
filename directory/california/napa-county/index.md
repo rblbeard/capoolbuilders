@@ -53,7 +53,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #699946 · C-53, D-35 · licensed since 1994 · Corporation
 
-Its website mentions: water and fire features, mentions a warranty.
+Its website mentions: water and fire features, a warranty.
 
 [diamondqualitywaterscapes.com](http://diamondqualitywaterscapes.com/) · Phone on file: (707) 942-4772
 
@@ -66,7 +66,7 @@ Its website mentions: water and fire features, mentions a warranty.
 
 License #1138570 · C-53 · licensed since 2025 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [elitedreampools.com](https://elitedreampools.com/) · Phone on file: (707) 805-6135
 

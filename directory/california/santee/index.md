@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/santee/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Santee (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santee at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Santee at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 3 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #794537 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, a warranty, commercial pool work.
 
 [bluemoonpool.com](https://www.bluemoonpool.com/) · Phone on file: (619) 258-7665
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, mentions a wa
 
 License #713305 · C-53, D-35 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [paradisecustompools.com](http://www.paradisecustompools.com/) · Phone on file: (619) 449-6900
 
@@ -46,7 +46,7 @@ Phone on file: (619) 405-0624
 
 License #1106211 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [worldpoolsinc.com](https://worldpoolsinc.com/) · Phone on file: (619) 721-0710
 

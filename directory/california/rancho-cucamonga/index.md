@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/rancho-cucamonga/
 
 24 contractors with a CSLB C-53 Swimming Pool license list a business address in Rancho Cucamonga (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rancho Cucamonga at a glance.** 14 of 24 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 17 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 2 mention gunite or shotcrete pools, 1 mention fiberglass pools, 5 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Rancho Cucamonga at a glance.** 14 of 24 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 17 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 2 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 5 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #796500 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [andersonpoolandspa.com](http://www.andersonpoolandspa.com/) · Phone on file: (909) 476-0055
 
@@ -86,7 +86,7 @@ Phone on file: (909) 944-0462
 
 License #997004 · C-35, C-53 · licensed since 2014 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [macbetpools.com](https://www.macbetpools.com/) · Phone on file: (909) 294-5566
 
@@ -164,7 +164,7 @@ Its website mentions: remodels and replastering, water and fire features, repair
 
 License #1000172 · C-53 · licensed since 2015 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [xtremepoolsca.com](https://www.xtremepoolsca.com/) · Phone on file: (855) 585-7665
 

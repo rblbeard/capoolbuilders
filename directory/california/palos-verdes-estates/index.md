@@ -32,7 +32,7 @@ Its website mentions: remodels and replastering.
 
 License #1034048 · C-8, C-27, C-53, D49 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [rosewoodlandscape.com](https://www.rosewoodlandscape.com/) · Phone on file: (424) 567-2661
 

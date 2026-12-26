@@ -24,7 +24,7 @@ Phone on file: (949) 370-4878
 
 License #937044 · C-53, D-06, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: mentions a warranty, commercial pool work.
+Its website mentions: a warranty, commercial pool work.
 
 [aquatekcommercialpools.com](https://www.aquatekcommercialpools.com/) · Phone on file: (714) 241-1315
 
@@ -32,7 +32,7 @@ Its website mentions: mentions a warranty, commercial pool work.
 
 License #731136 · C-53, D-35 · licensed since 1997 · Corporation
 
-Its website mentions: builds new pools, repairs and equipment, commercial pool work.
+Its website mentions: new pools, repairs and equipment, commercial pool work.
 
 [aquaticbalance.com](https://aquaticbalance.com/) · Phone on file: (714) 435-9080
 
@@ -124,7 +124,7 @@ Phone on file: (657) 266-0822
 
 License #1072744 · C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [mariomonroypoolservice.com](https://www.mariomonroypoolservice.com/) · Phone on file: (714) 349-5423
 
@@ -138,7 +138,7 @@ Phone on file: (714) 290-0382
 
 License #1087698 · C-53 · licensed since 2022 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [rio-pools.com](http://rio-pools.com/) · Phone on file: (714) 599-6636
 
@@ -146,7 +146,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #967325 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [schwarzpools.com](http://schwarzpools.com/) · Phone on file: (714) 241-7665
 
@@ -160,7 +160,7 @@ Phone on file: (714) 469-1580
 
 License #556812 · B, C-2, C-9, C-10, C-20, C-21, C-33, C-36, C-53, D-35 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [service-1st.com](http://www.service-1st.com/) · Phone on file: (714) 573-2200
 
@@ -174,7 +174,7 @@ Phone on file: (949) 228-0995
 
 License #1021553 · C-27, C-53 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [tuliplandcare.com](https://www.tuliplandcare.com/) · Phone on file: (949) 929-0697
 

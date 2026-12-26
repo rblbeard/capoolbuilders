@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/rocklin/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rocklin (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 4 mention offers financing, 1 mention commercial pool work.
+**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs, 4 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (916) 519-7250
 
 License #1029058 · C-53, D-12 · licensed since 2017 · Corporation
 
-Its website mentions: decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [artificialturfbyfenix.com](https://artificialturfbyfenix.com/) · Phone on file: (916) 259-2477
 
@@ -46,7 +46,7 @@ Phone on file: (916) 869-9201
 
 License #1035511 · B, C-10, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [sacluxpools.com](https://sacluxpools.com/) · Phone on file: (916) 205-3530
 
@@ -60,7 +60,7 @@ Phone on file: (916) 258-5114
 
 License #1109912 · B, C-27, C-35, C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [916pools.com](https://www.916pools.com/) · Phone on file: (916) 926-8884
 
@@ -92,7 +92,7 @@ Phone on file: (916) 953-2155
 
 License #798297 · C-53, D-35 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, offers financing.
+Its website mentions: new pools, water and fire features, financing.
 
 [robinsonpools.com](http://www.robinsonpools.com/) · Phone on file: (916) 259-4942
 

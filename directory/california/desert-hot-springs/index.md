@@ -30,7 +30,7 @@ Phone on file: (760) 578-6511
 
 License #1053509 · C-53, D-06, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
 
@@ -74,7 +74,7 @@ Phone on file: (760) 507-9204
 
 License #920435 · C-53, D-06, D-35 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/fountain-valley/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Fountain Valley (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Fountain Valley at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering.
+**Fountain Valley at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions gunite or shotcrete pools, 2 mention remodels and replastering.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1057057 · C-53 · licensed since 2019 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [swimblueray.com](https://swimblueray.com/) · Phone on file: (949) 887-5985
 
@@ -40,7 +40,7 @@ Its website mentions: water and fire features.
 
 License #945308 · C-53, D-35 · licensed since 2010 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [poolmax.com](https://poolmax.com/) · Phone on file: (949) 945-7774
 

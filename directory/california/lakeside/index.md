@@ -30,7 +30,7 @@ Phone on file: (619) 390-1198
 
 License #698310 · C-53 · licensed since 1994 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, financing.
 
 [gammonpools.com](http://www.gammonpools.com/) · Phone on file: (619) 593-4036
 
@@ -44,7 +44,7 @@ Phone on file: (619) 454-2070
 
 License #494837 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [poolscapeunlimitedsd.com](https://poolscapeunlimitedsd.com/) · Phone on file: (619) 561-0555
 

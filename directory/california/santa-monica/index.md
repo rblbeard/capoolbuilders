@@ -26,7 +26,7 @@ Its website mentions: remodels and replastering, repairs and equipment.
 
 License #986600 · C-27, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty.
 
 [ongoldenpondinc.com](http://www.ongoldenpondinc.com/) · Phone on file: (310) 922-5817
 

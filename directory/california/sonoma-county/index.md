@@ -45,7 +45,7 @@ Phone on file: (707) 287-2783
 
 License #616827 · C-53 · licensed since 1991 · Corporation
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [sonomabackyard.com](https://www.sonomabackyard.com/) · Phone on file: (707) 888-1227
 
@@ -77,7 +77,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #408276 · B, C-53 · licensed since 1981 · Sole Owner
 
-Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and replastering, repairs and equipment, a warranty.
 
 [pristinepools.com](http://www.pristinepools.com/) · Phone on file: (707) 823-4436
 

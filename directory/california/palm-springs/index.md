@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/palm-springs/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Palm Springs (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palm Springs at a glance.** 8 of 10 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 9 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention commercial pool work.
+**Palm Springs at a glance.** 8 of 10 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 9 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1147943 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [aquatechpoolservicepalmsprings.com](https://aquatechpoolservicepalmsprings.com/) · Phone on file: (760) 464-5266
 
@@ -52,7 +52,7 @@ Phone on file: (760) 671-4420
 
 License #890616 · B, C-36, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [psi-gc.com](http://www.psi-gc.com/) · Phone on file: (760) 322-1236
 
@@ -66,7 +66,7 @@ Phone on file: (760) 218-4696
 
 License #869069 · C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
 
 [precisionpoolscalifornia.com](https://www.precisionpoolscalifornia.com/) · Phone on file: (760) 413-4049
 
@@ -74,7 +74,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #665655 · C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools.
+Its website mentions: new pools.
 
 [rammellpools.com](http://www.rammellpools.com/) · Phone on file: (760) 320-7010
 
@@ -82,7 +82,7 @@ Its website mentions: builds new pools.
 
 License #796368 · B, C-33, C-53 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, commercial pool work.
+Its website mentions: new pools, remodels and replastering, commercial pool work.
 
 [stevencarnesgeneralcontracting.com](https://stevencarnesgeneralcontracting.com/) · Phone on file: (760) 668-3300
 

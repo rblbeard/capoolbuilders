@@ -49,7 +49,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #499370 · C-27, C-53 · licensed since 1986 · Sole Owner
 
-Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, water and fire features, decks, hardscape and outdoor kitchens.
 
 [bellevuelandscapingpoolsandspas.com](https://www.bellevuelandscapingpoolsandspas.com/) · Phone on file: (760) 345-0122
 
@@ -79,7 +79,7 @@ Phone on file: (909) 481-9177
 
 License #1093119 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: repairs and equipment, offers financing.
+Its website mentions: repairs and equipment, financing.
 
 [mooreleaks.com](http://www.mooreleaks.com/) · Phone on file: (951) 255-2778
 
@@ -120,7 +120,7 @@ Phone on file: (909) 554-0288
 
 License #1161992 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [cncpoolco.com](https://www.cncpoolco.com/) · Phone on file: (951) 283-7983
 
@@ -147,7 +147,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1089052 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [jrqualitypools.com](http://www.jrqualitypools.com/) · Phone on file: (951) 250-2462
 
@@ -182,7 +182,7 @@ Phone on file: (909) 636-2311
 
 License #790893 · C-53, D03 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [newadvantagepool.com](http://www.newadvantagepool.com/) · Phone on file: (909) 355-7665
 
@@ -212,7 +212,7 @@ Phone on file: (909) 205-2592
 
 License #1058427 · C-53 · licensed since 2019 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [oasispoolshd.com](http://oasispoolshd.com/) · Phone on file: (760) 792-1568
 

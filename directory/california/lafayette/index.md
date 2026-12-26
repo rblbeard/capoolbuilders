@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #973022 · C-27, C-53 · licensed since 2012 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [arreolalandscaping.com](http://arreolalandscaping.com/) · Phone on file: (925) 325-4682
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #909903 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [shamrockpoolfiberglass.com](http://www.shamrockpoolfiberglass.com/) · Phone on file: (925) 284-7401
 

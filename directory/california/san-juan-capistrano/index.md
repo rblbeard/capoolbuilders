@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #808306 · C-53, D-35 · licensed since 2002 · Corporation
 
-Its website mentions: remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [aquaticserviceinc.com](http://aquaticserviceinc.com/) · Phone on file: (949) 493-4390
 
@@ -52,7 +52,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #653313 · C-27, C-53 · licensed since 1992 · Sole Owner
 
-Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [newwestlandscapes.net](https://www.newwestlandscapes.net/) · Phone on file: (949) 661-2767
 

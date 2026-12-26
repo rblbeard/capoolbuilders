@@ -24,7 +24,7 @@ Phone on file: (831) 325-4736
 
 License #672841 · B, C-53 · licensed since 1993 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [tlpoolandspa.com](https://www.tlpoolandspa.com/contact) · Phone on file: (831) 566-0783
 
@@ -38,7 +38,7 @@ Phone on file: (831) 476-6363
 
 License #592190 · C-46, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [rroddickpoolconstruction.net](https://www.rroddickpoolconstruction.net/) · Phone on file: (831) 588-9262
 

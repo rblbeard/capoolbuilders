@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1028468 · C-27, C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [develoscapes.com](https://www.develoscapes.com/?utm_campaign=GBP_Listing&utm_source=Google&utm_medium=Organic&utm_content=Main_Location) · Phone on file: (760) 294-2666
 

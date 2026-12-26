@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #889592 · B, C-27, C-53 · licensed since 2007 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
 
 [jonandersonbuilds.com](https://jonandersonbuilds.com/) · Phone on file: (408) 300-1231
 

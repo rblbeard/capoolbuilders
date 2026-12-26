@@ -30,7 +30,7 @@ Phone on file: (323) 258-8214
 
 License #1091182 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [yps.construction](https://www.yps.construction/) · Phone on file: (626) 228-7394
 

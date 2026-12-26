@@ -30,7 +30,7 @@ Phone on file: (415) 455-8933
 
 License #791298 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty, commercial pool work.
 
 [herbspoolservice.com](http://www.herbspoolservice.com/) · Phone on file: (415) 479-4040
 
@@ -38,7 +38,7 @@ Its website mentions: builds new pools, remodels and replastering, spas and hot 
 
 License #1016509 · C-29, C-53, D-35 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [pacifichardscapes.com](https://pacifichardscapes.com/) · Phone on file: (415) 918-0089
 

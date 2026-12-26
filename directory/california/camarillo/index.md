@@ -30,7 +30,7 @@ Phone on file: (805) 987-0975
 
 License #1092714 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [crystalpoolsandrock.com](http://crystalpoolsandrock.com/) · Phone on file: (805) 390-2280
 

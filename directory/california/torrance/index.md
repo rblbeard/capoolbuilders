@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/torrance/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Torrance (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Torrance at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 10 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
+**Torrance at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 10 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -60,7 +60,7 @@ Phone on file: (310) 995-9702
 
 License #926847 · C-53, D-35 · licensed since 2009 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, a warranty.
 
 [paradisepools.biz](http://www.paradisepools.biz/) · Phone on file: (310) 370-2144
 
@@ -84,7 +84,7 @@ Its website mentions: repairs and equipment, commercial pool work.
 
 License #1141829 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features.
 
 [southbaypools.com](http://www.southbaypools.com/) · Phone on file: (310) 530-5700
 
@@ -98,7 +98,7 @@ Phone on file: (310) 901-1391
 
 License #777296 · C-53, D-35 · licensed since 2000 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [swimritepools.biz](http://www.swimritepools.biz/) · Phone on file: (310) 704-8105
 

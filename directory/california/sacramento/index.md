@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/sacramento/
 
 30 contractors with a CSLB C-53 Swimming Pool license list a business address in Sacramento (Sacramento County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sacramento at a glance.** 24 of 30 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 18 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 2 mention gunite or shotcrete pools, 9 mention remodels and replastering, 1 mention spas and hot tubs, 5 mention offers financing, 1 mention commercial pool work.
+**Sacramento at a glance.** 24 of 30 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 18 for ten years or more, and 1 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 12 of these builders: 2 mention gunite or shotcrete pools, 9 mention remodels and replastering, 1 mentions spas and hot tubs, 5 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (916) 388-2000
 
 License #902051 · C-53 · licensed since 2007 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing, a warranty, commercial pool work.
 
 [atlanticpoolsca.com](https://www.atlanticpoolsca.com/) · Phone on file: (916) 495-3307
 
@@ -62,7 +62,7 @@ Its website mentions: remodels and replastering, spas and hot tubs, water and fi
 
 License #1026560 · C-27, C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [sacramentodolphinpools.com](http://sacramentodolphinpools.com/) · Phone on file: (916) 640-4164
 
@@ -82,7 +82,7 @@ Phone on file: (916) 870-8867
 
 License #191966 · C-53, D-06 · licensed since 1960 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment, financing, a warranty.
 
 [geremiapools.com](https://geremiapools.com/) · Phone on file: (916) 914-7800
 
@@ -104,7 +104,7 @@ Phone on file: (916) 389-4014
 
 License #980004 · B, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [jpalaceconstruction.com](https://www.jpalaceconstruction.com/) · Phone on file: (916) 201-5852
 
@@ -136,7 +136,7 @@ Phone on file: (916) 846-3957
 
 License #852590 · C-27, C-53 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [proscapesdesigns.com](http://www.proscapesdesigns.com/) · Phone on file: (916) 638-1120
 
@@ -158,7 +158,7 @@ Phone on file: (916) 722-7665
 
 License #1113552 · C-53 · licensed since 2023 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [sites.google.com](https://sites.google.com/seashellswimmingpools.info/seashellswimmingpools/home) · Phone on file: (916) 281-1557
 
@@ -172,7 +172,7 @@ Phone on file: (916) 317-1251
 
 License #561720 · C-46, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, mentions a warranty.
+Its website mentions: new pools, a warranty.
 
 [solaron.net](https://solaron.net/) · Phone on file: (916) 631-9293
 
@@ -198,7 +198,7 @@ Phone on file: (559) 284-5735
 
 License #249712 · C-8, C-53 · licensed since 1967 · Corporation
 
-Its website mentions: repairs and equipment, mentions a warranty.
+Its website mentions: repairs and equipment, a warranty.
 
 [swimchem.com](http://www.swimchem.com/) · Phone on file: (916) 332-6111
 

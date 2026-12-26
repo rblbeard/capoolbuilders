@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/carlsbad/
 
 21 contractors with a CSLB C-53 Swimming Pool license list a business address in Carlsbad (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Carlsbad at a glance.** 10 of 21 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 11 for ten years or more, and 5 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
+**Carlsbad at a glance.** 10 of 21 carry workers' compensation insurance; the other 11 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 11 for ten years or more, and 5 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 3 mention remodels and replastering, 3 mention spas and hot tubs, 1 mentions financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Phone on file: (760) 431-1334
 
 License #1065777 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features.
 
 [sandiegopoolremodeling.com](http://www.sandiegopoolremodeling.com/) · Phone on file: (619) 561-6300
 
@@ -58,7 +58,7 @@ Phone on file: (760) 943-1489
 
 License #1150639 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: mentions a warranty, commercial pool work.
+Its website mentions: a warranty, commercial pool work.
 
 [garyspoolsupplies.com](https://garyspoolsupplies.com/?utm_source=Next&utm_medium=Google_website) · Phone on file: (909) 946-4393
 
@@ -128,7 +128,7 @@ Phone on file: (760) 525-9993
 
 License #998001 · C-53, D-35 · licensed since 2014 · Sole Owner
 
-Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [sunsetpoolco.com](http://www.sunsetpoolco.com/) · Phone on file: (760) 917-0762
 
@@ -136,7 +136,7 @@ Its website mentions: remodels and replastering, decks, hardscape and outdoor ki
 
 License #660959 · C-53, C-54, D-35 · licensed since 1992 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, a warranty.
 
 [tamarackpools.com](https://tamarackpools.com/) · Phone on file: (760) 803-1335
 

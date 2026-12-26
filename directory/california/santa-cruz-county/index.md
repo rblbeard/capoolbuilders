@@ -54,7 +54,7 @@ Its website mentions: water and fire features, decks, hardscape and outdoor kitc
 
 License #291861 · C-53 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [ppmbay.com](http://www.ppmbay.com/) · Phone on file: (831) 724-0413
 

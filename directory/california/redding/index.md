@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/redding/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Redding (Shasta County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Redding at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention gunite or shotcrete pools, 1 mention fiberglass pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing, 1 mention commercial pool work.
+**Redding at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing, 1 mentions commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -44,7 +44,7 @@ Phone on file: (530) 222-7226
 
 License #493869 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, a warranty.
 
 [blue-diamond-pools-inc.com](https://blue-diamond-pools-inc.com/) · Phone on file: (530) 242-6217
 
@@ -72,7 +72,7 @@ Its website mentions: gunite or shotcrete pools, remodels and replastering, wate
 
 License #863117 · C-53, D-35 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty.
 
 [perfectpool-spa.com](https://perfectpool-spa.com/) · Phone on file: (530) 515-1285
 
@@ -86,7 +86,7 @@ Phone on file: (530) 515-0565
 
 License #1040693 · C-53, D-06 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, commercial pool work.
 
 [tonysshotcretepools.com](https://www.tonysshotcretepools.com/) · Phone on file: (916) 406-4050
 
@@ -94,7 +94,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, commercial po
 
 License #401356 · C-53 · licensed since 1981 · Corporation
 
-Its website mentions: fiberglass pools, water and fire features, offers financing, mentions a warranty.
+Its website mentions: fiberglass pools, water and fire features, financing, a warranty.
 
 [vikingpoolsofredding.com](https://www.vikingpoolsofredding.com/) · Phone on file: (530) 244-0191
 

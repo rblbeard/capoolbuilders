@@ -67,7 +67,7 @@ Phone on file: (714) 336-1480
 
 License #1153554 · C-53 · licensed since 2026 · Limited Liability
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [celticclassicpools.com](http://www.celticclassicpools.com/) · Phone on file: (714) 231-8954
 
@@ -80,7 +80,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #965927 · C-53 · licensed since 2011 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, spas and hot tubs, decks, hardscape and outdoor kitchens, financing.
 
 [alohapooldesign.com](http://www.alohapooldesign.com/) · Phone on file: (951) 453-9728
 
@@ -110,7 +110,7 @@ Phone on file: (949) 285-6330
 
 License #999642 · C-27, C-53 · licensed since 2014 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [ponceconstructionorangecounty.com](https://www.ponceconstructionorangecounty.com/) · Phone on file: (949) 454-9575
 
@@ -140,7 +140,7 @@ Phone on file: (949) 291-7761
 
 License #289078 · B, C-10, C-27, C-53, D-35 · licensed since 1973 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, a warranty.
 
 [abcswimmingpoolproducts.com](https://www.abcswimmingpoolproducts.com/) · Phone on file: (562) 430-8515
 
@@ -150,7 +150,7 @@ Contractor's bond cancelled December 12, 2019.
 
 License #864036 · C-53, D-35 · licensed since 2005 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment.
 
 [espoolsoc.com](http://www.espoolsoc.com/) · Phone on file: (714) 350-3272
 
@@ -169,7 +169,7 @@ Phone on file: (714) 476-5133
 
 License #968962 · B, C-53 · licensed since 2012 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [ocluxurypools.com](https://ocluxurypools.com/) · Phone on file: (714) 904-8575
 
@@ -215,7 +215,7 @@ Phone on file: (714) 720-3765
 
 License #1081048 · B, C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [thepoolproz.com](https://www.thepoolproz.com/) · Phone on file: (949) 910-2712
 

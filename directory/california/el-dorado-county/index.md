@@ -79,7 +79,7 @@ Its website mentions: gunite or shotcrete pools, remodels and replastering, wate
 
 License #1087287 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
 
 [bluecurlpoolservice.com](http://www.bluecurlpoolservice.com/) · Phone on file: (530) 401-7346
 

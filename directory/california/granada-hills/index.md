@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/granada-hills/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Granada Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Granada Hills at a glance.** 3 of 10 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 26 years; 7 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs.
+**Granada Hills at a glance.** 3 of 10 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 26 years; 7 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 3 mention remodels and replastering, 1 mentions spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Phone on file: (747) 388-3937
 
 License #343762 · B, C-53 · licensed since 1977 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [exclusivepoolsinc.com](http://exclusivepoolsinc.com/) · Phone on file: (818) 788-6880
 
@@ -70,7 +70,7 @@ Phone on file: (818) 634-5518
 
 License #1132387 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [superhero-pools.com](http://www.superhero-pools.com/) · Phone on file: (818) 538-9704
 

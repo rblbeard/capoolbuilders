@@ -30,7 +30,7 @@ Phone on file: (408) 559-3505
 
 License #1082428 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [martinezandsonpools.com](https://martinezandsonpools.com/) · Phone on file: (408) 841-1288
 

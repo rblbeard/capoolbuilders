@@ -28,7 +28,7 @@ Source: https://capoolbuilders.com/services/fiberglass-pool-builders/
 
 License #1046571 · B, C-27, C-53 · licensed since 2018 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [bayscenery.com](https://bayscenery.com/) · Phone on file: (408) 768-6449
 
@@ -36,7 +36,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #799516 · C-53 · licensed since 2001 · Sole Owner
 
-Its website mentions: builds new pools, fiberglass pools, mentions a warranty.
+Its website mentions: new pools, fiberglass pools, a warranty.
 
 [advantagevinylpools.com](https://advantagevinylpools.com/) · Phone on file: (408) 289-9800
 
@@ -62,7 +62,7 @@ Its website mentions: fiberglass pools, remodels and replastering.
 
 License #1089667 · C-53 · licensed since 2022 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [jgbayareapools.com](https://jgbayareapools.com/) · Phone on file: (408) 504-1408
 
@@ -75,7 +75,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #523467 · C-27, C-53 · licensed since 1988 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [ultrascapeinc.com](https://www.ultrascapeinc.com/) · Phone on file: (858) 603-7842
 
@@ -83,7 +83,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #920336 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [extremeswimmingpools.com](https://www.extremeswimmingpools.com/?utm_source=google-listing&utm_medium=organic&utm_campaign=profile-link) · Phone on file: (760) 681-8019
 
@@ -91,7 +91,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #1054690 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, financing.
 
 [cherrypoolservices.com](http://cherrypoolservices.com/) · Phone on file: (858) 999-1004
 
@@ -104,7 +104,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #830541 · C-53, D-35 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, fiberglass pools, repairs and equipment, commercial pool work.
+Its website mentions: new pools, fiberglass pools, repairs and equipment, commercial pool work.
 
 [edgewaterpool-spa.com](http://www.edgewaterpool-spa.com/) · Phone on file: (818) 281-2355
 
@@ -133,7 +133,7 @@ Its website mentions: fiberglass pools.
 
 License #408276 · B, C-53 · licensed since 1981 · Sole Owner
 
-Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and replastering, repairs and equipment, mentions a warranty.
+Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and replastering, repairs and equipment, a warranty.
 
 [pristinepools.com](http://www.pristinepools.com/) · Phone on file: (707) 823-4436
 
@@ -141,7 +141,7 @@ Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and 
 
 License #836369 · B, C-39, C-53 · licensed since 2004 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [howardconstructioninc.com](http://www.howardconstructioninc.com/) · Phone on file: (707) 578-6565
 
@@ -149,7 +149,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #462729 · A, C-53, D21 · licensed since 1984 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, financing, a warranty.
 
 [westcoastfiberglasspools.com](https://www.westcoastfiberglasspools.com/) · Phone on file: (707) 349-2880
 
@@ -162,7 +162,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #980007 · B, C-27, C-53 · licensed since 2013 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [stoutdesignbuild.com](http://www.stoutdesignbuild.com/) · Phone on file: (310) 853-0332
 
@@ -170,7 +170,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #918532 · C-53, D-35 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, commercial pool work.
 
 [advanceyourpool.com](https://www.advanceyourpool.com/) · Phone on file: (714) 319-6584
 
@@ -178,7 +178,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #423815 · B, C-53, D-06 · licensed since 1982 · Limited Liability
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [orangecountypoolsandspas.com](http://orangecountypoolsandspas.com/) · Phone on file: (714) 280-3118
 
@@ -191,7 +191,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #1111983 · C-53 · licensed since 2023 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, offers financing, mentions a warranty.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, financing, a warranty.
 
 [qualityfiberglasspools.com](http://qualityfiberglasspools.com/) · Phone on file: (951) 926-6060
 
@@ -199,7 +199,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #1060185 · C-53, D-35 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [desertluxurypools.com](https://desertluxurypools.com/) · Phone on file: (760) 289-7844
 
@@ -212,7 +212,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #909903 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [shamrockpoolfiberglass.com](http://www.shamrockpoolfiberglass.com/) · Phone on file: (925) 284-7401
 
@@ -241,7 +241,7 @@ Its website mentions: gunite or shotcrete pools, fiberglass pools, water and fir
 
 License #498967 · C-53 · licensed since 1986 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [ultimatepoolsbyfetter.com](http://www.ultimatepoolsbyfetter.com/) · Phone on file: (209) 545-3002
 
@@ -254,7 +254,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #640625 · C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, repairs and equipment, financing, commercial pool work.
 
 [aquacreations.com](http://www.aquacreations.com/) · Phone on file: (805) 672-1695
 
@@ -262,7 +262,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #544542 · C-53 · licensed since 1988 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, a warranty.
 
 [coastalpoolsny.com](https://www.coastalpoolsny.com/) · Phone on file: (805) 901-7989
 
@@ -275,7 +275,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #816057 · B, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, financing.
 
 [bluehavenpoolsinlandempire.com](https://bluehavenpoolsinlandempire.com/ontario-pool-builder/) · Phone on file: (909) 947-6474
 
@@ -283,7 +283,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #796500 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty, commercial pool work.
 
 [andersonpoolandspa.com](http://www.andersonpoolandspa.com/) · Phone on file: (909) 476-0055
 
@@ -296,7 +296,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #1076372 · C-10, C-36, C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, financing.
 
 [icebergpoolscali.com](https://icebergpoolscali.com/) · Phone on file: (559) 258-4056
 
@@ -309,7 +309,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #295133 · B, C-53, D63 · licensed since 1974 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [cookiecutterpools.com](https://www.cookiecutterpools.com/) · Phone on file: (916) 824-6899
 
@@ -324,7 +324,7 @@ CSLB record: a disciplinary bond is on this license since November 28, 2025 (CSL
 
 License #324433 · A, B, C-53 · licensed since 1976 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, repairs and equipment, commercial pool work.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, repairs and equipment, commercial pool work.
 
 [poolsdiy.net](http://poolsdiy.net/?y_source=1_NjcyMzg5ODMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) · Phone on file: (831) 373-7330
 
@@ -337,7 +337,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #401356 · C-53 · licensed since 1981 · Corporation
 
-Its website mentions: fiberglass pools, water and fire features, offers financing, mentions a warranty.
+Its website mentions: fiberglass pools, water and fire features, financing, a warranty.
 
 [vikingpoolsofredding.com](https://www.vikingpoolsofredding.com/) · Phone on file: (530) 244-0191
 
@@ -350,7 +350,7 @@ Its website mentions: fiberglass pools, water and fire features, offers financin
 
 License #596597 · B, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [shastapools.com](https://shastapools.com/phoenix-pool-builder) · Phone on file: (602) 532-3700
 
@@ -365,7 +365,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #826612 · C-53, D-35 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [mercedpools.com](http://www.mercedpools.com/) · Phone on file: (209) 384-7425
 
@@ -378,7 +378,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass po
 
 License #919199 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [backyardvisions.net](https://www.backyardvisions.net/) · Phone on file: (805) 466-5142
 
@@ -391,7 +391,7 @@ Its website mentions: builds new pools, fiberglass pools, remodels and replaster
 
 License #952455 · C-53 · licensed since 2010 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment.
 
 [andespools.com](https://www.andespools.com/) · Phone on file: (661) 203-7549
 

@@ -38,7 +38,7 @@ Phone on file: (559) 720-5224
 
 License #445664 · C-53 · licensed since 1983 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [poolsbyricketts.com](https://poolsbyricketts.com/) · Phone on file: (559) 673-2249
 

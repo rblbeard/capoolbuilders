@@ -48,7 +48,7 @@ Phone on file: (888) 604-0226
 
 License #762920 · C-53 · licensed since 1999 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, commercial pool work.
 
 [neumanpools.com](https://neumanpools.com/) · Phone on file: (920) 885-3366
 
@@ -124,7 +124,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1015575 · C-53 · licensed since 2016 · Sole Owner
 
-Its website mentions: builds new pools, commercial pool work.
+Its website mentions: new pools, commercial pool work.
 
 [usamanagement.com](http://usamanagement.com/) · Phone on file: (877) 248-1872
 
@@ -253,7 +253,7 @@ Phone on file: (323) 243-2885
 
 License #990797 · C-53 · licensed since 2014 · Limited Liability
 
-Its website mentions: builds new pools, water and fire features, commercial pool work.
+Its website mentions: new pools, water and fire features, commercial pool work.
 
 [bradfordproducts.com](http://www.bradfordproducts.com/) · Phone on file: (910) 202-5218
 
@@ -310,7 +310,7 @@ Phone on file: (410) 419-6080
 
 License #1052539 · B, C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [rdcdesignbuild.com](http://www.rdcdesignbuild.com/) · Phone on file: (954) 566-3885
 
@@ -356,7 +356,7 @@ Phone on file: (303) 805-9720
 
 License #596597 · B, C-53 · licensed since 1990 · Corporation
 
-Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, financing, a warranty, commercial pool work.
 
 [shastapools.com](https://shastapools.com/phoenix-pool-builder) · Phone on file: (602) 532-3700
 
@@ -382,7 +382,7 @@ Phone on file: (957) 880-7564
 
 License #1129119 · C-53 · licensed since 2024 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, commercial pool work.
+Its website mentions: new pools, remodels and replastering, commercial pool work.
 
 [vincentpools.com](http://www.vincentpools.com/) · Phone on file: (215) 766-7541
 
@@ -469,7 +469,7 @@ Phone on file: (714) 714-9694
 
 License #818102 · B, C-53 · licensed since 2003 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty, commercial pool work.
 
 [artesianpoolsandspas.com](http://www.artesianpoolsandspas.com/) · Phone on file: (928) 539-9646
 
@@ -477,7 +477,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1052938 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, financing, commercial pool work.
 
 [conradsincpoolandspa.com](http://www.conradsincpoolandspa.com/) · Phone on file: (928) 783-5009
 

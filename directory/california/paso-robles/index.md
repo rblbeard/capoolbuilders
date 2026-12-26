@@ -24,7 +24,7 @@ Phone on file: (805) 674-6430
 
 License #568901 · A, C-8, C-27, C-53 · licensed since 1989 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features.
+Its website mentions: new pools, remodels and replastering, water and fire features.
 
 [barefootpoolscentralcoast.com](https://barefootpoolscentralcoast.com/) · Phone on file: (805) 462-2485
 
@@ -38,7 +38,7 @@ Phone on file: (805) 226-7545
 
 License #700555 · C-53 · licensed since 1994 · Sole Owner
 
-Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, a warranty.
 
 [coastlinepoolpros.com](http://coastlinepoolpros.com/) · Phone on file: (805) 239-8230
 

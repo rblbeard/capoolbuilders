@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/san-bernardino/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in San Bernardino (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**San Bernardino at a glance.** 5 of 15 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 9 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing, 2 mention commercial pool work.
+**San Bernardino at a glance.** 5 of 15 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 9 for ten years or more, and 4 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 4 mention remodels and replastering, 1 mentions spas and hot tubs, 2 mention financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (626) 327-9680
 
 License #658461 · C-35, C-53 · licensed since 1992 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
 
 [baronpool.com](https://baronpool.com/) · Phone on file: (909) 792-8891
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #1091657 · C-53 · licensed since 2022 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, financing.
 
 [hsbpools.com](http://www.hsbpools.com/) · Phone on file: (909) 965-9852
 
@@ -54,7 +54,7 @@ Phone on file: (951) 425-9824
 
 License #1143039 · C-53 · licensed since 2025 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, financing.
 
 [kgaquatics.com](https://www.kgaquatics.com/) · Phone on file: (949) 738-8790
 
@@ -110,7 +110,7 @@ Phone on file: (323) 345-7192
 
 License #877295 · C-53 · licensed since 2006 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, a warranty, commercial pool work.
 
 [socalpoolsandlandscape.com](https://socalpoolsandlandscape.com/) · Phone on file: (909) 843-7172
 

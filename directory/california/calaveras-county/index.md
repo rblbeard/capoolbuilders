@@ -50,7 +50,7 @@ Phone on file: (209) 993-1228
 
 License #1077880 · A, B, C-47, C-53 · licensed since 2021 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering.
+Its website mentions: new pools, remodels and replastering.
 
 [adamsconstructioninc.com](https://www.adamsconstructioninc.com/) · Phone on file: (209) 217-6315
 

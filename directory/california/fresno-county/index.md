@@ -85,7 +85,7 @@ Phone on file: (559) 352-4221
 
 License #1023444 · C-53 · licensed since 2017 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
 
 [preheimpools.com](https://www.preheimpools.com/) · Phone on file: (559) 393-7981
 
@@ -106,7 +106,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1062271 · B, C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [impeccablepools.com](http://www.impeccablepools.com/) · Phone on file: (559) 775-1100
 

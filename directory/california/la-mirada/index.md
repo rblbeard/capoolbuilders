@@ -42,7 +42,7 @@ Phone on file: (949) 441-8225
 
 License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, financing.
 
 [pbbuildingsolutions.com](https://pbbuildingsolutions.com/) · Phone on file: (714) 379-0744
 

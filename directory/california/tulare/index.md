@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #966998 · C-53 · licensed since 2011 · Sole Owner
 
-Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
 
 [meridianpoolandspa.com](https://www.meridianpoolandspa.com/) · Phone on file: (559) 358-0295
 
@@ -32,7 +32,7 @@ Phone on file: (559) 920-4395
 
 License #833997 · C-27, C-53 · licensed since 2004 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, commercial pool work.
+Its website mentions: new pools, gunite or shotcrete pools, water and fire features, commercial pool work.
 
 [quinnlandscape.net](https://www.quinnlandscape.net/) · Phone on file: (559) 686-6361
 

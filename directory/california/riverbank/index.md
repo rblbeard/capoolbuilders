@@ -18,7 +18,7 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #740038 · C-35, C-53 · licensed since 1997 · Partnership
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, repairs and equipment, financing, commercial pool work.
 
 [dcpoolplastering.com](https://www.dcpoolplastering.com/) · Phone on file: (800) 550-0647
 
@@ -26,7 +26,7 @@ Its website mentions: builds new pools, remodels and replastering, repairs and e
 
 License #1068846 · C-53 · licensed since 2020 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty, commercial pool work.
 
 [spartanpoolsandspa.com](https://spartanpoolsandspa.com/) · Phone on file: (209) 505-8523
 

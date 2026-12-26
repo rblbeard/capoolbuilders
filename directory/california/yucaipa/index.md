@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/yucaipa/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Yucaipa (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Yucaipa at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention offers financing.
+**Yucaipa at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mentions gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -24,7 +24,7 @@ Phone on file: (909) 557-3755
 
 License #1023199 · B, C-53 · licensed since 2017 · Corporation
 
-Its website mentions: builds new pools, water and fire features.
+Its website mentions: new pools, water and fire features.
 
 [dynamicpoolsca.com](http://www.dynamicpoolsca.com/about-us/) · Phone on file: (909) 362-2524
 
@@ -38,7 +38,7 @@ Phone on file: (909) 389-8593
 
 License #798993 · C-53 · licensed since 2001 · Corporation
 
-Its website mentions: builds new pools, offers financing.
+Its website mentions: new pools, financing.
 
 [lacustompoolsandspas.com](http://www.lacustompoolsandspas.com/) · Phone on file: (909) 794-9772
 
@@ -46,7 +46,7 @@ Its website mentions: builds new pools, offers financing.
 
 License #768711 · C-27, C-53 · licensed since 1999 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [proscapepools.com](https://proscapepools.com/) · Phone on file: (909) 335-0997
 
@@ -54,7 +54,7 @@ Its website mentions: builds new pools, gunite or shotcrete pools, remodels and 
 
 License #706329 · C-53, D-35 · licensed since 1995 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+Its website mentions: new pools, remodels and replastering, repairs and equipment.
 
 [swimforfun.net](http://www.swimforfun.net/) · Phone on file: (909) 240-4180
 

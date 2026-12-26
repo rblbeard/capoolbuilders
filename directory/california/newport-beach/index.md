@@ -36,7 +36,7 @@ Phone on file: (949) 375-8871
 
 License #919876 · B, C-27, C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+Its website mentions: new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, financing, commercial pool work.
 
 [calimingo.com](https://calimingo.com/?utm_source=Google&utm_medium=MyBusiness&utm_campaign=150&utm_content=URL&utm_term=OC) · Phone on file: (714) 235-3294
 
@@ -58,7 +58,7 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #804132 · B, C-8, C-27, C-29, C-53 · licensed since 2002 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing, a warranty.
 
 [buildingdreamsoc.com](https://buildingdreamsoc.com/?utm_source=google&utm_medium=gbp&utm_campaign=organic) · Phone on file: (714) 380-5413
 

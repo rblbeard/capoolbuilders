@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/atascadero/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Atascadero (San Luis Obispo County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Atascadero at a glance.** 2 of 6 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention fiberglass pools, 1 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
+**Atascadero at a glance.** 2 of 6 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mentions fiberglass pools, 1 mentions remodels and replastering, 1 mentions spas and hot tubs, 1 mentions financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -32,7 +32,7 @@ Its website mentions: water and fire features, decks, hardscape and outdoor kitc
 
 License #919199 · C-53 · licensed since 2008 · Corporation
 
-Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+Its website mentions: new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, financing.
 
 [backyardvisions.net](https://www.backyardvisions.net/) · Phone on file: (805) 466-5142
 

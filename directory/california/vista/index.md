@@ -78,7 +78,7 @@ Phone on file: (760) 644-3230
 
 License #1085109 · C-53 · licensed since 2021 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing, mentions a warranty.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing, a warranty.
 
 [oasispoolbuilderssd.com](https://www.oasispoolbuilderssd.com/) · Phone on file: (858) 377-7665
 
@@ -92,7 +92,7 @@ Phone on file: (714) 401-1801
 
 License #922972 · C-53 · licensed since 2008 · Sole Owner
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
 
 [socalcustompoolsandspas.com](http://socalcustompoolsandspas.com/) · Phone on file: (760) 547-4573
 

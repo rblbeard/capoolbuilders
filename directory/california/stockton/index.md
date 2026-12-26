@@ -24,7 +24,7 @@ Phone on file: (925) 895-0281
 
 License #1052913 · C-53 · licensed since 2019 · Corporation
 
-Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+Its website mentions: new pools, remodels and replastering, water and fire features, financing.
 
 [calwestpool.com](https://calwestpool.com/?UTM_source=GMB_listing&UTM_medium=organic) · Phone on file: (209) 465-3139
 
@@ -32,7 +32,7 @@ Its website mentions: builds new pools, remodels and replastering, water and fir
 
 License #403451 · C-8, C-53, D-06 · licensed since 1981 · Limited Liability
 
-Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+Its website mentions: new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
 
 [cecilgunite.com](http://www.cecilgunite.com/) · Phone on file: (209) 462-2832
 
