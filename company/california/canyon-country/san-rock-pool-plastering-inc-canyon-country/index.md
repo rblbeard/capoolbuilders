@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/canyon-country/san-rock-po
 
 Pool contractor in Canyon Country, Los Angeles County · CSLB license #300252 Active
 
-Contractor's bond is set to cancel December 24, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 24, 2026.
 
 License renewal is due December 31, 2026.
 

@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #542566 · C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (209) 847-6938
+
   * ### [Crawford Richard](https://capoolbuilders.com/company/california/oakdale/crawford-richard-oakdale/)Active
 
 License #761815 · C-4, C-27, C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (209) 614-7717
 
   * ### [King G W Pools](https://capoolbuilders.com/company/california/oakdale/king-g-w-pools-oakdale/)Active
 
 License #781029 · C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (209) 324-0660
+
   * ### [Pool Company the](https://capoolbuilders.com/company/california/oakdale/pool-company-the-oakdale/)Active
 
 License #520717 · C-10, C-53 · licensed since 1987 · Sole Owner
 
+Phone on file: (209) 521-7381
+
   * ### [Walters Eric John Contracting](https://capoolbuilders.com/company/california/oakdale/walters-eric-john-contracting-oakdale/)Active
 
 License #777964 · C-36, C-53 · licensed since 2000 · Sole Owner
+
+Its website mentions: builds new pools, water and fire features, repairs and equipment, commercial pool work.
+
+[poolpowerservices.com](https://www.poolpowerservices.com/) · Phone on file: (209) 604-5974
 
 
 

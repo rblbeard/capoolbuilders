@@ -10,14 +10,14 @@ Source: https://capoolbuilders.com/company/california/valencia/johnston-vidal-pr
 
 Pool contractor in Valencia, Los Angeles County · CSLB license #1130643 Active
 
-License first issued December 18, 2024, less than two years ago.
+No flags in the CSLB record as of this date.
 
 ## License record
 
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 18, 2024 (1 year)  
+First licensed| December 18, 2024 (2 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Amtrust Insurance Company, through August 15, 2027  

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/rocklin/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Rocklin (Placer County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Rocklin at a glance.** 6 of 13 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 4 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,53 +18,89 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1143629 · C-53 · licensed since 2025 · Sole Owner
 
+Its website mentions: remodels and replastering.
+
+[americanpoolplastering.co](https://americanpoolplastering.co/contact/) · Phone on file: (916) 742-8580
+
   * ### [California Oasis Pool & Spa](https://capoolbuilders.com/company/california/rocklin/california-oasis-pool-spa-rocklin/)Active
 
 License #1097644 · C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (916) 519-7250
 
   * ### [Fenix Artificial Turf Inc](https://capoolbuilders.com/company/california/rocklin/fenix-artificial-turf-inc-rocklin/)Active
 
 License #1029058 · C-53, D-12 · licensed since 2017 · Corporation
 
+Its website mentions: decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[artificialturfbyfenix.com](https://artificialturfbyfenix.com/) · Phone on file: (916) 259-2477
+
   * ### [Island Pools and Spas](https://capoolbuilders.com/company/california/rocklin/island-pools-and-spas-rocklin/)Active
 
 License #561084 · C-53 · licensed since 1989 · Sole Owner
+
+Phone on file: (916) 869-9201
 
   * ### [Lux Pools](https://capoolbuilders.com/company/california/rocklin/lux-pools-rocklin/)Active
 
 License #1035511 · B, C-10, C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+
+[sacluxpools.com](https://sacluxpools.com/) · Phone on file: (916) 205-3530
+
   * ### [Norcal Pool and Spa Maintenance](https://capoolbuilders.com/company/california/rocklin/norcal-pool-and-spa-maintenance-rocklin/)Active
 
 License #1055171 · C-53, D-35 · licensed since 2019 · Corporation
+
+Phone on file: (916) 258-5114
 
   * ### [Phenomenal Pool & Landscape](https://capoolbuilders.com/company/california/rocklin/phenomenal-pool-landscape-rocklin/)Active
 
 License #1109912 · B, C-27, C-35, C-53 · licensed since 2023 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[916pools.com](https://www.916pools.com/) · Phone on file: (916) 926-8884
+
   * ### [Phoenix Pool Systems](https://capoolbuilders.com/company/california/rocklin/phoenix-pool-systems-rocklin/)Active
 
 License #875625 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (408) 836-4050
 
   * ### [Pools By Hampton Inc](https://capoolbuilders.com/company/california/rocklin/pools-by-hampton-inc-rocklin/)Active
 
 License #1041422 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (916) 759-9484
+
   * ### [R J S Pools - Spas & Masonry](https://capoolbuilders.com/company/california/rocklin/r-j-s-pools-spas-masonry-rocklin/)Active
 
 License #875004 · C-53, D-35 · licensed since 2006 · Sole Owner
+
+Phone on file: (818) 968-4222
 
   * ### [RPM Pools Inc](https://capoolbuilders.com/company/california/rocklin/rpm-pools-inc-rocklin/)Active
 
 License #1040384 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (916) 953-2155
+
   * ### [Robinson Pools & Spas](https://capoolbuilders.com/company/california/rocklin/robinson-pools-spas-rocklin/)Active
 
 License #798297 · C-53, D-35 · licensed since 2001 · Sole Owner
 
+Its website mentions: builds new pools, water and fire features, offers financing.
+
+[robinsonpools.com](http://www.robinsonpools.com/) · Phone on file: (916) 259-4942
+
   * ### [Tmat Outdoor Design](https://capoolbuilders.com/company/california/rocklin/tmat-outdoor-design-rocklin/)Active
 
 License #1104128 · C-27, C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (916) 622-7567
 
 
 

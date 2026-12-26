@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #798530 · B, C-27, C-53 · licensed since 2001 · Corporation
 
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[enviroscape-elite.com](https://enviroscape-elite.com/) · Phone on file: (949) 425-8766
+
   * ### [Hertz Electrical Contracting](https://capoolbuilders.com/company/california/aliso-viejo/hertz-electrical-contracting-aliso-viejo/)Active
 
 License #600926 · C-10, C-27, C-53 · licensed since 1990 · Sole Owner
+
+Phone on file: (949) 678-5025
 
   * ### [Homepro Remodeling Inc](https://capoolbuilders.com/company/california/aliso-viejo/homepro-remodeling-inc-aliso-viejo/)Active
 
 License #888407 · B, C-27, C-53, D-06 · licensed since 2006 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[homeprorc.com](https://www.homeprorc.com/) · Phone on file: (877) 878-5668
+
   * ### [Kevin Michael Moody](https://capoolbuilders.com/company/california/aliso-viejo/kevin-michael-moody-aliso-viejo/)Active
 
 License #1003655 · C-53 · licensed since 2015 · Sole Owner
+
+Phone on file: (949) 680-8151
 
 
 

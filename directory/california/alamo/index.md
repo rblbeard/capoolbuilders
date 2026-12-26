@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/alamo/
 
 3 contractors with a CSLB C-53 Swimming Pool license list a business address in Alamo (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Alamo at a glance.** 2 of 3 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 39 years; 2 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Alamo at a glance.** 2 of 3 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 39 years; 2 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,13 +18,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #389928 · C-27, C-53 · licensed since 1980 · Corporation
 
+Its website mentions: builds new pools, water and fire features.
+
+[creativenvironments.com](http://creativenvironments.com/) · Phone on file: (925) 765-1368
+
   * ### [Quick Solution Pools](https://capoolbuilders.com/company/california/alamo/quick-solution-pools-alamo/)Active
 
 License #1130951 · C-53 · licensed since 2024 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[quicksolutionpools.com](http://quicksolutionpools.com/) · Phone on file: (925) 316-9402
+
   * ### [Spectrum Pool and Landscape Inc](https://capoolbuilders.com/company/california/alamo/spectrum-pool-and-landscape-inc-alamo/)Active
 
 License #511872 · C-27, C-29, C-53 · licensed since 1987 · Corporation
+
+Phone on file: (925) 939-2905
 
 
 

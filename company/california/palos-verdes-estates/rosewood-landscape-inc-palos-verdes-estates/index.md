@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-27 Landscaping, C-53 Swimming Pool, D49  
-First licensed| December 14, 2017 (8 years)  
+First licensed| December 14, 2017 (9 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Carolina Casualty Insurance Company, through May 24, 2027  

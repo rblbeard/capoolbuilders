@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lomita/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Lomita (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lomita at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lomita at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1150002 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (424) 224-1428
+
   * ### [B & B Discount Pool and Spa Supply Inc](https://capoolbuilders.com/company/california/lomita/b-b-discount-pool-and-spa-supply-inc-lomita/)Suspended
 
 License #817494 · C-53 · licensed since 2003 · Corporation
+
+[heritagepoolsupplygroup.com](https://www.heritagepoolsupplygroup.com/en/distributor-network/HPSLOMI/) · Phone on file: (310) 530-3393
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,21 +32,35 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #611186 · B, C-27, C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (310) 325-6873
+
   * ### [George's Pool & Spa](https://capoolbuilders.com/company/california/lomita/george-s-pool-spa-lomita/)Active
 
 License #978904 · C-53 · licensed since 2012 · Sole Owner
+
+Phone on file: (310) 466-1428
 
   * ### [Ipools Service & Repairs LLC](https://capoolbuilders.com/company/california/lomita/ipools-service-repairs-llc-lomita/)Active
 
 License #989150 · C-53, D-35 · licensed since 2013 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, mentions a warranty, commercial pool work.
+
+[ipoolsinc.com](http://www.ipoolsinc.com/) · Phone on file: (562) 673-3183
+
   * ### [P D Development Inc](https://capoolbuilders.com/company/california/lomita/p-d-development-inc-lomita/)Active
 
 License #1032570 · B, C-8, C-53 · licensed since 2017 · Corporation
 
+[pddginc.com](http://www.pddginc.com/) · Phone on file: (310) 808-7712
+
   * ### [Pool Solutions LLC](https://capoolbuilders.com/company/california/lomita/pool-solutions-llc-lomita/)Active
 
 License #1030660 · C-53 · licensed since 2017 · Limited Liability
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[poolsolutionsllc.biz](https://poolsolutionsllc.biz/) · Phone on file: (310) 602-7582
 
 
 

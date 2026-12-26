@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/encinitas/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Encinitas (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Encinitas at a glance.** 7 of 13 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Encinitas at a glance.** 7 of 13 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,55 +18,89 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #726041 · B, C-53 · licensed since 1996 · Sole Owner
 
+Phone on file: (760) 519-0729
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Capaci Enterprises Inc](https://capoolbuilders.com/company/california/encinitas/capaci-enterprises-inc-encinitas/)Active
 
 License #868248 · A, B, C-53 · licensed since 2005 · Corporation
 
+Phone on file: (949) 945-8362
+
   * ### [Del Rancho Pools](https://capoolbuilders.com/company/california/encinitas/del-rancho-pools-encinitas/)Active
 
 License #1088075 · B, C-53, D-35 · licensed since 2022 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[delranchopools.com](http://www.delranchopools.com/) · Phone on file: (760) 753-6369
 
   * ### [Falling Waters Landscape Inc](https://capoolbuilders.com/company/california/encinitas/falling-waters-landscape-inc-encinitas/)Active
 
 License #915424 · B, C-27, C-53 · licensed since 2008 · Corporation
 
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[fallingwaterslandscape.com](http://www.fallingwaterslandscape.com/) · Phone on file: (858) 847-2525
+
   * ### [J B I](https://capoolbuilders.com/company/california/encinitas/j-b-i-encinitas/)Active
 
 License #753571 · B, C-53, D-35 · licensed since 1998 · Sole Owner
+
+Phone on file: (760) 213-5989
 
   * ### [JD Pools](https://capoolbuilders.com/company/california/encinitas/jd-pools-encinitas/)Active
 
 License #1109474 · C-53 · licensed since 2023 · Sole Owner
 
+Phone on file: (760) 802-5646
+
   * ### [Kohler Pool Service and Supply](https://capoolbuilders.com/company/california/encinitas/kohler-pool-service-and-supply-encinitas/)Active
 
 License #991024 · C-53 · licensed since 2014 · Corporation
+
+Its website mentions: spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[kohlerpoolsupply.com](http://www.kohlerpoolsupply.com/) · Phone on file: (760) 753-0042
 
   * ### [Leriche Pool and Spa](https://capoolbuilders.com/company/california/encinitas/leriche-pool-and-spa-encinitas/)Active
 
 License #1081112 · C-53 · licensed since 2021 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[lerichepoolandspa.com](http://lerichepoolandspa.com/) · Phone on file: (916) 220-2175
+
   * ### [Modern West Inc](https://capoolbuilders.com/company/california/encinitas/modern-west-inc-encinitas/)Active
 
 License #567672 · B, C-27, C-53 · licensed since 1989 · Corporation
+
+Phone on file: (619) 985-5059
 
   * ### [Norris Pools Inc](https://capoolbuilders.com/company/california/encinitas/norris-pools-inc-encinitas/)Active
 
 License #687800 · C-53 · licensed since 1994 · Corporation
 
+Phone on file: (760) 822-1559
+
   * ### [The Crest Construction Company, Inc](https://capoolbuilders.com/company/california/encinitas/the-crest-construction-company-inc-encinitas/)Active
 
 License #790691 · B, C-46, C-53 · licensed since 2001 · Corporation
+
+Phone on file: (760) 889-0382
 
   * ### [Turner Tim Pools](https://capoolbuilders.com/company/california/encinitas/turner-tim-pools-encinitas/)Active
 
 License #1030313 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (760) 685-3304
+
   * ### [Underwater Unlimited Inc](https://capoolbuilders.com/company/california/encinitas/underwater-unlimited-inc-encinitas/)Active
 
 License #734521 · C-53 · licensed since 1997 · Corporation
+
+Phone on file: (760) 994-6265
 
 
 

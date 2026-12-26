@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/upland/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Upland (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Upland at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 11 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Upland at a glance.** 7 of 12 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 11 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,49 +18,77 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #871037 · C-53 · licensed since 2006 · Corporation
 
+Phone on file: (909) 931-9396
+
   * ### [Abstract Pool Designs](https://capoolbuilders.com/company/california/upland/abstract-pool-designs-upland/)Active
 
 License #670830 · B, C-53 · licensed since 1993 · Sole Owner
+
+Phone on file: (909) 641-6453
 
   * ### [Alternative Pools & Spas](https://capoolbuilders.com/company/california/upland/alternative-pools-spas-upland/)Active
 
 License #723817 · C-53 · licensed since 1996 · Sole Owner
 
+Phone on file: (951) 203-5296
+
   * ### [Blue Water Pools & Spas](https://capoolbuilders.com/company/california/upland/blue-water-pools-spas-upland/)Active
 
 License #445434 · C-53 · licensed since 1983 · Corporation
+
+Phone on file: (909) 322-0526
 
   * ### [California Landscape & Design Inc](https://capoolbuilders.com/company/california/upland/california-landscape-design-inc-upland/)Active
 
 License #597267 · A, B, C-23, C-27, C-53, D-06, D-12 · licensed since 1990 · Corporation
 
+[calandscape.com](http://calandscape.com/) · Phone on file: (909) 949-1601
+
   * ### [J D C Custom Pools](https://capoolbuilders.com/company/california/upland/j-d-c-custom-pools-upland/)Active
 
 License #919056 · C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (909) 624-9000
 
   * ### [Lifestyle Landscapes Inc](https://capoolbuilders.com/company/california/upland/lifestyle-landscapes-inc-upland/)Active
 
 License #758573 · A, B, C-8, C-27, C-29, C-53 · licensed since 1999 · Corporation
 
+Phone on file: (909) 476-5900
+
   * ### [Pacific Coast Pool Builders Inc](https://capoolbuilders.com/company/california/upland/pacific-coast-pool-builders-inc-upland/)Active
 
 License #1085176 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (909) 921-9290
 
   * ### [Rhee Choong Mo](https://capoolbuilders.com/company/california/upland/rhee-choong-mo-upland/)Active
 
 License #539796 · C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (909) 367-6789
+
   * ### [Snow Terry L](https://capoolbuilders.com/company/california/upland/snow-terry-l-upland/)Active
 
 License #438007 · C-53, D-35 · licensed since 1983 · Sole Owner
+
+Phone on file: (909) 982-9962
 
   * ### [Swan Pools Covina Inc](https://capoolbuilders.com/company/california/upland/swan-pools-covina-inc-upland/)Active
 
 License #477968 · C-53 · licensed since 1985 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+
+[swanpools.com](https://swanpools.com/pool-builder-in-covina/?utm_source=google&utm_medium=organic&utm_campaign=gbp_west_covina) · Phone on file: (909) 843-0213
+
   * ### [Vertical Pools Inc](https://capoolbuilders.com/company/california/upland/vertical-pools-inc-upland/)Active
 
 License #966963 · C-53 · licensed since 2011 · Corporation
+
+Its website mentions: remodels and replastering, repairs and equipment.
+
+[verticalpools.com](http://www.verticalpools.com/) · Phone on file: (877) 778-7665
 
 
 

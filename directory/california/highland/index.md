@@ -18,13 +18,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #969765 · C-53 · licensed since 2012 · Corporation
 
+Its website mentions: remodels and replastering, repairs and equipment, commercial pool work.
+
+[apspool.com](http://apspool.com/) · Phone on file: (909) 362-5890
+
   * ### [Cal Craft Pools](https://capoolbuilders.com/company/california/highland/cal-craft-pools-highland/)Active
 
 License #1136876 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (909) 927-1507
+
   * ### [Shamrock Solutions Construction Inc](https://capoolbuilders.com/company/california/highland/shamrock-solutions-construction-inc-highland/)Active
 
 License #1082008 · B, C-27, C-53 · licensed since 2021 · Corporation
+
+Its website mentions: remodels and replastering.
+
+[shamrockgc.org](https://shamrockgc.org/) · Phone on file: (909) 725-0901
 
 
 

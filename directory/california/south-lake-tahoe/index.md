@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #930840 · B, C-27, C-53 · licensed since 2009 · Corporation
 
+Phone on file: (415) 898-5150
+
   * ### [Sierra Services](https://capoolbuilders.com/company/california/south-lake-tahoe/sierra-services-south-lake-tahoe/)Active
 
 License #724989 · C-53 · licensed since 1996 · Sole Owner
 
+Phone on file: (530) 307-2818
+
   * ### [Tahoe Pool Service](https://capoolbuilders.com/company/california/south-lake-tahoe/tahoe-pool-service-south-lake-tahoe/)Active
 
 License #1001408 · C-10, C-53 · licensed since 2015 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+
+[tahoepoolandspa.com](http://www.tahoepoolandspa.com/) · Phone on file: (530) 541-4958
 
 
 

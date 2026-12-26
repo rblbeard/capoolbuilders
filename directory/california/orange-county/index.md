@@ -61,9 +61,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #774000 · C-53 · licensed since 2000 · Corporation
 
+Phone on file: (714) 336-1480
+
   * ### [Celtic Classic Pools LLC](https://capoolbuilders.com/company/california/anaheim-hills/celtic-classic-pools-llc-anaheim-hills/)Active
 
 License #1153554 · C-53 · licensed since 2026 · Limited Liability
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[celticclassicpools.com](http://www.celticclassicpools.com/) · Phone on file: (714) 231-8954
 
 
 
@@ -74,9 +80,15 @@ License #1153554 · C-53 · licensed since 2026 · Limited Liability
 
 License #965927 · C-53 · licensed since 2011 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, decks, hardscape and outdoor kitchens, offers financing.
+
+[alohapooldesign.com](http://www.alohapooldesign.com/) · Phone on file: (951) 453-9728
+
   * ### [The Poolmonkeys](https://capoolbuilders.com/company/california/corona-del-mar/the-poolmonkeys-corona-del-mar/)Active
 
 License #590874 · B, C-53 · licensed since 1990 · Sole Owner
+
+Phone on file: (714) 376-6301
 
 
 
@@ -87,6 +99,8 @@ License #590874 · B, C-53 · licensed since 1990 · Sole Owner
 
 License #377907 · B, C-8, C-53 · licensed since 1979 · Sole Owner
 
+Phone on file: (949) 285-6330
+
 
 
 
@@ -95,6 +109,10 @@ License #377907 · B, C-8, C-53 · licensed since 1979 · Sole Owner
   * ### [Ponce Construction Pools & Landscaping](https://capoolbuilders.com/company/california/foothill-ranch/ponce-construction-pools-landscaping-foothill-ranch/)Active
 
 License #999642 · C-27, C-53 · licensed since 2014 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[ponceconstructionorangecounty.com](https://www.ponceconstructionorangecounty.com/) · Phone on file: (949) 454-9575
 
 
 
@@ -105,9 +123,13 @@ License #999642 · C-27, C-53 · licensed since 2014 · Sole Owner
 
 License #1007494 · C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (805) 405-6881
+
   * ### [Hydrology Design Studio Inc](https://capoolbuilders.com/company/california/laguna-beach/hydrology-design-studio-inc-laguna-beach/)Active
 
 License #1117996 · C-29, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (949) 291-7761
 
 
 
@@ -118,11 +140,19 @@ License #1117996 · C-29, C-53 · licensed since 2024 · Corporation
 
 License #289078 · B, C-10, C-27, C-53, D-35 · licensed since 1973 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+
+[abcswimmingpoolproducts.com](https://www.abcswimmingpoolproducts.com/) · Phone on file: (562) 430-8515
+
 Contractor's bond cancelled December 12, 2019.
 
   * ### [Endless Summer Pools](https://capoolbuilders.com/company/california/los-alamitos/endless-summer-pools-los-alamitos/)Active
 
 License #864036 · C-53, D-35 · licensed since 2005 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, repairs and equipment.
+
+[espoolsoc.com](http://www.espoolsoc.com/) · Phone on file: (714) 350-3272
 
 
 
@@ -133,9 +163,15 @@ License #864036 · C-53, D-35 · licensed since 2005 · Corporation
 
 License #1143368 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (714) 476-5133
+
   * ### [Serene Waters Pool + Spa](https://capoolbuilders.com/company/california/placentia/serene-waters-pool-spa-placentia/)Active
 
 License #968962 · B, C-53 · licensed since 2012 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[ocluxurypools.com](https://ocluxurypools.com/) · Phone on file: (714) 904-8575
 
 
 
@@ -146,6 +182,8 @@ License #968962 · B, C-53 · licensed since 2012 · Corporation
 
 License #518429 · C-27, C-53 · licensed since 1987 · Corporation
 
+Phone on file: (562) 596-0688
+
 
 
 
@@ -154,6 +192,8 @@ License #518429 · C-27, C-53 · licensed since 1987 · Corporation
   * ### [Brothers Contractors Inc](https://capoolbuilders.com/company/california/silverado/brothers-contractors-inc-silverado/)Active
 
 License #1139204 · A, B, C-8, C-17, C-27, C-29, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (714) 225-3982
 
 
 
@@ -164,6 +204,8 @@ License #1139204 · A, B, C-8, C-17, C-27, C-29, C-53 · licensed since 2025 · 
 
 License #1105957 · C-8, C-29, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (714) 720-3765
+
 
 
 
@@ -173,9 +215,15 @@ License #1105957 · C-8, C-29, C-53 · licensed since 2023 · Corporation
 
 License #1081048 · B, C-53 · licensed since 2021 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[thepoolproz.com](https://www.thepoolproz.com/) · Phone on file: (949) 910-2712
+
   * ### [Saddleback Development Corporation](https://capoolbuilders.com/company/california/trabuco-canyon/saddleback-development-corporation-trabuco-canyon/)Active
 
 License #870126 · A, B, C-27, C-53 · licensed since 2005 · Corporation
+
+Phone on file: (949) 903-1013
 
 
 

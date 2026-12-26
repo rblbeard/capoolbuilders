@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lake-elsinore/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Elsinore (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lake Elsinore at a glance.** 7 of 14 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 8 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lake Elsinore at a glance.** 7 of 14 carry workers' compensation insurance; the other 7 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 8 for ten years or more, and 2 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,59 +18,93 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #935463 · B, C-10, C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (951) 662-8884
+
   * ### [Advantage Pool and Spa Services](https://capoolbuilders.com/company/california/lake-elsinore/advantage-pool-and-spa-services-lake-elsinore/)Active
 
 License #1135807 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (951) 830-0257
 
   * ### [Aloha Leisure Corp](https://capoolbuilders.com/company/california/lake-elsinore/aloha-leisure-corp-lake-elsinore/)Active
 
 License #668826 · C-53 · licensed since 1993 · Corporation
 
+Its website mentions: builds new pools, offers financing, mentions a warranty.
+
+[alohaleisurecompany.com](https://www.alohaleisurecompany.com/) · Phone on file: (951) 674-3320
+
   * ### [Bella Piedras Landscaping](https://capoolbuilders.com/company/california/lake-elsinore/bella-piedras-landscaping-lake-elsinore/)Active
 
 License #951026 · C-27, C-53 · licensed since 2010 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[bellapiedras.com](http://bellapiedras.com/) · Phone on file: (951) 245-5900
 
   * ### [Dolphin Pool & Spa Center LLC](https://capoolbuilders.com/company/california/lake-elsinore/dolphin-pool-spa-center-llc-lake-elsinore/)Active
 
 License #1115941 · C-53 · licensed since 2024 · Limited Liability
 
+Phone on file: (951) 471-5305
+
   * ### [Douglas Rashi Construction](https://capoolbuilders.com/company/california/lake-elsinore/douglas-rashi-construction-lake-elsinore/)Active
 
 License #539513 · B, C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (562) 900-0386
 
   * ### [Feel Good Pool Services](https://capoolbuilders.com/company/california/lake-elsinore/feel-good-pool-services-lake-elsinore/)Active
 
 License #1156762 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (619) 755-8733
+
   * ### [Liquid Renovations Pool Remodeling](https://capoolbuilders.com/company/california/lake-elsinore/liquid-renovations-pool-remodeling-lake-elsinore/)Active
 
 License #1061887 · C-53 · licensed since 2020 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[liquidrenovationsca.com](https://liquidrenovationsca.com/) · Phone on file: (951) 805-5241
 
   * ### [Lux Pools & Spas](https://capoolbuilders.com/company/california/lake-elsinore/lux-pools-spas-lake-elsinore/)Active
 
 License #1105876 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (714) 309-4514
+
   * ### [Mission Valley Pools & Spas of Orange County](https://capoolbuilders.com/company/california/lake-elsinore/mission-valley-pools-spas-of-orange-county-lake-elsinore/)Active
 
 License #971047 · C-53 · licensed since 2012 · Corporation
+
+Phone on file: (714) 304-4514
 
   * ### [Pacwest Construction and Engineering Inc](https://capoolbuilders.com/company/california/lake-elsinore/pacwest-construction-and-engineering-inc-lake-elsinore/)Active
 
 License #859034 · A, B, C-53 · licensed since 2005 · Corporation
 
+Phone on file: (951) 694-1199
+
   * ### [Pinnacle Pools Inc](https://capoolbuilders.com/company/california/lake-elsinore/pinnacle-pools-inc-lake-elsinore/)Active
 
 License #966951 · C-53 · licensed since 2011 · Corporation
 
+Phone on file: (951) 330-6090
+
   * ### [Purewater Pool & Spa](https://capoolbuilders.com/company/california/lake-elsinore/purewater-pool-spa-lake-elsinore/)Suspended
 
 License #938046 · C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (951) 733-5568
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [RSC Pools Inc](https://capoolbuilders.com/company/california/lake-elsinore/rsc-pools-inc-lake-elsinore/)Active
 
 License #1127637 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (949) 922-0146
 
 
 

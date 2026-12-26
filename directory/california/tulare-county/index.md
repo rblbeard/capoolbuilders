@@ -36,6 +36,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1060416 · C-27, C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (559) 847-8995
+
 
 
 
@@ -45,6 +47,8 @@ License #1060416 · C-27, C-53 · licensed since 2019 · Sole Owner
 
 License #1056564 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (559) 333-1277
+
 
 
 
@@ -53,6 +57,8 @@ License #1056564 · C-53 · licensed since 2019 · Corporation
   * ### [Tahiti Pools Inc](https://capoolbuilders.com/company/california/springville/tahiti-pools-inc-springville/)Active
 
 License #590195 · B, C-53 · licensed since 1990 · Corporation
+
+Phone on file: (559) 651-1900
 
 
 

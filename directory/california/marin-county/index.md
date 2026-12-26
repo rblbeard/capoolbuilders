@@ -35,6 +35,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1156573 · B, C-53 · licensed since 2026 · Limited Liability
 
+Phone on file: (415) 497-6193
+
 
 
 
@@ -43,6 +45,8 @@ License #1156573 · B, C-53 · licensed since 2026 · Limited Liability
   * ### [Gockel Gary L](https://capoolbuilders.com/company/california/mill-valley/gockel-gary-l-mill-valley/)Active
 
 License #785971 · C-53, D-35 · licensed since 2000 · Sole Owner
+
+Phone on file: (707) 529-9432
 
 
 
@@ -53,6 +57,10 @@ License #785971 · C-53, D-35 · licensed since 2000 · Sole Owner
 
 License #536713 · C-53 · licensed since 1988 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+
+[hendricksonpools.com](http://hendricksonpools.com/) · Phone on file: (415) 720-7764
+
 
 
 
@@ -61,6 +69,8 @@ License #536713 · C-53 · licensed since 1988 · Corporation
   * ### [Peterson Construction & Development Inc](https://capoolbuilders.com/company/california/tiburon/peterson-construction-development-inc-tiburon/)Active
 
 License #983999 · A, B, C-53 · licensed since 2013 · Corporation
+
+Phone on file: (415) 889-5944
 
 
 

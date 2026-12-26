@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 13, 2017 (8 years)  
+First licensed| December 13, 2017 (9 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Omaha National Casualty Company, through February 9, 2027  

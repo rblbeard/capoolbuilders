@@ -26,6 +26,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #606674 · C-8, C-53 · licensed since 1990 · Corporation
 
+Phone on file: (209) 586-6447
+
 
 
 
@@ -34,6 +36,10 @@ License #606674 · C-8, C-53 · licensed since 1990 · Corporation
   * ### [Canaday Enterprises Inc](https://capoolbuilders.com/company/california/soulsbyville/canaday-enterprises-inc-soulsbyville/)Active
 
 License #795590 · C-53, D-34, D64 · licensed since 2001 · Corporation
+
+Its website mentions: spas and hot tubs.
+
+[foothillfireplace.com](http://foothillfireplace.com/) · Phone on file: (209) 533-5005
 
 
 

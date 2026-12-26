@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/menifee/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Menifee (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Menifee at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Menifee at a glance.** 6 of 12 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1080191 · C-53 · licensed since 2021 · Sole Owner
 
+Phone on file: (951) 522-3816
+
   * ### [A Cut Above Construction Pools & Landscape Inc](https://capoolbuilders.com/company/california/menifee/a-cut-above-construction-pools-landscape-inc-menifee/)Active
 
 License #672202 · B, C-27, C-53 · licensed since 1993 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, mentions a warranty.
+
+[acutabovepools.com](http://acutabovepools.com/) · Phone on file: (951) 244-7754
 
   * ### [David Foster Foster Enterprises](https://capoolbuilders.com/company/california/menifee/david-foster-foster-enterprises-menifee/)Active
 
 License #1049951 · C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (951) 795-5493
+
   * ### [El Nido Landscape Construction](https://capoolbuilders.com/company/california/menifee/el-nido-landscape-construction-menifee/)Active
 
 License #1093904 · C-27, C-53 · licensed since 2022 · Corporation
 
+Phone on file: (951) 387-9750
+
   * ### [Gearhart Pools](https://capoolbuilders.com/company/california/menifee/gearhart-pools-menifee/)Suspended
 
 License #963278 · C-53 · licensed since 2011 · Sole Owner
+
+Phone on file: (951) 294-2542
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,29 +52,47 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1061641 · C-53, D-35 · licensed since 2019 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[goodlivingpools.com](http://www.goodlivingpools.com/) · Phone on file: (760) 672-1626
+
   * ### [Newcomb Pools & Landworks](https://capoolbuilders.com/company/california/menifee/newcomb-pools-landworks-menifee/)Active
 
 License #1109326 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (951) 526-8062
 
   * ### [PVG Enterprises Inc](https://capoolbuilders.com/company/california/menifee/pvg-enterprises-inc-menifee/)Active
 
 License #1154097 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (951) 795-5493
+
   * ### [Quality Custom Pools Inc](https://capoolbuilders.com/company/california/menifee/quality-custom-pools-inc-menifee/)Active
 
 License #795820 · B, C-53 · licensed since 2001 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[qualitycustompools.com](http://www.qualitycustompools.com/) · Phone on file: (951) 679-9732
 
   * ### [Rip Concrete](https://capoolbuilders.com/company/california/menifee/rip-concrete-menifee/)Active
 
 License #1068268 · C-8, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (951) 579-8203
+
   * ### [Scharbrough Rick Pool & Spa Service](https://capoolbuilders.com/company/california/menifee/scharbrough-rick-pool-spa-service-menifee/)Active
 
 License #563314 · C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (626) 367-2724
+
   * ### [Taylor Made Pools Inc](https://capoolbuilders.com/company/california/menifee/taylor-made-pools-inc-menifee/)Active
 
 License #795053 · C-53 · licensed since 2001 · Corporation
+
+Phone on file: (951) 293-9301
 
 
 

@@ -18,45 +18,71 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1097190 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (714) 404-6344
+
   * ### [G D L Construction Group Inc](https://capoolbuilders.com/company/california/chino/g-d-l-construction-group-inc-chino/)Active
 
 License #911037 · B, C-53 · licensed since 2008 · Corporation
+
+Phone on file: (909) 833-5334
 
   * ### [J D R Construction](https://capoolbuilders.com/company/california/chino/j-d-r-construction-chino/)Active
 
 License #686913 · B, C-29, C-53 · licensed since 1994 · Corporation
 
+Phone on file: (626) 625-8262
+
   * ### [Lezama Ramiro Sanchez](https://capoolbuilders.com/company/california/chino/lezama-ramiro-sanchez-chino/)Active
 
 License #985108 · B, C-20, C-53 · licensed since 2013 · Sole Owner
+
+Phone on file: (714) 395-9579
 
   * ### [MB Pool Plaster Empire Inc](https://capoolbuilders.com/company/california/chino/mb-pool-plaster-empire-inc-chino/)Active
 
 License #1121820 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (909) 600-8784
+
   * ### [Malins Pool and Patio Supplies Inc](https://capoolbuilders.com/company/california/chino/malins-pool-and-patio-supplies-inc-chino/)Active
 
 License #301170 · C-53 · licensed since 1974 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[malinspoolandpatio.com](http://malinspoolandpatio.com/) · Phone on file: (909) 628-0038
 
   * ### [Morales Andrew and Sons Pool Plastering](https://capoolbuilders.com/company/california/chino/morales-andrew-and-sons-pool-plastering-chino/)Active
 
 License #675963 · C-53 · licensed since 1993 · Sole Owner
 
+Phone on file: (909) 717-1072
+
   * ### [Onyx Pool Services](https://capoolbuilders.com/company/california/chino/onyx-pool-services-chino/)Active
 
 License #1045338 · C-53 · licensed since 2018 · Corporation
+
+Phone on file: (951) 515-5094
 
   * ### [Pool Water Creations Inc](https://capoolbuilders.com/company/california/chino/pool-water-creations-inc-chino/)Active
 
 License #1034940 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (909) 636-2847
+
   * ### [Splash Pools & Construction Inc](https://capoolbuilders.com/company/california/chino/splash-pools-construction-inc-chino/)Active
 
 License #784292 · B, C-27, C-53 · licensed since 2000 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[gotsplash.com](http://gotsplash.com/) · Phone on file: (909) 614-1333
+
   * ### [Team S P L Inc](https://capoolbuilders.com/company/california/chino/team-s-p-l-inc-chino/)Active
 
 License #995287 · B, C-27, C-53 · licensed since 2014 · Corporation
+
+Phone on file: (909) 614-1333
 
 
 

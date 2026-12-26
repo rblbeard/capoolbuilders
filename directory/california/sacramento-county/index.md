@@ -42,6 +42,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1083890 · C-53 · licensed since 2021 · Corporation
 
+Phone on file: (916) 339-7008
+
 
 
 
@@ -51,9 +53,15 @@ License #1083890 · C-53 · licensed since 2021 · Corporation
 
 License #940786 · C-53, D-35 · licensed since 2009 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+
+[aquasource.com](http://www.aquasource.com/) · Phone on file: (209) 745-6401
+
   * ### [North Star Pools](https://capoolbuilders.com/company/california/galt/north-star-pools-galt/)Active
 
 License #1061115 · C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (209) 251-8172
 
 
 
@@ -64,9 +72,15 @@ License #1061115 · C-53 · licensed since 2019 · Sole Owner
 
 License #581822 · B, C-53 · licensed since 1989 · Corporation
 
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[majesticbuilders-ca.com](http://www.majesticbuilders-ca.com/) · Phone on file: (916) 257-5224
+
   * ### [Pool Time Pool Service Inc](https://capoolbuilders.com/company/california/gold-river/pool-time-pool-service-inc-gold-river/)Active
 
 License #701670 · C-53, D-35 · licensed since 1995 · Corporation
+
+Phone on file: (916) 601-8600
 
 
 
@@ -77,6 +91,10 @@ License #701670 · C-53, D-35 · licensed since 1995 · Corporation
 
 License #1101004 · C-53 · licensed since 2023 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[modernpools.online](http://www.modernpools.online/) · Phone on file: (916) 892-7267
+
 
 
 
@@ -86,9 +104,15 @@ License #1101004 · C-53 · licensed since 2023 · Sole Owner
 
 License #1117656 · C-53 · licensed since 2024 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[customskillfulpools.com](https://customskillfulpools.com/) · Phone on file: (916) 634-3699
+
   * ### [Us Custom Pools & Spas Inc](https://capoolbuilders.com/company/california/north-highlands/us-custom-pools-spas-inc-north-highlands/)Active
 
 License #1153457 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (916) 621-0125
 
 
 
@@ -99,6 +123,8 @@ License #1153457 · C-53 · licensed since 2026 · Corporation
 
 License #983447 · C-8, C-53, D-35 · licensed since 2013 · Corporation
 
+Phone on file: (916) 519-8075
+
 
 
 
@@ -108,6 +134,8 @@ License #983447 · C-8, C-53, D-35 · licensed since 2013 · Corporation
 
 License #873367 · C-53 · licensed since 2006 · Corporation
 
+Phone on file: (916) 215-9581
+
 
 
 
@@ -116,6 +144,8 @@ License #873367 · C-53 · licensed since 2006 · Corporation
   * ### [Giant Pool Service](https://capoolbuilders.com/company/california/wilton/giant-pool-service-wilton/)Active
 
 License #528107 · C-53 · licensed since 1988 · Corporation
+
+Phone on file: (916) 366-7130
 
 
 

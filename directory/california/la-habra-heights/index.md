@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #795011 · C-53 · licensed since 2001 · Corporation
 
+Phone on file: (562) 665-0845
+
   * ### [All Seasons Custom Pools](https://capoolbuilders.com/company/california/la-habra-heights/all-seasons-custom-pools-la-habra-heights/)Active
 
 License #1114754 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (714) 329-3637
 
   * ### [California Poolman](https://capoolbuilders.com/company/california/la-habra-heights/california-poolman-la-habra-heights/)Active
 
 License #1072732 · C-53 · licensed since 2021 · Partnership
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+
+[california-poolman.com](https://www.california-poolman.com/) · Phone on file: (562) 383-8889
+
   * ### [Heavenly Pool Construction](https://capoolbuilders.com/company/california/la-habra-heights/heavenly-pool-construction-la-habra-heights/)Active
 
 License #915039 · C-53 · licensed since 2008 · Partnership
+
+Phone on file: (714) 222-2877
 
 
 

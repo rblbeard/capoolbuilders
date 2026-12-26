@@ -18,25 +18,39 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #712361 · C-53 · licensed since 1995 · Corporation
 
+Phone on file: (949) 650-1969
+
   * ### [Aquaterra Homes Inc](https://capoolbuilders.com/company/california/newport-beach/aquaterra-homes-inc-newport-beach/)Active
 
 License #912070 · B, C-27, C-53 · licensed since 2008 · Corporation
+
+Phone on file: (949) 500-9739
 
   * ### [Blue Star Pools](https://capoolbuilders.com/company/california/newport-beach/blue-star-pools-newport-beach/)Active
 
 License #1104532 · B, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (949) 375-8871
+
   * ### [Calimingo Pools Inc](https://capoolbuilders.com/company/california/newport-beach/calimingo-pools-inc-newport-beach/)Active
 
 License #919876 · B, C-27, C-53 · licensed since 2008 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[calimingo.com](https://calimingo.com/?utm_source=Google&utm_medium=MyBusiness&utm_campaign=150&utm_content=URL&utm_term=OC) · Phone on file: (714) 235-3294
 
   * ### [Dig Landscape Construction Inc](https://capoolbuilders.com/company/california/newport-beach/dig-landscape-construction-inc-newport-beach/)Active
 
 License #932954 · B, C-27, C-29, C-53 · licensed since 2009 · Corporation
 
+Phone on file: (949) 673-5450
+
   * ### [Hopp's Pool & Spa](https://capoolbuilders.com/company/california/newport-beach/hopp-s-pool-spa-newport-beach/)Suspended
 
 License #791887 · C-53, D-35 · licensed since 2001 · Sole Owner
+
+Phone on file: (949) 500-4011
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -44,17 +58,27 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #804132 · B, C-8, C-27, C-29, C-53 · licensed since 2002 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[buildingdreamsoc.com](https://buildingdreamsoc.com/?utm_source=google&utm_medium=gbp&utm_campaign=organic) · Phone on file: (714) 380-5413
+
   * ### [Pool Haus Inc](https://capoolbuilders.com/company/california/newport-beach/pool-haus-inc-newport-beach/)Active
 
 License #1067062 · C-53 · licensed since 2020 · Corporation
+
+Phone on file: (949) 990-4287
 
   * ### [Roccoh General Building](https://capoolbuilders.com/company/california/newport-beach/roccoh-general-building-newport-beach/)Active
 
 License #1068851 · B, C-27, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (949) 554-7276
+
   * ### [Urban Landscape Maintenance Inc](https://capoolbuilders.com/company/california/newport-beach/urban-landscape-maintenance-inc-newport-beach/)Active
 
 License #962251 · B, C-27, C-53 · licensed since 2011 · Corporation
+
+Phone on file: (949) 233-8703
 
 
 

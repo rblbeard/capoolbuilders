@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/north-hills/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in North Hills (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**North Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**North Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,31 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1161866 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (818) 669-4025
+
   * ### [Piscina Construction Company](https://capoolbuilders.com/company/california/north-hills/piscina-construction-company-north-hills/)Active
 
 License #1119681 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (818) 634-0530
 
   * ### [Pool Leak Inspections](https://capoolbuilders.com/company/california/north-hills/pool-leak-inspections-north-hills/)Active
 
 License #1061521 · C-53, D-35 · licensed since 2019 · Sole Owner
 
+Phone on file: (818) 858-0484
+
   * ### [Rainbow Pools](https://capoolbuilders.com/company/california/north-hills/rainbow-pools-north-hills/)Active
 
 License #863312 · C-53 · licensed since 2005 · Sole Owner
 
+Phone on file: (818) 406-4583
+
   * ### [Segovia Martin](https://capoolbuilders.com/company/california/north-hills/segovia-martin-north-hills/)Active
 
 License #967222 · C-53, D-35 · licensed since 2011 · Sole Owner
+
+Phone on file: (818) 581-8981
 
 
 

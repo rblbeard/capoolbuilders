@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| January 3, 1996 (30 years)  
+First licensed| January 3, 1996 (31 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through July 9, 2027  

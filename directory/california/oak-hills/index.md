@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #922370 · C-53 · licensed since 2008 · Sole Owner
 
+Phone on file: (760) 713-9004
+
   * ### [Blue Paradise Custom Pools Inc](https://capoolbuilders.com/company/california/oak-hills/blue-paradise-custom-pools-inc-oak-hills/)Active
 
 License #1031699 · C-53 · licensed since 2017 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[blueparadisecustompoolsinc.com](http://www.blueparadisecustompoolsinc.com/) · Phone on file: (909) 471-9229
 
   * ### [Enciso's Pool Construction Inc](https://capoolbuilders.com/company/california/oak-hills/enciso-s-pool-construction-inc-oak-hills/)Active
 
 License #1027257 · C-53 · licensed since 2017 · Corporation
 
+Phone on file: (760) 596-6246
+
   * ### [H D Gunite Pools](https://capoolbuilders.com/company/california/oak-hills/h-d-gunite-pools-oak-hills/)Active
 
 License #1132352 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (323) 670-0275
 
   * ### [J&S Custom Pools](https://capoolbuilders.com/company/california/oak-hills/j-s-custom-pools-oak-hills/)Active
 
 License #1090975 · C-53 · licensed since 2022 · Corporation
 
+Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[jandsoutdoor.com](https://jandsoutdoor.com/) · Phone on file: (909) 938-0932
+
   * ### [Vacation Pools & Spas Inc](https://capoolbuilders.com/company/california/oak-hills/vacation-pools-spas-inc-oak-hills/)Active
 
 License #878534 · C-53 · licensed since 2006 · Corporation
+
+Phone on file: (760) 949-2355
 
 
 

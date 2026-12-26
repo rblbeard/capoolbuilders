@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool  
-First licensed| December 24, 2003 (22 years)  
+First licensed| December 24, 2003 (23 years)  
 License expires| April 30, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through January 26, 2027  

@@ -18,33 +18,53 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1138015 · C-8, C-27, C-53 · licensed since 2025 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[asconcrete.org](https://www.asconcrete.org/) · Phone on file: (916) 822-7617
+
   * ### [A - 1 Pools & Landscape](https://capoolbuilders.com/company/california/yuba-city/a-1-pools-landscape-yuba-city/)Active
 
 License #868297 · C-27, C-53 · licensed since 2005 · Sole Owner
+
+Phone on file: (530) 315-3886
 
   * ### [Bi - County Pools Inc](https://capoolbuilders.com/company/california/yuba-city/bi-county-pools-inc-yuba-city/)Active
 
 License #1012373 · C-53, D-35 · licensed since 2016 · Corporation
 
+Phone on file: (530) 674-0405
+
   * ### [Black Stone Pools](https://capoolbuilders.com/company/california/yuba-city/black-stone-pools-yuba-city/)Active
 
 License #1112947 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (530) 923-8018
 
   * ### [Cal Fig Era Inc](https://capoolbuilders.com/company/california/yuba-city/cal-fig-era-inc-yuba-city/)Active
 
 License #1042885 · C-8, C-27, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (530) 645-7407
+
   * ### [Cardoza's Pool and Concrete](https://capoolbuilders.com/company/california/yuba-city/cardoza-s-pool-and-concrete-yuba-city/)Active
 
 License #927598 · C-8, C-27, C-53 · licensed since 2009 · Partnership
+
+Phone on file: (530) 674-1412
 
   * ### [Gordo's Pool Plastering](https://capoolbuilders.com/company/california/yuba-city/gordo-s-pool-plastering-yuba-city/)Active
 
 License #1026957 · C-53 · licensed since 2017 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[gordospoolplastering.squarespace.com](http://gordospoolplastering.squarespace.com/) · Phone on file: (916) 955-7402
+
   * ### [Lizarraga Chimney Pool and Masonry Inc](https://capoolbuilders.com/company/california/yuba-city/lizarraga-chimney-pool-and-masonry-inc-yuba-city/)Active
 
 License #935115 · C-29, C-53, D-34 · licensed since 2009 · Corporation
+
+Phone on file: (530) 315-8980
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/orangevale/
 
 10 contractors with a CSLB C-53 Swimming Pool license list a business address in Orangevale (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Orangevale at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Orangevale at a glance.** 7 of 10 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,41 +18,71 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #808688 · C-8, C-53, D-35 · licensed since 2002 · Sole Owner
 
+Phone on file: (916) 696-4021
+
+Contractor's bond cancelled December 23, 2026.
+
   * ### [Century Pools](https://capoolbuilders.com/company/california/orangevale/century-pools-orangevale/)Active
 
 License #224222 · C-8, C-53, C-54 · licensed since 1964 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+
+[centurypoolsov.com](https://centurypoolsov.com/?utm_source=gbp) · Phone on file: (916) 989-1995
 
   * ### [Evolved Aquatics](https://capoolbuilders.com/company/california/orangevale/evolved-aquatics-orangevale/)Active
 
 License #974786 · C-53, D-35 · licensed since 2012 · Corporation
 
+Phone on file: (916) 517-8696
+
   * ### [Fits Pools LLC](https://capoolbuilders.com/company/california/orangevale/fits-pools-llc-orangevale/)Active
 
 License #1153849 · C-53 · licensed since 2026 · Limited Liability
+
+Phone on file: (916) 969-5583
 
   * ### [Rowell Enterprises Inc](https://capoolbuilders.com/company/california/orangevale/rowell-enterprises-inc-orangevale/)Active
 
 License #1035381 · A, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (916) 412-6765
+
   * ### [Rustic Pools Inc](https://capoolbuilders.com/company/california/orangevale/rustic-pools-inc-orangevale/)Active
 
 License #454666 · C-27, C-53 · licensed since 1984 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[rusticpools.com](https://rusticpools.com/) · Phone on file: (916) 989-6630
 
   * ### [Sac Valley Pool Service Inc](https://capoolbuilders.com/company/california/orangevale/sac-valley-pool-service-inc-orangevale/)Active
 
 License #936623 · C-53, D-35, D64 · licensed since 2009 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[sacvalleypoolservice.com](http://www.sacvalleypoolservice.com/) · Phone on file: (916) 983-7665
+
   * ### [Serenity Custom Pools Inc](https://capoolbuilders.com/company/california/orangevale/serenity-custom-pools-inc-orangevale/)Active
 
 License #1102566 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (916) 805-4973
 
   * ### [Serenity Pools By Yuri](https://capoolbuilders.com/company/california/orangevale/serenity-pools-by-yuri-orangevale/)Active
 
 License #906918 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (916) 803-2591
+
   * ### [World of Water Technology Inc](https://capoolbuilders.com/company/california/orangevale/world-of-water-technology-inc-orangevale/)Active
 
 License #973950 · C-53 · licensed since 2012 · Corporation
+
+Its website mentions: repairs and equipment.
+
+[wowpools.net](https://www.wowpools.net/) · Phone on file: (916) 722-4500
 
 
 

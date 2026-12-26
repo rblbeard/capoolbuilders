@@ -26,6 +26,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1148261 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (209) 332-7800
+
 
 
 

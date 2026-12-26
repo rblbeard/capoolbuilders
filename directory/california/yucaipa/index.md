@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/yucaipa/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Yucaipa (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Yucaipa at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Yucaipa at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 2 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,33 +18,57 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #989809 · C-53 · licensed since 2014 · Sole Owner
 
+Phone on file: (909) 557-3755
+
   * ### [Dynamic Pools and Waterscapes](https://capoolbuilders.com/company/california/yucaipa/dynamic-pools-and-waterscapes-yucaipa/)Active
 
 License #1023199 · B, C-53 · licensed since 2017 · Corporation
+
+Its website mentions: builds new pools, water and fire features.
+
+[dynamicpoolsca.com](http://www.dynamicpoolsca.com/about-us/) · Phone on file: (909) 362-2524
 
   * ### [LB Pool & Spas Services](https://capoolbuilders.com/company/california/yucaipa/lb-pool-spas-services-yucaipa/)Active
 
 License #1041807 · C-53, D-35 · licensed since 2018 · Sole Owner
 
+Phone on file: (909) 389-8593
+
   * ### [La Custom Pools and Spas Inc](https://capoolbuilders.com/company/california/yucaipa/la-custom-pools-and-spas-inc-yucaipa/)Active
 
 License #798993 · C-53 · licensed since 2001 · Corporation
+
+Its website mentions: builds new pools, offers financing.
+
+[lacustompoolsandspas.com](http://www.lacustompoolsandspas.com/) · Phone on file: (909) 794-9772
 
   * ### [Proscape_landscape and Pools](https://capoolbuilders.com/company/california/yucaipa/proscape-landscape-and-pools-yucaipa/)Active
 
 License #768711 · C-27, C-53 · licensed since 1999 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[proscapepools.com](https://proscapepools.com/) · Phone on file: (909) 335-0997
+
   * ### [Swimtech Inc](https://capoolbuilders.com/company/california/yucaipa/swimtech-inc-yucaipa/)Active
 
 License #706329 · C-53, D-35 · licensed since 1995 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[swimforfun.net](http://www.swimforfun.net/) · Phone on file: (909) 240-4180
 
   * ### [The Tattooed Contractor](https://capoolbuilders.com/company/california/yucaipa/the-tattooed-contractor-yucaipa/)Active
 
 License #804025 · B, C-53, D-06, D28 · licensed since 2002 · Sole Owner
 
+Phone on file: (760) 799-8674
+
   * ### [Wilson's Quality Pool Service](https://capoolbuilders.com/company/california/yucaipa/wilson-s-quality-pool-service-yucaipa/)Active
 
 License #917544 · C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (909) 644-7780
 
 
 

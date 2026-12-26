@@ -39,9 +39,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1114438 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (707) 287-2783
+
   * ### [Sonoma Backyard](https://capoolbuilders.com/company/california/cotati/sonoma-backyard-cotati/)Active
 
 License #616827 · C-53 · licensed since 1991 · Corporation
+
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[sonomabackyard.com](https://www.sonomabackyard.com/) · Phone on file: (707) 888-1227
 
 
 
@@ -52,6 +58,8 @@ License #616827 · C-53 · licensed since 1991 · Corporation
 
 License #738347 · C-46, C-53 · licensed since 1997 · Corporation
 
+Phone on file: (707) 585-7727
+
 
 
 
@@ -61,11 +69,17 @@ License #738347 · C-46, C-53 · licensed since 1997 · Corporation
 
 License #484996 · C-27, C-53 · licensed since 1986 · Sole Owner
 
+Phone on file: (949) 887-5418
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Pristine Pool & Spa](https://capoolbuilders.com/company/california/healdsburg/pristine-pool-spa-healdsburg/)Active
 
 License #408276 · B, C-53 · licensed since 1981 · Sole Owner
+
+Its website mentions: gunite or shotcrete pools, fiberglass pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[pristinepools.com](http://www.pristinepools.com/) · Phone on file: (707) 823-4436
 
 
 
@@ -76,9 +90,13 @@ License #408276 · B, C-53 · licensed since 1981 · Sole Owner
 
 License #612102 · C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (707) 953-6749
+
   * ### [Luchese Tom Plumbing](https://capoolbuilders.com/company/california/penngrove/luchese-tom-plumbing-penngrove/)Active
 
 License #776451 · C-36, C-53 · licensed since 2000 · Sole Owner
+
+Phone on file: (707) 975-1051
 
 
 
@@ -89,6 +107,8 @@ License #776451 · C-36, C-53 · licensed since 2000 · Sole Owner
 
 License #1005239 · B, C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (707) 328-8633
+
 
 
 
@@ -98,9 +118,13 @@ License #1005239 · B, C-53 · licensed since 2015 · Sole Owner
 
 License #648725 · C-53, D-35 · licensed since 1992 · Partnership
 
+Phone on file: (707) 938-0340
+
   * ### [H20 Experts Pool Service](https://capoolbuilders.com/company/california/vineburg/h20-experts-pool-service-vineburg/)Active
 
 License #891861 · C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (707) 235-3428
 
 
 

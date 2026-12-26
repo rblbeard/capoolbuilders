@@ -18,21 +18,31 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #832890 · A, B, C-42, C-53 · licensed since 2004 · Sole Owner
 
+[ballingerealestate.com](http://www.ballingerealestate.com/) · Phone on file: (760) 831-5086
+
   * ### [Doug Schmidt Pool Repair](https://capoolbuilders.com/company/california/yucca-valley/doug-schmidt-pool-repair-yucca-valley/)Active
 
 License #845884 · C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (714) 401-9025
 
   * ### [Mojave Green Construction](https://capoolbuilders.com/company/california/yucca-valley/mojave-green-construction-yucca-valley/)Active
 
 License #971109 · B, C-53 · licensed since 2012 · Sole Owner
 
+Phone on file: (760) 902-3288
+
   * ### [Stoker Construction Inc](https://capoolbuilders.com/company/california/yucca-valley/stoker-construction-inc-yucca-valley/)Active
 
 License #435033 · B, C-9, C-53 · licensed since 1983 · Corporation
 
+[stokerinc.com](http://www.stokerinc.com/) · Phone on file: (760) 250-0463
+
   * ### [Vera's Pool & Spa](https://capoolbuilders.com/company/california/yucca-valley/vera-s-pool-spa-yucca-valley/)Active
 
 License #1041514 · C-27, C-53 · licensed since 2018 · Corporation
+
+Phone on file: (714) 385-7992
 
 
 

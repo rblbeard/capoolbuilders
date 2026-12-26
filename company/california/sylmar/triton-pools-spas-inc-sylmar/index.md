@@ -12,8 +12,6 @@ Pool contractor in Sylmar, Los Angeles County · CSLB license #1130616 Active
 
 License renewal is due December 31, 2026.
 
-License first issued December 17, 2024, less than two years ago.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 Workers' comp: exempt. The contractor has certified to CSLB that it has no employees. If a crew shows up, ask whose employees they are and for proof of coverage.
@@ -23,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 17, 2024 (1 year)  
+First licensed| December 17, 2024 (2 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

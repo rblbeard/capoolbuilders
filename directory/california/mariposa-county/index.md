@@ -26,6 +26,10 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #956545 · C-53, D-35 · licensed since 2011 · Partnership
 
+Its website mentions: repairs and equipment.
+
+[randrpoolservice.com](http://randrpoolservice.com/) · Phone on file: (209) 777-7886
+
 
 
 

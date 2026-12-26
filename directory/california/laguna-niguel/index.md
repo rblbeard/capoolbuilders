@@ -18,33 +18,53 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #824687 · A, B, C-10, C-12, C-20, C-46, C-53 · licensed since 2003 · Corporation
 
+Phone on file: (949) 842-0072
+
   * ### [Coastal Transplant Landscaping](https://capoolbuilders.com/company/california/laguna-niguel/coastal-transplant-landscaping-laguna-niguel/)Active
 
 License #1076160 · C-27, C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (949) 973-0285
 
   * ### [Indigo Pool & Spa Inc](https://capoolbuilders.com/company/california/laguna-niguel/indigo-pool-spa-inc-laguna-niguel/)Active
 
 License #1057307 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (949) 309-8745
+
   * ### [La Paz Pool Scapes](https://capoolbuilders.com/company/california/laguna-niguel/la-paz-pool-scapes-laguna-niguel/)Active
 
 License #937052 · C-27, C-53 · licensed since 2009 · Corporation
+
+Phone on file: (949) 443-4200
 
   * ### [Landcrafters Inc](https://capoolbuilders.com/company/california/laguna-niguel/landcrafters-inc-laguna-niguel/)Active
 
 License #754071 · B, C-27, C-53 · licensed since 1998 · Corporation
 
+Its website mentions: spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[landcrafters.com](http://www.landcrafters.com/) · Phone on file: (949) 249-1086
+
   * ### [Matteson Corey Pools](https://capoolbuilders.com/company/california/laguna-niguel/matteson-corey-pools-laguna-niguel/)Active
 
 License #1038124 · C-53 · licensed since 2018 · Sole Owner
+
+Phone on file: (949) 554-5119
 
   * ### [Outdoor Concepts Landscape & Design Inc](https://capoolbuilders.com/company/california/laguna-niguel/outdoor-concepts-landscape-design-inc-laguna-niguel/)Active
 
 License #831378 · A, B, C-27, C-53 · licensed since 2004 · Corporation
 
+Phone on file: (540) 295-4417
+
   * ### [Salt and Sea LLC](https://capoolbuilders.com/company/california/laguna-niguel/salt-and-sea-llc-laguna-niguel/)Active
 
 License #1044957 · C-27, C-53 · licensed since 2018 · Limited Liability
+
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[sxspools.com](http://www.sxspools.com/) · Phone on file: (949) 910-6125
 
 
 

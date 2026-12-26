@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool, D38  
-First licensed| January 4, 1988 (38 years)  
+First licensed| January 4, 1988 (39 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through April 29, 2027  

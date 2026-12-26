@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1117904 · C-53 · licensed since 2024 · Limited Liability
 
+Phone on file: (760) 522-1808
+
   * ### [Estates Pool and Spa Inc](https://capoolbuilders.com/company/california/ramona/estates-pool-and-spa-inc-ramona/)Active
 
 License #1093411 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+
+[estatespoolandspa.com](http://www.estatespoolandspa.com/) · Phone on file: (760) 440-8802
 
   * ### [Mclellan Construction](https://capoolbuilders.com/company/california/ramona/mclellan-construction-ramona/)Active
 
 License #947803 · B, C-8, C-53 · licensed since 2010 · Corporation
 
+Phone on file: (760) 788-1761
+
   * ### [Mendez Concrete Works Solutions](https://capoolbuilders.com/company/california/ramona/mendez-concrete-works-solutions-ramona/)Active
 
 License #1089745 · C-8, C-53 · licensed since 2022 · Sole Owner
 
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[sites.google.com](https://sites.google.com/view/mendez-concrete-pools) · Phone on file: (619) 540-1601
+
   * ### [Sunrise Pool Construction Inc](https://capoolbuilders.com/company/california/ramona/sunrise-pool-construction-inc-ramona/)Active
 
 License #890206 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (760) 788-0823
 
 
 

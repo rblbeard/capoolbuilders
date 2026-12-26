@@ -26,6 +26,10 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1095504 · B, C-27, C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[backyardzcompany.com](https://backyardzcompany.com/) · Phone on file: (530) 524-9165
+
 
 
 

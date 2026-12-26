@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/chico/rivera-j-d-concrete-
 
 Pool contractor in Chico, Butte County · CSLB license #1102609 Active
 
-Contractor's bond is set to cancel December 12, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 12, 2026.
 
 ## License record
 

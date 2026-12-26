@@ -18,41 +18,61 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1158917 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (619) 875-5658
+
   * ### [Endless Pool Designs](https://capoolbuilders.com/company/california/chula-vista/endless-pool-designs-chula-vista/)Active
 
 License #1149592 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (619) 386-2316
 
   * ### [International Pools & Shotcrete Inc](https://capoolbuilders.com/company/california/chula-vista/international-pools-shotcrete-inc-chula-vista/)Active
 
 License #1038873 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (619) 210-5536
+
   * ### [Ipool Plastering Inc](https://capoolbuilders.com/company/california/chula-vista/ipool-plastering-inc-chula-vista/)Active
 
 License #991291 · C-53 · licensed since 2014 · Corporation
+
+Phone on file: (619) 777-9800
 
   * ### [Jm's Aqua Creations](https://capoolbuilders.com/company/california/chula-vista/jm-s-aqua-creations-chula-vista/)Active
 
 License #842225 · C-53 · licensed since 2004 · Sole Owner
 
+Phone on file: (619) 370-5173
+
   * ### [La Costa Custom Pools](https://capoolbuilders.com/company/california/chula-vista/la-costa-custom-pools-chula-vista/)Active
 
 License #927815 · C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (619) 904-5664
 
   * ### [Pro Pool Plastering Inc](https://capoolbuilders.com/company/california/chula-vista/pro-pool-plastering-inc-chula-vista/)Active
 
 License #1151181 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (619) 735-3779
+
   * ### [SHZ Co Pool Construction](https://capoolbuilders.com/company/california/chula-vista/shz-co-pool-construction-chula-vista/)Active
 
 License #1072599 · C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (619) 392-6809
 
   * ### [Splash Lagoons Swimming Pools & Hardscaping](https://capoolbuilders.com/company/california/chula-vista/splash-lagoons-swimming-pools-hardscaping-chula-vista/)Active
 
 License #1074001 · B, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (619) 207-4692
+
   * ### [Triton Pools Inc](https://capoolbuilders.com/company/california/chula-vista/triton-pools-inc-chula-vista/)Active
 
 License #1086012 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (619) 964-7797
 
 
 

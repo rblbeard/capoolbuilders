@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/poway/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Poway (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Poway at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 1 for ten years or more, and 2 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Poway at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 5 years; 1 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1085103 · A, B, C-27, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (619) 981-3435
+
   * ### [Heatwave Pool Solar](https://capoolbuilders.com/company/california/poway/heatwave-pool-solar-poway/)Active
 
 License #1140409 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (858) 218-6671
 
   * ### [Kurts Pools](https://capoolbuilders.com/company/california/poway/kurts-pools-poway/)Active
 
 License #1068115 · C-53 · licensed since 2020 · Sole Owner
 
+Phone on file: (858) 922-6113
+
   * ### [M V Dream Pools](https://capoolbuilders.com/company/california/poway/m-v-dream-pools-poway/)Active
 
 License #1008415 · C-53 · licensed since 2015 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty.
+
+[mv-dream-pools.com](https://mv-dream-pools.com/) · Phone on file: (858) 382-8982
+
   * ### [Portfolio Pools Inc](https://capoolbuilders.com/company/california/poway/portfolio-pools-inc-poway/)Active
 
 License #1130773 · C-53 · licensed since 2024 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[portfoliopools.com](https://www.portfoliopools.com/) · Phone on file: (858) 722-5572
 
 
 

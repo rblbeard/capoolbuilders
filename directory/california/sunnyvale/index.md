@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1164881 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (669) 899-6784
+
   * ### [Pro Tech Pool and Spa](https://capoolbuilders.com/company/california/sunnyvale/pro-tech-pool-and-spa-sunnyvale/)Active
 
 License #810417 · C-53, D-35 · licensed since 2002 · Corporation
 
+Phone on file: (408) 735-7665
+
   * ### [R & R Custom Pools Inc](https://capoolbuilders.com/company/california/sunnyvale/r-r-custom-pools-inc-sunnyvale/)Active
 
 License #1093857 · C-8, C-53 · licensed since 2022 · Corporation
+
+Phone on file: (408) 992-5339
 
 
 

@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1123195 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (714) 398-2529
+
   * ### [Orange County Pools Inc](https://capoolbuilders.com/company/california/norco/orange-county-pools-inc-norco/)Active
 
 License #839719 · C-53 · licensed since 2004 · Corporation
+
+Phone on file: (714) 225-2907
 
   * ### [Performance Pool Construction](https://capoolbuilders.com/company/california/norco/performance-pool-construction-norco/)Active
 
 License #800414 · C-53 · licensed since 2001 · Sole Owner
 
+Phone on file: (951) 735-5908
+
   * ### [Rock N Concepts Pool Remodeling](https://capoolbuilders.com/company/california/norco/rock-n-concepts-pool-remodeling-norco/)Active
 
 License #1087262 · C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[rocknconceptspr.com](http://www.rocknconceptspr.com/) · Phone on file: (714) 863-4242
+
   * ### [Rumac Engineering & Designs](https://capoolbuilders.com/company/california/norco/rumac-engineering-designs-norco/)Suspended
 
 License #948509 · A, C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (951) 727-5089
 
 License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,9 +52,15 @@ License suspended: a claim was paid from the bond and not repaid. A suspended co
 
 License #710897 · C-53, D-34 · licensed since 1995 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[seawestcustoms.com](http://www.seawestcustoms.com/) · Phone on file: (951) 227-5028
+
   * ### [Socal Commercial Pool and Spa](https://capoolbuilders.com/company/california/norco/socal-commercial-pool-and-spa-norco/)Active
 
 License #1064575 · C-53 · licensed since 2020 · Sole Owner
+
+Phone on file: (909) 472-9619
 
 
 

@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #936107 · B, C-10, C-27, C-53 · licensed since 2009 · Corporation
 
+Its website mentions: commercial pool work.
+
+[allianceelectricoc.com](https://www.allianceelectricoc.com/) · Phone on file: (714) 213-2726
+
   * ### [Holdenwater](https://capoolbuilders.com/company/california/fullerton/holdenwater-fullerton/)Active
 
 License #738728 · C-27, C-53 · licensed since 1997 · Sole Owner
+
+[waterarchitecture.com](https://www.waterarchitecture.com/) · Phone on file: (714) 626-0333
 
   * ### [Pga Concrete & Construction Services](https://capoolbuilders.com/company/california/fullerton/pga-concrete-construction-services-fullerton/)Active
 
 License #814377 · B, C-8, C-53 · licensed since 2002 · Corporation
 
+Phone on file: (714) 879-4691
+
   * ### [Visual Waters](https://capoolbuilders.com/company/california/fullerton/visual-waters-fullerton/)Active
 
 License #1111306 · C-53 · licensed since 2023 · JointVenture
+
+Phone on file: (714) 442-2300
 
 
 

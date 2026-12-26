@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 22, 1994 (31 years)  
+First licensed| December 22, 1994 (32 years)  
 License expires| February 29, 2028  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, Omaha National Casualty Company, through July 15, 2027  

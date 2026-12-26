@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/yorba-linda/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Yorba Linda (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Yorba Linda at a glance.** 11 of 17 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 12 for ten years or more, and 4 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Yorba Linda at a glance.** 11 of 17 carry workers' compensation insurance; the other 6 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 12 for ten years or more, and 4 for less than two. 12 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,37 +18,67 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1019612 · B, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: repairs and equipment.
+
+[2thepointleakdetection.com](http://2thepointleakdetection.com/) · Phone on file: (714) 305-9894
+
   * ### [All American Abatement Inc](https://capoolbuilders.com/company/california/yorba-linda/all-american-abatement-inc-yorba-linda/)Active
 
 License #1132402 · A, B, C-53, Hazardous · licensed since 2025 · Corporation
+
+Phone on file: (714) 282-0300
 
   * ### [Around the Castle Landscape Design Inc](https://capoolbuilders.com/company/california/yorba-linda/around-the-castle-landscape-design-inc-yorba-linda/)Active
 
 License #1040059 · B, C-27, C-53, D38 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[aroundthecastleinc.com](http://www.aroundthecastleinc.com/) · Phone on file: (714) 270-8308
+
   * ### [California Waters](https://capoolbuilders.com/company/california/yorba-linda/california-waters-yorba-linda/)Active
 
 License #958960 · A, C-53, D-06, D21, D-35 · licensed since 2011 · Corporation
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[californiawaters.com](http://www.californiawaters.com/) · Phone on file: (949) 528-0900
 
   * ### [Conscious Environments Inc](https://capoolbuilders.com/company/california/yorba-linda/conscious-environments-inc-yorba-linda/)Active
 
 License #902395 · B, C-27, C-53 · licensed since 2007 · Corporation
 
+Its website mentions: gunite or shotcrete pools, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[conscious-environments.com](http://conscious-environments.com/) · Phone on file: (714) 882-4750
+
   * ### [DRC Pools](https://capoolbuilders.com/company/california/yorba-linda/drc-pools-yorba-linda/)Active
 
 License #899423 · C-29, C-53 · licensed since 2007 · Partnership
+
+Phone on file: (714) 331-8008
 
   * ### [G E Construction Co](https://capoolbuilders.com/company/california/yorba-linda/g-e-construction-co-yorba-linda/)Active
 
 License #630149 · A, B, C-53 · licensed since 1991 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[gegeneral.com](http://www.gegeneral.com/) · Phone on file: (714) 282-0300
+
   * ### [G.E. Construction Contractors Inc](https://capoolbuilders.com/company/california/yorba-linda/g-e-construction-contractors-inc-yorba-linda/)Active
 
 License #861146 · A, B, C-53, Hazardous · licensed since 2005 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[gegeneral.com](http://www.gegeneral.com/) · Phone on file: (714) 282-0300
+
   * ### [Hyland Construction](https://capoolbuilders.com/company/california/yorba-linda/hyland-construction-yorba-linda/)Suspended
 
 License #1142569 · B, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (714) 837-8438
 
 License suspended: the LLC entity requirements were not met. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -56,17 +86,29 @@ License suspended: the LLC entity requirements were not met. A suspended contrac
 
 License #703073 · B, C-53 · licensed since 1995 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[izzylivingbuilders.com](http://www.izzylivingbuilders.com/) · Phone on file: (949) 836-4036
+
   * ### [Lopiccolo Pools](https://capoolbuilders.com/company/california/yorba-linda/lopiccolo-pools-yorba-linda/)Active
 
 License #1139513 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (714) 488-4954
 
   * ### [Masterpiece Pools & Spas Inc](https://capoolbuilders.com/company/california/yorba-linda/masterpiece-pools-spas-inc-yorba-linda/)Active
 
 License #804110 · C-53 · licensed since 2002 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[masterpiecepoolsandspas.com](https://masterpiecepoolsandspas.com/) · Phone on file: (714) 692-1132
+
   * ### [Naf Construction Inc](https://capoolbuilders.com/company/california/yorba-linda/naf-construction-inc-yorba-linda/)Suspended
 
 License #1132854 · B, C-27, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (714) 883-0119
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -74,17 +116,29 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1017073 · B, C-53 · licensed since 2016 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[buildwithlucas.com](https://buildwithlucas.com/) · Phone on file: (714) 345-8338
+
   * ### [Schuster Jarrod](https://capoolbuilders.com/company/california/yorba-linda/schuster-jarrod-yorba-linda/)Active
 
 License #996915 · C-53 · licensed since 2014 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[schusterpoolsandconstruction.com](https://www.schusterpoolsandconstruction.com/) · Phone on file: (714) 318-0611
 
   * ### [Sophisticated Concepts](https://capoolbuilders.com/company/california/yorba-linda/sophisticated-concepts-yorba-linda/)Active
 
 License #674216 · B, C-53 · licensed since 1993 · Sole Owner
 
+Phone on file: (714) 337-7790
+
   * ### [Yorba Ridge Construction](https://capoolbuilders.com/company/california/yorba-linda/yorba-ridge-construction-yorba-linda/)Active
 
 License #642515 · B, C-27, C-53 · licensed since 1992 · Sole Owner
+
+Phone on file: (714) 420-7926
 
 
 

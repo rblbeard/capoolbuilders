@@ -40,6 +40,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #772125 · C-53 · licensed since 1999 · Corporation
 
+[purewaterpools.org](https://www.purewaterpools.org/) · Phone on file: (209) 883-2288
+
 
 
 
@@ -49,9 +51,15 @@ License #772125 · C-53 · licensed since 1999 · Corporation
 
 License #1132951 · C-53 · licensed since 2025 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, commercial pool work.
+
+[manzerapools.com](https://www.manzerapools.com/) · Phone on file: (209) 737-5458
+
   * ### [Pacific Edge Pools Inc](https://capoolbuilders.com/company/california/patterson/pacific-edge-pools-inc-patterson/)Active
 
 License #1144387 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (209) 637-3729
 
 
 

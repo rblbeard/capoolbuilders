@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #927017 · C-53, D-35 · licensed since 2009 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[bpwaterconcepts.com](https://www.bpwaterconcepts.com/) · Phone on file: (760) 695-6624
+
   * ### [Cerulli Constuction](https://capoolbuilders.com/company/california/fallbrook/cerulli-constuction-fallbrook/)Active
 
 License #977929 · B, C-53 · licensed since 2012 · Corporation
+
+Phone on file: (760) 468-1161
 
   * ### [Giordano Pool Construction](https://capoolbuilders.com/company/california/fallbrook/giordano-pool-construction-fallbrook/)Active
 
 License #1159101 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (619) 916-6996
+
   * ### [Kendall Construction Inc](https://capoolbuilders.com/company/california/fallbrook/kendall-construction-inc-fallbrook/)Active
 
 License #466740 · B, C-53 · licensed since 1984 · Corporation
+
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[kendallconstructioninc.com](http://kendallconstructioninc.com/) · Phone on file: (760) 519-0207
 
   * ### [Pool Protectors Inc](https://capoolbuilders.com/company/california/fallbrook/pool-protectors-inc-fallbrook/)Active
 
 License #1124420 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (760) 330-1830
+
   * ### [Rapidpro Pools](https://capoolbuilders.com/company/california/fallbrook/rapidpro-pools-fallbrook/)Active
 
 License #1082643 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (619) 964-5088
 
 
 

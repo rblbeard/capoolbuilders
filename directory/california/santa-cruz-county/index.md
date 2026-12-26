@@ -35,6 +35,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1091541 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (831) 498-0317
+
 
 
 
@@ -44,9 +46,17 @@ License #1091541 · C-53 · licensed since 2022 · Corporation
 
 License #362745 · C-27, C-53 · licensed since 1978 · Corporation
 
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[jaland.com](http://jaland.com/) · Phone on file: (831) 688-6746
+
   * ### [Precision Pools Inc](https://capoolbuilders.com/company/california/watsonville/precision-pools-inc-watsonville/)Active
 
 License #291861 · C-53 · licensed since 1974 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[ppmbay.com](http://www.ppmbay.com/) · Phone on file: (831) 724-0413
 
 
 

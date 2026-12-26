@@ -18,45 +18,71 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #550142 · C-53 · licensed since 1988 · Corporation
 
+Phone on file: (562) 867-7283
+
   * ### [Burkhalter Tim Pool Plastering](https://capoolbuilders.com/company/california/garden-grove/burkhalter-tim-pool-plastering-garden-grove/)Active
 
 License #525619 · C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (714) 530-3375
 
   * ### [Covi Hardscape and Landscape](https://capoolbuilders.com/company/california/garden-grove/covi-hardscape-and-landscape-garden-grove/)Active
 
 License #1021035 · C-27, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[endigital.multisites.site](https://endigital.multisites.site/us/california/garden-grove/-/covi-hardscape-landscape) · Phone on file: (714) 423-5579
+
   * ### [Dreamscapes Landscaping Construction](https://capoolbuilders.com/company/california/garden-grove/dreamscapes-landscaping-construction-garden-grove/)Active
 
 License #1147526 · C-27, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (714) 592-5492
 
   * ### [Estrada's Reinforcing Steel Inc](https://capoolbuilders.com/company/california/garden-grove/estrada-s-reinforcing-steel-inc-garden-grove/)Active
 
 License #1062605 · C-50, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (714) 337-0627
+
   * ### [Global Pools](https://capoolbuilders.com/company/california/garden-grove/global-pools-garden-grove/)Active
 
 License #838871 · C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (714) 742-9807
 
   * ### [Premier Builders](https://capoolbuilders.com/company/california/garden-grove/premier-builders-garden-grove/)Active
 
 License #995068 · A, B, C-10, C-53 · licensed since 2014 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[ocpremierbuilders.com](http://www.ocpremierbuilders.com/) · Phone on file: (714) 653-8019
+
   * ### [R M Pools](https://capoolbuilders.com/company/california/garden-grove/r-m-pools-garden-grove/)Active
 
 License #1099482 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (714) 290-3722
 
   * ### [So Cap Pool Plastering](https://capoolbuilders.com/company/california/garden-grove/so-cap-pool-plastering-garden-grove/)Active
 
 License #953446 · C-27, C-53 · licensed since 2010 · Corporation
 
+Phone on file: (714) 468-6255
+
   * ### [Triforce Pool Construction](https://capoolbuilders.com/company/california/garden-grove/triforce-pool-construction-garden-grove/)Active
 
 License #613735 · C-53, D-06 · licensed since 1991 · Corporation
 
+Phone on file: (714) 895-6500
+
   * ### [Zepol Pools](https://capoolbuilders.com/company/california/garden-grove/zepol-pools-garden-grove/)Suspended
 
 License #1137176 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (714) 458-5673
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

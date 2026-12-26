@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #392827 · C-53 · licensed since 1980 · Limited Liability
 
+Phone on file: (818) 882-0210
+
   * ### [JR Construction](https://capoolbuilders.com/company/california/winnetka/jr-construction-winnetka/)Active
 
 License #873557 · B, C-53 · licensed since 2006 · Corporation
+
+Phone on file: (818) 262-1448
 
   * ### [Sam's Pool Service & Construction](https://capoolbuilders.com/company/california/winnetka/sam-s-pool-service-construction-winnetka/)Active
 
 License #1041757 · C-53 · licensed since 2018 · Sole Owner
 
+Phone on file: (818) 644-1442
+
   * ### [Spear Pools and Hardscapes Inc](https://capoolbuilders.com/company/california/winnetka/spear-pools-and-hardscapes-inc-winnetka/)Active
 
 License #1143895 · C-53 · licensed since 2025 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[spearpoolrepair.com](https://spearpoolrepair.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) · Phone on file: (818) 719-9059
 
   * ### [United Water Pool & Spa](https://capoolbuilders.com/company/california/winnetka/united-water-pool-spa-winnetka/)Active
 
 License #1023464 · C-53 · licensed since 2017 · Corporation
 
+Phone on file: (818) 455-1755
+
   * ### [Xterior Innovation Design Build Inc](https://capoolbuilders.com/company/california/winnetka/xterior-innovation-design-build-inc-winnetka/)Active
 
 License #1114844 · C-53 · licensed since 2024 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[xidesignbuild.net](https://xidesignbuild.net/) · Phone on file: (747) 373-1617
 
 
 

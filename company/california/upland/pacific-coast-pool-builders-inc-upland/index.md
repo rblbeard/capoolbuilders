@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 20, 2021 (4 years)  
+First licensed| December 20, 2021 (5 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through April 2, 2027  

@@ -18,25 +18,39 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #373870 · C-53 · licensed since 1979 · Corporation
 
+Phone on file: (408) 842-3832
+
   * ### [DR Pool and Spa LLC](https://capoolbuilders.com/company/california/gilroy/dr-pool-and-spa-llc-gilroy/)Active
 
 License #1099408 · C-53 · licensed since 2022 · Limited Liability
+
+Phone on file: (408) 775-1742
 
   * ### [FHL General Contractor Inc](https://capoolbuilders.com/company/california/gilroy/fhl-general-contractor-inc-gilroy/)Active
 
 License #1163789 · A, C-53 · licensed since 2026 · Corporation
 
+Phone on file: (408) 514-7300
+
   * ### [Greenstreak Landscaping Inc](https://capoolbuilders.com/company/california/gilroy/greenstreak-landscaping-inc-gilroy/)Active
 
 License #586628 · B, C-8, C-27, C-53 · licensed since 1990 · Corporation
+
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[greenstreakls.com](http://www.greenstreakls.com/) · Phone on file: (408) 848-8446
 
   * ### [Shasta Pools Construction Inc](https://capoolbuilders.com/company/california/gilroy/shasta-pools-construction-inc-gilroy/)Active
 
 License #1105168 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (408) 607-7202
+
   * ### [South Bay Pools Inc](https://capoolbuilders.com/company/california/gilroy/south-bay-pools-inc-gilroy/)Active
 
 License #1091433 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (408) 759-2237
 
 
 

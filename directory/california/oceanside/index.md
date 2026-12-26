@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/oceanside/
 
 15 contractors with a CSLB C-53 Swimming Pool license list a business address in Oceanside (San Diego County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Oceanside at a glance.** 11 of 15 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Oceanside at a glance.** 11 of 15 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 11 for ten years or more, and 3 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 7 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,61 +18,107 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #842103 · C-12, C-53 · licensed since 2004 · Corporation
 
+Phone on file: (760) 216-3762
+
   * ### [CB Custom Pools](https://capoolbuilders.com/company/california/oceanside/cb-custom-pools-oceanside/)Active
 
 License #1017744 · C-53 · licensed since 2016 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[cbcustompools.com](https://cbcustompools.com/) · Phone on file: (714) 612-8785
 
   * ### [Coe Crew Pools LLC](https://capoolbuilders.com/company/california/oceanside/coe-crew-pools-llc-oceanside/)Active
 
 License #1152726 · C-53 · licensed since 2026 · Limited Liability
 
+Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, mentions a warranty.
+
+[coecrewpools.com](https://www.coecrewpools.com/) · Phone on file: (760) 500-3844
+
   * ### [DG Pools Spa & Fountains](https://capoolbuilders.com/company/california/oceanside/dg-pools-spa-fountains-oceanside/)Active
 
 License #872766 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (760) 521-6399
 
   * ### [Dak Sustainable Inc](https://capoolbuilders.com/company/california/oceanside/dak-sustainable-inc-oceanside/)Active
 
 License #1016862 · C-27, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[daksustainable.com](http://www.daksustainable.com/) · Phone on file: (858) 997-4686
+
   * ### [Dutch-drain Inc](https://capoolbuilders.com/company/california/oceanside/dutch-drain-inc-oceanside/)Active
 
 License #411432 · B, C-27, C-53 · licensed since 1981 · Corporation
+
+Phone on file: (760) 500-9863
 
   * ### [Extreme Pools Inc](https://capoolbuilders.com/company/california/oceanside/extreme-pools-inc-oceanside/)Active
 
 License #920336 · C-53 · licensed since 2008 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[extremeswimmingpools.com](https://www.extremeswimmingpools.com/?utm_source=google-listing&utm_medium=organic&utm_campaign=profile-link) · Phone on file: (760) 681-8019
+
   * ### [Fusion Pool & Spa](https://capoolbuilders.com/company/california/oceanside/fusion-pool-spa-oceanside/)Active
 
 License #842383 · C-53 · licensed since 2004 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[fusionpoolandspa.com](http://www.fusionpoolandspa.com/) · Phone on file: (855) 562-7665
 
   * ### [Fusion Pool & Spa Inc](https://capoolbuilders.com/company/california/oceanside/fusion-pool-spa-inc-oceanside/)Active
 
 License #1072927 · C-53 · licensed since 2021 · Corporation
 
+Phone on file: (760) 519-0135
+
   * ### [Leak Technologies Inc](https://capoolbuilders.com/company/california/oceanside/leak-technologies-inc-oceanside/)Active
 
 License #943043 · C-53 · licensed since 2010 · Corporation
+
+Its website mentions: decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[sdleaktech.com](http://www.sdleaktech.com/) · Phone on file: (760) 419-1348
 
   * ### [Moon Pool Concepts Inc](https://capoolbuilders.com/company/california/oceanside/moon-pool-concepts-inc-oceanside/)Active
 
 License #1144289 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (760) 670-8077
+
   * ### [Proscapes By R H C Inc](https://capoolbuilders.com/company/california/oceanside/proscapes-by-r-h-c-inc-oceanside/)Active
 
 License #895836 · C-27, C-53 · licensed since 2007 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[proscapesbyrhc.com](https://www.proscapesbyrhc.com/) · Phone on file: (760) 231-5577
 
   * ### [Sun Up Pools](https://capoolbuilders.com/company/california/oceanside/sun-up-pools-oceanside/)Active
 
 License #1155252 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (760) 567-5512
+
   * ### [Waterworks Pool Concepts](https://capoolbuilders.com/company/california/oceanside/waterworks-pool-concepts-oceanside/)Active
 
 License #726487 · C-53, D-35 · licensed since 1996 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[waterworkspoolconcepts.com](http://www.waterworkspoolconcepts.com/) · Phone on file: (760) 966-1036
+
   * ### [Wet Edge Pools](https://capoolbuilders.com/company/california/oceanside/wet-edge-pools-oceanside/)Active
 
 License #960704 · C-53 · licensed since 2011 · Corporation
+
+Phone on file: (760) 505-6873
 
 
 

@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1143531 · B, C-53 · licensed since 2025 · Corporation
 
+Phone on file: (818) 535-5294
+
   * ### [Blue Dream Builder](https://capoolbuilders.com/company/california/encino/blue-dream-builder-encino/)Active
 
 License #1004912 · C-53, D-35 · licensed since 2015 · Sole Owner
 
+Phone on file: (818) 268-2158
+
   * ### [David and Sons Remodeling Inc](https://capoolbuilders.com/company/california/encino/david-and-sons-remodeling-inc-encino/)Suspended
 
 License #1035864 · A, B, C-10, C-16, C-53 · licensed since 2018 · Corporation
+
+Phone on file: (818) 996-2159
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -32,17 +38,29 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1017683 · B, C-10, C-12, C-21, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[greenparadisecreationinc.com](https://greenparadisecreationinc.com/) · Phone on file: (818) 578-5153
+
   * ### [Poolamedics](https://capoolbuilders.com/company/california/encino/poolamedics-encino/)Active
 
 License #907618 · C-53, D-35 · licensed since 2007 · Sole Owner
+
+Its website mentions: repairs and equipment.
+
+[poolamedics.com](http://www.poolamedics.com/) · Phone on file: (310) 968-8915
 
   * ### [Schulte Jeff A](https://capoolbuilders.com/company/california/encino/schulte-jeff-a-encino/)Active
 
 License #566080 · B, C-27, C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (818) 590-9914
+
   * ### [Sheetrit David](https://capoolbuilders.com/company/california/encino/sheetrit-david-encino/)Suspended
 
 License #585195 · A, B, C-10, C-16, C-46, C-53 · licensed since 1990 · Sole Owner
+
+Phone on file: (818) 996-2159
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -50,9 +68,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #526117 · C-53 · licensed since 1988 · Corporation
 
+Phone on file: (818) 789-0285
+
   * ### [Xyz Sunrise Inc](https://capoolbuilders.com/company/california/encino/xyz-sunrise-inc-encino/)Active
 
 License #1125539 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (818) 915-2444
 
 
 

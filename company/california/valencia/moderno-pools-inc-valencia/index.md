@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/valencia/moderno-pools-inc
 
 Pool contractor in Valencia, Los Angeles County · CSLB license #862353 Active
 
-Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 23, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 

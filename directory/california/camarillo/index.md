@@ -18,49 +18,75 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1057339 · B, C-53, D-35 · licensed since 2019 · Limited Liability
 
+Phone on file: (805) 987-0975
+
   * ### [Albanese Construction](https://capoolbuilders.com/company/california/camarillo/albanese-construction-camarillo/)Active
 
 License #1031786 · B, C-53, D-35 · licensed since 2017 · Sole Owner
+
+Phone on file: (805) 987-0975
 
   * ### [Crystal Pools Inc](https://capoolbuilders.com/company/california/camarillo/crystal-pools-inc-camarillo/)Active
 
 License #1092714 · C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[crystalpoolsandrock.com](http://crystalpoolsandrock.com/) · Phone on file: (805) 390-2280
+
   * ### [Elite Stone Design Inc](https://capoolbuilders.com/company/california/camarillo/elite-stone-design-inc-camarillo/)Active
 
 License #955710 · A, C-53, D-06 · licensed since 2010 · Corporation
+
+Phone on file: (805) 797-8355
 
   * ### [Kevin's Pool & Spa](https://capoolbuilders.com/company/california/camarillo/kevin-s-pool-spa-camarillo/)Active
 
 License #699103 · C-53 · licensed since 1994 · Sole Owner
 
+Phone on file: (805) 443-1923
+
   * ### [Legacy Pool and Spa](https://capoolbuilders.com/company/california/camarillo/legacy-pool-and-spa-camarillo/)Active
 
 License #839284 · B, C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (805) 797-2661
 
   * ### [Poteet Brad Pool & Spa Service](https://capoolbuilders.com/company/california/camarillo/poteet-brad-pool-spa-service-camarillo/)Active
 
 License #1005462 · C-53, D-35 · licensed since 2015 · Sole Owner
 
+Phone on file: (805) 660-9969
+
   * ### [Premier Construction & Pool Hardscape](https://capoolbuilders.com/company/california/camarillo/premier-construction-pool-hardscape-camarillo/)Active
 
 License #1073414 · B, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (805) 797-3667
 
   * ### [Rainbow Landscape](https://capoolbuilders.com/company/california/camarillo/rainbow-landscape-camarillo/)Active
 
 License #496695 · C-27, C-53 · licensed since 1986 · Sole Owner
 
+Phone on file: (805) 443-1952
+
   * ### [Smith Roger L Inc](https://capoolbuilders.com/company/california/camarillo/smith-roger-l-inc-camarillo/)Active
 
 License #495016 · C-36, C-53 · licensed since 1986 · Corporation
+
+Phone on file: (805) 482-6009
 
   * ### [Summit Pools & Spas](https://capoolbuilders.com/company/california/camarillo/summit-pools-spas-camarillo/)Active
 
 License #346032 · C-53, D53 · licensed since 1977 · Sole Owner
 
+Phone on file: (805) 910-5827
+
   * ### [Ventura Pools Spas & Waterfeatures](https://capoolbuilders.com/company/california/camarillo/ventura-pools-spas-waterfeatures-camarillo/)Active
 
 License #950675 · C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (805) 484-4563
 
 
 

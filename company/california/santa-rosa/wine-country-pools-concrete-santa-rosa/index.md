@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-8, C-53 Swimming Pool  
-First licensed| January 1, 1984 (42 years)  
+First licensed| January 1, 1984 (43 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through September 19, 2027  

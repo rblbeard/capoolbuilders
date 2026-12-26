@@ -18,15 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #752692 · B, C-27, C-36, C-46, C-53 · licensed since 1998 · Corporation
 
+Phone on file: (818) 899-9330
+
   * ### [Certified Pool Construction](https://capoolbuilders.com/company/california/arleta/certified-pool-construction-arleta/)Suspended
 
 License #1009004 · C-53 · licensed since 2015 · Corporation
+
+Phone on file: (818) 485-5407
 
 License suspended: an unpaid judgment. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Merlin Pools](https://capoolbuilders.com/company/california/arleta/merlin-pools-arleta/)Active
 
 License #1162524 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (818) 219-5679
 
 
 

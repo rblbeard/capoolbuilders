@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #971776 · C-53 · licensed since 2012 · Sole Owner
 
+Phone on file: (714) 351-0532
+
   * ### [Algorri Pools](https://capoolbuilders.com/company/california/buena-park/algorri-pools-buena-park/)Active
 
 License #882395 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (562) 305-9788
 
   * ### [Anthony Pools and Spas](https://capoolbuilders.com/company/california/buena-park/anthony-pools-and-spas-buena-park/)Active
 
 License #1056938 · C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (714) 443-9630
+
   * ### [Brian's Pool Plastering Inc](https://capoolbuilders.com/company/california/buena-park/brian-s-pool-plastering-inc-buena-park/)Active
 
 License #821323 · B, C-8, C-29, C-53 · licensed since 2003 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+
+[brianspoolplastering.com](https://brianspoolplastering.com/) · Phone on file: (714) 497-8675
+
   * ### [Dorado Perez Gerardo](https://capoolbuilders.com/company/california/buena-park/dorado-perez-gerardo-buena-park/)Suspended
 
 License #1078085 · C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (714) 737-4171
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,9 +52,13 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1100948 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (714) 392-1784
+
   * ### [Rod C Development](https://capoolbuilders.com/company/california/buena-park/rod-c-development-buena-park/)Active
 
 License #842017 · A, B, C-53 · licensed since 2004 · Corporation
+
+Phone on file: (714) 234-5165
 
 
 

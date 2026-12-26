@@ -18,19 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1042736 · B, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (949) 390-5332
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Johnny's Pool Service](https://capoolbuilders.com/company/california/west-covina/johnny-s-pool-service-west-covina/)Active
 
 License #448650 · C-53, D-35 · licensed since 1983 · Corporation
 
+Phone on file: (626) 926-9984
+
   * ### [Moby's Pool and Spa](https://capoolbuilders.com/company/california/west-covina/moby-s-pool-and-spa-west-covina/)Active
 
 License #732524 · C-53 · licensed since 1997 · Sole Owner
 
+Phone on file: (626) 678-0920
+
   * ### [Platinum Pools and Spa Inc](https://capoolbuilders.com/company/california/west-covina/platinum-pools-and-spa-inc-west-covina/)Active
 
 License #1147460 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (909) 723-6003
 
 
 

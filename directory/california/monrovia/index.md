@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/monrovia/
 
 9 contractors with a CSLB C-53 Swimming Pool license list a business address in Monrovia (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Monrovia at a glance.** 4 of 9 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Monrovia at a glance.** 4 of 9 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 7 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,37 +18,63 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #927181 · C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (626) 808-0310
+
   * ### [Brookside Pool and Spa Construction](https://capoolbuilders.com/company/california/monrovia/brookside-pool-and-spa-construction-monrovia/)Active
 
 License #979798 · C-53 · licensed since 2012 · Sole Owner
+
+Phone on file: (626) 485-0672
 
   * ### [Crow Design Build Inc.](https://capoolbuilders.com/company/california/monrovia/crow-design-build-inc-monrovia/)Active
 
 License #1036107 · C-27, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (626) 429-2063
+
   * ### [Crystal Clear Pool & Spa Inc](https://capoolbuilders.com/company/california/monrovia/crystal-clear-pool-spa-inc-monrovia/)Active
 
 License #805833 · C-53 · licensed since 2002 · Corporation
+
+Phone on file: (626) 446-0592
 
   * ### [Garden View Inc](https://capoolbuilders.com/company/california/monrovia/garden-view-inc-monrovia/)Active
 
 License #413300 · B, C-8, C-27, C-53 · licensed since 1981 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[garden-view.com](https://www.garden-view.com/) · Phone on file: (626) 303-4043
+
   * ### [Glenridge Pool Supplies Inc](https://capoolbuilders.com/company/california/monrovia/glenridge-pool-supplies-inc-monrovia/)Active
 
 License #1128365 · C-53 · licensed since 2024 · Corporation
+
+Its website mentions: water and fire features.
+
+[gpspoolsupply.com](https://gpspoolsupply.com/) · Phone on file: (626) 357-7665
 
   * ### [Mountain View Pools and Spas Inc](https://capoolbuilders.com/company/california/monrovia/mountain-view-pools-and-spas-inc-monrovia/)Active
 
 License #474455 · C-53 · licensed since 1985 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+
+[mountainviewpools.com](http://mountainviewpools.com/) · Phone on file: (626) 303-3758
+
   * ### [Scenic Pool and Spa](https://capoolbuilders.com/company/california/monrovia/scenic-pool-and-spa-monrovia/)Active
 
 License #932670 · C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (626) 485-6696
+
   * ### [Vaughan Steve Pool and Spa](https://capoolbuilders.com/company/california/monrovia/vaughan-steve-pool-and-spa-monrovia/)Active
 
 License #1007156 · C-53 · licensed since 2015 · Corporation
+
+Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+
+[svpoolspa.com](https://svpoolspa.com/) · Phone on file: (626) 244-5614
 
 
 

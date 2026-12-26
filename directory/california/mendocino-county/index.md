@@ -26,6 +26,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #855122 · B, C-53 · licensed since 2005 · Corporation
 
+Phone on file: (707) 357-4150
+
 
 
 
@@ -35,9 +37,15 @@ License #855122 · B, C-53 · licensed since 2005 · Corporation
 
 License #1067285 · C-53 · licensed since 2020 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[aquaticsconnect.com](https://www.aquaticsconnect.com/ukiah/services-vendors/aqua-pool-co-pool-spa) · Phone on file: (707) 463-3999
+
   * ### [Mendocino Pool and Spa](https://capoolbuilders.com/company/california/ukiah/mendocino-pool-and-spa-ukiah/)Active
 
 License #1070923 · C-53 · licensed since 2020 · Sole Owner
+
+Phone on file: (707) 484-6405
 
 
 

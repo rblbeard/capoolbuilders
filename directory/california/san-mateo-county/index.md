@@ -36,6 +36,10 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #745698 · C-53 · licensed since 1998 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[skylinepools.com](https://skylinepools.com/) · Phone on file: (650) 323-7946
+
 
 
 
@@ -45,6 +49,8 @@ License #745698 · C-53 · licensed since 1998 · Corporation
 
 License #811100 · B, C-53 · licensed since 2002 · Sole Owner
 
+Phone on file: (650) 315-5786
+
 
 
 
@@ -53,6 +59,8 @@ License #811100 · B, C-53 · licensed since 2002 · Sole Owner
   * ### [Nuvision Pools](https://capoolbuilders.com/company/california/westlake/nuvision-pools-westlake/)Active
 
 License #940384 · C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (805) 220-0487
 
 
 

@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| January 2, 1996 (30 years)  
+First licensed| January 2, 1996 (31 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

@@ -21,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 27, 2012 (13 years)  
+First licensed| December 27, 2012 (14 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

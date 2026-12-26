@@ -43,9 +43,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #714709 · C-53, D-35 · licensed since 1995 · Corporation
 
+Phone on file: (408) 262-0541
+
   * ### [Psi Water Technologies Inc](https://capoolbuilders.com/company/california/milpitas/psi-water-technologies-inc-milpitas/)Active
 
 License #877235 · A, C-53 · licensed since 2006 · Corporation
+
+Its website mentions: repairs and equipment, mentions a warranty.
+
+[cleanwater1.com](http://www.cleanwater1.com/) · Phone on file: (408) 370-6540
 
 
 
@@ -56,6 +62,8 @@ License #877235 · A, C-53 · licensed since 2006 · Corporation
 
 License #906393 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (408) 858-9910
+
 
 
 
@@ -65,6 +73,10 @@ License #906393 · C-53 · licensed since 2007 · Sole Owner
 
 License #690545 · C-53 · licensed since 1994 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+
+[blue-waterpools.com](http://www.blue-waterpools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) · Phone on file: (650) 864-9000
+
 
 
 
@@ -73,6 +85,8 @@ License #690545 · C-53 · licensed since 1994 · Corporation
   * ### [Pools By Artisan](https://capoolbuilders.com/company/california/saratoga/pools-by-artisan-saratoga/)Active
 
 License #874890 · C-53 · licensed since 2006 · Corporation
+
+Phone on file: (408) 213-9526
 
 
 

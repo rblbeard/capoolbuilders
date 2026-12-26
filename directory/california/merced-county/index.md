@@ -26,6 +26,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #871411 · B, C-53 · licensed since 2006 · Corporation
 
+Phone on file: (209) 358-7665
+
 
 
 
@@ -35,9 +37,13 @@ License #871411 · B, C-53 · licensed since 2006 · Corporation
 
 License #1134268 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (209) 678-7199
+
   * ### [Tropical Pool and Spa Solutions](https://capoolbuilders.com/company/california/delhi/tropical-pool-and-spa-solutions-delhi/)Active
 
 License #950514 · C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (209) 648-4328
 
 
 
@@ -48,6 +54,10 @@ License #950514 · C-53 · licensed since 2010 · Sole Owner
 
 License #960151 · C-53, D-35 · licensed since 2011 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[sunsetpoolpros.com](http://www.sunsetpoolpros.com/) · Phone on file: (209) 286-7665
+
 
 
 
@@ -56,6 +66,10 @@ License #960151 · C-53, D-35 · licensed since 2011 · Sole Owner
   * ### [Merced Pools Inc](https://capoolbuilders.com/company/california/merced/merced-pools-inc-merced/)Active
 
 License #826612 · C-53, D-35 · licensed since 2003 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+
+[mercedpools.com](http://www.mercedpools.com/) · Phone on file: (209) 384-7425
 
 
 

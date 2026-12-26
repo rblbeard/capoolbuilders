@@ -34,6 +34,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #582021 · C-8, C-53 · licensed since 1989 · Corporation
 
+Phone on file: (530) 357-3336
+
 
 
 
@@ -42,6 +44,8 @@ License #582021 · C-8, C-53 · licensed since 1989 · Corporation
   * ### [Finley Zane](https://capoolbuilders.com/company/california/cottonwood/finley-zane-cottonwood/)Active
 
 License #471942 · C-53 · licensed since 1985 · Sole Owner
+
+Phone on file: (530) 222-2277
 
 
 
@@ -52,6 +56,8 @@ License #471942 · C-53 · licensed since 1985 · Sole Owner
 
 License #888838 · C-53 · licensed since 2007 · Corporation
 
+Phone on file: (707) 396-1997
+
 
 
 
@@ -60,6 +66,8 @@ License #888838 · C-53 · licensed since 2007 · Corporation
   * ### [Precision Pool Construction Company](https://capoolbuilders.com/company/california/palo-cedro/precision-pool-construction-company-palo-cedro/)Active
 
 License #768294 · C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (805) 338-3140
 
 
 

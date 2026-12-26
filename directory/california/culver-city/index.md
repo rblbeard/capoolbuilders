@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #518782 · C-53, D-35 · licensed since 1987 · Corporation
 
+Phone on file: (310) 650-8117
+
   * ### [Padilla Pools Inc](https://capoolbuilders.com/company/california/culver-city/padilla-pools-inc-culver-city/)Active
 
 License #927457 · C-53 · licensed since 2009 · Corporation
+
+Phone on file: (310) 308-8274
 
   * ### [Pivot Pools & General Contracting Inc](https://capoolbuilders.com/company/california/culver-city/pivot-pools-general-contracting-inc-culver-city/)Active
 
 License #1016248 · B, C-53 · licensed since 2016 · Corporation
 
+Phone on file: (650) 333-6588
+
   * ### [R D Pools Spas and Fountains LLC](https://capoolbuilders.com/company/california/culver-city/r-d-pools-spas-and-fountains-llc-culver-city/)Active
 
 License #1125019 · C-53 · licensed since 2024 · Limited Liability
 
+Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[rdpools.com](https://www.rdpools.com/) · Phone on file: (310) 392-3738
+
   * ### [Riviera Pools and Spas](https://capoolbuilders.com/company/california/culver-city/riviera-pools-and-spas-culver-city/)Suspended
 
 License #845535 · C-53 · licensed since 2004 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[rivierapoolsandspas.com](https://rivierapoolsandspas.com/) · Phone on file: (310) 437-4290
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

@@ -18,29 +18,47 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1045078 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (909) 630-4300
+
   * ### [Aaa Pool and Spas Inc](https://capoolbuilders.com/company/california/jurupa-valley/aaa-pool-and-spas-inc-jurupa-valley/)Active
 
 License #1152488 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (909) 609-8918
 
   * ### [F M Pool Construction Inc](https://capoolbuilders.com/company/california/jurupa-valley/f-m-pool-construction-inc-jurupa-valley/)Active
 
 License #873721 · C-53 · licensed since 2006 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[fmpoolsca.com](https://fmpoolsca.com/) · Phone on file: (909) 631-6815
+
   * ### [Kanguros Bros Pool](https://capoolbuilders.com/company/california/jurupa-valley/kanguros-bros-pool-jurupa-valley/)Active
 
 License #1148557 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (909) 408-9686
 
   * ### [MR Jose Pools and Spa](https://capoolbuilders.com/company/california/jurupa-valley/mr-jose-pools-and-spa-jurupa-valley/)Active
 
 License #1158297 · C-53 · licensed since 2026 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[mrjosepoolsandspa.com](https://mrjosepoolsandspa.com/) · Phone on file: (909) 670-4767
+
   * ### [Tad's Construction](https://capoolbuilders.com/company/california/jurupa-valley/tad-s-construction-jurupa-valley/)Active
 
 License #1143857 · B, C-27, C-53 · licensed since 2025 · Corporation
 
+Phone on file: (951) 235-9605
+
   * ### [Xyz Pools Inc](https://capoolbuilders.com/company/california/jurupa-valley/xyz-pools-inc-jurupa-valley/)Active
 
 License #1141204 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (909) 541-9476
 
 
 

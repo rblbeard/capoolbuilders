@@ -19,7 +19,7 @@ CSLB record: a disciplinary bond was on this license from October 8, 2009 to Oct
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 19, 2002 (23 years)  
+First licensed| December 19, 2002 (24 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through September 4, 2027  

@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #627731 · B, C-8, C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (916) 709-4317
+
   * ### [Pool Craft](https://capoolbuilders.com/company/california/fair-oaks/pool-craft-fair-oaks/)Active
 
 License #1061544 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (916) 873-3434
 
   * ### [Prodigy Pool Spa and Landscape Inc](https://capoolbuilders.com/company/california/fair-oaks/prodigy-pool-spa-and-landscape-inc-fair-oaks/)Active
 
 License #693224 · C-8, C-27, C-53 · licensed since 1994 · Corporation
 
+Phone on file: (916) 628-3923
+
   * ### [Vistica Construction](https://capoolbuilders.com/company/california/fair-oaks/vistica-construction-fair-oaks/)Active
 
 License #989189 · B, C-53, D-06, D-12, D-24 · licensed since 2013 · Sole Owner
+
+Phone on file: (916) 521-7924
 
 
 

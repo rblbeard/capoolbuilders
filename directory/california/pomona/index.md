@@ -18,29 +18,45 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #859340 · C-53 · licensed since 2005 · Corporation
 
+Phone on file: (909) 229-7000
+
   * ### [Dominguez Plumbing](https://capoolbuilders.com/company/california/pomona/dominguez-plumbing-pomona/)Active
 
 License #1065149 · C-36, C-53 · licensed since 2020 · Corporation
+
+Phone on file: (626) 471-1488
 
   * ### [Ingenuity Pools Inc](https://capoolbuilders.com/company/california/pomona/ingenuity-pools-inc-pomona/)Active
 
 License #1151293 · C-53 · licensed since 2026 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[ingenuity-pools.com](http://ingenuity-pools.com/) · Phone on file: (909) 278-0751
+
   * ### [J J Pool Inc](https://capoolbuilders.com/company/california/pomona/j-j-pool-inc-pomona/)Active
 
 License #1106374 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (909) 634-0023
 
   * ### [Mar Bella Pool & Spas Inc](https://capoolbuilders.com/company/california/pomona/mar-bella-pool-spas-inc-pomona/)Active
 
 License #1139178 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (909) 631-5520
+
   * ### [Perfect Circle Construction Inc](https://capoolbuilders.com/company/california/pomona/perfect-circle-construction-inc-pomona/)Active
 
 License #899858 · B, C-36, C-53 · licensed since 2007 · Corporation
 
+Phone on file: (818) 913-0486
+
   * ### [Rangel Jose](https://capoolbuilders.com/company/california/pomona/rangel-jose-pomona/)Active
 
 License #1019846 · B, C-8, C-53 · licensed since 2016 · Sole Owner
+
+Phone on file: (909) 720-3919
 
 
 

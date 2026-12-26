@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/novato/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Novato (Marin County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Novato at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Novato at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention remodels and replastering, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,39 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #341704 · C-53 · licensed since 1977 · Sole Owner
 
+Its website mentions: remodels and replastering.
+
+[bludolphinpools.com](https://bludolphinpools.com/) · Phone on file: (415) 878-4925
+
   * ### [Capripools Services Inc](https://capoolbuilders.com/company/california/novato/capripools-services-inc-novato/)Active
 
 License #1151191 · C-53 · licensed since 2026 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+
+[capripoolsservicesinc.com](https://capripoolsservicesinc.com/) · Phone on file: (415) 246-7273
 
   * ### [H2operations Inc](https://capoolbuilders.com/company/california/novato/h2operations-inc-novato/)Active
 
 License #885716 · C-53, D-35 · licensed since 2006 · Corporation
 
+Its website mentions: water and fire features, repairs and equipment, commercial pool work.
+
+[h2operations.com](http://www.h2operations.com/) · Phone on file: (415) 839-7503
+
   * ### [Marin Pool Service](https://capoolbuilders.com/company/california/novato/marin-pool-service-novato/)Active
 
 License #981121 · C-53, D-35 · licensed since 2013 · Corporation
 
+Phone on file: (415) 892-4000
+
   * ### [Twin Palms Companies LLC](https://capoolbuilders.com/company/california/novato/twin-palms-companies-llc-novato/)Active
 
 License #655747 · C-27, C-53 · licensed since 1992 · Limited Liability
+
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[twinpalmslighting.com](https://twinpalmslighting.com/) · Phone on file: (408) 761-6803
 
 
 

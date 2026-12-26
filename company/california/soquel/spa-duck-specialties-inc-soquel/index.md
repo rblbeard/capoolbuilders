@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/soquel/spa-duck-specialtie
 
 Pool contractor in Soquel, Santa Cruz County · CSLB license #983124 Active
 
-Contractor's bond is set to cancel December 24, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 24, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 

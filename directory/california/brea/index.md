@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1075061 · C-53 · licensed since 2021 · Corporation
 
+Phone on file: (909) 577-5274
+
   * ### [Timeless Pools Inc](https://capoolbuilders.com/company/california/brea/timeless-pools-inc-brea/)Active
 
 License #1019202 · C-53 · licensed since 2016 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[timelesspools.us](http://www.timelesspools.us/) · Phone on file: (714) 618-3326
 
   * ### [Tri - Cities Pool & Repair](https://capoolbuilders.com/company/california/brea/tri-cities-pool-repair-brea/)Active
 
 License #779121 · C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (714) 293-9799
+
   * ### [Vazquez Francisco](https://capoolbuilders.com/company/california/brea/vazquez-francisco-brea/)Active
 
 License #732926 · C-53 · licensed since 1997 · Sole Owner
 
+Phone on file: (562) 818-8544
+
   * ### [West Coast Patios USA LLC](https://capoolbuilders.com/company/california/brea/west-coast-patios-usa-llc-brea/)Active
 
 License #1149706 · B, C-27, C-53 · licensed since 2026 · Limited Liability
+
+Phone on file: (714) 308-9313
 
 
 

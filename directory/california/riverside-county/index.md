@@ -62,6 +62,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #907309 · C-53, D-35 · licensed since 2007 · Corporation
 
+Phone on file: (909) 821-5972
+
 
 
 
@@ -71,9 +73,13 @@ License #907309 · C-53, D-35 · licensed since 2007 · Corporation
 
 License #1145873 · B, C-27, C-53 · licensed since 2025 · Limited Liability
 
+Phone on file: (760) 399-0365
+
   * ### [Richard Charles Hilliard](https://capoolbuilders.com/company/california/indian-wells/richard-charles-hilliard-indian-wells/)Active
 
 License #493470 · B, C-27, C-53 · licensed since 1986 · Sole Owner
+
+Phone on file: (760) 399-0365
 
 
 
@@ -84,6 +90,8 @@ License #493470 · B, C-27, C-53 · licensed since 1986 · Sole Owner
 
 License #1104692 · C-53, D-35 · licensed since 2023 · Sole Owner
 
+Phone on file: (760) 883-0964
+
 
 
 
@@ -92,6 +100,8 @@ License #1104692 · C-53, D-35 · licensed since 2023 · Sole Owner
   * ### [Lonestar](https://capoolbuilders.com/company/california/menifee-valley/lonestar-menifee-valley/)Active
 
 License #611524 · C-53 · licensed since 1991 · Sole Owner
+
+Phone on file: (951) 672-7946
 
 
 
@@ -102,9 +112,13 @@ License #611524 · C-53 · licensed since 1991 · Sole Owner
 
 License #997644 · C-53, D-06 · licensed since 2014 · Corporation
 
+Phone on file: (951) 332-6247
+
   * ### [M C Construction](https://capoolbuilders.com/company/california/mira-loma/m-c-construction-mira-loma/)Active
 
 License #771353 · C-29, C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (951) 703-5097
 
 
 
@@ -115,9 +129,15 @@ License #771353 · C-29, C-53 · licensed since 1999 · Sole Owner
 
 License #492871 · C-53 · licensed since 1986 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, offers financing.
+
+[poolsbydynasty.com](https://poolsbydynasty.com/) · Phone on file: (951) 244-2994
+
   * ### [Personal Pools](https://capoolbuilders.com/company/california/quail-valley/personal-pools-quail-valley/)Active
 
 License #409385 · B, C-53 · licensed since 1981 · Sole Owner
+
+Phone on file: (951) 244-9247
 
 
 
@@ -128,6 +148,8 @@ License #409385 · B, C-53 · licensed since 1981 · Sole Owner
 
 License #1068223 · C-53 · licensed since 2020 · Sole Owner
 
+Phone on file: (541) 310-2507
+
 
 
 
@@ -136,6 +158,8 @@ License #1068223 · C-53 · licensed since 2020 · Sole Owner
   * ### [Resort Style Pools Inc](https://capoolbuilders.com/company/california/sun-city/resort-style-pools-inc-sun-city/)Active
 
 License #902146 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (951) 232-9202
 
 
 

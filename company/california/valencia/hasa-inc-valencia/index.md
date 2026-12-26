@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 20, 2022 (3 years)  
+First licensed| December 20, 2022 (4 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Hartford Fire Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through May 8, 2027  

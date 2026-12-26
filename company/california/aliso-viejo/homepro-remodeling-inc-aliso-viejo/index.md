@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool, D-06 Concrete Related Services  
-First licensed| December 15, 2006 (19 years)  
+First licensed| December 15, 2006 (20 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Wesco Insurance Company, through January 6, 2027  

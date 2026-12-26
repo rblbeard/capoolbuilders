@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #917722 · C-27, C-53, D03 · licensed since 2008 · Sole Owner
 
+Phone on file: (951) 292-8668
+
   * ### [Custom Tech Rocks](https://capoolbuilders.com/company/california/san-jacinto/custom-tech-rocks-san-jacinto/)Active
 
 License #833254 · C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (951) 712-9119
 
   * ### [Ibarra's Pools Inc](https://capoolbuilders.com/company/california/san-jacinto/ibarra-s-pools-inc-san-jacinto/)Active
 
 License #1093096 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (909) 643-9347
+
   * ### [Lara Pools and Spas](https://capoolbuilders.com/company/california/san-jacinto/lara-pools-and-spas-san-jacinto/)Active
 
 License #568991 · A, B, C-10, C-27, C-29, C-53 · licensed since 1989 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[larapools.com](http://www.larapools.com/) · Phone on file: (909) 957-5229
+
+Contractor's bond cancelled December 16, 2026.
+
   * ### [R W & S Watershapes Specialties Inc](https://capoolbuilders.com/company/california/san-jacinto/r-w-s-watershapes-specialties-inc-san-jacinto/)Active
 
 License #778703 · C-53 · licensed since 2000 · Corporation
+
+Phone on file: (951) 712-6159
 
 
 

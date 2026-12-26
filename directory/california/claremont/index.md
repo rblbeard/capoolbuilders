@@ -18,21 +18,31 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #943927 · B, C-53 · licensed since 2010 · Corporation
 
+Phone on file: (909) 917-5752
+
   * ### [D'arcangelo Jerry Construction](https://capoolbuilders.com/company/california/claremont/d-arcangelo-jerry-construction-claremont/)Active
 
 License #994292 · A, B, C-53 · licensed since 2014 · Sole Owner
+
+Phone on file: (909) 821-2840
 
   * ### [Southern California Pool Guy](https://capoolbuilders.com/company/california/claremont/southern-california-pool-guy-claremont/)Active
 
 License #1023048 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (909) 767-2584
+
   * ### [United Pool Service Inc](https://capoolbuilders.com/company/california/claremont/united-pool-service-inc-claremont/)Active
 
 License #1158946 · C-27, C-53 · licensed since 2026 · Corporation
 
+Phone on file: (619) 849-9007
+
   * ### [Zion Pools](https://capoolbuilders.com/company/california/claremont/zion-pools-claremont/)Active
 
 License #902972 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (626) 674-3793
 
 
 

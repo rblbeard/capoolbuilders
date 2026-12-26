@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1134501 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (707) 641-5050
+
   * ### [G & R Landscaping Construction](https://capoolbuilders.com/company/california/san-rafael/g-r-landscaping-construction-san-rafael/)Active
 
 License #928354 · C-27, C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (415) 455-8933
 
   * ### [Herb's Pool Service Inc](https://capoolbuilders.com/company/california/san-rafael/herb-s-pool-service-inc-san-rafael/)Active
 
 License #791298 · C-53 · licensed since 2001 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[herbspoolservice.com](http://www.herbspoolservice.com/) · Phone on file: (415) 479-4040
+
   * ### [Pacific Hardscapes](https://capoolbuilders.com/company/california/san-rafael/pacific-hardscapes-san-rafael/)Active
 
 License #1016509 · C-29, C-53, D-35 · licensed since 2016 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[pacifichardscapes.com](https://pacifichardscapes.com/) · Phone on file: (415) 918-0089
 
   * ### [Savate Harley R](https://capoolbuilders.com/company/california/san-rafael/savate-harley-r-san-rafael/)Active
 
 License #828293 · C-53 · licensed since 2003 · Sole Owner
 
+Phone on file: (415) 720-6680
+
   * ### [Traditional Trades](https://capoolbuilders.com/company/california/san-rafael/traditional-trades-san-rafael/)Active
 
 License #962144 · B, C-53 · licensed since 2011 · Sole Owner
+
+Phone on file: (415) 328-2814
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/palmdale/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Palmdale (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Palmdale at a glance.** 4 of 13 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 7 years; 5 for ten years or more, and 3 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 4 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,55 +18,89 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1087617 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (661) 547-4114
+
   * ### [Aqua Dulce Pools](https://capoolbuilders.com/company/california/palmdale/aqua-dulce-pools-palmdale/)Active
 
 License #1161196 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (818) 523-1275
 
   * ### [Big John's Custom Pools and Spas](https://capoolbuilders.com/company/california/palmdale/big-john-s-custom-pools-and-spas-palmdale/)Active
 
 License #304333 · B, C-53, D-35 · licensed since 1975 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+
+[bjpoolsnspas.wixsite.com](https://bjpoolsnspas.wixsite.com/bjpoolsnspas) · Phone on file: (661) 547-7700
+
   * ### [Cali Pool Builders Inc](https://capoolbuilders.com/company/california/palmdale/cali-pool-builders-inc-palmdale/)Active
 
 License #985593 · C-10, C-36, C-53 · licensed since 2013 · Corporation
+
+Phone on file: (818) 675-6202
 
   * ### [Clear Choice Pool Company Inc](https://capoolbuilders.com/company/california/palmdale/clear-choice-pool-company-inc-palmdale/)Active
 
 License #1086270 · C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[clearchoicepoolco.com](http://www.clearchoicepoolco.com/) · Phone on file: (661) 309-5890
+
   * ### [Encore Pools and Waterscapes](https://capoolbuilders.com/company/california/palmdale/encore-pools-and-waterscapes-palmdale/)Active
 
 License #963087 · C-29, C-53 · licensed since 2011 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, offers financing.
+
+[encorepoolsla.com](https://www.encorepoolsla.com/) · Phone on file: (818) 934-1001
 
   * ### [Greencraft Creations Builders](https://capoolbuilders.com/company/california/palmdale/greencraft-creations-builders-palmdale/)Active
 
 License #1146221 · B, C-53 · licensed since 2025 · Corporation
 
+Its website mentions: remodels and replastering, offers financing.
+
+[greencraftcreations.com](https://greencraftcreations.com/) · Phone on file: (818) 430-4673
+
   * ### [Herrera Luis Rick](https://capoolbuilders.com/company/california/palmdale/herrera-luis-rick-palmdale/)Active
 
 License #892348 · C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (818) 916-3187
 
   * ### [Laborde Adolfo E](https://capoolbuilders.com/company/california/palmdale/laborde-adolfo-e-palmdale/)Active
 
 License #1074523 · C-53 · licensed since 2021 · Sole Owner
 
+Phone on file: (661) 268-2324
+
   * ### [Marc Nagel](https://capoolbuilders.com/company/california/palmdale/marc-nagel-palmdale/)Active
 
 License #1153136 · C-53 · licensed since 2026 · Sole Owner
+
+Phone on file: (661) 810-6022
 
   * ### [Murphy Pools & Spas](https://capoolbuilders.com/company/california/palmdale/murphy-pools-spas-palmdale/)Active
 
 License #732007 · C-29, C-53 · licensed since 1997 · Sole Owner
 
+Phone on file: (661) 533-0716
+
   * ### [Pool Boss Corp](https://capoolbuilders.com/company/california/palmdale/pool-boss-corp-palmdale/)Suspended
 
 License #1061221 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (661) 902-3588
 
 License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [S B L Pools](https://capoolbuilders.com/company/california/palmdale/s-b-l-pools-palmdale/)Active
 
 License #1053201 · C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (323) 519-6661
 
 
 

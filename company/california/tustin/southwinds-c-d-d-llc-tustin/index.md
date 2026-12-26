@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Limited Liability  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 19, 2014 (11 years)  
+First licensed| December 19, 2014 (12 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, West American Insurance Company, through November 29, 2026  

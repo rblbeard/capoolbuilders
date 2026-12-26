@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/irvine/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Irvine (Orange County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Irvine at a glance.** 8 of 17 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Irvine at a glance.** 8 of 17 carry workers' compensation insurance; the other 9 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 6 for ten years or more. 7 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mention gunite or shotcrete pools, 5 mention remodels and replastering, 1 mention spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,25 +18,39 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1090228 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (949) 395-6835
+
   * ### [Aqua Pacific Pool Service & Repair Inc](https://capoolbuilders.com/company/california/irvine/aqua-pacific-pool-service-repair-inc-irvine/)Active
 
 License #1078756 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (714) 497-5055
 
   * ### [Aquagreen Constructing](https://capoolbuilders.com/company/california/irvine/aquagreen-constructing-irvine/)Active
 
 License #1050594 · B, C-27, C-53 · licensed since 2019 · Corporation
 
+[aquagreenpool.com](http://www.aquagreenpool.com/) · Phone on file: (858) 952-2207
+
   * ### [Artech Design & Construction Inc](https://capoolbuilders.com/company/california/irvine/artech-design-construction-inc-irvine/)Active
 
 License #1093577 · B, C-53 · licensed since 2022 · Corporation
+
+Phone on file: (714) 357-7208
 
   * ### [Builderwell](https://capoolbuilders.com/company/california/irvine/builderwell-irvine/)Active
 
 License #1022234 · B, C-6, C-53 · licensed since 2017 · Corporation
 
+Its website mentions: remodels and replastering.
+
+[builderwell.com](https://www.builderwell.com/) · Phone on file: (949) 232-0555
+
   * ### [Dancoast Pools LLC](https://capoolbuilders.com/company/california/irvine/dancoast-pools-llc-irvine/)Suspended
 
 License #1110376 · C-53 · licensed since 2023 · Limited Liability
+
+Phone on file: (714) 357-4304
 
 License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -44,13 +58,21 @@ License suspended: the LLC's required liability insurance lapsed. A suspended co
 
 License #1112071 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (949) 381-1827
+
   * ### [Kaliscapes](https://capoolbuilders.com/company/california/irvine/kaliscapes-irvine/)Active
 
 License #1040436 · B, C-27, C-53 · licensed since 2018 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[kaliscapes.com](https://www.kaliscapes.com/) · Phone on file: (949) 774-8498
+
   * ### [Landmark Creative](https://capoolbuilders.com/company/california/irvine/landmark-creative-irvine/)Suspended
 
 License #1032732 · B, C-27, C-53 · licensed since 2017 · Sole Owner
+
+Phone on file: (714) 319-1667
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -58,33 +80,55 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #725317 · B, C-10, C-27, C-36, C-53 · licensed since 1996 · Sole Owner
 
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[landmarkcustomlandscape.com](https://www.landmarkcustomlandscape.com/) · Phone on file: (714) 669-8882
+
   * ### [Lusk Richard Landscape and Design Inc](https://capoolbuilders.com/company/california/irvine/lusk-richard-landscape-and-design-inc-irvine/)Active
 
 License #950714 · C-27, C-53 · licensed since 2010 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[richardlusk.com](https://richardlusk.com/) · Phone on file: (800) 808-7510
 
   * ### [Mason Pool Co](https://capoolbuilders.com/company/california/irvine/mason-pool-co-irvine/)Active
 
 License #1085859 · C-53 · licensed since 2022 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[masonpoolco.com](https://masonpoolco.com/) · Phone on file: (949) 677-8169
+
   * ### [OC Pool Plastering](https://capoolbuilders.com/company/california/irvine/oc-pool-plastering-irvine/)Active
 
 License #907817 · C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (949) 378-6765
 
   * ### [Perry's Pool Service](https://capoolbuilders.com/company/california/irvine/perry-s-pool-service-irvine/)Active
 
 License #1004750 · C-53, D-35 · licensed since 2015 · Sole Owner
 
+Phone on file: (951) 310-2556
+
   * ### [Premier](https://capoolbuilders.com/company/california/irvine/premier-irvine/)Active
 
 License #366752 · B, C-27, C-36, C-53 · licensed since 1978 · Sole Owner
+
+Phone on file: (949) 903-3988
 
   * ### [Toyama's Pool Remodeling](https://capoolbuilders.com/company/california/irvine/toyama-s-pool-remodeling-irvine/)Active
 
 License #1037279 · C-53 · licensed since 2018 · Sole Owner
 
+Phone on file: (714) 968-0518
+
   * ### [Water Savers Company](https://capoolbuilders.com/company/california/irvine/water-savers-company-irvine/)Active
 
 License #561852 · C-36, C-53, D-35 · licensed since 1989 · Corporation
+
+[watersaversco.wordpress.com](https://watersaversco.wordpress.com/) · Phone on file: (949) 955-1233
 
 
 

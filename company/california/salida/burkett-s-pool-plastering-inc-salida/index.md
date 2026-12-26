@@ -17,7 +17,7 @@ Contractor's bond cancelled May 18, 2008.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-35 Lathing and Plastering, C-53 Swimming Pool  
-First licensed| December 18, 1990 (35 years)  
+First licensed| December 18, 1990 (36 years)  
 License expires| December 31, 2028  
 Bond| $12,500 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Self-Insured, Department of Industrial Relations  

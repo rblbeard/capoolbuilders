@@ -26,9 +26,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #633649 · C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (707) 263-6052
+
   * ### [Rock Creations LLC](https://capoolbuilders.com/company/california/lakeport/rock-creations-llc-lakeport/)Suspended
 
 License #1051953 · C-8, C-53 · licensed since 2019 · Limited Liability
+
+[rockcreations.net](http://www.rockcreations.net/) · Phone on file: (707) 263-4025
 
 License suspended: an employee worker bond issue. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,6 +44,8 @@ License suspended: an employee worker bond issue. A suspended contractor may not
   * ### [D & P Pools](https://capoolbuilders.com/company/california/middletown/d-p-pools-middletown/)Active
 
 License #500941 · B, C-53 · licensed since 1986 · Sole Owner
+
+[dppoolandspa.com](https://dppoolandspa.com/) · Phone on file: (707) 263-3464
 
 
 

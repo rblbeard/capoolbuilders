@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/reseda/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Reseda (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Reseda at a glance.** 3 of 8 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Reseda at a glance.** 3 of 8 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,35 +18,59 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #967149 · C-53 · licensed since 2011 · Sole Owner
 
+Phone on file: (818) 442-5451
+
   * ### [Aztec Line Pool & Spa](https://capoolbuilders.com/company/california/reseda/aztec-line-pool-spa-reseda/)Active
 
 License #1063775 · C-29, C-53 · licensed since 2020 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[azteclineconstruction.com](http://azteclineconstruction.com/) · Phone on file: (818) 280-9245
 
   * ### [Bellagio Pools & Spas Inc](https://capoolbuilders.com/company/california/reseda/bellagio-pools-spas-inc-reseda/)Active
 
 License #832110 · C-53 · licensed since 2004 · Corporation
 
+Phone on file: (818) 609-1908
+
   * ### [CSP Aquaholic Pool & Spa Inc](https://capoolbuilders.com/company/california/reseda/csp-aquaholic-pool-spa-inc-reseda/)Active
 
 License #1070161 · C-53 · licensed since 2020 · Corporation
+
+Phone on file: (818) 721-1372
 
   * ### [Flexi - Tech Contracting Inc](https://capoolbuilders.com/company/california/reseda/flexi-tech-contracting-inc-reseda/)Active
 
 License #767683 · B, C-53 · licensed since 1999 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[flexitechcontracting.com](http://www.flexitechcontracting.com/) · Phone on file: (818) 654-9077
+
   * ### [Miranda Al Swimming Pool Exc](https://capoolbuilders.com/company/california/reseda/miranda-al-swimming-pool-exc-reseda/)Active
 
 License #289368 · C-53 · licensed since 1973 · Sole Owner
 
+Phone on file: (818) 632-6202
+
   * ### [Pop's Pool Service](https://capoolbuilders.com/company/california/reseda/pop-s-pool-service-reseda/)Suspended
 
 License #1150411 · C-53 · licensed since 2026 · Corporation
+
+Its website mentions: builds new pools, repairs and equipment, commercial pool work.
+
+[popspoolservice.com](https://popspoolservice.com/?utm_source=GMBmain&utm_medium=organic\)) · Phone on file: (818) 600-4854
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Trinity Builders & Design Inc](https://capoolbuilders.com/company/california/reseda/trinity-builders-design-inc-reseda/)Active
 
 License #988119 · B, C-10, C-53 · licensed since 2013 · Corporation
+
+Its website mentions: remodels and replastering.
+
+[trinitybuildersanddesign.com](http://www.trinitybuildersanddesign.com/) · Phone on file: (818) 578-8476
 
 
 

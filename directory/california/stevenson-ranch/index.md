@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #820280 · C-10, C-36, C-53 · licensed since 2003 · Corporation
 
+Phone on file: (818) 277-3460
+
   * ### [Morgado Dave Pools](https://capoolbuilders.com/company/california/stevenson-ranch/morgado-dave-pools-stevenson-ranch/)Active
 
 License #910437 · C-53 · licensed since 2008 · Sole Owner
 
+Phone on file: (818) 642-2235
+
   * ### [Steve's Pool & Spa](https://capoolbuilders.com/company/california/stevenson-ranch/steve-s-pool-spa-stevenson-ranch/)Active
 
 License #542596 · C-53, D-35 · licensed since 1988 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, commercial pool work.
+
+[stevespoolandspa.com](http://www.stevespoolandspa.com/) · Phone on file: (818) 886-1197
 
 
 

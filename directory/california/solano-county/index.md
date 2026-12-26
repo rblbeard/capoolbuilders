@@ -34,9 +34,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #879414 · C-53 · licensed since 2006 · Sole Owner
 
+Phone on file: (925) 683-5558
+
   * ### [Stream Building Maintenance](https://capoolbuilders.com/company/california/benicia/stream-building-maintenance-benicia/)Active
 
 License #922506 · B, C-27, C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (510) 453-3918
 
 
 
@@ -47,9 +51,13 @@ License #922506 · B, C-27, C-53 · licensed since 2008 · Sole Owner
 
 License #1125886 · C-27, C-53, D-35 · licensed since 2024 · Corporation
 
+Phone on file: (707) 207-1652
+
   * ### [Portalia Construction](https://capoolbuilders.com/company/california/fairfield/portalia-construction-fairfield/)Active
 
 License #1081147 · B, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (510) 427-1040
 
 
 
@@ -60,6 +68,8 @@ License #1081147 · B, C-53 · licensed since 2021 · Corporation
 
 License #1156218 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (707) 312-0637
+
 
 
 
@@ -69,9 +79,13 @@ License #1156218 · C-53 · licensed since 2026 · Corporation
 
 License #988922 · C-53, D-35 · licensed since 2013 · Sole Owner
 
+[estuardospoolandspa.com](http://estuardospoolandspa.com/) · Phone on file: (707) 567-7143
+
   * ### [Water Bending Pools](https://capoolbuilders.com/company/california/vallejo/water-bending-pools-vallejo/)Active
 
 License #1142454 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (707) 235-4761
 
 
 

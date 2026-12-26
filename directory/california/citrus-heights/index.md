@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #750793 · C-53, D-35 · licensed since 1998 · Partnership
 
+Phone on file: (916) 784-6275
+
   * ### [Ipool](https://capoolbuilders.com/company/california/citrus-heights/ipool-citrus-heights/)Suspended
 
 License #712811 · C-27, C-53 · licensed since 1995 · Sole Owner
+
+Phone on file: (916) 919-4267
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,13 +32,19 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #990854 · B, C-8, C-17, C-33, C-39, C-53 · licensed since 2014 · Corporation
 
+Phone on file: (916) 773-0263
+
   * ### [Town & Country Pools and Spas](https://capoolbuilders.com/company/california/citrus-heights/town-country-pools-and-spas-citrus-heights/)Active
 
 License #456078 · C-12, C-53 · licensed since 1984 · Sole Owner
 
+Phone on file: (707) 291-2831
+
   * ### [Walter's Pools](https://capoolbuilders.com/company/california/citrus-heights/walter-s-pools-citrus-heights/)Active
 
 License #723884 · C-53, D-35 · licensed since 1996 · Sole Owner
+
+Phone on file: (916) 728-9725
 
 
 

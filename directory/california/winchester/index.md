@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1132501 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (951) 634-4183
+
   * ### [Douglas Weaver Steel](https://capoolbuilders.com/company/california/winchester/douglas-weaver-steel-winchester/)Active
 
 License #943028 · C-50, C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (951) 733-5576
 
   * ### [Hamilton Pools](https://capoolbuilders.com/company/california/winchester/hamilton-pools-winchester/)Active
 
 License #655728 · C-35, C-53 · licensed since 1992 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[hamiltonpoolsinspections.com](https://hamiltonpoolsinspections.com/) · Phone on file: (951) 526-1898
+
   * ### [Marbel Pools](https://capoolbuilders.com/company/california/winchester/marbel-pools-winchester/)Active
 
 License #1120891 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (949) 375-6817
 
   * ### [S C Pools & Landscapes Inc](https://capoolbuilders.com/company/california/winchester/s-c-pools-landscapes-inc-winchester/)Active
 
 License #758701 · C-27, C-53 · licensed since 1999 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[scpoolsandlandscapes.com](https://scpoolsandlandscapes.com/) · Phone on file: (951) 757-2644
+
   * ### [Stone Family Pools](https://capoolbuilders.com/company/california/winchester/stone-family-pools-winchester/)Active
 
 License #1105061 · C-53 · licensed since 2023 · Partnership
+
+Phone on file: (951) 837-8376
 
 
 

@@ -10,11 +10,9 @@ Source: https://capoolbuilders.com/company/california/santa-rosa/style-swimming-
 
 Pool contractor in Santa Rosa, Sonoma County · CSLB license #1130146 Active
 
-Contractor's bond is set to cancel December 16, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 16, 2026.
 
 License renewal is due December 31, 2026.
-
-License first issued December 9, 2024, less than two years ago.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
@@ -25,7 +23,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 9, 2024 (1 year)  
+First licensed| December 9, 2024 (2 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

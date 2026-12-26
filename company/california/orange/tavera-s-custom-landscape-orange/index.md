@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 18, 2019 (6 years)  
+First licensed| December 18, 2019 (7 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Employers Preferred Insurance Company, through September 15, 2027  

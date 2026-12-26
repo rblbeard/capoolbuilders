@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #995251 · C-53 · licensed since 2014 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features.
+
+[paulandersonspools.com](https://www.paulandersonspools.com/) · Phone on file: (530) 274-1004
+
   * ### [Mike Gardner's Oasis Pools](https://capoolbuilders.com/company/california/grass-valley/mike-gardner-s-oasis-pools-grass-valley/)Active
 
 License #798595 · C-53 · licensed since 2001 · Sole Owner
+
+Phone on file: (530) 559-4739
 
   * ### [Victorio & Sons Landscaping Inc](https://capoolbuilders.com/company/california/grass-valley/victorio-sons-landscaping-inc-grass-valley/)Active
 
 License #1040983 · C-27, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (323) 309-2301
+
   * ### [Yuba River Swimming Holes and Pools LLC](https://capoolbuilders.com/company/california/grass-valley/yuba-river-swimming-holes-and-pools-llc-grass-valley/)Active
 
 License #917173 · C-53 · licensed since 2008 · Limited Liability
+
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[yubariverswimmingholesandpools.com](http://yubariverswimmingholesandpools.com/) · Phone on file: (530) 852-1888
 
 
 

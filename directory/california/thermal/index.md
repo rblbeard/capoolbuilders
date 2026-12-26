@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #960036 · C-53 · licensed since 2011 · Corporation
 
+Phone on file: (760) 391-7205
+
   * ### [D & N Pools Inc](https://capoolbuilders.com/company/california/thermal/d-n-pools-inc-thermal/)Suspended
 
 License #1099485 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (760) 554-9123
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,9 +32,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1128682 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (760) 609-8463
+
   * ### [Navarro Engineering](https://capoolbuilders.com/company/california/thermal/navarro-engineering-thermal/)Active
 
 License #946508 · A, C-53 · licensed since 2010 · Corporation
+
+Phone on file: (760) 272-0778
 
 
 

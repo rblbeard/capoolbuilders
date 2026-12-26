@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 21, 1984 (41 years)  
+First licensed| December 21, 1984 (42 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

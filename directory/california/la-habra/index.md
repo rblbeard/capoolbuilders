@@ -18,33 +18,51 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #694594 · C-53 · licensed since 1994 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[affordablepools.com](http://affordablepools.com/) · Phone on file: (562) 947-5998
+
   * ### [Aquatectural Design Inc](https://capoolbuilders.com/company/california/la-habra/aquatectural-design-inc-la-habra/)Active
 
 License #709172 · B, C-27, C-53 · licensed since 1995 · Corporation
+
+Phone on file: (714) 521-5727
 
   * ### [Briseno Jesus B](https://capoolbuilders.com/company/california/la-habra/briseno-jesus-b-la-habra/)Active
 
 License #1003661 · C-27, C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (714) 720-7268
+
   * ### [Brooker Associates](https://capoolbuilders.com/company/california/la-habra/brooker-associates-la-habra/)Active
 
 License #277699 · B, C-8, C-13, C-27, C-33, C-39, C-53 · licensed since 1972 · Corporation
+
+Phone on file: (562) 267-0390
 
   * ### [Casillas Pool and Spa Inc](https://capoolbuilders.com/company/california/la-habra/casillas-pool-and-spa-inc-la-habra/)Active
 
 License #1098319 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (562) 843-4517
+
   * ### [Luna Construction](https://capoolbuilders.com/company/california/la-habra/luna-construction-la-habra/)Active
 
 License #772332 · B, C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (562) 355-2612
 
   * ### [Luna Pool Construction](https://capoolbuilders.com/company/california/la-habra/luna-pool-construction-la-habra/)Active
 
 License #1005039 · C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (562) 400-4499
+
   * ### [Luxscapes Pools](https://capoolbuilders.com/company/california/la-habra/luxscapes-pools-la-habra/)Suspended
 
 License #1144521 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (714) 650-3719
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -52,9 +70,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #479446 · C-53 · licensed since 1985 · Corporation
 
+Phone on file: (562) 455-8883
+
   * ### [Pool Service & Maintenance Professionals](https://capoolbuilders.com/company/california/la-habra/pool-service-maintenance-professionals-la-habra/)Active
 
 License #872241 · C-53, D-35 · licensed since 2006 · Sole Owner
+
+Phone on file: (562) 824-7534
 
 
 

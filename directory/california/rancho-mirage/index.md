@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #728796 · C-53, D-35 · licensed since 1996 · Corporation
 
+Phone on file: (760) 341-2336
+
   * ### [Buena Vista Pools and Spas Inc](https://capoolbuilders.com/company/california/rancho-mirage/buena-vista-pools-and-spas-inc-rancho-mirage/)Active
 
 License #934332 · C-53 · licensed since 2009 · Corporation
+
+Phone on file: (760) 835-0470
 
   * ### [Common Ground Swimming Pools](https://capoolbuilders.com/company/california/rancho-mirage/common-ground-swimming-pools-rancho-mirage/)Active
 
 License #745278 · C-27, C-53, D-06 · licensed since 1998 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[commongroundswimmingpools.com](http://www.commongroundswimmingpools.com/) · Phone on file: (760) 799-9174
+
   * ### [Foley James Pools & Spas](https://capoolbuilders.com/company/california/rancho-mirage/foley-james-pools-spas-rancho-mirage/)Active
 
 License #1106695 · C-27, C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (760) 601-6003
 
 
 

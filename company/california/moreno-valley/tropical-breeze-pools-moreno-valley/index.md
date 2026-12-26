@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-29 Masonry, C-53 Swimming Pool  
-First licensed| December 30, 2003 (22 years)  
+First licensed| December 30, 2003 (23 years)  
 License expires| October 31, 2028  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through July 1, 2027  

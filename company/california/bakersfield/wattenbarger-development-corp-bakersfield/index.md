@@ -21,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 27, 2006 (19 years)  
+First licensed| December 27, 2006 (20 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

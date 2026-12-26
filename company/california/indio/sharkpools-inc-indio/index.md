@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 29, 2010 (15 years)  
+First licensed| December 29, 2010 (16 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Workers' Compensation Insurance, National Liability and Fire Insurance Company, through October 10, 2027  

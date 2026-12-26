@@ -18,45 +18,71 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #970093 · C-53 · licensed since 2012 · Corporation
 
+Phone on file: (818) 334-5000
+
   * ### [Blue Contours Pool Design & Construction](https://capoolbuilders.com/company/california/burbank/blue-contours-pool-design-construction-burbank/)Active
 
 License #1075815 · C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (661) 433-2476
 
   * ### [Boles Crystal Pools & Spas](https://capoolbuilders.com/company/california/burbank/boles-crystal-pools-spas-burbank/)Active
 
 License #552324 · C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (818) 841-3408
+
   * ### [Dna Construction & Design](https://capoolbuilders.com/company/california/burbank/dna-construction-design-burbank/)Active
 
 License #1094899 · B, C-53 · licensed since 2022 · Corporation
+
+Phone on file: (714) 782-4354
 
   * ### [Fernandez Raul](https://capoolbuilders.com/company/california/burbank/fernandez-raul-burbank/)Active
 
 License #935182 · C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (818) 751-3454
+
   * ### [Imperium Construction & Engineering](https://capoolbuilders.com/company/california/burbank/imperium-construction-engineering-burbank/)Active
 
 License #1059110 · A, B, C-8, C-27, C-29, C-47, C-53 · licensed since 2019 · Corporation
+
+Phone on file: (818) 478-1686
 
   * ### [Misk Dee](https://capoolbuilders.com/company/california/burbank/misk-dee-burbank/)Active
 
 License #716892 · B, C-53 · licensed since 1996 · Sole Owner
 
+Phone on file: (818) 445-7126
+
   * ### [Sena Anthony Leak Detection Co](https://capoolbuilders.com/company/california/burbank/sena-anthony-leak-detection-co-burbank/)Active
 
 License #1010906 · C-36, C-53 · licensed since 2016 · Sole Owner
+
+Its website mentions: repairs and equipment.
+
+[leakdetectionco.com](http://www.leakdetectionco.com/) · Phone on file: (310) 927-9462
 
   * ### [Volcon](https://capoolbuilders.com/company/california/burbank/volcon-burbank/)Active
 
 License #1080346 · A, B, C-53, Hazardous · licensed since 2021 · Corporation
 
+Its website mentions: remodels and replastering, commercial pool work.
+
+[volcongroup.com](https://volcongroup.com/) · Phone on file: (818) 630-9122
+
   * ### [Whitesel John V](https://capoolbuilders.com/company/california/burbank/whitesel-john-v-burbank/)Active
 
 License #697540 · C-53 · licensed since 1994 · Sole Owner
 
+Phone on file: (818) 847-0333
+
   * ### [Workman Design and Construction Pools and Landscapes Inc](https://capoolbuilders.com/company/california/burbank/workman-design-and-construction-pools-and-landscapes-inc-burbank/)Active
 
 License #771403 · B, C-27, C-53 · licensed since 1999 · Corporation
+
+Phone on file: (818) 845-4881
 
 
 

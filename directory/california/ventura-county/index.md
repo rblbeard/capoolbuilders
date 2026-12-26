@@ -42,9 +42,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #548301 · B, C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (661) 240-9020
+
   * ### [Lemus Pools](https://capoolbuilders.com/company/california/fillmore/lemus-pools-fillmore/)Active
 
 License #1075029 · C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (805) 501-8786
 
 
 
@@ -55,9 +59,13 @@ License #1075029 · C-53 · licensed since 2021 · Sole Owner
 
 License #1056935 · B, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (805) 798-2337
+
   * ### [Performance Pool and Spa Maintenance](https://capoolbuilders.com/company/california/oak-view/performance-pool-and-spa-maintenance-oak-view/)Active
 
 License #1096764 · C-53, D-35 · licensed since 2022 · Limited Liability
+
+Phone on file: (805) 455-9545
 
 
 
@@ -68,6 +76,10 @@ License #1096764 · C-53, D-35 · licensed since 2022 · Limited Liability
 
 License #886776 · B, C-53, D-35 · licensed since 2006 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+
+[californianaturalpools.com](https://californianaturalpools.com/our-store/) · Phone on file: (805) 640-1288
+
 
 
 
@@ -76,6 +88,8 @@ License #886776 · B, C-53, D-35 · licensed since 2006 · Corporation
   * ### [O'brien Pool Service and Repair](https://capoolbuilders.com/company/california/port-hueneme/o-brien-pool-service-and-repair-port-hueneme/)Active
 
 License #948952 · C-53, D-35 · licensed since 2010 · Sole Owner
+
+Phone on file: (805) 794-6270
 
 
 

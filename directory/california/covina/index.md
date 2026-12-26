@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #616269 · A, C-36, C-53, D64 · licensed since 1991 · Corporation
 
+Phone on file: (818) 446-6651
+
   * ### [Crown Valley Pools & Spas](https://capoolbuilders.com/company/california/covina/crown-valley-pools-spas-covina/)Active
 
 License #697136 · C-53 · licensed since 1994 · Sole Owner
 
+Phone on file: (626) 796-9980
+
   * ### [R & R Pools](https://capoolbuilders.com/company/california/covina/r-r-pools-covina/)Active
 
 License #1141027 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (909) 576-6775
 
 
 

@@ -18,39 +18,61 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1040029 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (818) 535-5840
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Hansen Waterscapes Inc](https://capoolbuilders.com/company/california/moorpark/hansen-waterscapes-inc-moorpark/)Active
 
 License #958067 · C-53 · licensed since 2011 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[hansenwaterscapes.com](https://hansenwaterscapes.com/about-us) · Phone on file: (805) 603-0269
+
   * ### [JJC Building Contractor](https://capoolbuilders.com/company/california/moorpark/jjc-building-contractor-moorpark/)Active
 
 License #1085619 · B, C-8, C-10, C-21, C-36, C-39, C-53 · licensed since 2022 · Corporation
+
+Phone on file: (805) 910-9713
 
   * ### [Pacific Blue Pools & Spas](https://capoolbuilders.com/company/california/moorpark/pacific-blue-pools-spas-moorpark/)Active
 
 License #565996 · C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (805) 732-4793
+
   * ### [Preciado Steve Pools](https://capoolbuilders.com/company/california/moorpark/preciado-steve-pools-moorpark/)Active
 
 License #743078 · C-53 · licensed since 1997 · Sole Owner
+
+Phone on file: (805) 298-7600
 
   * ### [Samano Jose Luis](https://capoolbuilders.com/company/california/moorpark/samano-jose-luis-moorpark/)Active
 
 License #969807 · C-53 · licensed since 2012 · Sole Owner
 
+Phone on file: (805) 387-0407
+
   * ### [Southwest Pool N' Spa Inc](https://capoolbuilders.com/company/california/moorpark/southwest-pool-n-spa-inc-moorpark/)Active
 
 License #352008 · C-53, D-35 · licensed since 1978 · Corporation
+
+Phone on file: (805) 402-1316
 
   * ### [Walker Pools Incorporated](https://capoolbuilders.com/company/california/moorpark/walker-pools-incorporated-moorpark/)Active
 
 License #300051 · C-8, C-29, C-53 · licensed since 1974 · Corporation
 
+Phone on file: (805) 501-4587
+
   * ### [Waterline Pool Services Inc](https://capoolbuilders.com/company/california/moorpark/waterline-pool-services-inc-moorpark/)Active
 
 License #848691 · C-53, D-35 · licensed since 2004 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[waterlinepoolservices.com](https://www.waterlinepoolservices.com/) · Phone on file: (805) 404-9410
 
 
 

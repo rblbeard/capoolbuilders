@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1050937 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (408) 516-4154
+
   * ### [Aquatic Technology Pool & Spa](https://capoolbuilders.com/company/california/morgan-hill/aquatic-technology-pool-spa-morgan-hill/)Active
 
 License #721117 · B, C-53 · licensed since 1996 · Corporation
+
+Phone on file: (408) 776-8220
 
   * ### [Lifescape Custom Landscaping Inc](https://capoolbuilders.com/company/california/morgan-hill/lifescape-custom-landscaping-inc-morgan-hill/)Active
 
 License #913269 · C-27, C-53 · licensed since 2008 · Corporation
 
+Phone on file: (408) 772-8337
+
   * ### [Modern Pool Builders Inc](https://capoolbuilders.com/company/california/morgan-hill/modern-pool-builders-inc-morgan-hill/)Active
 
 License #1162810 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (408) 759-2237
 
 
 

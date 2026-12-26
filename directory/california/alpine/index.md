@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/alpine/
 
 3 contractors with a CSLB C-53 Swimming Pool license list a business address in Alpine (San Diego County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Alpine at a glance.** 1 of 3 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 2 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Alpine at a glance.** 1 of 3 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 28 years; 2 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,15 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1130535 · C-53 · licensed since 2024 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[apexpoolssd.com](https://apexpoolssd.com/) · Phone on file: (619) 247-5830
+
   * ### [M T M Construction](https://capoolbuilders.com/company/california/alpine/m-t-m-construction-alpine/)Suspended
 
 License #706655 · A, B, C-36, C-53 · licensed since 1995 · Sole Owner
+
+Phone on file: (619) 402-6599
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Pool Doctor Inc the](https://capoolbuilders.com/company/california/alpine/pool-doctor-inc-the-alpine/)Active
 
 License #746990 · C-53 · licensed since 1998 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[sdpooldoctor.com](http://www.sdpooldoctor.com/) · Phone on file: (619) 445-4977
 
 
 

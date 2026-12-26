@@ -26,9 +26,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1055432 · C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (760) 601-0118
+
   * ### [Exquisite Construction and Pools](https://capoolbuilders.com/company/california/el-centro/exquisite-construction-and-pools-el-centro/)Active
 
 License #883067 · B, C-53 · licensed since 2006 · Sole Owner
+
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[exquisitepools.net](https://www.exquisitepools.net/) · Phone on file: (760) 353-7775
 
 
 
@@ -39,6 +45,8 @@ License #883067 · B, C-53 · licensed since 2006 · Sole Owner
 
 License #1068032 · C-8, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (760) 457-8932
+
 
 
 
@@ -47,6 +55,8 @@ License #1068032 · C-8, C-53 · licensed since 2020 · Corporation
   * ### [Horusicky Construction Inc](https://capoolbuilders.com/company/california/palos-verdes/horusicky-construction-inc-palos-verdes/)Active
 
 License #309844 · C-29, C-53 · licensed since 1975 · Corporation
+
+Phone on file: (310) 544-9384
 
 
 

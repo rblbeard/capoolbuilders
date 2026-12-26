@@ -18,19 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1010243 · B, C-29, C-53 · licensed since 2016 · Corporation
 
+Phone on file: (818) 349-3444
+
   * ### [J A B S Pools and Spas](https://capoolbuilders.com/company/california/panorama-city/j-a-b-s-pools-and-spas-panorama-city/)Active
 
 License #936142 · C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (818) 683-3103
+
   * ### [Javi's Pool and Spa](https://capoolbuilders.com/company/california/panorama-city/javi-s-pool-and-spa-panorama-city/)Suspended
 
 License #1101820 · C-53 · licensed since 2023 · Sole Owner
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[javispoolandspa.com](http://javispoolandspa.com/) · Phone on file: (818) 799-8337
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [La Custom Pool Builders Inc](https://capoolbuilders.com/company/california/panorama-city/la-custom-pool-builders-inc-panorama-city/)Active
 
 License #1103651 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (818) 422-0070
 
 
 

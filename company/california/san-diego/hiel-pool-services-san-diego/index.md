@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 24, 2003 (22 years)  
+First licensed| December 24, 2003 (23 years)  
 License expires| May 31, 2028  
 Bond| $25,000 contractor's bond, Arch Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

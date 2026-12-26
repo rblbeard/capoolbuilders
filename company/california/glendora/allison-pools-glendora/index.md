@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 20, 2021 (4 years)  
+First licensed| December 20, 2021 (5 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

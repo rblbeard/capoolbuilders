@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #950870 · C-53 · licensed since 2010 · Sole Owner
 
+Phone on file: (209) 678-1363
+
   * ### [D3 Pools](https://capoolbuilders.com/company/california/waterford/d3-pools-waterford/)Active
 
 License #1059008 · C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (209) 495-2100
 
   * ### [El Dorado Pool & Spa](https://capoolbuilders.com/company/california/waterford/el-dorado-pool-spa-waterford/)Active
 
 License #444183 · C-10, C-53 · licensed since 1983 · Sole Owner
 
+Phone on file: (209) 678-2730
+
   * ### [Mid - Cal Pools Inc](https://capoolbuilders.com/company/california/waterford/mid-cal-pools-inc-waterford/)Suspended
 
 License #945559 · C-53 · licensed since 2010 · Corporation
+
+Phone on file: (209) 312-3894
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

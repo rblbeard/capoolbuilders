@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/corona/enriquez-pools-llc-
 
 Pool contractor in Corona, Riverside County · CSLB license #1085880 Active
 
-Contractor's bond is set to cancel December 16, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 16, 2026.
 
 ## License record
 

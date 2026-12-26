@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/fountain-valley/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Fountain Valley (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Fountain Valley at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Fountain Valley at a glance.** 4 of 5 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 16 years; 4 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,37 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1057057 · C-53 · licensed since 2019 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features.
+
+[swimblueray.com](https://swimblueray.com/) · Phone on file: (949) 887-5985
+
   * ### [Five Star Pools](https://capoolbuilders.com/company/california/fountain-valley/five-star-pools-fountain-valley/)Active
 
 License #608969 · C-53 · licensed since 1991 · Sole Owner
+
+Phone on file: (714) 847-4177
 
   * ### [Pacific Aquascape International Inc](https://capoolbuilders.com/company/california/fountain-valley/pacific-aquascape-international-inc-fountain-valley/)Active
 
 License #972335 · A, C-53 · licensed since 2012 · Corporation
 
+Its website mentions: water and fire features.
+
+[pacificaquascapeintl.com](http://pacificaquascapeintl.com/contact-us/) · Phone on file: (714) 481-7260
+
   * ### [Poolmax Inc](https://capoolbuilders.com/company/california/fountain-valley/poolmax-inc-fountain-valley/)Active
 
 License #945308 · C-53, D-35 · licensed since 2010 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[poolmax.com](https://poolmax.com/) · Phone on file: (949) 945-7774
+
   * ### [West Coast Rockscapes Concrete](https://capoolbuilders.com/company/california/fountain-valley/west-coast-rockscapes-concrete-fountain-valley/)Active
 
 License #947612 · C-8, C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (714) 362-7785
 
 
 

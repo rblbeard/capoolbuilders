@@ -18,23 +18,37 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1122904 · C-53 · licensed since 2024 · Limited Liability
 
+Phone on file: (408) 515-2860
+
   * ### [Greggs Pool Works Service Division Inc](https://capoolbuilders.com/company/california/el-dorado-hills/greggs-pool-works-service-division-inc-el-dorado-hills/)Active
 
 License #1131194 · C-53, D-35 · licensed since 2025 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[greggspoolworks.com](http://www.greggspoolworks.com/) · Phone on file: (916) 933-7799
 
   * ### [Mazik Pools & Spas LLC](https://capoolbuilders.com/company/california/el-dorado-hills/mazik-pools-spas-llc-el-dorado-hills/)Active
 
 License #1122905 · C-53 · licensed since 2024 · Limited Liability
 
+Phone on file: (916) 296-4358
+
   * ### [Nimbus Pond Inc](https://capoolbuilders.com/company/california/el-dorado-hills/nimbus-pond-inc-el-dorado-hills/)Suspended
 
 License #816141 · C-27, C-53 · licensed since 2002 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, offers financing.
+
+[nimbuspond.net](http://nimbuspond.net/) · Phone on file: (916) 417-6825
 
 License suspended: a family support order. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Progressive Pools and Spas](https://capoolbuilders.com/company/california/el-dorado-hills/progressive-pools-and-spas-el-dorado-hills/)Active
 
 License #970596 · C-27, C-53 · licensed since 2012 · Corporation
+
+Phone on file: (916) 365-9552
 
 
 

@@ -18,6 +18,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #872889 · C-53 · licensed since 2006 · Corporation
 
+Phone on file: (209) 914-1826
+
   * ### [Aquos Pools Com](https://capoolbuilders.com/company/california/manteca/aquos-pools-com-manteca/)Active
 
 License #335403 · C-27, C-53 · licensed since 1977 · Corporation
@@ -28,17 +30,25 @@ Contractor's bond cancelled November 15, 2002.
 
 License #1093758 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (209) 647-2967
+
   * ### [L & L Construction Co](https://capoolbuilders.com/company/california/manteca/l-l-construction-co-manteca/)Active
 
 License #1158347 · B, C-53 · licensed since 2026 · Corporation
+
+Phone on file: (209) 275-7539
 
   * ### [Miguel's Pool & Spa Service A Partnership](https://capoolbuilders.com/company/california/manteca/miguel-s-pool-spa-service-a-partnership-manteca/)Active
 
 License #965156 · C-53 · licensed since 2011 · Partnership
 
+Phone on file: (209) 815-3806
+
   * ### [Pool Excavation](https://capoolbuilders.com/company/california/manteca/pool-excavation-manteca/)Active
 
 License #563820 · C-53 · licensed since 1989 · Sole Owner
+
+Phone on file: (209) 598-3220
 
 
 

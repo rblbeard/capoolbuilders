@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/long-beach/
 
 11 contractors with a CSLB C-53 Swimming Pool license list a business address in Long Beach (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Long Beach at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 5 years; 5 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Long Beach at a glance.** 7 of 11 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 5 years; 5 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,45 +18,71 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1077901 · C-53, D-35 · licensed since 2021 · Sole Owner
 
+Phone on file: (562) 676-2747
+
   * ### [Blackstone Remodeling & Construction](https://capoolbuilders.com/company/california/long-beach/blackstone-remodeling-construction-long-beach/)Active
 
 License #1083455 · B, C-27, C-39, C-53 · licensed since 2021 · Sole Owner
+
+Its website mentions: mentions a warranty, commercial pool work.
+
+[broof.ca](http://broof.ca/) · Phone on file: (562) 256-5304
 
   * ### [Blue Coral Pool Service](https://capoolbuilders.com/company/california/long-beach/blue-coral-pool-service-long-beach/)Active
 
 License #918344 · C-53 · licensed since 2008 · Sole Owner
 
+Phone on file: (562) 253-3467
+
   * ### [Defender Pool Service](https://capoolbuilders.com/company/california/long-beach/defender-pool-service-long-beach/)Active
 
 License #775982 · C-53, D-35 · licensed since 2000 · Sole Owner
+
+Phone on file: (562) 882-1864
 
   * ### [East Long Beach Pool and Spa Inc](https://capoolbuilders.com/company/california/long-beach/east-long-beach-pool-and-spa-inc-long-beach/)Active
 
 License #895770 · C-53 · licensed since 2007 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[eastlongbeachpool.com](http://eastlongbeachpool.com/) · Phone on file: (562) 420-6583
+
   * ### [Long Beach Craft Pool & Spa](https://capoolbuilders.com/company/california/long-beach/long-beach-craft-pool-spa-long-beach/)Active
 
 License #1079195 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (562) 577-4287
 
   * ### [Pinewood Landscape Inc](https://capoolbuilders.com/company/california/long-beach/pinewood-landscape-inc-long-beach/)Active
 
 License #1081615 · C-27, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (562) 714-1840
+
   * ### [Premier Pools South Bay LLC](https://capoolbuilders.com/company/california/long-beach/premier-pools-south-bay-llc-long-beach/)Active
 
 License #1130814 · C-53 · licensed since 2024 · Limited Liability
+
+Phone on file: (949) 637-8101
 
   * ### [Rios Francisco Javier](https://capoolbuilders.com/company/california/long-beach/rios-francisco-javier-long-beach/)Active
 
 License #1012037 · B, C-53 · licensed since 2016 · Sole Owner
 
+Phone on file: (562) 243-5308
+
   * ### [Silva Joshua](https://capoolbuilders.com/company/california/long-beach/silva-joshua-long-beach/)Active
 
 License #875251 · C-53, D-35 · licensed since 2006 · Sole Owner
 
+Phone on file: (310) 775-5099
+
   * ### [Smart Pools Inc](https://capoolbuilders.com/company/california/long-beach/smart-pools-inc-long-beach/)Active
 
 License #1121930 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (562) 756-2452
 
 
 

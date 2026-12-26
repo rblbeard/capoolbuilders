@@ -18,21 +18,31 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #260116 · C-35, C-53 · licensed since 1969 · Sole Owner
 
+Phone on file: (805) 432-8750
+
   * ### [Pacific Crest Pools Inc](https://capoolbuilders.com/company/california/acton/pacific-crest-pools-inc-acton/)Active
 
 License #862307 · C-53 · licensed since 2005 · Corporation
+
+Phone on file: (661) 433-8685
 
   * ### [Sanchez Pool Construction Inc](https://capoolbuilders.com/company/california/acton/sanchez-pool-construction-inc-acton/)Active
 
 License #1058674 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (661) 417-9231
+
   * ### [Spear John & Associates](https://capoolbuilders.com/company/california/acton/spear-john-associates-acton/)Active
 
 License #338388 · C-53 · licensed since 1977 · Sole Owner
 
+Phone on file: (818) 512-4405
+
   * ### [Ultimate Pool and Plastering Inc](https://capoolbuilders.com/company/california/acton/ultimate-pool-and-plastering-inc-acton/)Active
 
 License #1062175 · C-53 · licensed since 2020 · Corporation
+
+Phone on file: (805) 431-3407
 
 
 

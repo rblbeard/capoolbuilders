@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1049712 · C-8, C-27, C-53 · licensed since 2019 · Limited Liability
 
+Phone on file: (619) 300-0440
+
   * ### [E P I C Landscape Construction](https://capoolbuilders.com/company/california/jamul/e-p-i-c-landscape-construction-jamul/)Active
 
 License #955524 · C-27, C-53 · licensed since 2010 · Sole Owner
 
+Phone on file: (619) 342-6320
+
   * ### [Ultrascape Construction](https://capoolbuilders.com/company/california/jamul/ultrascape-construction-jamul/)Active
 
 License #523467 · C-27, C-53 · licensed since 1988 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[ultrascapeinc.com](https://www.ultrascapeinc.com/) · Phone on file: (858) 603-7842
 
 
 

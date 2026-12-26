@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1124690 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (707) 775-9586
+
   * ### [Johnson Pools Inc](https://capoolbuilders.com/company/california/windsor/johnson-pools-inc-windsor/)Active
 
 License #602946 · C-53 · licensed since 1990 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing, commercial pool work.
+
+[johnsonpoolandspa.com](https://www.johnsonpoolandspa.com/?utm_source=moz-local&utm_medium=search&utm_campaign=jps-95492) · Phone on file: (707) 837-0604
 
   * ### [Sunshine Aquatics Inc](https://capoolbuilders.com/company/california/windsor/sunshine-aquatics-inc-windsor/)Active
 
 License #687129 · C-53 · licensed since 1994 · Corporation
 
+Phone on file: (707) 486-9013
+
   * ### [Waterworks Industries Incorporated](https://capoolbuilders.com/company/california/windsor/waterworks-industries-incorporated-windsor/)Active
 
 License #678182 · A, B, C-27, C-36, C-53, D21 · licensed since 1993 · Corporation
+
+Its website mentions: water and fire features.
+
+[waterworksindustries.com](http://www.waterworksindustries.com/) · Phone on file: (707) 837-7900
 
 
 

@@ -26,9 +26,17 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #740519 · B, C-53 · licensed since 1997 · Sole Owner
 
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[californiaconstruction.net](https://californiaconstruction.net/) · Phone on file: (831) 636-8922
+
   * ### [California Construction Company](https://capoolbuilders.com/company/california/hollister/california-construction-company-hollister-947950/)Active
 
 License #947950 · B, C-53 · licensed since 2010 · Corporation
+
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[californiaconstruction.net](https://californiaconstruction.net/) · Phone on file: (831) 636-8922
 
 
 

@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1067185 · C-53 · licensed since 2020 · Corporation
 
+Phone on file: (562) 682-7307
+
   * ### [Fonseca Pool Builders](https://capoolbuilders.com/company/california/la-mirada/fonseca-pool-builders-la-mirada/)Active
 
 License #916008 · B, C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (562) 200-8502
 
   * ### [M J_the Pool Guy](https://capoolbuilders.com/company/california/la-mirada/m-j-the-pool-guy-la-mirada/)Active
 
 License #1023178 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (562) 334-5597
+
   * ### [Modul Inc](https://capoolbuilders.com/company/california/la-mirada/modul-inc-la-mirada/)Active
 
 License #1149959 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (949) 441-8225
+
   * ### [Pacific Breeze Building Solutions Inc](https://capoolbuilders.com/company/california/la-mirada/pacific-breeze-building-solutions-inc-la-mirada/)Active
 
 License #1019675 · C-10, C-27, C-53, D03 · licensed since 2016 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+
+[pbbuildingsolutions.com](https://pbbuildingsolutions.com/) · Phone on file: (714) 379-0744
 
 
 

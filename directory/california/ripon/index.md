@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1106484 · C-12, C-53 · licensed since 2023 · Sole Owner
 
+Phone on file: (209) 471-7183
+
   * ### [Romo Pools](https://capoolbuilders.com/company/california/ripon/romo-pools-ripon/)Active
 
 License #565676 · C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (209) 914-7768
+
   * ### [Townsend Solar and Pools Inc](https://capoolbuilders.com/company/california/ripon/townsend-solar-and-pools-inc-ripon/)Active
 
 License #1109302 · C-46, C-53 · licensed since 2023 · Corporation
+
+Phone on file: (209) 652-0921
 
 
 

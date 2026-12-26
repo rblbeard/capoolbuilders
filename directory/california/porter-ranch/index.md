@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #721947 · B, C-27, C-53 · licensed since 1996 · Corporation
 
+Phone on file: (818) 341-0033
+
   * ### [Guimera Daniel Hector](https://capoolbuilders.com/company/california/porter-ranch/guimera-daniel-hector-porter-ranch/)Active
 
 License #960445 · C-27, C-53 · licensed since 2011 · Sole Owner
 
+Phone on file: (818) 294-3891
+
   * ### [Revive Los Angeles Builders](https://capoolbuilders.com/company/california/porter-ranch/revive-los-angeles-builders-porter-ranch/)Active
 
 License #1067952 · B, C-53 · licensed since 2020 · Corporation
+
+Phone on file: (310) 874-8293
 
 
 

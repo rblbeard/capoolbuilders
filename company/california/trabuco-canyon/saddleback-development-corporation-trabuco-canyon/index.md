@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 28, 2005 (20 years)  
+First licensed| December 28, 2005 (21 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Leasing Firm, Temp Agency, etc, Ace American Insurance Company, through January 1, 2027  

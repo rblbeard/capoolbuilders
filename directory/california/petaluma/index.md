@@ -18,33 +18,51 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #744409 · C-53 · licensed since 1998 · Corporation
 
+Phone on file: (707) 769-7212
+
   * ### [Aquascape Pool Service Inc](https://capoolbuilders.com/company/california/petaluma/aquascape-pool-service-inc-petaluma/)Active
 
 License #970155 · C-53 · licensed since 2012 · Corporation
+
+Phone on file: (707) 762-0300
 
   * ### [Balistreri Pool Service & Repair](https://capoolbuilders.com/company/california/petaluma/balistreri-pool-service-repair-petaluma/)Active
 
 License #884155 · C-53 · licensed since 2006 · Sole Owner
 
+Phone on file: (707) 799-9218
+
   * ### [Blue Revolution Inc](https://capoolbuilders.com/company/california/petaluma/blue-revolution-inc-petaluma/)Active
 
 License #952176 · C-53 · licensed since 2010 · Corporation
+
+Phone on file: (707) 981-7025
 
   * ### [Current F X](https://capoolbuilders.com/company/california/petaluma/current-f-x-petaluma/)Active
 
 License #847794 · C-10, C-53, D-35 · licensed since 2004 · Sole Owner
 
+Phone on file: (707) 338-3215
+
   * ### [Manta Ray Pool Service](https://capoolbuilders.com/company/california/petaluma/manta-ray-pool-service-petaluma/)Active
 
 License #1070876 · C-53, D-35 · licensed since 2020 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[mantaraypools.net](http://www.mantaraypools.net/) · Phone on file: (707) 243-3092
 
   * ### [Petaluma Pool Service](https://capoolbuilders.com/company/california/petaluma/petaluma-pool-service-petaluma/)Active
 
 License #467176 · C-53, D-35 · licensed since 1984 · Sole Owner
 
+Phone on file: (707) 762-2525
+
   * ### [Tropicana Pools of California](https://capoolbuilders.com/company/california/petaluma/tropicana-pools-of-california-petaluma/)Active
 
 License #907012 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (707) 332-1826
 
 
 

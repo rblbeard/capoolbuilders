@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/pasadena/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Pasadena (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Pasadena at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Pasadena at a glance.** 5 of 8 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 7 for ten years or more. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,33 +18,55 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #914594 · C-53, D-35 · licensed since 2008 · Corporation
 
+[bypcal.com](https://bypcal.com/contact-us/) · Phone on file: (800) 794-5840
+
   * ### [Barger Construction](https://capoolbuilders.com/company/california/pasadena/barger-construction-pasadena/)Active
 
 License #409512 · A, B, C-53 · licensed since 1981 · Sole Owner
+
+Phone on file: (626) 795-3400
 
   * ### [C W S Systems Inc](https://capoolbuilders.com/company/california/pasadena/c-w-s-systems-inc-pasadena/)Active
 
 License #846110 · A, B, C-39, C-53 · licensed since 2004 · Corporation
 
+Its website mentions: remodels and replastering.
+
+[cwssystems.com](https://cwssystems.com/) · Phone on file: (626) 792-1155
+
   * ### [Nadar Inc](https://capoolbuilders.com/company/california/pasadena/nadar-inc-pasadena/)Active
 
 License #214554 · A, B, C-36, C-53 · licensed since 1963 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[nadarinc.com](https://www.nadarinc.com/) · Phone on file: (626) 791-9751
 
   * ### [Pacific Custom Pools Inc](https://capoolbuilders.com/company/california/pasadena/pacific-custom-pools-inc-pasadena/)Active
 
 License #417294 · A, B, C-10, C-27, C-53 · licensed since 1982 · Corporation
 
+Phone on file: (626) 795-3400
+
   * ### [Simpool Design](https://capoolbuilders.com/company/california/pasadena/simpool-design-pasadena/)Active
 
 License #803300 · C-53, D-35 · licensed since 2002 · Sole Owner
+
+Phone on file: (818) 822-3224
 
   * ### [Socal Pool Boys LLC](https://capoolbuilders.com/company/california/pasadena/socal-pool-boys-llc-pasadena/)Active
 
 License #1124173 · C-53 · licensed since 2024 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, offers financing.
+
+[socalpoolboys.com](http://socalpoolboys.com/) · Phone on file: (626) 999-7048
+
   * ### [Vivoaquatics](https://capoolbuilders.com/company/california/pasadena/vivoaquatics-pasadena/)Active
 
 License #949660 · C-53 · licensed since 2010 · Corporation
+
+Phone on file: (818) 952-2121
 
 
 

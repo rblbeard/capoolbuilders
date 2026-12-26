@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #591900 · C-53 · licensed since 1990 · Sole Owner
 
+Phone on file: (619) 508-1525
+
   * ### [Garza Pool's](https://capoolbuilders.com/company/california/la-mesa/garza-pool-s-la-mesa/)Active
 
 License #1137608 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (619) 251-5647
 
   * ### [Heritage Pools Inc](https://capoolbuilders.com/company/california/la-mesa/heritage-pools-inc-la-mesa/)Active
 
 License #495843 · C-53 · licensed since 1986 · Corporation
 
+Phone on file: (619) 660-9121
+
   * ### [Locke Pool & Spa](https://capoolbuilders.com/company/california/la-mesa/locke-pool-spa-la-mesa/)Active
 
 License #1088176 · C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (619) 763-8150
 
 
 

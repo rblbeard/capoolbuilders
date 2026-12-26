@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lancaster/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Lancaster (Los Angeles County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Lancaster at a glance.** 5 of 17 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 9 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lancaster at a glance.** 5 of 17 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 9 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1047921 · B, C-53 · licensed since 2018 · Sole Owner
 
+Phone on file: (805) 990-9045
+
   * ### [Barajas Pool and Spa Plumbing Concrete and Repair Inc](https://capoolbuilders.com/company/california/lancaster/barajas-pool-and-spa-plumbing-concrete-and-repair-inc-lancaster/)Active
 
 License #1007202 · C-8, C-36, C-53 · licensed since 2015 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[barajaspoolsandspas.com](http://barajaspoolsandspas.com/) · Phone on file: (661) 992-5474
+
   * ### [Best Plumbing System Inc](https://capoolbuilders.com/company/california/lancaster/best-plumbing-system-inc-lancaster/)Suspended
 
 License #912071 · C-36, C-53 · licensed since 2008 · Corporation
+
+Phone on file: (818) 809-8326
 
 License suspended: the Secretary of State suspended the business entity. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -32,29 +40,43 @@ License suspended: the Secretary of State suspended the business entity. A suspe
 
 License #1051873 · C-29, C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (661) 810-3403
+
   * ### [Conrow Link](https://capoolbuilders.com/company/california/lancaster/conrow-link-lancaster/)Active
 
 License #881709 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (661) 400-3270
 
   * ### [Double G Pools](https://capoolbuilders.com/company/california/lancaster/double-g-pools-lancaster/)Active
 
 License #1140721 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (661) 390-5122
+
   * ### [High Desert Pools](https://capoolbuilders.com/company/california/lancaster/high-desert-pools-lancaster/)Active
 
 License #959649 · C-53 · licensed since 2011 · Sole Owner
+
+Phone on file: (661) 406-8288
 
   * ### [Hurley's Pool & Spa](https://capoolbuilders.com/company/california/lancaster/hurley-s-pool-spa-lancaster/)Active
 
 License #887260 · C-53 · licensed since 2006 · Sole Owner
 
+Phone on file: (661) 265-7795
+
   * ### [Jackson Alan Pools Inc](https://capoolbuilders.com/company/california/lancaster/jackson-alan-pools-inc-lancaster/)Active
 
 License #787229 · B, C-53 · licensed since 2000 · Corporation
 
+Phone on file: (661) 273-7231
+
   * ### [MP Pools Inc](https://capoolbuilders.com/company/california/lancaster/mp-pools-inc-lancaster/)Suspended
 
 License #1091298 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (818) 809-8326
 
 License suspended: the Secretary of State suspended the business entity. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -62,29 +84,47 @@ License suspended: the Secretary of State suspended the business entity. A suspe
 
 License #1035866 · B, C-29, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (661) 450-5155
+
   * ### [Oscar's Pool Service Inc](https://capoolbuilders.com/company/california/lancaster/oscar-s-pool-service-inc-lancaster/)Active
 
 License #1121339 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (323) 470-5427
 
   * ### [Power It Free Solar Solutions](https://capoolbuilders.com/company/california/lancaster/power-it-free-solar-solutions-lancaster/)Active
 
 License #684430 · C-46, C-53, D-35 · licensed since 1994 · Sole Owner
 
+Phone on file: (661) 722-8696
+
   * ### [Reyes Efren Pool & Plastering Inc](https://capoolbuilders.com/company/california/lancaster/reyes-efren-pool-plastering-inc-lancaster/)Active
 
 License #667184 · C-35, C-53 · licensed since 1993 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+
+[reyespoolplastering.com](http://www.reyespoolplastering.com/) · Phone on file: (661) 948-4580
 
   * ### [S M C Pools & General Construction Inc](https://capoolbuilders.com/company/california/lancaster/s-m-c-pools-general-construction-inc-lancaster/)Active
 
 License #1100954 · B, C-27, C-53 · licensed since 2023 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[smc-poolsconstruction.com](https://smc-poolsconstruction.com/) · Phone on file: (661) 816-1488
+
   * ### [Top Construction](https://capoolbuilders.com/company/california/lancaster/top-construction-lancaster/)Active
 
 License #703546 · B, C-53 · licensed since 1995 · Corporation
 
+Phone on file: (661) 816-5534
+
   * ### [Us Pools, Spas, and Concrete](https://capoolbuilders.com/company/california/lancaster/us-pools-spas-and-concrete-lancaster/)Suspended
 
 License #1135563 · C-8, C-29, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (661) 433-8891
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

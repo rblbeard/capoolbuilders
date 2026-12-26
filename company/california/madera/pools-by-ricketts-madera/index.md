@@ -10,6 +10,8 @@ Source: https://capoolbuilders.com/company/california/madera/pools-by-ricketts-m
 
 Pool contractor in Madera, Madera County · CSLB license #445664 Active
 
+License renewal is due March 9, 2027.
+
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record

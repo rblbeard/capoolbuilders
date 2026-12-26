@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 21, 2023 (2 years)  
+First licensed| December 21, 2023 (3 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

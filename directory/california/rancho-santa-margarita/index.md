@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #515862 · C-53, D-35 · licensed since 1987 · Corporation
 
+Phone on file: (714) 742-9597
+
   * ### [Ember Shield USA](https://capoolbuilders.com/company/california/rancho-santa-margarita/ember-shield-usa-rancho-santa-margarita/)Suspended
 
 License #1114925 · B, C-10, C-27, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (615) 476-7878
 
 License suspended: required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,9 +32,13 @@ License suspended: required liability insurance lapsed. A suspended contractor m
 
 License #976587 · B, C-27, C-53 · licensed since 2012 · Corporation
 
+Phone on file: (714) 381-0709
+
   * ### [Hernandez Vincente Lopez JR](https://capoolbuilders.com/company/california/rancho-santa-margarita/hernandez-vincente-lopez-jr-rancho-santa-margarita/)Suspended
 
 License #609106 · B, C-10, C-27, C-53 · licensed since 1991 · Sole Owner
+
+Phone on file: (949) 632-1958
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -38,17 +46,27 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #656338 · C-8, C-53 · licensed since 1992 · Sole Owner
 
+Phone on file: (949) 859-6699
+
   * ### [Martinez Piril Marvin Manolo](https://capoolbuilders.com/company/california/rancho-santa-margarita/martinez-piril-marvin-manolo-rancho-santa-margarita/)Active
 
 License #1111928 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (949) 386-9656
 
   * ### [Pacific Waterscapes](https://capoolbuilders.com/company/california/rancho-santa-margarita/pacific-waterscapes-rancho-santa-margarita/)Active
 
 License #836541 · B, C-53 · licensed since 2004 · Sole Owner
 
+Phone on file: (949) 395-3035
+
   * ### [Shell Sea's Pool's and Spa's Inc](https://capoolbuilders.com/company/california/rancho-santa-margarita/shell-sea-s-pool-s-and-spa-s-inc-rancho-santa-margarita/)Active
 
 License #767612 · C-53 · licensed since 1999 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[shellseapoolsandspas.com](https://shellseapoolsandspas.com/) · Phone on file: (949) 235-7665
 
 
 

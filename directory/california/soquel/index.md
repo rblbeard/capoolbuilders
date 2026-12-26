@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1113282 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (831) 476-3079
+
   * ### [Spa Duck Pools](https://capoolbuilders.com/company/california/soquel/spa-duck-pools-soquel/)Active
 
 License #1151900 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (831) 772-3825
+
   * ### [Spa Duck Specialties Inc](https://capoolbuilders.com/company/california/soquel/spa-duck-specialties-inc-soquel/)Active
 
 License #983124 · C-53 · licensed since 2013 · Corporation
+
+Phone on file: (831) 772-3825
+
+Contractor's bond cancelled December 24, 2026.
 
 
 

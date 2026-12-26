@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #919995 · C-53 · licensed since 2008 · Sole Owner
 
+Phone on file: (951) 294-7786
+
   * ### [G S C Water Designs](https://capoolbuilders.com/company/california/canyon-lake/g-s-c-water-designs-canyon-lake/)Suspended
 
 License #797554 · C-53 · licensed since 2001 · Sole Owner
+
+Phone on file: (909) 268-6085
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,13 +32,21 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1131513 · C-53 · licensed since 2025 · Limited Liability
 
+Phone on file: (951) 746-6046
+
   * ### [Holter Pools LLC](https://capoolbuilders.com/company/california/canyon-lake/holter-pools-llc-canyon-lake/)Active
 
 License #1070927 · C-53 · licensed since 2020 · Limited Liability
 
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[holterpools.com](https://holterpools.com/) · Phone on file: (951) 433-0883
+
   * ### [Majestic Pool Construction](https://capoolbuilders.com/company/california/canyon-lake/majestic-pool-construction-canyon-lake/)Active
 
 License #889638 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (951) 458-2128
 
 
 

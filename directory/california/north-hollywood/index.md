@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1122329 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (818) 667-3011
+
   * ### [Aqua Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/north-hollywood/aqua-pool-spa-construction-inc-north-hollywood/)Active
 
 License #1046115 · B, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (818) 633-5900
+
   * ### [BDM Pools](https://capoolbuilders.com/company/california/north-hollywood/bdm-pools-north-hollywood/)Suspended
 
 License #1108766 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (310) 995-4957
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -32,29 +38,43 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1036304 · C-53 · licensed since 2018 · Sole Owner
 
+Phone on file: (818) 535-8503
+
   * ### [JR Pool & Spa Services](https://capoolbuilders.com/company/california/north-hollywood/jr-pool-spa-services-north-hollywood/)Active
 
 License #771197 · C-53, D-35 · licensed since 1999 · Sole Owner
+
+Phone on file: (818) 448-5776
 
   * ### [Klae Pool Construction](https://capoolbuilders.com/company/california/north-hollywood/klae-pool-construction-north-hollywood/)Active
 
 License #1124675 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (818) 942-4578
+
   * ### [R R Pools](https://capoolbuilders.com/company/california/north-hollywood/r-r-pools-north-hollywood/)Active
 
 License #970493 · C-53, D-35 · licensed since 2012 · Sole Owner
+
+Phone on file: (818) 395-4862
 
   * ### [Shades of Blue Swimming Pools Inc](https://capoolbuilders.com/company/california/north-hollywood/shades-of-blue-swimming-pools-inc-north-hollywood/)Active
 
 License #1115793 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (747) 999-0066
+
   * ### [Tab Pool Service](https://capoolbuilders.com/company/california/north-hollywood/tab-pool-service-north-hollywood/)Active
 
 License #979678 · C-53 · licensed since 2012 · Sole Owner
 
+Phone on file: (661) 313-2407
+
   * ### [Watershape Development Inc](https://capoolbuilders.com/company/california/north-hollywood/watershape-development-inc-north-hollywood/)Active
 
 License #1080556 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (818) 850-8993
 
 
 

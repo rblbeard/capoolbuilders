@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool, D-06 Concrete Related Services, D-12 Synthetic Products, D-24 Metal Products  
-First licensed| December 16, 2013 (12 years)  
+First licensed| December 16, 2013 (13 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

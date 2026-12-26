@@ -18,37 +18,59 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1000570 · B, C-8, C-27, C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (925) 895-0281
+
   * ### [Cal - West Pool Inc](https://capoolbuilders.com/company/california/stockton/cal-west-pool-inc-stockton/)Active
 
 License #1052913 · C-53 · licensed since 2019 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, offers financing.
+
+[calwestpool.com](https://calwestpool.com/?UTM_source=GMB_listing&UTM_medium=organic) · Phone on file: (209) 465-3139
 
   * ### [Cecil Gunite](https://capoolbuilders.com/company/california/stockton/cecil-gunite-stockton/)Active
 
 License #403451 · C-8, C-53, D-06 · licensed since 1981 · Limited Liability
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[cecilgunite.com](http://www.cecilgunite.com/) · Phone on file: (209) 462-2832
+
   * ### [Dad's Pool and Landscaping Inc](https://capoolbuilders.com/company/california/stockton/dad-s-pool-and-landscaping-inc-stockton/)Active
 
 License #1139980 · C-27, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (209) 688-8593
 
   * ### [Jensens Pool and Spa Service](https://capoolbuilders.com/company/california/stockton/jensens-pool-and-spa-service-stockton/)Active
 
 License #900767 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (209) 477-1372
+
   * ### [Plumbing Solutions By Wight Excavating & Construction](https://capoolbuilders.com/company/california/stockton/plumbing-solutions-by-wight-excavating-construction-stockton/)Active
 
 License #1081730 · A, B, C-8, C-27, C-29, C-36, C-47, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (209) 993-7825
 
   * ### [Prestige Pools & Spas](https://capoolbuilders.com/company/california/stockton/prestige-pools-spas-stockton/)Active
 
 License #1157669 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (209) 986-4702
+
   * ### [Spring Creek Pool & Spa Inc](https://capoolbuilders.com/company/california/stockton/spring-creek-pool-spa-inc-stockton/)Active
 
 License #946123 · C-53 · licensed since 2010 · Corporation
 
+Phone on file: (209) 599-5502
+
   * ### [Yardscape Construction Inc](https://capoolbuilders.com/company/california/stockton/yardscape-construction-inc-stockton/)Active
 
 License #988557 · C-27, C-53 · licensed since 2013 · Corporation
+
+Phone on file: (209) 992-0918
 
 
 

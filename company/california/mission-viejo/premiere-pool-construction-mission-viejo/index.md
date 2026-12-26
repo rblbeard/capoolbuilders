@@ -19,7 +19,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 12, 2018 (7 years)  
+First licensed| December 12, 2018 (8 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #915102 · C-53 · licensed since 2008 · Corporation
 
+Phone on file: (916) 782-7959
+
   * ### [Creative Pools](https://capoolbuilders.com/company/california/granite-bay/creative-pools-granite-bay/)Active
 
 License #822693 · C-53 · licensed since 2003 · Corporation
+
+Phone on file: (916) 781-9790
 
   * ### [New Vision Pool & Spa](https://capoolbuilders.com/company/california/granite-bay/new-vision-pool-spa-granite-bay/)Active
 
 License #748974 · C-53, D-35 · licensed since 1998 · Sole Owner
 
+Phone on file: (916) 223-0421
+
   * ### [Synergy Pools Inc](https://capoolbuilders.com/company/california/granite-bay/synergy-pools-inc-granite-bay/)Active
 
 License #1131871 · C-53 · licensed since 2025 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+
+[synergy-pools.com](https://www.synergy-pools.com/) · Phone on file: (530) 350-9024
+
   * ### [U-build-it](https://capoolbuilders.com/company/california/granite-bay/u-build-it-granite-bay/)Active
 
 License #426577 · B, C-53 · licensed since 1982 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, mentions a warranty.
+
+[ubuilditswimmingpools.com](http://ubuilditswimmingpools.com/) · Phone on file: (916) 789-1376
 
 
 

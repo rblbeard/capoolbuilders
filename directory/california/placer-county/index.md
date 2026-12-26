@@ -38,6 +38,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #846026 · C-13, C-27, C-53 · licensed since 2004 · Corporation
 
+Phone on file: (530) 878-2399
+
 
 
 
@@ -46,6 +48,10 @@ License #846026 · C-13, C-27, C-53 · licensed since 2004 · Corporation
   * ### [California Trademark Pools](https://capoolbuilders.com/company/california/lincoln/california-trademark-pools-lincoln/)Active
 
 License #636145 · B, C-53 · licensed since 1992 · Corporation
+
+Its website mentions: builds new pools, offers financing.
+
+[trademarkpools.com](http://www.trademarkpools.com/) · Phone on file: (916) 479-3091
 
 
 
@@ -56,6 +62,10 @@ License #636145 · B, C-53 · licensed since 1992 · Corporation
 
 License #558555 · B, C-29, C-53 · licensed since 1989 · Corporation
 
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[sundance-pools.com](http://www.sundance-pools.com/) · Phone on file: (916) 882-1303
+
 
 
 
@@ -65,9 +75,15 @@ License #558555 · B, C-29, C-53 · licensed since 1989 · Corporation
 
 License #702985 · C-53 · licensed since 1995 · Corporation
 
+Phone on file: (916) 797-3000
+
   * ### [Sun Fare Pools Inc](https://capoolbuilders.com/company/california/newcastle/sun-fare-pools-inc-newcastle/)Active
 
 License #633803 · C-53, D-35 · licensed since 1991 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, offers financing.
+
+[sunfarepools.com](http://www.sunfarepools.com/) · Phone on file: (916) 344-1084
 
 
 
@@ -78,9 +94,17 @@ License #633803 · C-53, D-35 · licensed since 1991 · Corporation
 
 License #585004 · C-53 · licensed since 1990 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[jimchandlerpools.com](https://jimchandlerpools.com/) · Phone on file: (916) 624-5296
+
   * ### [Nor - Cal Pool Productions Inc](https://capoolbuilders.com/company/california/penryn/nor-cal-pool-productions-inc-penryn/)Active
 
 License #871876 · B, C-53 · licensed since 2006 · Corporation
+
+Its website mentions: builds new pools, water and fire features.
+
+[norcalpoolproductions.com](https://www.norcalpoolproductions.com/) · Phone on file: (916) 812-5353
 
 
 

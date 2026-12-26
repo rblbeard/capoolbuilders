@@ -18,27 +18,43 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #927262 · C-35, C-53 · licensed since 2009 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+
+[americanpoolplastering.com](https://americanpoolplastering.com/) · Phone on file: (818) 361-6700
+
   * ### [Blue Haven Designs Pool and Landscape](https://capoolbuilders.com/company/california/san-fernando/blue-haven-designs-pool-and-landscape-san-fernando/)Active
 
 License #1036991 · C-27, C-53, D-35 · licensed since 2018 · Corporation
+
+Phone on file: (747) 999-7571
 
   * ### [DLS Pools Inc](https://capoolbuilders.com/company/california/san-fernando/dls-pools-inc-san-fernando/)Active
 
 License #1122016 · A, B, C-8, C-36, C-53 · licensed since 2024 · Corporation
 
+Phone on file: (805) 750-7081
+
   * ### [Inspiration Pool Plastering, Inc](https://capoolbuilders.com/company/california/san-fernando/inspiration-pool-plastering-inc-san-fernando/)Active
 
 License #993791 · C-8, C-53 · licensed since 2014 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty.
+
+[inspirationpoolplastering.com](https://inspirationpoolplastering.com/) · Phone on file: (818) 447-5769
+
   * ### [Legaspi Chris](https://capoolbuilders.com/company/california/san-fernando/legaspi-chris-san-fernando/)Suspended
 
 License #1058355 · C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (818) 233-1112
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Pools and Spas Unlimited](https://capoolbuilders.com/company/california/san-fernando/pools-and-spas-unlimited-san-fernando/)Active
 
 License #1104544 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (818) 434-8051
 
 
 

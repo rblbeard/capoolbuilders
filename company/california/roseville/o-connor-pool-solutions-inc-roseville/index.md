@@ -21,7 +21,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 14, 2020 (5 years)  
+First licensed| December 14, 2020 (6 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through April 2, 2027  

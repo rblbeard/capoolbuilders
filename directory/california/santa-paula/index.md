@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #795363 · C-53, D-35 · licensed since 2001 · Corporation
 
+Phone on file: (805) 746-4700
+
   * ### [Blair's Pools and Spas](https://capoolbuilders.com/company/california/santa-paula/blair-s-pools-and-spas-santa-paula/)Active
 
 License #541420 · C-53, D-35 · licensed since 1988 · Sole Owner
+
+Phone on file: (805) 746-4700
 
   * ### [Creative Pools & Design LLC](https://capoolbuilders.com/company/california/santa-paula/creative-pools-design-llc-santa-paula/)Active
 
 License #1120724 · B, C-53 · licensed since 2024 · Limited Liability
 
+[custompools.design](https://custompools.design/contact/) · Phone on file: (805) 479-7405
+
   * ### [N M Construction](https://capoolbuilders.com/company/california/santa-paula/n-m-construction-santa-paula/)Active
 
 License #944761 · B, C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (805) 479-7405
 
 
 

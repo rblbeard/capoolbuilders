@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 14, 2013 (12 years)  
+First licensed| December 14, 2013 (13 years)  
 License expires| July 31, 2027  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pacific Compensation Insurance Company, through February 1, 2027  

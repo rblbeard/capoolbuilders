@@ -19,7 +19,7 @@ CSLB record: a disciplinary bond was on this license from August 31, 2020 to Oct
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 17, 2014 (11 years)  
+First licensed| December 17, 2014 (12 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through June 5, 2027  

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/chino-hills/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Chino Hills (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Chino Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Chino Hills at a glance.** 2 of 5 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 19 years; 3 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,37 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #584403 · B, C-53 · licensed since 1990 · Sole Owner
 
+Phone on file: (909) 223-0477
+
   * ### [Ca-buenfil Landscape Planning](https://capoolbuilders.com/company/california/chino-hills/ca-buenfil-landscape-planning-chino-hills/)Active
 
 License #1085364 · C-27, C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (909) 516-4898
 
   * ### [Coolwater Pool and Landscape](https://capoolbuilders.com/company/california/chino-hills/coolwater-pool-and-landscape-chino-hills/)Active
 
 License #756473 · C-27, C-53 · licensed since 1998 · Corporation
 
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[coolwaterps.com](https://coolwaterps.com/) · Phone on file: (714) 709-9559
+
   * ### [GRG Pool & Spa Inc](https://capoolbuilders.com/company/california/chino-hills/grg-pool-spa-inc-chino-hills/)Active
 
 License #893096 · C-53 · licensed since 2007 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+
+[grgpoolandspa.com](http://www.grgpoolandspa.com/) · Phone on file: (909) 606-6042
+
   * ### [Refresh Pools and Spas](https://capoolbuilders.com/company/california/chino-hills/refresh-pools-and-spas-chino-hills/)Active
 
 License #1049418 · C-53 · licensed since 2019 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[refreshpoolsandspas.com](https://refreshpoolsandspas.com/) · Phone on file: (909) 499-8901
 
 CSLB record: a disciplinary bond is on this license since November 29, 2025 (CSLB case #2022000147). CSLB requires a disciplinary bond when it issues, reinstates or continues a license after disciplinary action involving the license or a person on it. This is a fact from the state record, not a judgment of the builder's current work. Ask the builder about it, and look up the case on the CSLB license page.
 

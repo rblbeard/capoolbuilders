@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1095957 · B, C-45, C-53 · licensed since 2022 · Sole Owner
 
+Its website mentions: remodels and replastering.
+
+[almondgrovehomes.com](https://almondgrovehomes.com/contact-us) · Phone on file: (559) 474-9901
+
   * ### [Big Matt 'S Pool Service & Repair Inc](https://capoolbuilders.com/company/california/madera/big-matt-s-pool-service-repair-inc-madera/)Active
 
 License #937318 · C-53 · licensed since 2009 · Corporation
+
+Phone on file: (559) 416-6252
 
   * ### [Moonlight Luxury Pools and Spa Inc](https://capoolbuilders.com/company/california/madera/moonlight-luxury-pools-and-spa-inc-madera/)Active
 
 License #1110512 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (559) 720-5224
+
   * ### [Pools By Ricketts](https://capoolbuilders.com/company/california/madera/pools-by-ricketts-madera/)Active
 
 License #445664 · C-53 · licensed since 1983 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, offers financing.
+
+[poolsbyricketts.com](https://poolsbyricketts.com/) · Phone on file: (559) 673-2249
 
   * ### [Premier Landscape Construction Inc](https://capoolbuilders.com/company/california/madera/premier-landscape-construction-inc-madera/)Active
 
 License #895671 · C-27, C-53 · licensed since 2007 · Corporation
 
+Phone on file: (559) 301-5400
+
   * ### [Wristen Construction Services Inc](https://capoolbuilders.com/company/california/madera/wristen-construction-services-inc-madera/)Active
 
 License #1063849 · B, C-53 · licensed since 2020 · Corporation
+
+Phone on file: (559) 283-3370
 
 
 

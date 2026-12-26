@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/redding/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Redding (Shasta County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Redding at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Redding at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 9 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention gunite or shotcrete pools, 1 mention fiberglass pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1048854 · C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (530) 917-7756
+
   * ### [Aloha Design Pools of Redding](https://capoolbuilders.com/company/california/redding/aloha-design-pools-of-redding-redding/)Active
 
 License #1092822 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (530) 410-3988
+
   * ### [Andrews Pools](https://capoolbuilders.com/company/california/redding/andrews-pools-redding/)Suspended
 
 License #1013418 · C-53 · licensed since 2016 · Corporation
+
+Phone on file: (530) 526-1484
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -32,37 +38,65 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1006520 · C-27, C-53 · licensed since 2015 · Corporation
 
+Phone on file: (530) 222-7226
+
   * ### [Blue Diamond Pools Inc](https://capoolbuilders.com/company/california/redding/blue-diamond-pools-inc-redding/)Active
 
 License #493869 · C-53 · licensed since 1986 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, mentions a warranty.
+
+[blue-diamond-pools-inc.com](https://blue-diamond-pools-inc.com/) · Phone on file: (530) 242-6217
 
   * ### [Guiton's Pool Center Inc](https://capoolbuilders.com/company/california/redding/guiton-s-pool-center-inc-redding/)Active
 
 License #231577 · C-8, C-53 · licensed since 1965 · Corporation
 
+Phone on file: (530) 221-6656
+
   * ### [Norcal Pools and Construction](https://capoolbuilders.com/company/california/redding/norcal-pools-and-construction-redding/)Active
 
 License #864423 · B, C-53 · licensed since 2005 · Corporation
+
+Phone on file: (530) 604-7724
 
   * ### [Northwest Pools & Pool Plastering Inc](https://capoolbuilders.com/company/california/redding/northwest-pools-pool-plastering-inc-redding/)Active
 
 License #929683 · C-53 · licensed since 2009 · Corporation
 
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features.
+
+[northwestpoolplastering.com](http://www.northwestpoolplastering.com/) · Phone on file: (530) 246-1494
+
   * ### [Perfect Pool & Spa Inc](https://capoolbuilders.com/company/california/redding/perfect-pool-spa-inc-redding/)Active
 
 License #863117 · C-53, D-35 · licensed since 2005 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[perfectpool-spa.com](https://perfectpool-spa.com/) · Phone on file: (530) 515-1285
 
   * ### [Silverado Restoration Company Inc](https://capoolbuilders.com/company/california/redding/silverado-restoration-company-inc-redding/)Active
 
 License #629279 · B, C-53 · licensed since 1991 · Corporation
 
+Phone on file: (530) 515-0565
+
   * ### [Tony's Shotcrete Inc](https://capoolbuilders.com/company/california/redding/tony-s-shotcrete-inc-redding/)Active
 
 License #1040693 · C-53, D-06 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, commercial pool work.
+
+[tonysshotcretepools.com](https://www.tonysshotcretepools.com/) · Phone on file: (916) 406-4050
+
   * ### [Viking Pools of Redding](https://capoolbuilders.com/company/california/redding/viking-pools-of-redding-redding/)Active
 
 License #401356 · C-53 · licensed since 1981 · Corporation
+
+Its website mentions: fiberglass pools, water and fire features, offers financing, mentions a warranty.
+
+[vikingpoolsofredding.com](https://www.vikingpoolsofredding.com/) · Phone on file: (530) 244-0191
 
 
 

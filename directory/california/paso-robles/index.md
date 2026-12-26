@@ -18,33 +18,53 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1080234 · C-53 · licensed since 2021 · Sole Owner
 
+Phone on file: (805) 674-6430
+
   * ### [Barefoot Enterprises Inc](https://capoolbuilders.com/company/california/paso-robles/barefoot-enterprises-inc-paso-robles/)Active
 
 License #568901 · A, C-8, C-27, C-53 · licensed since 1989 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features.
+
+[barefootpoolscentralcoast.com](https://barefootpoolscentralcoast.com/) · Phone on file: (805) 462-2485
 
   * ### [Bravo Construction](https://capoolbuilders.com/company/california/paso-robles/bravo-construction-paso-robles/)Active
 
 License #809043 · A, C-53 · licensed since 2002 · Sole Owner
 
+Phone on file: (805) 226-7545
+
   * ### [Coastline Pool Pros](https://capoolbuilders.com/company/california/paso-robles/coastline-pool-pros-paso-robles/)Active
 
 License #700555 · C-53 · licensed since 1994 · Sole Owner
+
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[coastlinepoolpros.com](http://coastlinepoolpros.com/) · Phone on file: (805) 239-8230
 
   * ### [Elite Pools](https://capoolbuilders.com/company/california/paso-robles/elite-pools-paso-robles/)Active
 
 License #1137437 · C-8, C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (805) 975-4422
+
   * ### [Innovative Coatings Central Coast Inc](https://capoolbuilders.com/company/california/paso-robles/innovative-coatings-central-coast-inc-paso-robles/)Active
 
 License #1083978 · A, C-8, C-27, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (805) 462-2485
 
   * ### [Professional Design & Construction](https://capoolbuilders.com/company/california/paso-robles/professional-design-construction-paso-robles/)Active
 
 License #627821 · B, C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (805) 674-4002
+
   * ### [Woodrum Construction Inc](https://capoolbuilders.com/company/california/paso-robles/woodrum-construction-inc-paso-robles/)Active
 
 License #1114466 · B, C-53 · licensed since 2023 · Corporation
+
+Phone on file: (805) 610-7990
 
 
 

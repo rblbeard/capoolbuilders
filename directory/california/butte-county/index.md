@@ -34,6 +34,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #901047 · B, C-53 · licensed since 2007 · Corporation
 
+Phone on file: (530) 864-5427
+
 
 
 
@@ -42,6 +44,8 @@ License #901047 · B, C-53 · licensed since 2007 · Corporation
   * ### [Reinert Pools](https://capoolbuilders.com/company/california/oroville/reinert-pools-oroville/)Active
 
 License #1092816 · C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (530) 927-9178
 
 
 

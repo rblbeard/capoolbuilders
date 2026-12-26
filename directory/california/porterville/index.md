@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #887148 · C-8, C-53 · licensed since 2006 · Corporation
 
+Its website mentions: offers financing.
+
+[blackdiamondpoolsandconcrete.com](http://www.blackdiamondpoolsandconcrete.com/) · Phone on file: (559) 789-7970
+
   * ### [Ellis Harold E JR](https://capoolbuilders.com/company/california/porterville/ellis-harold-e-jr-porterville/)Active
 
 License #333041 · A, Asbestos, B, C-53, Hazardous · licensed since 1977 · Sole Owner
+
+Phone on file: (559) 784-1612
 
   * ### [General Pool and Concrete Works](https://capoolbuilders.com/company/california/porterville/general-pool-and-concrete-works-porterville/)Active
 
 License #906886 · C-8, C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (559) 361-3008
+
   * ### [Purpose Pools](https://capoolbuilders.com/company/california/porterville/purpose-pools-porterville/)Active
 
 License #1129336 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (559) 594-7287
+
   * ### [White Eagle Concrete](https://capoolbuilders.com/company/california/porterville/white-eagle-concrete-porterville/)Active
 
 License #734147 · A, B, C-8, C-53 · licensed since 1997 · Sole Owner
+
+Phone on file: (559) 333-3815
 
 
 

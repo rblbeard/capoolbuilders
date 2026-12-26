@@ -49,6 +49,10 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #499370 · C-27, C-53 · licensed since 1986 · Sole Owner
 
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[bellevuelandscapingpoolsandspas.com](https://www.bellevuelandscapingpoolsandspas.com/) · Phone on file: (760) 345-0122
+
 
 
 
@@ -57,6 +61,8 @@ License #499370 · C-27, C-53 · licensed since 1986 · Sole Owner
   * ### [Rick Pools](https://capoolbuilders.com/company/california/adelanto/rick-pools-adelanto/)Active
 
 License #1105867 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (760) 927-0163
 
 
 
@@ -67,9 +73,15 @@ License #1105867 · C-53 · licensed since 2023 · Sole Owner
 
 License #775851 · C-27, C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (909) 481-9177
+
   * ### [Moore Leaks Swimming Pool Services](https://capoolbuilders.com/company/california/alta-loma/moore-leaks-swimming-pool-services-alta-loma/)Active
 
 License #1093119 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: repairs and equipment, offers financing.
+
+[mooreleaks.com](http://www.mooreleaks.com/) · Phone on file: (951) 255-2778
 
 
 
@@ -80,9 +92,13 @@ License #1093119 · C-53 · licensed since 2022 · Corporation
 
 License #1123307 · C-27, C-53 · licensed since 2024 · Corporation
 
+Phone on file: (909) 459-9757
+
   * ### [J B Pool Plastering Corp](https://capoolbuilders.com/company/california/bloomington/j-b-pool-plastering-corp-bloomington/)Active
 
 License #1062298 · C-53 · licensed since 2020 · Corporation
+
+Phone on file: (909) 961-2325
 
 
 
@@ -93,6 +109,8 @@ License #1062298 · C-53 · licensed since 2020 · Corporation
 
 License #402699 · C-10, C-53 · licensed since 1981 · Sole Owner
 
+Phone on file: (909) 554-0288
+
 
 
 
@@ -102,9 +120,15 @@ License #402699 · C-10, C-53 · licensed since 1981 · Sole Owner
 
 License #1161992 · C-53 · licensed since 2026 · Limited Liability
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[cncpoolco.com](https://www.cncpoolco.com/) · Phone on file: (951) 283-7983
+
   * ### [Cowles Chris Masonry](https://capoolbuilders.com/company/california/grand-terrace/cowles-chris-masonry-grand-terrace/)Active
 
 License #932227 · C-29, C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (951) 283-7983
 
 
 
@@ -115,11 +139,17 @@ License #932227 · C-29, C-53 · licensed since 2009 · Sole Owner
 
 License #425442 · A, C-27, C-53 · licensed since 1982 · Corporation
 
+Phone on file: (760) 245-1257
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [JR Pools & Spas](https://capoolbuilders.com/company/california/helendale/jr-pools-spas-helendale/)Active
 
 License #1089052 · C-53 · licensed since 2022 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[jrqualitypools.com](http://www.jrqualitypools.com/) · Phone on file: (951) 250-2462
 
 
 
@@ -130,6 +160,8 @@ License #1089052 · C-53 · licensed since 2022 · Sole Owner
 
 License #521779 · C-53 · licensed since 1987 · Sole Owner
 
+Phone on file: (909) 337-8511
+
 
 
 
@@ -138,6 +170,8 @@ License #521779 · C-53 · licensed since 1987 · Sole Owner
   * ### [Walters Larry Pool Service Inc](https://capoolbuilders.com/company/california/loma-linda/walters-larry-pool-service-inc-loma-linda/)Active
 
 License #928517 · C-53, D-35 · licensed since 2009 · Corporation
+
+Phone on file: (909) 636-2311
 
 
 
@@ -148,9 +182,15 @@ License #928517 · C-53, D-35 · licensed since 2009 · Corporation
 
 License #790893 · C-53, D03 · licensed since 2001 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[newadvantagepool.com](http://www.newadvantagepool.com/) · Phone on file: (909) 355-7665
+
   * ### [Pacific Pool Builders Inc](https://capoolbuilders.com/company/california/mentone/pacific-pool-builders-inc-mentone/)Active
 
 License #838048 · B, C-53, D-35 · licensed since 2004 · Corporation
+
+Phone on file: (909) 792-7665
 
 
 
@@ -161,6 +201,8 @@ License #838048 · B, C-53, D-35 · licensed since 2004 · Corporation
 
 License #1051617 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (909) 205-2592
+
 
 
 
@@ -170,9 +212,15 @@ License #1051617 · C-53 · licensed since 2019 · Corporation
 
 License #1058427 · C-53 · licensed since 2019 · Sole Owner
 
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[oasispoolshd.com](http://oasispoolshd.com/) · Phone on file: (760) 792-1568
+
   * ### [Oasis Custom Pools](https://capoolbuilders.com/company/california/phelan/oasis-custom-pools-phelan/)Active
 
 License #904273 · C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (760) 792-4752
 
 
 

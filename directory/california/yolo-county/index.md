@@ -34,9 +34,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #974691 · B, C-35, C-53 · licensed since 2012 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[chamberspools.com](http://chamberspools.com/) · Phone on file: (707) 451-9231
+
   * ### [Golden Gate Pool Construction Inc](https://capoolbuilders.com/company/california/winters/golden-gate-pool-construction-inc-winters/)Active
 
 License #1160019 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (707) 317-8295
 
 
 
@@ -47,9 +53,13 @@ License #1160019 · C-53 · licensed since 2026 · Corporation
 
 License #1160923 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (530) 908-5431
+
   * ### [Cricket Pools](https://capoolbuilders.com/company/california/woodland/cricket-pools-woodland/)Active
 
 License #391363 · C-27, C-53 · licensed since 1980 · Corporation
+
+Phone on file: (530) 681-7572
 
 
 

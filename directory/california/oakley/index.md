@@ -18,17 +18,25 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #912576 · C-53 · licensed since 2008 · Sole Owner
 
+Phone on file: (510) 552-5486
+
   * ### [Mex-stone Landscape](https://capoolbuilders.com/company/california/oakley/mex-stone-landscape-oakley/)Active
 
 License #1079295 · C-27, C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (925) 754-9180
 
   * ### [Peace of Mind Pool & Spa](https://capoolbuilders.com/company/california/oakley/peace-of-mind-pool-spa-oakley/)Active
 
 License #1080802 · C-53, D-35 · licensed since 2021 · Sole Owner
 
+Phone on file: (925) 826-6584
+
   * ### [Wet Creations Pools & Spas Inc](https://capoolbuilders.com/company/california/oakley/wet-creations-pools-spas-inc-oakley/)Active
 
 License #1122365 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (925) 566-4505
 
 
 

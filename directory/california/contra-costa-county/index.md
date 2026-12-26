@@ -42,6 +42,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #763222 · C-53 · licensed since 1999 · Corporation
 
+Phone on file: (925) 240-7665
+
 
 
 
@@ -50,6 +52,8 @@ License #763222 · C-53 · licensed since 1999 · Corporation
   * ### [California Aqua Pros Inc](https://capoolbuilders.com/company/california/discovery-bay/california-aqua-pros-inc-discovery-bay/)Active
 
 License #692180 · C-53, D-35 · licensed since 1994 · Corporation
+
+Phone on file: (925) 240-6262
 
 
 
@@ -60,6 +64,8 @@ License #692180 · C-53, D-35 · licensed since 1994 · Corporation
 
 License #966319 · C-27, C-53 · licensed since 2011 · Corporation
 
+Phone on file: (925) 382-2139
+
 
 
 
@@ -69,9 +75,15 @@ License #966319 · C-27, C-53 · licensed since 2011 · Corporation
 
 License #1149957 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (925) 207-8810
+
   * ### [Summit Landscape Inc](https://capoolbuilders.com/company/california/martinez/summit-landscape-inc-martinez/)Active
 
 License #1148130 · C-27, C-53 · licensed since 2025 · Corporation
+
+Its website mentions: mentions a warranty.
+
+[summitld.com](http://summitld.com/) · Phone on file: (925) 229-4779
 
 
 
@@ -82,6 +94,10 @@ License #1148130 · C-27, C-53 · licensed since 2025 · Corporation
 
 License #702845 · C-27, C-53 · licensed since 1995 · Corporation
 
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[gardenlightslandscape.com](http://gardenlightslandscape.com/) · Phone on file: (925) 254-4797
+
 
 
 
@@ -90,6 +106,10 @@ License #702845 · C-27, C-53 · licensed since 1995 · Corporation
   * ### [Hawkins Pools](https://capoolbuilders.com/company/california/pacheco/hawkins-pools-pacheco/)Active
 
 License #454213 · B, C-53, D-35 · licensed since 1984 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[hawkinspools.com](https://hawkinspools.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) · Phone on file: (925) 415-5243
 
 
 
@@ -100,9 +120,15 @@ License #454213 · B, C-53, D-35 · licensed since 1984 · Corporation
 
 License #1013752 · C-53 · licensed since 2016 · Corporation
 
+Phone on file: (925) 382-6042
+
   * ### [Tide Wave Pools Inc](https://capoolbuilders.com/company/california/pittsburg/tide-wave-pools-inc-pittsburg/)Suspended
 
 License #1132541 · C-53 · licensed since 2025 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[tidewavepools.com](https://www.tidewavepools.com/) · Phone on file: (510) 990-1808
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -115,6 +141,10 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1096971 · B, C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[elitepoolsbayarea.com](https://www.elitepoolsbayarea.com/) · Phone on file: (925) 446-1242
+
 
 
 
@@ -123,6 +153,8 @@ License #1096971 · B, C-53 · licensed since 2022 · Corporation
   * ### [Diaz Marin Pool Services](https://capoolbuilders.com/company/california/richmond/diaz-marin-pool-services-richmond/)Active
 
 License #1145465 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (510) 829-6808
 
 
 

@@ -18,41 +18,65 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1082237 · C-8, C-27, C-53, D56 · licensed since 2021 · Corporation
 
+Phone on file: (916) 577-0404
+
   * ### [Cosgrove Custom Pools Inc](https://capoolbuilders.com/company/california/loomis/cosgrove-custom-pools-inc-loomis/)Active
 
 License #1005123 · C-53 · licensed since 2015 · Corporation
+
+Phone on file: (530) 305-2608
 
   * ### [French Pool Excavation](https://capoolbuilders.com/company/california/loomis/french-pool-excavation-loomis/)Active
 
 License #1111908 · C-53 · licensed since 2023 · Limited Liability
 
+Phone on file: (530) 305-2608
+
   * ### [Golden Valley Development](https://capoolbuilders.com/company/california/loomis/golden-valley-development-loomis/)Active
 
 License #1030793 · A, B, C-27, C-53 · licensed since 2017 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[goldenvalleydevelopment.com](https://goldenvalleydevelopment.com/) · Phone on file: (916) 671-0802
 
   * ### [Granite Pools](https://capoolbuilders.com/company/california/loomis/granite-pools-loomis/)Active
 
 License #654656 · C-53 · licensed since 1992 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[granitepoolspa.com](https://granitepoolspa.com/) · Phone on file: (916) 539-2255
+
   * ### [J C Custom Pools Inc](https://capoolbuilders.com/company/california/loomis/j-c-custom-pools-inc-loomis/)Active
 
 License #1105230 · C-53 · licensed since 2023 · Corporation
+
+Phone on file: (916) 899-4212
 
   * ### [Nelson Pools](https://capoolbuilders.com/company/california/loomis/nelson-pools-loomis/)Active
 
 License #829591 · C-8, C-53 · licensed since 2003 · Corporation
 
+Phone on file: (916) 206-1689
+
   * ### [Outdoor Services Inc](https://capoolbuilders.com/company/california/loomis/outdoor-services-inc-loomis/)Active
 
 License #956414 · C-8, C-53 · licensed since 2011 · Corporation
+
+Phone on file: (916) 316-3211
 
   * ### [Red Leaf Developments Inc](https://capoolbuilders.com/company/california/loomis/red-leaf-developments-inc-loomis/)Active
 
 License #900817 · C-27, C-53 · licensed since 2007 · Corporation
 
+Phone on file: (916) 335-9015
+
   * ### [Sharpe Design Swimming Pools](https://capoolbuilders.com/company/california/loomis/sharpe-design-swimming-pools-loomis/)Active
 
 License #1031834 · C-8, C-53 · licensed since 2017 · Corporation
+
+Phone on file: (866) 766-5717
 
 
 

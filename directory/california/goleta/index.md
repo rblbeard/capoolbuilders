@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1093331 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (805) 729-0113
+
   * ### [Macaluso Pools Inc](https://capoolbuilders.com/company/california/goleta/macaluso-pools-inc-goleta/)Active
 
 License #592149 · C-53 · licensed since 1990 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[macalusopools.com](https://www.macalusopools.com/) · Phone on file: (805) 681-9559
 
   * ### [Pacific Pools Service Inc](https://capoolbuilders.com/company/california/goleta/pacific-pools-service-inc-goleta/)Active
 
 License #991069 · C-53 · licensed since 2014 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
+
+[pacificpools-sb.com](http://www.pacificpools-sb.com/) · Phone on file: (805) 968-2401
+
   * ### [Viso Carlos Alberto](https://capoolbuilders.com/company/california/goleta/viso-carlos-alberto-goleta/)Active
 
 License #1121419 · C-53, D-35 · licensed since 2024 · Sole Owner
+
+Phone on file: (805) 617-9926
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/apple-valley/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Apple Valley (San Bernardino County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Apple Valley at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 5 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Apple Valley at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 5 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #889618 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (760) 403-0340
+
   * ### [Conco Construction Engineer Design & Build Inc](https://capoolbuilders.com/company/california/apple-valley/conco-construction-engineer-design-build-inc-apple-valley/)Active
 
 License #945635 · A, B, C-8, C-53 · licensed since 2010 · Corporation
+
+Phone on file: (760) 247-8814
 
   * ### [Exterior Designs Custom Landscape LLC](https://capoolbuilders.com/company/california/apple-valley/exterior-designs-custom-landscape-llc-apple-valley/)Active
 
 License #886221 · A, C-8, C-27, C-53 · licensed since 2006 · Limited Liability
 
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[exteriordesignlandscape.com](https://www.exteriordesignlandscape.com/) · Phone on file: (760) 247-9100
+
   * ### [Henard Kerry L](https://capoolbuilders.com/company/california/apple-valley/henard-kerry-l-apple-valley/)Suspended
 
 License #311367 · C-10, C-46, C-53 · licensed since 1975 · Sole Owner
+
+Phone on file: (760) 900-9324
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -36,13 +46,23 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1163057 · C-53 · licensed since 2026 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment.
+
+[klinekustompools.com](https://klinekustompools.com/) · Phone on file: (909) 437-4458
+
   * ### [Landau Pool Construction](https://capoolbuilders.com/company/california/apple-valley/landau-pool-construction-apple-valley/)Active
 
 License #929875 · C-53 · licensed since 2009 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[landaupoolconstruction.com](http://landaupoolconstruction.com/) · Phone on file: (909) 367-6122
+
   * ### [Silver Rock Pools](https://capoolbuilders.com/company/california/apple-valley/silver-rock-pools-apple-valley/)Active
 
 License #1050016 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (760) 230-9644
 
 
 

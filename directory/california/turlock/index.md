@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/turlock/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Turlock (Stanislaus County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Turlock at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Turlock at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more, and 1 for less than two. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,49 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #766824 · C-27, C-53 · licensed since 1999 · Sole Owner
 
+Phone on file: (209) 324-5827
+
   * ### [Gallo Pools](https://capoolbuilders.com/company/california/turlock/gallo-pools-turlock/)Active
 
 License #1031261 · C-53 · licensed since 2017 · Sole Owner
+
+[www2.cslb.ca.gov](https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1031261) · Phone on file: (209) 534-6495
 
   * ### [Gutierrez Mark](https://capoolbuilders.com/company/california/turlock/gutierrez-mark-turlock/)Active
 
 License #865646 · B, C-8, C-20, C-36, C-42, C-53 · licensed since 2005 · Sole Owner
 
+Phone on file: (209) 345-0928
+
   * ### [Hartt's Pool Plastering Inc](https://capoolbuilders.com/company/california/turlock/hartt-s-pool-plastering-inc-turlock/)Active
 
 License #1091118 · B, C-53 · licensed since 2022 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment.
+
+[replaster.com](http://www.replaster.com/) · Phone on file: (209) 668-2550
 
   * ### [Norcal Pools Inc](https://capoolbuilders.com/company/california/turlock/norcal-pools-inc-turlock/)Active
 
 License #1134057 · C-53 · licensed since 2025 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[norcalpoolsinc.com](https://norcalpoolsinc.com/) · Phone on file: (209) 808-4947
+
   * ### [Pearson Pool Company Inc](https://capoolbuilders.com/company/california/turlock/pearson-pool-company-inc-turlock/)Active
 
 License #851706 · C-53 · licensed since 2004 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[pearsonpools.com](http://pearsonpools.com/) · Phone on file: (209) 632-6682
+
   * ### [Soar Building](https://capoolbuilders.com/company/california/turlock/soar-building-turlock/)Active
 
 License #1088134 · B, C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (209) 202-6564
 
 
 

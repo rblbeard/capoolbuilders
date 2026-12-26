@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1013513 · C-53 · licensed since 2016 · Sole Owner
 
+Phone on file: (916) 532-0276
+
   * ### [J M Swimming Pool Contractor Inc](https://capoolbuilders.com/company/california/antelope/j-m-swimming-pool-contractor-inc-antelope/)Active
 
 License #1051523 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (916) 532-0276
+
   * ### [Ponce Pool Plaster](https://capoolbuilders.com/company/california/antelope/ponce-pool-plaster-antelope/)Active
 
 License #1158135 · C-53 · licensed since 2026 · Sole Owner
+
+Phone on file: (916) 547-4993
 
 
 

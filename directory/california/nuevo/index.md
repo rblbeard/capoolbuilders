@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1105262 · C-27, C-53 · licensed since 2023 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[innopools.com](http://innopools.com/) · Phone on file: (951) 992-8405
+
   * ### [Lakeview Pools](https://capoolbuilders.com/company/california/nuevo/lakeview-pools-nuevo/)Active
 
 License #1126256 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (951) 483-1778
+
   * ### [Valdez Custom Pools](https://capoolbuilders.com/company/california/nuevo/valdez-custom-pools-nuevo/)Active
 
 License #1144562 · C-27, C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (951) 591-6697
 
 
 

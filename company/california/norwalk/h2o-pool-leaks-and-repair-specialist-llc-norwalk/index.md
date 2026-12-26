@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 28, 2016 (9 years)  
+First licensed| December 28, 2016 (10 years)  
 License expires| January 31, 2028  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, Siriuspoint America Insurance Company, through May 15, 2027  

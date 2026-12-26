@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/murrieta/
 
 16 contractors with a CSLB C-53 Swimming Pool license list a business address in Murrieta (Riverside County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Murrieta at a glance.** 6 of 16 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more, and 2 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Murrieta at a glance.** 6 of 16 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more, and 2 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 3 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,43 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #758136 · C-53, D-35 · licensed since 1999 · Corporation
 
+Phone on file: (951) 677-1224
+
   * ### [CP Pools LLC](https://capoolbuilders.com/company/california/murrieta/cp-pools-llc-murrieta/)Active
 
 License #1132524 · C-53 · licensed since 2025 · Limited Liability
+
+Phone on file: (760) 696-7915
 
   * ### [Cabo Pools](https://capoolbuilders.com/company/california/murrieta/cabo-pools-murrieta/)Active
 
 License #796813 · C-53 · licensed since 2001 · Sole Owner
 
+Phone on file: (951) 453-0791
+
   * ### [Cal - West Pools and Spas Inc](https://capoolbuilders.com/company/california/murrieta/cal-west-pools-and-spas-inc-murrieta/)Active
 
 License #688893 · C-53, D-34, D-35 · licensed since 1994 · Corporation
+
+Phone on file: (951) 698-5040
 
   * ### [Creating Ideas Construction & Landscape](https://capoolbuilders.com/company/california/murrieta/creating-ideas-construction-landscape-murrieta/)Active
 
 License #907637 · B, C-27, C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (714) 864-7696
+
   * ### [Endless Summer Pools and Design](https://capoolbuilders.com/company/california/murrieta/endless-summer-pools-and-design-murrieta/)Active
 
 License #1065084 · C-53 · licensed since 2020 · Sole Owner
 
+Phone on file: (951) 764-9522
+
   * ### [Fuston Ricky Joe](https://capoolbuilders.com/company/california/murrieta/fuston-ricky-joe-murrieta/)Suspended
 
 License #996991 · C-53 · licensed since 2014 · Sole Owner
+
+Phone on file: (909) 732-8696
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -48,37 +62,63 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1067431 · C-53, D-06 · licensed since 2020 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[huskypools.com](https://www.huskypools.com/) · Phone on file: (951) 348-7710
+
   * ### [Infinium Pools](https://capoolbuilders.com/company/california/murrieta/infinium-pools-murrieta/)Active
 
 License #1069803 · C-53 · licensed since 2020 · Sole Owner
+
+Phone on file: (951) 797-9476
 
   * ### [Lancon Plus](https://capoolbuilders.com/company/california/murrieta/lancon-plus-murrieta/)Active
 
 License #886118 · C-53 · licensed since 2006 · Sole Owner
 
+Phone on file: (760) 594-4638
+
   * ### [Murrieta Pool Company](https://capoolbuilders.com/company/california/murrieta/murrieta-pool-company-murrieta/)Active
 
 License #1102475 · C-10, C-53 · licensed since 2023 · Corporation
+
+Phone on file: (909) 957-0459
 
   * ### [Pacific West Rockscape Inc](https://capoolbuilders.com/company/california/murrieta/pacific-west-rockscape-inc-murrieta/)Active
 
 License #922239 · C-29, C-53 · licensed since 2008 · Corporation
 
+Phone on file: (619) 921-9535
+
   * ### [Phase 1 Pool Construction](https://capoolbuilders.com/company/california/murrieta/phase-1-pool-construction-murrieta/)Active
 
 License #1090802 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[phase1pc.com](https://www.phase1pc.com/) · Phone on file: (760) 450-6429
 
   * ### [Pro Bright Construction Inc](https://capoolbuilders.com/company/california/murrieta/pro-bright-construction-inc-murrieta/)Active
 
 License #976676 · B, C-36, C-53 · licensed since 2012 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, mentions a warranty.
+
+[probrightconstructioninc.com](https://www.probrightconstructioninc.com/) · Phone on file: (760) 812-9070
+
   * ### [Subic Bay LLC](https://capoolbuilders.com/company/california/murrieta/subic-bay-llc-murrieta/)Active
 
 License #1106539 · C-27, C-53 · licensed since 2023 · Limited Liability
 
+Phone on file: (951) 323-8417
+
   * ### [Webber Pool](https://capoolbuilders.com/company/california/murrieta/webber-pool-murrieta/)Active
 
 License #1148524 · C-53 · licensed since 2026 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[webberpool.com](https://webberpool.com/) · Phone on file: (951) 837-1466
 
 
 

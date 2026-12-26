@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/santa-ana/
 
 28 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Ana (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Ana at a glance.** 16 of 28 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 15 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Ana at a glance.** 16 of 28 carry workers' compensation insurance; the other 12 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 15 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 2 mention gunite or shotcrete pools, 4 mention remodels and replastering, 3 mention spas and hot tubs, 5 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,113 +18,185 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1065225 · C-27, C-53 · licensed since 2020 · Sole Owner
 
+Phone on file: (949) 370-4878
+
   * ### [Aqua-tek Pool Services](https://capoolbuilders.com/company/california/santa-ana/aqua-tek-pool-services-santa-ana/)Active
 
 License #937044 · C-53, D-06, D-35 · licensed since 2009 · Corporation
+
+Its website mentions: mentions a warranty, commercial pool work.
+
+[aquatekcommercialpools.com](https://www.aquatekcommercialpools.com/) · Phone on file: (714) 241-1315
 
   * ### [Aquatic Balance Inc](https://capoolbuilders.com/company/california/santa-ana/aquatic-balance-inc-santa-ana/)Active
 
 License #731136 · C-53, D-35 · licensed since 1997 · Corporation
 
+Its website mentions: builds new pools, repairs and equipment, commercial pool work.
+
+[aquaticbalance.com](https://aquaticbalance.com/) · Phone on file: (714) 435-9080
+
   * ### [Aro Pool Builders Innovations Inc](https://capoolbuilders.com/company/california/santa-ana/aro-pool-builders-innovations-inc-santa-ana/)Active
 
 License #1049164 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (714) 597-2792
 
   * ### [Central O C Pools Inc](https://capoolbuilders.com/company/california/santa-ana/central-o-c-pools-inc-santa-ana/)Active
 
 License #1029031 · C-53 · licensed since 2017 · Corporation
 
+Phone on file: (949) 939-5397
+
   * ### [City Pool and Spa Services](https://capoolbuilders.com/company/california/santa-ana/city-pool-and-spa-services-santa-ana/)Active
 
 License #1127904 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (714) 662-9279
 
   * ### [Coast Pool Inc](https://capoolbuilders.com/company/california/santa-ana/coast-pool-inc-santa-ana/)Active
 
 License #1116803 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (714) 340-6069
+
   * ### [Construction Service West](https://capoolbuilders.com/company/california/santa-ana/construction-service-west-santa-ana/)Active
 
 License #849439 · B, C-27, C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (714) 788-6642
 
   * ### [Custom Pro Concrete](https://capoolbuilders.com/company/california/santa-ana/custom-pro-concrete-santa-ana/)Active
 
 License #1043206 · C-8, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (714) 317-6883
+
   * ### [Hernandez Juan Jose](https://capoolbuilders.com/company/california/santa-ana/hernandez-juan-jose-santa-ana/)Active
 
 License #1081849 · C-53 · licensed since 2021 · Sole Owner
+
+Phone on file: (949) 400-9118
 
   * ### [Hydra Pools Inc](https://capoolbuilders.com/company/california/santa-ana/hydra-pools-inc-santa-ana/)Active
 
 License #991630 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (714) 271-9167
+
   * ### [J R Pools Inc](https://capoolbuilders.com/company/california/santa-ana/j-r-pools-inc-santa-ana/)Active
 
 License #1092123 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (949) 201-5888
 
   * ### [Josafat Pools](https://capoolbuilders.com/company/california/santa-ana/josafat-pools-santa-ana/)Active
 
 License #1026428 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (714) 623-8324
+
   * ### [King Neptune Landscaping](https://capoolbuilders.com/company/california/santa-ana/king-neptune-landscaping-santa-ana/)Active
 
 License #1010744 · C-27, C-53 · licensed since 2016 · Corporation
+
+Phone on file: (714) 200-8115
 
   * ### [Maman Yosef(joe)](https://capoolbuilders.com/company/california/santa-ana/maman-yosef-joe-santa-ana/)Active
 
 License #1067392 · C-53, D-35 · licensed since 2020 · Sole Owner
 
+Phone on file: (714) 227-2273
+
   * ### [Marios Pool Service](https://capoolbuilders.com/company/california/santa-ana/marios-pool-service-santa-ana/)Active
 
 License #958105 · C-53 · licensed since 2011 · Sole Owner
+
+Phone on file: (714) 656-5703
 
   * ### [Mata's Masonry](https://capoolbuilders.com/company/california/santa-ana/mata-s-masonry-santa-ana/)Active
 
 License #861880 · C-27, C-29, C-53 · licensed since 2005 · Corporation
 
+Phone on file: (657) 266-0822
+
   * ### [Monroy Mario Pool Service](https://capoolbuilders.com/company/california/santa-ana/monroy-mario-pool-service-santa-ana/)Active
 
 License #1072744 · C-53 · licensed since 2021 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[mariomonroypoolservice.com](https://www.mariomonroypoolservice.com/) · Phone on file: (714) 349-5423
 
   * ### [Orange County Custom Pools](https://capoolbuilders.com/company/california/santa-ana/orange-county-custom-pools-santa-ana/)Active
 
 License #997802 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (714) 290-0382
+
   * ### [Rio Pools and Spa LLC](https://capoolbuilders.com/company/california/santa-ana/rio-pools-and-spa-llc-santa-ana/)Active
 
 License #1087698 · C-53 · licensed since 2022 · Limited Liability
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[rio-pools.com](http://rio-pools.com/) · Phone on file: (714) 599-6636
 
   * ### [Schwarz Pools Inc](https://capoolbuilders.com/company/california/santa-ana/schwarz-pools-inc-santa-ana/)Active
 
 License #967325 · C-53 · licensed since 2011 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features.
+
+[schwarzpools.com](http://schwarzpools.com/) · Phone on file: (714) 241-7665
+
   * ### [Sean Murphey Construction, Inc.](https://capoolbuilders.com/company/california/santa-ana/sean-murphey-construction-inc-santa-ana/)Active
 
 License #699262 · B, C-53 · licensed since 1994 · Corporation
+
+Phone on file: (714) 469-1580
 
   * ### [Service First](https://capoolbuilders.com/company/california/santa-ana/service-first-santa-ana/)Active
 
 License #556812 · B, C-2, C-9, C-10, C-20, C-21, C-33, C-36, C-53, D-35 · licensed since 1989 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, commercial pool work.
+
+[service-1st.com](http://www.service-1st.com/) · Phone on file: (714) 573-2200
+
   * ### [Shoreline Construction Pools & Spas](https://capoolbuilders.com/company/california/santa-ana/shoreline-construction-pools-spas-santa-ana/)Active
 
 License #742331 · B, C-53 · licensed since 1997 · Sole Owner
+
+Phone on file: (949) 228-0995
 
   * ### [Tuliplandcare Corporation](https://capoolbuilders.com/company/california/santa-ana/tuliplandcare-corporation-santa-ana/)Active
 
 License #1021553 · C-27, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[tuliplandcare.com](https://www.tuliplandcare.com/) · Phone on file: (949) 929-0697
+
   * ### [Waterline Technologies Inc](https://capoolbuilders.com/company/california/santa-ana/waterline-technologies-inc-santa-ana/)Active
 
 License #263844 · C-53, D-35 · licensed since 1970 · Corporation
+
+Its website mentions: gunite or shotcrete pools, water and fire features, commercial pool work.
+
+[waterlinetechnologies.com](http://www.waterlinetechnologies.com/) · Phone on file: (714) 564-9100
 
   * ### [Waterstone Landscapes](https://capoolbuilders.com/company/california/santa-ana/waterstone-landscapes-santa-ana/)Active
 
 License #336269 · C-27, C-53 · licensed since 1977 · Sole Owner
 
+Phone on file: (714) 925-8696
+
   * ### [Whispering Winds Construction](https://capoolbuilders.com/company/california/santa-ana/whispering-winds-construction-santa-ana/)Active
 
 License #1120805 · B, C-53 · licensed since 2024 · Sole Owner
+
+Phone on file: (714) 975-0152
 
 
 

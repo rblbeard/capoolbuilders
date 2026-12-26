@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1019724 · C-27, C-53 · licensed since 2016 · Sole Owner
 
+Phone on file: (760) 793-7314
+
   * ### [Johnson's Pool Service](https://capoolbuilders.com/company/california/ridgecrest/johnson-s-pool-service-ridgecrest/)Suspended
 
 License #974100 · C-53 · licensed since 2012 · Sole Owner
+
+Phone on file: (760) 793-5882
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,13 +32,21 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #750827 · C-27, C-53 · licensed since 1998 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[oasispoolsridgecrest.com](https://oasispoolsridgecrest.com/) · Phone on file: (760) 446-1955
+
   * ### [Patterson Pools & Masonry Construction](https://capoolbuilders.com/company/california/ridgecrest/patterson-pools-masonry-construction-ridgecrest/)Active
 
 License #464594 · C-29, C-53 · licensed since 1984 · Sole Owner
 
+Phone on file: (760) 793-1113
+
   * ### [R M P Pools & Spas](https://capoolbuilders.com/company/california/ridgecrest/r-m-p-pools-spas-ridgecrest/)Active
 
 License #999405 · C-53, D-35 · licensed since 2014 · Sole Owner
+
+Phone on file: (760) 499-1977
 
 
 

@@ -18,21 +18,31 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1036464 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (760) 200-7126
+
   * ### [Desert Pool Renovation Inc](https://capoolbuilders.com/company/california/thousand-palms/desert-pool-renovation-inc-thousand-palms/)Active
 
 License #1159934 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (760) 880-0536
 
   * ### [Gdi Pools & Spa](https://capoolbuilders.com/company/california/thousand-palms/gdi-pools-spa-thousand-palms/)Active
 
 License #1069483 · C-53 · licensed since 2020 · Corporation
 
+Phone on file: (760) 449-3311
+
   * ### [Gilbert Pool Services](https://capoolbuilders.com/company/california/thousand-palms/gilbert-pool-services-thousand-palms/)Active
 
 License #786288 · C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (760) 413-1359
+
   * ### [Happy Home Products](https://capoolbuilders.com/company/california/thousand-palms/happy-home-products-thousand-palms/)Suspended
 
 License #859977 · B, C-2, C-8, C-53 · licensed since 2005 · Sole Owner
+
+Phone on file: (760) 835-8118
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,9 +50,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1063442 · B, C-8, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (760) 442-3737
+
   * ### [Palomar Pools](https://capoolbuilders.com/company/california/thousand-palms/palomar-pools-thousand-palms/)Active
 
 License #912619 · C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (760) 774-7624
 
 
 

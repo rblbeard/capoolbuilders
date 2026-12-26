@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 31, 1984 (41 years)  
+First licensed| December 31, 1984 (42 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Leasing Firm, Temp Agency, etc, A I U Insurance Company, through July 1, 2027  

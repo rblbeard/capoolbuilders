@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 23, 2021 (4 years)  
+First licensed| December 23, 2021 (5 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Valley Forge Insurance Company, through August 5, 2027  

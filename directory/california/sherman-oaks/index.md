@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/sherman-oaks/
 
 17 contractors with a CSLB C-53 Swimming Pool license list a business address in Sherman Oaks (Los Angeles County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Sherman Oaks at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 6 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Sherman Oaks at a glance.** 9 of 17 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 6 years; 6 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 1 mention gunite or shotcrete pools, 5 mention remodels and replastering, 3 mention spas and hot tubs, 2 mention offers financing, 4 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,57 +18,95 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #993464 · C-53 · licensed since 2014 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[agampoolandspa.wixsite.com](https://agampoolandspa.wixsite.com/website) · Phone on file: (818) 915-1919
+
   * ### [Bautista Gary J](https://capoolbuilders.com/company/california/sherman-oaks/bautista-gary-j-sherman-oaks/)Active
 
 License #729178 · C-53 · licensed since 1996 · Sole Owner
+
+Phone on file: (818) 599-8567
 
   * ### [CPR Pools](https://capoolbuilders.com/company/california/sherman-oaks/cpr-pools-sherman-oaks/)Active
 
 License #1098868 · C-53 · licensed since 2022 · Limited Liability
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+
+[cprpool.com](https://cprpool.com/) · Phone on file: (818) 792-5020
+
   * ### [Hef Pool Corp](https://capoolbuilders.com/company/california/sherman-oaks/hef-pool-corp-sherman-oaks/)Active
 
 License #1115746 · C-53, D-35 · licensed since 2024 · Corporation
+
+Phone on file: (818) 439-6234
 
   * ### [Itskovich Tibor](https://capoolbuilders.com/company/california/sherman-oaks/itskovich-tibor-sherman-oaks/)Active
 
 License #382175 · Asbestos, B, C-10, C-15, C-16, C-36, C-53 · licensed since 1979 · Sole Owner
 
+Phone on file: (818) 633-9861
+
   * ### [MPS Pools](https://capoolbuilders.com/company/california/sherman-oaks/mps-pools-sherman-oaks/)Active
 
 License #947884 · C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (805) 750-6453
 
   * ### [Mister Poolman](https://capoolbuilders.com/company/california/sherman-oaks/mister-poolman-sherman-oaks/)Active
 
 License #1050454 · C-35, C-53, D-35 · licensed since 2019 · Limited Liability
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
+
+[misterpoolman.com](https://www.misterpoolman.com/) · Phone on file: (818) 981-2674
+
   * ### [Modern Builder Inc](https://capoolbuilders.com/company/california/sherman-oaks/modern-builder-inc-sherman-oaks/)Active
 
 License #1127445 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (424) 331-1818
 
   * ### [Pool Masters Inc](https://capoolbuilders.com/company/california/sherman-oaks/pool-masters-inc-sherman-oaks/)Active
 
 License #1112793 · C-27, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (818) 643-5777
+
   * ### [Rostami Michael](https://capoolbuilders.com/company/california/sherman-oaks/rostami-michael-sherman-oaks/)Active
 
 License #843930 · B, C-12, C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (310) 999-3635
 
   * ### [Sequoia Pools and Masonry Inc](https://capoolbuilders.com/company/california/sherman-oaks/sequoia-pools-and-masonry-inc-sherman-oaks/)Active
 
 License #1088959 · C-29, C-53 · licensed since 2022 · Corporation
 
+Phone on file: (818) 665-6699
+
   * ### [Spectrum Pool Care](https://capoolbuilders.com/company/california/sherman-oaks/spectrum-pool-care-sherman-oaks/)Active
 
 License #873353 · C-53, D-35 · licensed since 2006 · Corporation
+
+Its website mentions: builds new pools, spas and hot tubs, repairs and equipment.
+
+[spectrumpoolcare.com](https://spectrumpoolcare.com/) · Phone on file: (818) 262-0434
 
   * ### [Supreme Pools La](https://capoolbuilders.com/company/california/sherman-oaks/supreme-pools-la-sherman-oaks/)Active
 
 License #1154336 · C-53 · licensed since 2026 · Corporation
 
+Its website mentions: repairs and equipment, commercial pool work.
+
+[supremepoolsla.com](http://supremepoolsla.com/) · Phone on file: (818) 920-6468
+
   * ### [Tidal Pools](https://capoolbuilders.com/company/california/sherman-oaks/tidal-pools-sherman-oaks/)Suspended
 
 License #1046519 · C-53 · licensed since 2018 · Sole Owner
+
+Phone on file: (818) 798-8415
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -76,13 +114,23 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1107961 · B, C-20, C-36, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (310) 720-6352
+
   * ### [Wild Oak Construction](https://capoolbuilders.com/company/california/sherman-oaks/wild-oak-construction-sherman-oaks/)Active
 
 License #1146494 · B, C-10, C-39, C-53 · licensed since 2025 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[wildoakconstruction.com](https://wildoakconstruction.com/) · Phone on file: (818) 755-5577
+
   * ### [Your Poolman](https://capoolbuilders.com/company/california/sherman-oaks/your-poolman-sherman-oaks/)Active
 
 License #1068077 · C-53, D-35 · licensed since 2020 · Sole Owner
+
+Its website mentions: remodels and replastering, repairs and equipment, commercial pool work.
+
+[ypmla.com](http://www.ypmla.com/) · Phone on file: (818) 818-7825
 
 
 

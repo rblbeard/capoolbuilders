@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #779840 · C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (650) 209-7072
+
   * ### [Aquatic Pool Restoration](https://capoolbuilders.com/company/california/los-altos/aquatic-pool-restoration-los-altos/)Active
 
 License #1003550 · C-53 · licensed since 2015 · Partnership
 
+Phone on file: (650) 714-0638
+
   * ### [Pro Pool Care](https://capoolbuilders.com/company/california/los-altos/pro-pool-care-los-altos/)Active
 
 License #817256 · C-53, D-35 · licensed since 2003 · Sole Owner
+
+Phone on file: (650) 714-0638
 
 
 

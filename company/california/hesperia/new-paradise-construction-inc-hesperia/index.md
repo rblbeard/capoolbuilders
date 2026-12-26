@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-8, C-53 Swimming Pool  
-First licensed| December 17, 2009 (16 years)  
+First licensed| December 17, 2009 (17 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Nationwide Mutual Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through June 18, 2027  

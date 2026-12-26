@@ -53,9 +53,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #703559 · C-53 · licensed since 1995 · Corporation
 
+Phone on file: (760) 436-9188
+
   * ### [Waterline Pools and Spas Inc](https://capoolbuilders.com/company/california/cardiff/waterline-pools-and-spas-inc-cardiff/)Active
 
 License #957380 · C-53 · licensed since 2011 · Corporation
+
+Phone on file: (760) 815-6733
 
 
 
@@ -66,9 +70,17 @@ License #957380 · C-53 · licensed since 2011 · Corporation
 
 License #446405 · B, C-53 · licensed since 1983 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[islandconstructioncorp.com](http://islandconstructioncorp.com/) · Phone on file: (619) 339-7627
+
   * ### [Landscape Artistry Incorporated](https://capoolbuilders.com/company/california/del-mar/landscape-artistry-incorporated-del-mar/)Active
 
 License #669156 · B, C-27, C-46, C-53 · licensed since 1993 · Corporation
+
+Its website mentions: builds new pools, water and fire features.
+
+[landscapeartistry.com](http://www.landscapeartistry.com/contact.php) · Phone on file: (858) 483-5030
 
 
 
@@ -79,6 +91,8 @@ License #669156 · B, C-27, C-46, C-53 · licensed since 1993 · Corporation
 
 License #794394 · C-53 · licensed since 2001 · Sole Owner
 
+Phone on file: (760) 458-5195
+
 
 
 
@@ -88,6 +102,8 @@ License #794394 · C-53 · licensed since 2001 · Sole Owner
 
 License #886752 · C-10, C-27, C-53, D-35 · licensed since 2006 · Corporation
 
+Phone on file: (858) 717-2815
+
 
 
 
@@ -96,6 +112,10 @@ License #886752 · C-10, C-27, C-53, D-35 · licensed since 2006 · Corporation
   * ### [S Squared Construction and Pool Contractor](https://capoolbuilders.com/company/california/spring-valley/s-squared-construction-and-pool-contractor-spring-valley/)Active
 
 License #890633 · B, C-8, C-53 · licensed since 2007 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[ssquaredsd.com](https://www.ssquaredsd.com/) · Phone on file: (619) 869-9657
 
 
 

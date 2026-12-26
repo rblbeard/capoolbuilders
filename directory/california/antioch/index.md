@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #827170 · C-27, C-53 · licensed since 2003 · Sole Owner
 
+Phone on file: (925) 250-5174
+
   * ### [Laguna Pool & Spa Inc](https://capoolbuilders.com/company/california/antioch/laguna-pool-spa-inc-antioch/)Active
 
 License #855315 · C-53 · licensed since 2005 · Corporation
 
+Phone on file: (925) 664-5251
+
   * ### [Larson Pools Inc](https://capoolbuilders.com/company/california/antioch/larson-pools-inc-antioch/)Active
 
 License #876038 · C-53 · licensed since 2006 · Corporation
+
+Phone on file: (925) 260-8422
 
 
 

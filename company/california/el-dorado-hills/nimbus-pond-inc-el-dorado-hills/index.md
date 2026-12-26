@@ -17,7 +17,7 @@ License suspended: a family support order. A suspended contractor may not contra
 Business type| Corporation  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 27, 2002 (23 years)  
+First licensed| December 27, 2002 (24 years)  
 License expires| April 30, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through September 15, 2027  

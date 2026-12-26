@@ -26,9 +26,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #829089 · B, C-53 · licensed since 2003 · Sole Owner
 
+Phone on file: (530) 209-5367
+
   * ### [Waddell Pools](https://capoolbuilders.com/company/california/red-bluff/waddell-pools-red-bluff/)Active
 
 License #719707 · C-53 · licensed since 1996 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features.
+
+[jwaddellpools.com](http://jwaddellpools.com/) · Phone on file: (530) 200-2483
 
 
 

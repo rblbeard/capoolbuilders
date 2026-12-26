@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/dana-point/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Dana Point (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Dana Point at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 31 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Dana Point at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 31 years; 6 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 1 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,47 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #893827 · C-27, C-53 · licensed since 2007 · Corporation
 
+[alteralandscape.com](http://alteralandscape.com/) · Phone on file: (949) 575-2685
+
   * ### [Aqua Scapes Pools & Spas Inc](https://capoolbuilders.com/company/california/dana-point/aqua-scapes-pools-spas-inc-dana-point/)Active
 
 License #754729 · C-53 · licensed since 1998 · Corporation
+
+Phone on file: (949) 295-4611
 
   * ### [Capistrano Pools](https://capoolbuilders.com/company/california/dana-point/capistrano-pools-dana-point/)Active
 
 License #712408 · C-10, C-53, D-35 · licensed since 1995 · Corporation
 
+Phone on file: (949) 533-1481
+
   * ### [International Waterscapes](https://capoolbuilders.com/company/california/dana-point/international-waterscapes-dana-point/)Active
 
 License #697675 · C-53 · licensed since 1994 · Sole Owner
+
+Its website mentions: water and fire features.
+
+[iwaterscapes.com](http://www.iwaterscapes.com/) · Phone on file: (949) 842-1202
 
   * ### [Linkpro Builders](https://capoolbuilders.com/company/california/dana-point/linkpro-builders-dana-point/)Active
 
 License #1108495 · B, C-15, C-53 · licensed since 2023 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[linkprobuilders.com](https://linkprobuilders.com/) · Phone on file: (949) 491-5688
+
   * ### [Summit Pool & Spa](https://capoolbuilders.com/company/california/dana-point/summit-pool-spa-dana-point/)Active
 
 License #694317 · C-53 · licensed since 1994 · Sole Owner
 
+Phone on file: (949) 493-2554
+
   * ### [Sunrise Home Improvements](https://capoolbuilders.com/company/california/dana-point/sunrise-home-improvements-dana-point/)Active
 
 License #540789 · B, C-10, C-27, C-36, C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (949) 661-6960
 
 
 

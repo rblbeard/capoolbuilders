@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool, D-35 Pool and Spa Maintenance  
-First licensed| December 19, 2019 (6 years)  
+First licensed| December 19, 2019 (7 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Merchants Bonding Company (mutual)  
 Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through May 5, 2027  

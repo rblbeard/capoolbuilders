@@ -26,9 +26,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #786813 · C-10, C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (530) 682-3472
+
   * ### [Western Pools Inc](https://capoolbuilders.com/company/california/marysville/western-pools-inc-marysville/)Active
 
 License #1010363 · C-53 · licensed since 2016 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[westernpoolsinc.com](http://westernpoolsinc.com/) · Phone on file: (530) 632-4895
 
 
 
@@ -38,6 +44,8 @@ License #1010363 · C-53 · licensed since 2016 · Corporation
   * ### [Black Bear Pool Construction](https://capoolbuilders.com/company/california/olivehurst/black-bear-pool-construction-olivehurst/)Active
 
 License #1115310 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (916) 694-2834
 
 
 

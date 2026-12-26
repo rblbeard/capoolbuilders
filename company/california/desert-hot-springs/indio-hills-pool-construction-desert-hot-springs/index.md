@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-27 Landscaping, C-29 Masonry, C-53 Swimming Pool  
-First licensed| December 31, 2002 (23 years)  
+First licensed| December 31, 2002 (24 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

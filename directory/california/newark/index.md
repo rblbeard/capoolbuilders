@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #573207 · B, C-53, D-35 · licensed since 1989 · Corporation
 
+Phone on file: (510) 793-5189
+
   * ### [Lopez Pools Inc](https://capoolbuilders.com/company/california/newark/lopez-pools-inc-newark/)Active
 
 License #982750 · C-53, D-35 · licensed since 2013 · Corporation
 
+Its website mentions: repairs and equipment.
+
+[lopezpoolinc.com](https://lopezpoolinc.com/) · Phone on file: (510) 314-1262
+
   * ### [Primo Pools](https://capoolbuilders.com/company/california/newark/primo-pools-newark/)Active
 
 License #871696 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (510) 377-1313
 
 
 

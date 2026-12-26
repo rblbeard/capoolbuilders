@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/norwalk/hernandez-pool-spa
 
 Pool contractor in Norwalk, Los Angeles County · CSLB license #854829 Active
 
-Contractor's bond is set to cancel December 17, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 17, 2026.
 
 ## License record
 

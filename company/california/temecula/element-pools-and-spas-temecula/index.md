@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 24, 2012 (13 years)  
+First licensed| December 24, 2012 (14 years)  
 License expires| May 31, 2027  
 Bond| $25,000 contractor's bond, Arch Insurance Company  
 Workers' comp| Leasing Firm, Temp Agency, etc, Indemnity Insurance Company of North America, through November 1, 2027  

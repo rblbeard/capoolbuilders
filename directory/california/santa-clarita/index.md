@@ -18,49 +18,75 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1043643 · C-53, D-35 · licensed since 2018 · Sole Owner
 
+Phone on file: (818) 599-9064
+
   * ### [Blue Ocean Pool Construction](https://capoolbuilders.com/company/california/santa-clarita/blue-ocean-pool-construction-santa-clarita/)Active
 
 License #1081285 · C-53, D-35 · licensed since 2021 · Corporation
+
+Phone on file: (661) 542-7000
 
   * ### [H2o Construction Inc](https://capoolbuilders.com/company/california/santa-clarita/h2o-construction-inc-santa-clarita/)Active
 
 License #839228 · B, C-53 · licensed since 2004 · Corporation
 
+Phone on file: (661) 297-9391
+
   * ### [J D Construction](https://capoolbuilders.com/company/california/santa-clarita/j-d-construction-santa-clarita/)Active
 
 License #883526 · B, C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (661) 250-9468
 
   * ### [Jerry Sanchez](https://capoolbuilders.com/company/california/santa-clarita/jerry-sanchez-santa-clarita/)Active
 
 License #648508 · C-27, C-53 · licensed since 1992 · Sole Owner
 
+Phone on file: (661) 810-3158
+
   * ### [M A Custom Pools Inc](https://capoolbuilders.com/company/california/santa-clarita/m-a-custom-pools-inc-santa-clarita/)Active
 
 License #1067000 · B, C-53 · licensed since 2020 · Corporation
+
+Phone on file: (818) 809-5096
 
   * ### [Sierra Creek Pools and Spas Corp](https://capoolbuilders.com/company/california/santa-clarita/sierra-creek-pools-and-spas-corp-santa-clarita/)Active
 
 License #993352 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (805) 501-1014
+
   * ### [Sunset Pools Custom Designs](https://capoolbuilders.com/company/california/santa-clarita/sunset-pools-custom-designs-santa-clarita/)Active
 
 License #937410 · C-53 · licensed since 2009 · Partnership
+
+Phone on file: (661) 252-8980
 
   * ### [Terranova Pool Inspection Inc](https://capoolbuilders.com/company/california/santa-clarita/terranova-pool-inspection-inc-santa-clarita/)Active
 
 License #1083128 · C-53, D64 · licensed since 2021 · Corporation
 
+Phone on file: (661) 607-5044
+
   * ### [Under the Sea Inc](https://capoolbuilders.com/company/california/santa-clarita/under-the-sea-inc-santa-clarita/)Active
 
 License #840713 · C-27, C-53, D-06, D-34, D-35 · licensed since 2004 · Corporation
+
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[undertheseainc.com](https://www.undertheseainc.com/) · Phone on file: (323) 864-6358
 
   * ### [Vivid Pools and Spas Inc](https://capoolbuilders.com/company/california/santa-clarita/vivid-pools-and-spas-inc-santa-clarita/)Active
 
 License #1124343 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (760) 607-9950
+
   * ### [Water Worxs Pool & Spa Service](https://capoolbuilders.com/company/california/santa-clarita/water-worxs-pool-spa-service-santa-clarita/)Active
 
 License #869380 · C-53, D-35 · licensed since 2005 · Sole Owner
+
+Phone on file: (661) 755-1556
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/valley-village/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Valley Village (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Valley Village at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 3 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Valley Village at a glance.** 5 of 7 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 8 years; 3 for ten years or more, and 1 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 4 mention gunite or shotcrete pools, 4 mention remodels and replastering, 4 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,51 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1079203 · C-53 · licensed since 2021 · Corporation
 
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[addisonpools.com](https://www.addisonpools.com/) · Phone on file: (818) 205-9255
+
   * ### [Addison Pools](https://capoolbuilders.com/company/california/valley-village/addison-pools-valley-village/)Active
 
 License #677299 · B, C-53 · licensed since 1993 · Sole Owner
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[addisonpools.com](https://www.addisonpools.com/) · Phone on file: (818) 205-9255
 
   * ### [Addison Pools Inc](https://capoolbuilders.com/company/california/valley-village/addison-pools-inc-valley-village/)Active
 
 License #753417 · B, C-53 · licensed since 1998 · Corporation
 
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[addisonpools.com](https://www.addisonpools.com/) · Phone on file: (818) 205-9255
+
   * ### [Apollo Pools Inc](https://capoolbuilders.com/company/california/valley-village/apollo-pools-inc-valley-village/)Active
 
 License #984973 · B, C-53, D-35 · licensed since 2013 · Corporation
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[addisonpools.com](https://www.addisonpools.com/) · Phone on file: (818) 205-9255
 
   * ### [Dream Pool Design](https://capoolbuilders.com/company/california/valley-village/dream-pool-design-valley-village/)Active
 
 License #1149510 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (310) 980-1212
+
   * ### [Klein Construction Inc](https://capoolbuilders.com/company/california/valley-village/klein-construction-inc-valley-village/)Active
 
 License #1042456 · B, C-10, C-15, C-16, C-20, C-36, C-46, C-53, D28 · licensed since 2018 · Corporation
 
+Phone on file: (323) 653-5085
+
   * ### [Odyssey Pool & Spa](https://capoolbuilders.com/company/california/valley-village/odyssey-pool-spa-valley-village/)Active
 
 License #1087988 · C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (818) 640-7277
 
 
 

@@ -35,6 +35,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1119424 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (661) 839-2801
+
 
 
 
@@ -43,6 +45,8 @@ License #1119424 · C-53 · licensed since 2024 · Corporation
   * ### [Bakersfield Pool Build](https://capoolbuilders.com/company/california/delano/bakersfield-pool-build-delano/)Active
 
 License #1130447 · C-53 · licensed since 2024 · Sole Owner
+
+Phone on file: (818) 813-4563
 
 
 
@@ -53,6 +57,8 @@ License #1130447 · C-53 · licensed since 2024 · Sole Owner
 
 License #721504 · B, C-53 · licensed since 1996 · Sole Owner
 
+Phone on file: (661) 213-6252
+
 
 
 
@@ -62,9 +68,15 @@ License #721504 · B, C-53 · licensed since 1996 · Sole Owner
 
 License #1052170 · C-53 · licensed since 2019 · Sole Owner
 
+Its website mentions: water and fire features.
+
+[chasewhitneypools.com](http://chasewhitneypools.com/) · Phone on file: (661) 900-1200
+
   * ### [Johnny's Pools](https://capoolbuilders.com/company/california/wasco/johnny-s-pools-wasco/)Active
 
 License #810619 · C-53 · licensed since 2002 · Sole Owner
+
+Phone on file: (661) 240-3675
 
 
 

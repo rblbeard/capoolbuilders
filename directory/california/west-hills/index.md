@@ -18,37 +18,59 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1005832 · A, B, C-53 · licensed since 2015 · Corporation
 
+Phone on file: (818) 267-7607
+
   * ### [Bedrock Remodeling & Building Inc](https://capoolbuilders.com/company/california/west-hills/bedrock-remodeling-building-inc-west-hills/)Active
 
 License #1003213 · B, C-53 · licensed since 2015 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[remodelingtrust.com](https://remodelingtrust.com/) · Phone on file: (818) 668-7252
 
   * ### [Best Pools](https://capoolbuilders.com/company/california/west-hills/best-pools-west-hills/)Active
 
 License #1028374 · C-53 · licensed since 2017 · Partnership
 
+Phone on file: (818) 887-5009
+
   * ### [Cal Blue Pool and Spa Inc](https://capoolbuilders.com/company/california/west-hills/cal-blue-pool-and-spa-inc-west-hills/)Active
 
 License #1129090 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (818) 201-9926
 
   * ### [Golden Wave Pool Construction](https://capoolbuilders.com/company/california/west-hills/golden-wave-pool-construction-west-hills/)Active
 
 License #1152668 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (818) 617-1712
+
   * ### [MC Laughlin Custom Works Inc](https://capoolbuilders.com/company/california/west-hills/mc-laughlin-custom-works-inc-west-hills/)Active
 
 License #474611 · C-53 · licensed since 1985 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[davescustomworks.com](https://www.davescustomworks.com/) · Phone on file: (818) 486-1629
 
   * ### [Oakhorn Pools & Landscape](https://capoolbuilders.com/company/california/west-hills/oakhorn-pools-landscape-west-hills/)Active
 
 License #532429 · B, C-27, C-53 · licensed since 1988 · Corporation
 
+Phone on file: (818) 346-8845
+
   * ### [Outdoor Pros](https://capoolbuilders.com/company/california/west-hills/outdoor-pros-west-hills/)Active
 
 License #1088830 · B, C-53 · licensed since 2022 · Corporation
 
+Phone on file: (323) 417-2260
+
   * ### [So Cal Pool & Spa Inc](https://capoolbuilders.com/company/california/west-hills/so-cal-pool-spa-inc-west-hills/)Active
 
 License #983733 · C-53, D-35 · licensed since 2013 · Corporation
+
+Phone on file: (818) 606-1330
 
 
 

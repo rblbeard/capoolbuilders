@@ -21,7 +21,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 29, 2014 (11 years)  
+First licensed| December 29, 2014 (12 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #453993 · C-53 · licensed since 1984 · Corporation
 
+Phone on file: (916) 663-3336
+
   * ### [Forman's Pools and Spa Service and Maintenance](https://capoolbuilders.com/company/california/auburn/forman-s-pools-and-spa-service-and-maintenance-auburn/)Active
 
 License #769955 · C-53, D-35 · licensed since 1999 · Sole Owner
+
+Its website mentions: remodels and replastering, repairs and equipment, commercial pool work.
+
+[formanspools.com](http://www.formanspools.com/) · Phone on file: (530) 888-6950
 
   * ### [Natural Design](https://capoolbuilders.com/company/california/auburn/natural-design-auburn/)Active
 
 License #426266 · C-8, C-53 · licensed since 1982 · Sole Owner
 
+Phone on file: (530) 823-5164
+
   * ### [Paul Black Construction Inc](https://capoolbuilders.com/company/california/auburn/paul-black-construction-inc-auburn/)Active
 
 License #880062 · B, C-8, C-53 · licensed since 2006 · Corporation
+
+Phone on file: (530) 888-6370
 
 
 

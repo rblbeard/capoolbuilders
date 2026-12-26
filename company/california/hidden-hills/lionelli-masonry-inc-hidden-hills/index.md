@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-29 Masonry, C-53 Swimming Pool, D-06 Concrete Related Services  
-First licensed| December 29, 1978 (47 years)  
+First licensed| December 29, 1978 (48 years)  
 License expires| August 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through February 7, 2027  

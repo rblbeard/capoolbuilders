@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-36 Plumbing, C-53 Swimming Pool  
-First licensed| January 7, 1963 (63 years)  
+First licensed| January 7, 1963 (64 years)  
 License expires| June 30, 2027  
 Bond| $25,000 contractor's bond, Ohio Casualty Insurance Company (the)  
 Workers' comp| Workers' Compensation Insurance, Oak River Insurance Company, through November 1, 2027  

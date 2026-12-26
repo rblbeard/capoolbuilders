@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #937578 · B, C-53 · licensed since 2009 · Corporation
 
+Phone on file: (714) 624-0594
+
   * ### [Sunset Pools and Spas Inc](https://capoolbuilders.com/company/california/villa-park/sunset-pools-and-spas-inc-villa-park/)Active
 
 License #473735 · C-53 · licensed since 1985 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+
+[sunsetpoolsandspas.com](https://sunsetpoolsandspas.com/) · Phone on file: (714) 538-4398
+
   * ### [Villa Pools Inc](https://capoolbuilders.com/company/california/villa-park/villa-pools-inc-villa-park/)Active
 
 License #1004609 · C-53 · licensed since 2015 · Corporation
+
+Phone on file: (714) 488-7563
 
 
 

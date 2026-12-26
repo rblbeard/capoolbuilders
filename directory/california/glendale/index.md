@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/glendale/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Glendale (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Glendale at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Glendale at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 21 years; 4 for ten years or more, and 1 for less than two. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 1 mention fiberglass pools, 3 mention remodels and replastering, 3 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,33 +18,59 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #855670 · C-53 · licensed since 2005 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[babylonpools.com](http://www.babylonpools.com/) · Phone on file: (818) 383-8121
+
   * ### [Ben Tibert Pools](https://capoolbuilders.com/company/california/glendale/ben-tibert-pools-glendale/)Active
 
 License #1033441 · C-53 · licensed since 2017 · Corporation
+
+Phone on file: (818) 720-1638
 
   * ### [Commercial Pool & Spa Services](https://capoolbuilders.com/company/california/glendale/commercial-pool-spa-services-glendale/)Active
 
 License #1039690 · C-53, D-35 · licensed since 2018 · Corporation
 
+Its website mentions: repairs and equipment, commercial pool work.
+
+[cmlpoolservices.com](https://cmlpoolservices.com/) · Phone on file: (818) 730-5392
+
   * ### [Designer Custom Pools Inc](https://capoolbuilders.com/company/california/glendale/designer-custom-pools-inc-glendale/)Active
 
 License #1086707 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[designercustompools.net](http://www.designercustompools.net/) · Phone on file: (626) 529-3030
 
   * ### [Edgewater Pool and Spa](https://capoolbuilders.com/company/california/glendale/edgewater-pool-and-spa-glendale/)Active
 
 License #830541 · C-53, D-35 · licensed since 2004 · Sole Owner
 
+Its website mentions: builds new pools, fiberglass pools, repairs and equipment, commercial pool work.
+
+[edgewaterpool-spa.com](http://www.edgewaterpool-spa.com/) · Phone on file: (818) 281-2355
+
   * ### [Hamlet & Son Inc](https://capoolbuilders.com/company/california/glendale/hamlet-son-inc-glendale/)Active
 
 License #544769 · B, C-53 · licensed since 1988 · Corporation
+
+Phone on file: (818) 244-4438
 
   * ### [Min Pool](https://capoolbuilders.com/company/california/glendale/min-pool-glendale/)Active
 
 License #688450 · C-53, D-35 · licensed since 1994 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment.
+
+[minpoolandspa.com](https://minpoolandspa.com/contact/) · Phone on file: (310) 991-7665
+
   * ### [Shenk Construction](https://capoolbuilders.com/company/california/glendale/shenk-construction-glendale/)Active
 
 License #1134507 · B, C-23, C-51, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (818) 486-1515
 
 
 

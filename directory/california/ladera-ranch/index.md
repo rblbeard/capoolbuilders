@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #791620 · C-27, C-29, C-53, D-35 · licensed since 2001 · Corporation
 
+Phone on file: (949) 348-2300
+
   * ### [Pacland Inc](https://capoolbuilders.com/company/california/ladera-ranch/pacland-inc-ladera-ranch/)Active
 
 License #874128 · C-27, C-53, D-35 · licensed since 2006 · Corporation
 
+Phone on file: (949) 233-0927
+
   * ### [Real Plants Inc](https://capoolbuilders.com/company/california/ladera-ranch/real-plants-inc-ladera-ranch/)Active
 
 License #883497 · C-27, C-53 · licensed since 2006 · Corporation
+
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[realplantsorangecounty.com](http://www.realplantsorangecounty.com/) · Phone on file: (949) 429-3605
 
 
 

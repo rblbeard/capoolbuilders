@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/visalia/
 
 14 contractors with a CSLB C-53 Swimming Pool license list a business address in Visalia (Tulare County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Visalia at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 6 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Visalia at a glance.** 9 of 14 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 6 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 8 of these builders: 4 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 4 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1070509 · C-53 · licensed since 2020 · Corporation
 
+Phone on file: (559) 620-1411
+
   * ### [Aaa Landscape and Pools](https://capoolbuilders.com/company/california/visalia/aaa-landscape-and-pools-visalia/)Active
 
 License #1034412 · C-8, C-27, C-53, D63 · licensed since 2017 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[aaalandscapeandpools.com](http://aaalandscapeandpools.com/) · Phone on file: (559) 789-1461
 
   * ### [Blue Island Pool Service](https://capoolbuilders.com/company/california/visalia/blue-island-pool-service-visalia/)Active
 
 License #787243 · C-53, D-35 · licensed since 2000 · Sole Owner
 
+Phone on file: (559) 380-8886
+
   * ### [Majestic Pools and Landscape](https://capoolbuilders.com/company/california/visalia/majestic-pools-and-landscape-visalia/)Active
 
 License #966002 · C-27, C-53, D-35 · licensed since 2011 · Sole Owner
 
+Phone on file: (559) 967-5492
+
   * ### [Mathenia Pools](https://capoolbuilders.com/company/california/visalia/mathenia-pools-visalia/)Suspended
 
 License #1108772 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (559) 467-0997
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,39 +52,71 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #889441 · C-27, C-53 · licensed since 2007 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [New Creation Pools Inc](https://capoolbuilders.com/company/california/visalia/new-creation-pools-inc-visalia/)Active
 
 License #1101655 · C-27, C-53 · licensed since 2023 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty.
+
+[ncpoolbuilders.com](http://www.ncpoolbuilders.com/) · Phone on file: (559) 308-6045
+
   * ### [Oasis Pool and Spa](https://capoolbuilders.com/company/california/visalia/oasis-pool-and-spa-visalia/)Active
 
 License #877307 · C-53, D-35 · licensed since 2006 · Corporation
+
+Its website mentions: remodels and replastering, spas and hot tubs, repairs and equipment, mentions a warranty.
+
+[oasispoolandspavisalia.com](https://oasispoolandspavisalia.com/) · Phone on file: (559) 732-5559
 
   * ### [Paradise Pools Enterprises Inc](https://capoolbuilders.com/company/california/visalia/paradise-pools-enterprises-inc-visalia/)Active
 
 License #642561 · C-53 · licensed since 1992 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[paradisepool.com](http://www.paradisepool.com/) · Phone on file: (559) 635-9637
+
   * ### [Pool Crafters Inc](https://capoolbuilders.com/company/california/visalia/pool-crafters-inc-visalia/)Active
 
 License #1075048 · C-53 · licensed since 2021 · Corporation
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features.
+
+[poolcraftersinc.com](http://poolcraftersinc.com/) · Phone on file: (559) 769-5131
 
   * ### [Precision Pools and Spas](https://capoolbuilders.com/company/california/visalia/precision-pools-and-spas-visalia/)Active
 
 License #1032342 · C-53 · licensed since 2017 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[aquaticsconnect.com](https://www.aquaticsconnect.com/visalia/services-vendors/precision-pools-spas) · Phone on file: (559) 553-5891
+
   * ### [Pristine Pools](https://capoolbuilders.com/company/california/visalia/pristine-pools-visalia/)Active
 
 License #1040840 · C-53 · licensed since 2018 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[pristinepools62.com](http://www.pristinepools62.com/) · Phone on file: (559) 679-1075
 
   * ### [Reign Pools](https://capoolbuilders.com/company/california/visalia/reign-pools-visalia/)Active
 
 License #1045675 · C-53, D-35 · licensed since 2018 · Sole Owner
 
+Phone on file: (559) 651-6009
+
   * ### [ZZZ Inc](https://capoolbuilders.com/company/california/visalia/zzz-inc-visalia/)Active
 
 License #939737 · C-53 · licensed since 2009 · Corporation
+
+Phone on file: (559) 734-7946
 
 
 

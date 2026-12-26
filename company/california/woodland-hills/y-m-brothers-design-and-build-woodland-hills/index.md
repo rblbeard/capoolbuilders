@@ -19,7 +19,7 @@ License first issued December 15, 2025, less than two years ago.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 15, 2025 (less than 1 year)  
+First licensed| December 15, 2025 (1 year)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Great American Alliance Insurance Company, through January 9, 2027  

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/orangevale/all-pool-and-sp
 
 Pool contractor in Orangevale, Sacramento County · CSLB license #808688 Active
 
-Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 23, 2026.
 
 ## License record
 

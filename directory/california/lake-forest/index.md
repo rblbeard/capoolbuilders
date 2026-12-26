@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/lake-forest/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Lake Forest (Orange County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Lake Forest at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 10 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Lake Forest at a glance.** 10 of 13 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 10 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 1 mention gunite or shotcrete pools, 1 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,53 +18,89 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1031530 · C-53, D-35 · licensed since 2017 · Sole Owner
 
+Phone on file: (949) 355-9396
+
   * ### [Creative Atmospheres Inc](https://capoolbuilders.com/company/california/lake-forest/creative-atmospheres-inc-lake-forest/)Active
 
 License #925248 · C-27, C-53 · licensed since 2008 · Corporation
+
+Phone on file: (949) 578-8857
 
   * ### [Elite Custom Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/elite-custom-pools-spas-lake-forest/)Active
 
 License #529870 · C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (714) 606-4007
+
   * ### [Lake Forest Pool and Spa Supply](https://capoolbuilders.com/company/california/lake-forest/lake-forest-pool-and-spa-supply-lake-forest/)Active
 
 License #831942 · C-10, C-53, D-35 · licensed since 2004 · Sole Owner
+
+[lakeforestpool.com](http://lakeforestpool.com/) · Phone on file: (949) 380-0309
 
   * ### [Like - Nu Concrete Inc](https://capoolbuilders.com/company/california/lake-forest/like-nu-concrete-inc-lake-forest/)Active
 
 License #1021565 · C-53, D-06 · licensed since 2016 · Corporation
 
+Its website mentions: gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens, mentions a warranty, commercial pool work.
+
+[likenuconcrete.com](https://www.likenuconcrete.com/) · Phone on file: (949) 333-4230
+
   * ### [Mission Landscape and Design Pools & Spas](https://capoolbuilders.com/company/california/lake-forest/mission-landscape-and-design-pools-spas-lake-forest/)Active
 
 License #441548 · C-27, C-53 · licensed since 1983 · Corporation
+
+Phone on file: (949) 589-2676
 
   * ### [Moli Custom Landscape](https://capoolbuilders.com/company/california/lake-forest/moli-custom-landscape-lake-forest/)Active
 
 License #1098651 · C-27, C-53 · licensed since 2022 · Corporation
 
+Phone on file: (949) 975-9795
+
   * ### [Oceanscape Design Inc](https://capoolbuilders.com/company/california/lake-forest/oceanscape-design-inc-lake-forest/)Active
 
 License #749315 · C-27, C-53 · licensed since 1998 · Corporation
+
+Its website mentions: spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[oceanscapedesign.com](http://oceanscapedesign.com/) · Phone on file: (949) 713-9022
 
   * ### [RJR Water Features](https://capoolbuilders.com/company/california/lake-forest/rjr-water-features-lake-forest/)Active
 
 License #1119246 · C-53 · licensed since 2024 · Corporation
 
+Its website mentions: water and fire features.
+
+[rjrwaterfeatures.com](https://www.rjrwaterfeatures.com/) · Phone on file: (858) 248-5812
+
   * ### [Reid Concrete Construction Inc](https://capoolbuilders.com/company/california/lake-forest/reid-concrete-construction-inc-lake-forest/)Active
 
 License #904326 · C-8, C-27, C-53 · licensed since 2007 · Corporation
+
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[reidconcrete.com](http://reidconcrete.com/) · Phone on file: (949) 350-8033
 
   * ### [South Orange County Pool and Spa](https://capoolbuilders.com/company/california/lake-forest/south-orange-county-pool-and-spa-lake-forest/)Active
 
 License #990474 · C-53, D-35 · licensed since 2014 · Corporation
 
+Its website mentions: builds new pools, repairs and equipment, offers financing.
+
+[southocpools.com](https://southocpools.com/) · Phone on file: (949) 243-4312
+
   * ### [Sparkling Fresh Pools](https://capoolbuilders.com/company/california/lake-forest/sparkling-fresh-pools-lake-forest/)Active
 
 License #808447 · C-8, C-53, D-35 · licensed since 2002 · Sole Owner
 
+Phone on file: (949) 500-0037
+
   * ### [Sun Xiaoyan](https://capoolbuilders.com/company/california/lake-forest/sun-xiaoyan-lake-forest/)Active
 
 License #1006401 · C-27, C-53 · licensed since 2015 · Sole Owner
+
+Phone on file: (949) 423-5000
 
 
 

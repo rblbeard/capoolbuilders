@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #286919 · C-36, C-53 · licensed since 1973 · Corporation
 
+Phone on file: (408) 968-9602
+
   * ### [Streamscapes Inc](https://capoolbuilders.com/company/california/truckee/streamscapes-inc-truckee/)Active
 
 License #1124549 · C-53 · licensed since 2024 · Corporation
 
+Its website mentions: water and fire features.
+
+[streamscapes.com](http://www.streamscapes.com/) · Phone on file: (530) 816-0484
+
   * ### [Truckee Tahoe Pool and Spa Inc](https://capoolbuilders.com/company/california/truckee/truckee-tahoe-pool-and-spa-inc-truckee/)Active
 
 License #1038058 · C-53 · licensed since 2018 · Corporation
+
+Phone on file: (530) 816-0484
 
 
 

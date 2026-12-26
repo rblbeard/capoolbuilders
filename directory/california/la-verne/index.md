@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #572044 · C-27, C-53 · licensed since 1989 · Corporation
 
+Phone on file: (909) 394-4859
+
   * ### [Malins R T Custom Pools Inc](https://capoolbuilders.com/company/california/la-verne/malins-r-t-custom-pools-inc-la-verne/)Active
 
 License #893883 · C-53 · licensed since 2007 · Corporation
 
+Phone on file: (760) 403-3728
+
   * ### [Mermaid Pools](https://capoolbuilders.com/company/california/la-verne/mermaid-pools-la-verne/)Suspended
 
 License #949517 · C-46, C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (800) 606-0406
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -32,9 +38,17 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #763003 · B, C-53 · licensed since 1999 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[poolconceptsinc.com](http://poolconceptsinc.com/) · Phone on file: (909) 593-3377
+
   * ### [Pool Systems Plus](https://capoolbuilders.com/company/california/la-verne/pool-systems-plus-la-verne/)Active
 
 License #836351 · C-53, D-35 · licensed since 2004 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[poolsystemsplus.com](https://poolsystemsplus.com/) · Phone on file: (951) 232-9902
 
 
 

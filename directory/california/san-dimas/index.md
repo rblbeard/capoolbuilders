@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/san-dimas/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in San Dimas (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**San Dimas at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**San Dimas at a glance.** 3 of 7 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 4 for ten years or more, and 1 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 1 mention gunite or shotcrete pools, 4 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,51 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1114970 · C-53 · licensed since 2024 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[bahamapoolco.com](https://bahamapoolco.com/) · Phone on file: (909) 896-8097
+
   * ### [Carlos Pools Spas and Gardens Inc](https://capoolbuilders.com/company/california/san-dimas/carlos-pools-spas-and-gardens-inc-san-dimas/)Active
 
 License #1135481 · C-53 · licensed since 2025 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[carlospsg.com](https://www.carlospsg.com/) · Phone on file: (626) 332-8731
 
   * ### [Clear Water Pool Services](https://capoolbuilders.com/company/california/san-dimas/clear-water-pool-services-san-dimas/)Active
 
 License #900189 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (626) 825-6092
+
   * ### [Huntington Pools Inc](https://capoolbuilders.com/company/california/san-dimas/huntington-pools-inc-san-dimas/)Active
 
 License #985267 · C-53, D-35 · licensed since 2013 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[huntingtonpools.com](https://www.huntingtonpools.com/index.php) · Phone on file: (626) 332-1527
 
   * ### [Just Pools and Spas Service & Repair](https://capoolbuilders.com/company/california/san-dimas/just-pools-and-spas-service-repair-san-dimas/)Active
 
 License #1006165 · C-53, D-35 · licensed since 2015 · Sole Owner
 
+Its website mentions: remodels and replastering, repairs and equipment.
+
+[socaljustpoolsandspas.com](https://socaljustpoolsandspas.com/) · Phone on file: (626) 833-7456
+
   * ### [Sonrise Pool & Spas](https://capoolbuilders.com/company/california/san-dimas/sonrise-pool-spas-san-dimas/)Active
 
 License #579514 · C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (909) 282-0127
+
   * ### [Trueblue Poolcare](https://capoolbuilders.com/company/california/san-dimas/trueblue-poolcare-san-dimas/)Active
 
 License #1111489 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (909) 971-0088
 
 
 

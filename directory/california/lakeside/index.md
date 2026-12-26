@@ -18,33 +18,53 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #890752 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (619) 520-2567
+
   * ### [Capstone Pool and Spa Remodeling Inc](https://capoolbuilders.com/company/california/lakeside/capstone-pool-and-spa-remodeling-inc-lakeside/)Active
 
 License #956014 · C-53 · licensed since 2010 · Corporation
+
+Phone on file: (619) 390-1198
 
   * ### [Gammon Pools Inc](https://capoolbuilders.com/company/california/lakeside/gammon-pools-inc-lakeside/)Active
 
 License #698310 · C-53 · licensed since 1994 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, offers financing.
+
+[gammonpools.com](http://www.gammonpools.com/) · Phone on file: (619) 593-4036
+
   * ### [Modern Pool Works Inc](https://capoolbuilders.com/company/california/lakeside/modern-pool-works-inc-lakeside/)Active
 
 License #823453 · C-27, C-53 · licensed since 2003 · Corporation
+
+Phone on file: (619) 454-2070
 
   * ### [Poolscape Unlimited Inc](https://capoolbuilders.com/company/california/lakeside/poolscape-unlimited-inc-lakeside/)Active
 
 License #494837 · C-53 · licensed since 1986 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[poolscapeunlimitedsd.com](https://poolscapeunlimitedsd.com/) · Phone on file: (619) 561-0555
+
   * ### [Poulson's Tile & Masonry](https://capoolbuilders.com/company/california/lakeside/poulson-s-tile-masonry-lakeside/)Active
 
 License #760593 · C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (619) 972-1052
 
   * ### [Ramos Pool & Spa Construction Inc](https://capoolbuilders.com/company/california/lakeside/ramos-pool-spa-construction-inc-lakeside/)Active
 
 License #1019611 · C-53 · licensed since 2016 · Corporation
 
+Phone on file: (619) 368-2115
+
   * ### [Wins Pools Inc](https://capoolbuilders.com/company/california/lakeside/wins-pools-inc-lakeside/)Active
 
 License #744528 · C-53, D-35 · licensed since 1998 · Corporation
+
+Phone on file: (619) 850-9467
 
 
 

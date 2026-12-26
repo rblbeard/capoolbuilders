@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #680665 · B, C-53 · licensed since 1993 · Corporation
 
+Phone on file: (650) 347-7516
+
   * ### [Hill's Pool Service Inc](https://capoolbuilders.com/company/california/burlingame/hill-s-pool-service-inc-burlingame/)Active
 
 License #387590 · C-53, D-35 · licensed since 1980 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[hillspoolservice.com](https://www.hillspoolservice.com/) · Phone on file: (650) 342-2484
 
   * ### [Kirby's Pool](https://capoolbuilders.com/company/california/burlingame/kirby-s-pool-burlingame/)Active
 
 License #858963 · C-53, D-35 · licensed since 2005 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+
+[kirbyspools.net](https://kirbyspools.net/) · Phone on file: (650) 921-8288
+
   * ### [Swimming Pool Perfections](https://capoolbuilders.com/company/california/burlingame/swimming-pool-perfections-burlingame/)Active
 
 License #588006 · C-53, D-35 · licensed since 1990 · Corporation
+
+Phone on file: (650) 366-2029
 
 
 

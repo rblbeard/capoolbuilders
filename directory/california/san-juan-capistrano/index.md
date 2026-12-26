@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #808306 · C-53, D-35 · licensed since 2002 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[aquaticserviceinc.com](http://aquaticserviceinc.com/) · Phone on file: (949) 493-4390
+
   * ### [Calsouth Pool & Spa Services](https://capoolbuilders.com/company/california/san-juan-capistrano/calsouth-pool-spa-services-san-juan-capistrano/)Active
 
 License #995618 · C-53 · licensed since 2014 · Corporation
+
+Phone on file: (949) 232-8755
 
   * ### [Cross David L Co](https://capoolbuilders.com/company/california/san-juan-capistrano/cross-david-l-co-san-juan-capistrano/)Active
 
 License #1030023 · B, C-27, C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (949) 429-7517
+
   * ### [De Vore Pools & Spas](https://capoolbuilders.com/company/california/san-juan-capistrano/de-vore-pools-spas-san-juan-capistrano/)Active
 
 License #401549 · C-53 · licensed since 1981 · Sole Owner
 
+Phone on file: (949) 503-1240
+
   * ### [MC Laughlin Landscape Construction](https://capoolbuilders.com/company/california/san-juan-capistrano/mc-laughlin-landscape-construction-san-juan-capistrano/)Suspended
 
 License #670691 · C-27, C-53 · licensed since 1993 · Partnership
+
+Phone on file: (949) 285-2431
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,17 +52,27 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #653313 · C-27, C-53 · licensed since 1992 · Sole Owner
 
+Its website mentions: builds new pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[newwestlandscapes.net](https://www.newwestlandscapes.net/) · Phone on file: (949) 661-2767
+
   * ### [South County Pool Builders Inc](https://capoolbuilders.com/company/california/san-juan-capistrano/south-county-pool-builders-inc-san-juan-capistrano/)Active
 
 License #1023064 · C-53 · licensed since 2017 · Corporation
+
+Phone on file: (949) 728-8893
 
   * ### [TBJ Landscaping](https://capoolbuilders.com/company/california/san-juan-capistrano/tbj-landscaping-san-juan-capistrano/)Active
 
 License #1131052 · C-27, C-53 · licensed since 2024 · Corporation
 
+Phone on file: (949) 388-5928
+
   * ### [Warrington Bruce](https://capoolbuilders.com/company/california/san-juan-capistrano/warrington-bruce-san-juan-capistrano/)Suspended
 
 License #515337 · C-53 · licensed since 1987 · Sole Owner
+
+Phone on file: (949) 824-6500
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

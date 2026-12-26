@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tracy/
 
 11 contractors with a CSLB C-53 Swimming Pool license list a business address in Tracy (San Joaquin County). 2 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Tracy at a glance.** 3 of 11 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 1 for ten years or more, and 5 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Tracy at a glance.** 3 of 11 carry workers' compensation insurance; the other 8 have told CSLB they have no employees. The typical builder here has been licensed 3 years; 1 for ten years or more, and 5 for less than two. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,9 +18,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1100174 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (209) 627-7120
+
   * ### [Elevation Pools & Design](https://capoolbuilders.com/company/california/tracy/elevation-pools-design-tracy/)Suspended
 
 License #1148675 · C-53 · licensed since 2026 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[elevationpoolsdesign.com](https://www.elevationpoolsdesign.com/) · Phone on file: (209) 229-0297
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,9 +34,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1154984 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (925) 321-8271
+
   * ### [G & L Pools Inc](https://capoolbuilders.com/company/california/tracy/g-l-pools-inc-tracy/)Suspended
 
 License #1059044 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (925) 413-4151
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -38,29 +48,47 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1142851 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (925) 989-6960
+
   * ### [KB Pool Remodeling](https://capoolbuilders.com/company/california/tracy/kb-pool-remodeling-tracy/)Active
 
 License #1079704 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (925) 409-7465
 
   * ### [Liams Pools Plastering](https://capoolbuilders.com/company/california/tracy/liams-pools-plastering-tracy/)Active
 
 License #1158230 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (209) 566-3703
+
   * ### [Liquid Design Pools](https://capoolbuilders.com/company/california/tracy/liquid-design-pools-tracy/)Active
 
 License #1036785 · C-53 · licensed since 2018 · Corporation
+
+Its website mentions: water and fire features, mentions a warranty, commercial pool work.
+
+[liquiddesignacc.com](http://liquiddesignacc.com/) · Phone on file: (209) 597-5277
 
   * ### [Mountain Pool and Spa Inc](https://capoolbuilders.com/company/california/tracy/mountain-pool-and-spa-inc-tracy/)Active
 
 License #1041196 · C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[mountainpoolandspa.com](http://mountainpoolandspa.com/) · Phone on file: (209) 835-7665
+
   * ### [Pacific Pool & Spa](https://capoolbuilders.com/company/california/tracy/pacific-pool-spa-tracy/)Active
 
 License #651054 · C-53 · licensed since 1992 · Sole Owner
 
+Phone on file: (925) 337-4207
+
   * ### [Rizo's Pool Inc](https://capoolbuilders.com/company/california/tracy/rizo-s-pool-inc-tracy/)Active
 
 License #1151388 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (209) 640-5710
 
 
 

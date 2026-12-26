@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1086093 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (818) 390-4995
+
   * ### [Beck Pools Service and Maintenance](https://capoolbuilders.com/company/california/newhall/beck-pools-service-and-maintenance-newhall/)Active
 
 License #1041629 · C-53, D-35 · licensed since 2018 · Sole Owner
+
+Phone on file: (818) 277-1168
 
   * ### [High Level Services](https://capoolbuilders.com/company/california/newhall/high-level-services-newhall/)Active
 
 License #1103464 · B, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (661) 312-8532
+
   * ### [JM Pool Construction Inc](https://capoolbuilders.com/company/california/newhall/jm-pool-construction-inc-newhall/)Active
 
 License #1105559 · C-53 · licensed since 2023 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[jmpoolconstruction.com](http://jmpoolconstruction.com/) · Phone on file: (661) 904-4060
 
   * ### [Preferred Pool & Spa Contractors](https://capoolbuilders.com/company/california/newhall/preferred-pool-spa-contractors-newhall/)Active
 
 License #735431 · C-53, D-35 · licensed since 1997 · Sole Owner
 
+Phone on file: (805) 490-1888
+
   * ### [Rainbow Pool Plastering Inc](https://capoolbuilders.com/company/california/newhall/rainbow-pool-plastering-inc-newhall/)Active
 
 License #866151 · C-35, C-53 · licensed since 2005 · Corporation
+
+Its website mentions: remodels and replastering, mentions a warranty.
+
+[rainbowpoolplaster.com](https://rainbowpoolplaster.com/) · Phone on file: (818) 890-3249
 
 
 

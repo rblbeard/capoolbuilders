@@ -18,19 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1051260 · C-53 · licensed since 2019 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features.
+
+[aquatechswimmingpoolsinc.com](http://aquatechswimmingpoolsinc.com/) · Phone on file: (650) 315-2523
+
   * ### [Blue Sky Pool Services Inc](https://capoolbuilders.com/company/california/redwood-city/blue-sky-pool-services-inc-redwood-city/)Active
 
 License #1071483 · C-53 · licensed since 2020 · Corporation
 
+Phone on file: (650) 533-8626
+
   * ### [Otto Landscapes](https://capoolbuilders.com/company/california/redwood-city/otto-landscapes-redwood-city/)Suspended
 
 License #869849 · C-27, C-53 · licensed since 2005 · Sole Owner
+
+[ottolandscapes.com](http://www.ottolandscapes.com/) · Phone on file: (650) 642-7114
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Parker's Pool and Spa Service](https://capoolbuilders.com/company/california/redwood-city/parker-s-pool-and-spa-service-redwood-city/)Active
 
 License #1004619 · C-53, D-35 · licensed since 2015 · Sole Owner
+
+Phone on file: (650) 369-5809
 
 
 

@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #584441 · C-53 · licensed since 1990 · Sole Owner
 
+Phone on file: (310) 373-8385
+
   * ### [Esfahani Construction Company](https://capoolbuilders.com/company/california/palos-verdes-estates/esfahani-construction-company-palos-verdes-estates/)Active
 
 License #985813 · B, C-8, C-53 · licensed since 2013 · Corporation
+
+Its website mentions: remodels and replastering.
+
+[esfahaniconstruction.com](http://www.esfahaniconstruction.com/) · Phone on file: (310) 791-6600
 
   * ### [Rosewood Landscape Inc](https://capoolbuilders.com/company/california/palos-verdes-estates/rosewood-landscape-inc-palos-verdes-estates/)Active
 
 License #1034048 · C-8, C-27, C-53, D49 · licensed since 2017 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[rosewoodlandscape.com](https://www.rosewoodlandscape.com/) · Phone on file: (424) 567-2661
+
   * ### [Water Fountain Guy](https://capoolbuilders.com/company/california/palos-verdes-estates/water-fountain-guy-palos-verdes-estates/)Active
 
 License #983052 · A, B, C-10, C-53 · licensed since 2013 · Sole Owner
+
+Phone on file: (310) 617-0324
 
 
 

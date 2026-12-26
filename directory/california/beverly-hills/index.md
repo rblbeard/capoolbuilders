@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1164747 · B, C-53 · licensed since 2026 · Corporation
 
+Phone on file: (310) 717-4861
+
   * ### [Castle Rock Designs Inc](https://capoolbuilders.com/company/california/beverly-hills/castle-rock-designs-inc-beverly-hills/)Active
 
 License #925052 · A, B, C-27, C-53 · licensed since 2008 · Corporation
+
+Phone on file: (310) 497-6296
 
   * ### [Ceilbright Services Inc](https://capoolbuilders.com/company/california/beverly-hills/ceilbright-services-inc-beverly-hills/)Active
 
 License #957706 · B, C-53 · licensed since 2011 · Corporation
 
+Its website mentions: remodels and replastering.
+
+[ceilbrightservices.com](https://ceilbrightservices.com/) · Phone on file: (310) 925-8340
+
   * ### [Jonny Appleseed Landscaping Inc](https://capoolbuilders.com/company/california/beverly-hills/jonny-appleseed-landscaping-inc-beverly-hills/)Active
 
 License #721274 · B, C-27, C-53 · licensed since 1996 · Corporation
 
+Phone on file: (310) 419-7660
+
   * ### [Mak Construction & Management](https://capoolbuilders.com/company/california/beverly-hills/mak-construction-management-beverly-hills/)Suspended
 
 License #1051463 · B, C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (310) 402-6030
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,13 +52,21 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #607002 · B, C-53 · licensed since 1990 · Corporation
 
+Phone on file: (949) 375-8618
+
   * ### [Roozbeh Inc](https://capoolbuilders.com/company/california/beverly-hills/roozbeh-inc-beverly-hills/)Active
 
 License #1041899 · A, B, C-46, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (310) 717-0170
+
   * ### [Sunset Built Inc](https://capoolbuilders.com/company/california/beverly-hills/sunset-built-inc-beverly-hills/)Active
 
 License #1005054 · B, C-53 · licensed since 2015 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+
+[sunsetbuilt.com](http://sunsetbuilt.com/) · Phone on file: (213) 663-1207
 
 
 

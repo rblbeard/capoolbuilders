@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Corporation  
 ---|---  
 Licenses held| A General Engineering, C-53 Swimming Pool, D-06 Concrete Related Services  
-First licensed| December 16, 2010 (15 years)  
+First licensed| December 16, 2010 (16 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| Workers' Compensation Insurance, Markel Insurance Company, through October 1, 2027  

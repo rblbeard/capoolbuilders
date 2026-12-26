@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #851018 · B, C-53 · licensed since 2004 · Sole Owner
 
+Phone on file: (626) 319-4554
+
   * ### [Executive Pools Inc](https://capoolbuilders.com/company/california/manhattan-beach/executive-pools-inc-manhattan-beach/)Active
 
 License #1047519 · C-53 · licensed since 2018 · Corporation
+
+Its website mentions: builds new pools, offers financing.
+
+[executivepoolsmb.com](https://executivepoolsmb.com/) · Phone on file: (310) 465-7925
 
   * ### [Fasano Enterprises Inc](https://capoolbuilders.com/company/california/manhattan-beach/fasano-enterprises-inc-manhattan-beach/)Active
 
 License #708499 · B, C-53 · licensed since 1995 · Corporation
 
+Phone on file: (310) 261-2131
+
   * ### [Tisherman's David Visuals Inc](https://capoolbuilders.com/company/california/manhattan-beach/tisherman-s-david-visuals-inc-manhattan-beach/)Active
 
 License #453977 · C-53 · licensed since 1984 · Corporation
+
+Phone on file: (310) 379-6700
 
 
 

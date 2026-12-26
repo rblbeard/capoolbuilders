@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1031117 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (408) 722-6753
+
   * ### [Estate Pools](https://capoolbuilders.com/company/california/salinas/estate-pools-salinas/)Active
 
 License #823342 · C-53 · licensed since 2003 · Sole Owner
+
+Phone on file: (831) 320-1120
 
   * ### [Fernandez Pool and Spa Inc](https://capoolbuilders.com/company/california/salinas/fernandez-pool-and-spa-inc-salinas/)Active
 
 License #1047210 · C-53, D-35 · licensed since 2018 · Corporation
 
+Phone on file: (831) 402-4802
+
   * ### [Supreme Pools Inc](https://capoolbuilders.com/company/california/salinas/supreme-pools-inc-salinas/)Active
 
 License #1079748 · C-53 · licensed since 2021 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, commercial pool work.
+
+[supremepoolsinc.com](http://supremepoolsinc.com/) · Phone on file: (831) 998-1779
 
 
 

@@ -18,15 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #538923 · C-53 · licensed since 1988 · Sole Owner
 
+Phone on file: (626) 757-5060
+
 Contractor's bond cancelled November 18, 1992.
 
   * ### [J & S Pool Services](https://capoolbuilders.com/company/california/arcadia/j-s-pool-services-arcadia/)Active
 
 License #1139376 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (626) 802-8506
+
   * ### [Wet Views](https://capoolbuilders.com/company/california/arcadia/wet-views-arcadia/)Active
 
 License #1102556 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (760) 419-6293
 
 
 

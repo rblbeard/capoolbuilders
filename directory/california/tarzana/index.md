@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/tarzana/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Tarzana (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Tarzana at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Tarzana at a glance.** 4 of 7 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 9 years; 3 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,49 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1067173 · C-53 · licensed since 2020 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[allcountypoolsandspa.com](https://allcountypoolsandspa.com/) · Phone on file: (818) 720-3316
+
   * ### [Amazon Pools](https://capoolbuilders.com/company/california/tarzana/amazon-pools-tarzana/)Active
 
 License #830886 · C-53 · licensed since 2004 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[amazonpoolsandspas.com](https://amazonpoolsandspas.com/) · Phone on file: (818) 757-7633
 
   * ### [Deluxe Builders](https://capoolbuilders.com/company/california/tarzana/deluxe-builders-tarzana/)Active
 
 License #1076199 · B, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (818) 651-6636
+
   * ### [Equinox Pool & Spa Service](https://capoolbuilders.com/company/california/tarzana/equinox-pool-spa-service-tarzana/)Active
 
 License #1029469 · C-53 · licensed since 2017 · Sole Owner
+
+Phone on file: (818) 918-1508
 
   * ### [Home Sweet Home Remodeling Inc](https://capoolbuilders.com/company/california/tarzana/home-sweet-home-remodeling-inc-tarzana/)Active
 
 License #1073895 · B, C-27, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (818) 573-7081
+
   * ### [Swimming Pool Service Solutions Inc](https://capoolbuilders.com/company/california/tarzana/swimming-pool-service-solutions-inc-tarzana/)Active
 
 License #693514 · C-53 · licensed since 1994 · Corporation
 
+Phone on file: (818) 472-8100
+
   * ### [Turf Eliminators](https://capoolbuilders.com/company/california/tarzana/turf-eliminators-tarzana/)Active
 
 License #419698 · B, C-8, C-27, C-53 · licensed since 1982 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[aquaconcepts.com](https://aquaconcepts.com/) · Phone on file: (818) 705-2233
 
 
 

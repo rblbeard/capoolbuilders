@@ -18,21 +18,33 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1123719 · C-53 · licensed since 2024 · Sole Owner
 
+Its website mentions: builds new pools, water and fire features.
+
+[aguaazulpoolsinc.com](https://aguaazulpoolsinc.com/) · Phone on file: (909) 329-8668
+
   * ### [All American Pool & Spas](https://capoolbuilders.com/company/california/redlands/all-american-pool-spas-redlands/)Active
 
 License #543627 · C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (800) 867-7665
 
   * ### [Blue Marlin Pool & Spa Service](https://capoolbuilders.com/company/california/redlands/blue-marlin-pool-spa-service-redlands/)Active
 
 License #704746 · C-53, D-35 · licensed since 1995 · Sole Owner
 
+Phone on file: (714) 984-4899
+
   * ### [Kirk's Pool Company](https://capoolbuilders.com/company/california/redlands/kirk-s-pool-company-redlands/)Active
 
 License #754429 · C-53, D-35 · licensed since 1998 · Corporation
 
+Phone on file: (909) 518-8868
+
   * ### [Patton's Pool Construction](https://capoolbuilders.com/company/california/redlands/patton-s-pool-construction-redlands/)Suspended
 
 License #1106285 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (909) 559-3764
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -40,25 +52,39 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #427470 · C-53 · licensed since 1982 · Corporation
 
+Phone on file: (909) 335-1907
+
   * ### [Redlands Pool & Spa Center](https://capoolbuilders.com/company/california/redlands/redlands-pool-spa-center-redlands/)Active
 
 License #494950 · C-53 · licensed since 1986 · Sole Owner
+
+Phone on file: (909) 793-9082
 
   * ### [Roger's Pools](https://capoolbuilders.com/company/california/redlands/roger-s-pools-redlands/)Active
 
 License #960364 · C-53 · licensed since 2011 · Sole Owner
 
+Phone on file: (909) 644-7775
+
   * ### [Scti Incorporated Inc](https://capoolbuilders.com/company/california/redlands/scti-incorporated-inc-redlands/)Active
 
 License #964111 · C-53, C-54 · licensed since 2011 · Corporation
+
+Phone on file: (909) 583-3624
 
   * ### [Sunsational Pools & Spas LLC](https://capoolbuilders.com/company/california/redlands/sunsational-pools-spas-llc-redlands/)Active
 
 License #1018768 · C-53 · licensed since 2016 · Limited Liability
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+
+[sunsationalpoolsca.com](https://www.sunsationalpoolsca.com/?utm_source=google&utm_medium=business_profile&utm_campaign=website) · Phone on file: (951) 906-1531
+
   * ### [Universal Contractors](https://capoolbuilders.com/company/california/redlands/universal-contractors-redlands/)Suspended
 
 License #553808 · B, C-27, C-53 · licensed since 1989 · Sole Owner
+
+Phone on file: (951) 377-7370
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

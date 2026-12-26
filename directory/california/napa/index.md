@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/napa/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Napa (Napa County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Napa at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 6 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Napa at a glance.** 6 of 8 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 20 years; 6 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 6 of these builders: 1 mention gunite or shotcrete pools, 4 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,25 +18,47 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #803804 · C-53 · licensed since 2002 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features.
+
+[blackardpools.com](http://www.blackardpools.com/) · Phone on file: (707) 287-5969
+
   * ### [Bluestone Pool & Landscape](https://capoolbuilders.com/company/california/napa/bluestone-pool-landscape-napa/)Active
 
 License #875362 · C-27, C-53 · licensed since 2006 · Corporation
+
+Its website mentions: water and fire features, commercial pool work.
+
+[bluestonepool.com](http://www.bluestonepool.com/) · Phone on file: (707) 224-2412
 
   * ### [GNV Plastering Pools](https://capoolbuilders.com/company/california/napa/gnv-plastering-pools-napa/)Active
 
 License #1126498 · C-53 · licensed since 2024 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[gnvpools.com](https://www.gnvpools.com/?fbclid=PAdGRleANj_9BleHRuA2FlbQIxMQABp3uJKFKO7c1pY86hDEe3VDqDY4p4NbBEg6PDNEDDf9C11JVamUQaXQftJ1U7_aem_0HWDZVPUQ3XKTk1dapC3fw) · Phone on file: (707) 294-8986
+
   * ### [Oxbow Pool & Landscape Contractors](https://capoolbuilders.com/company/california/napa/oxbow-pool-landscape-contractors-napa/)Active
 
 License #962588 · C-27, C-53 · licensed since 2011 · Corporation
+
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[oxbowplc.com](http://oxbowplc.com/) · Phone on file: (707) 501-7038
 
   * ### [Paradise Pools and Landscapes Inc](https://capoolbuilders.com/company/california/napa/paradise-pools-and-landscapes-inc-napa/)Active
 
 License #467427 · B, C-27, C-53 · licensed since 1984 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, mentions a warranty.
+
+[paradisenapa.com](https://www.paradisenapa.com/) · Phone on file: (707) 257-0774
+
   * ### [Personalized Pool Care](https://capoolbuilders.com/company/california/napa/personalized-pool-care-napa/)Suspended
 
 License #888791 · B, C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (510) 695-8242
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -44,9 +66,15 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1040183 · C-27, C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[valleyyardworks.com](https://www.valleyyardworks.com/) · Phone on file: (707) 363-7454
+
   * ### [Walker Ron M Construction](https://capoolbuilders.com/company/california/napa/walker-ron-m-construction-napa/)Active
 
 License #294861 · B, C-53 · licensed since 1974 · Sole Owner
+
+Phone on file: (707) 249-5679
 
 
 

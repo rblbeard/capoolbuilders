@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/elk-grove/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Elk Grove (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Elk Grove at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Elk Grove at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 4 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,29 +18,53 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #663551 · B, C-53, D-12 · licensed since 1993 · Corporation
 
+Phone on file: (916) 851-1100
+
   * ### [Del Valle Custom Pools Inc](https://capoolbuilders.com/company/california/elk-grove/del-valle-custom-pools-inc-elk-grove/)Active
 
 License #967590 · C-53 · licensed since 2011 · Corporation
+
+Phone on file: (916) 682-9491
 
   * ### [Family Time Pools Inc](https://capoolbuilders.com/company/california/elk-grove/family-time-pools-inc-elk-grove/)Active
 
 License #1056109 · C-53 · licensed since 2019 · Corporation
 
+Its website mentions: builds new pools.
+
+[familytimepools.com](https://www.familytimepools.com/aboutus) · Phone on file: (916) 747-8210
+
   * ### [Kevin Young Concrete Company Inc](https://capoolbuilders.com/company/california/elk-grove/kevin-young-concrete-company-inc-elk-grove/)Active
 
 License #699627 · A, C-8, C-53 · licensed since 1994 · Corporation
+
+Its website mentions: remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[kevinyoungconcrete.com](http://www.kevinyoungconcrete.com/) · Phone on file: (916) 686-3332
 
   * ### [Marquez Pool Plastering](https://capoolbuilders.com/company/california/elk-grove/marquez-pool-plastering-elk-grove/)Active
 
 License #1097208 · C-53 · licensed since 2022 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[marquezpools.com](http://marquezpools.com/) · Phone on file: (916) 205-1216
+
   * ### [Muir Pool Works Inc](https://capoolbuilders.com/company/california/elk-grove/muir-pool-works-inc-elk-grove/)Active
 
 License #1091449 · C-53, D-35 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, repairs and equipment.
+
+[poolsolarworks.com](https://poolsolarworks.com/) · Phone on file: (916) 475-9463
+
   * ### [Pinnacle Pools & Landscape](https://capoolbuilders.com/company/california/elk-grove/pinnacle-pools-landscape-elk-grove/)Active
 
 License #892669 · C-8, C-27, C-53 · licensed since 2007 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[pinnaclepoolslandscape.com](https://pinnaclepoolslandscape.com/) · Phone on file: (916) 604-1700
 
 
 

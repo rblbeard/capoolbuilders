@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/corona/
 
 30 contractors with a CSLB C-53 Swimming Pool license list a business address in Corona (Riverside County). 3 of them are currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Corona at a glance.** 20 of 30 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 16 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Corona at a glance.** 20 of 30 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 11 years; 16 for ten years or more, and 2 for less than two. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 9 of these builders: 2 mention gunite or shotcrete pools, 6 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,65 +18,109 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1055880 · C-53 · licensed since 2019 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, repairs and equipment.
+
+[poolcleaningtustin.com](http://www.poolcleaningtustin.com/) · Phone on file: (714) 313-4551
+
   * ### [A & S Aquatic Solutions Inc](https://capoolbuilders.com/company/california/corona/a-s-aquatic-solutions-inc-corona/)Active
 
 License #963719 · C-53 · licensed since 2011 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, repairs and equipment, commercial pool work.
+
+[aquaticsocal.com](http://www.aquaticsocal.com/) · Phone on file: (951) 454-9405
 
   * ### [Apc Pools Inc](https://capoolbuilders.com/company/california/corona/apc-pools-inc-corona/)Active
 
 License #1080849 · C-27, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (714) 709-3042
+
   * ### [Aqua Oasis Pools & Spas](https://capoolbuilders.com/company/california/corona/aqua-oasis-pools-spas-corona/)Active
 
 License #1134421 · B, C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (951) 475-0120
 
   * ### [Aquascapes Inc](https://capoolbuilders.com/company/california/corona/aquascapes-inc-corona/)Active
 
 License #854574 · C-53 · licensed since 2005 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, repairs and equipment.
+
+[aquascapesinc.com](http://www.aquascapesinc.com/) · Phone on file: (951) 735-5515
+
   * ### [Baymar Co](https://capoolbuilders.com/company/california/corona/baymar-co-corona/)Active
 
 License #1108765 · C-53 · licensed since 2023 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[baymardesign.com](https://www.baymardesign.com/) · Phone on file: (951) 901-3014
 
   * ### [Brilliance Pool & Spa Service](https://capoolbuilders.com/company/california/corona/brilliance-pool-spa-service-corona/)Active
 
 License #626568 · C-53, D-35 · licensed since 1991 · Sole Owner
 
+Phone on file: (951) 768-0024
+
   * ### [California Landscape Studios Inc](https://capoolbuilders.com/company/california/corona/california-landscape-studios-inc-corona/)Active
 
 License #935016 · C-27, C-53 · licensed since 2009 · Corporation
+
+Phone on file: (949) 371-4346
 
   * ### [Dreamscape Design Group](https://capoolbuilders.com/company/california/corona/dreamscape-design-group-corona/)Active
 
 License #1044680 · A, C-27, C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, water and fire features, decks, hardscape and outdoor kitchens.
+
+[dreamscapedg.com](https://dreamscapedg.com/) · Phone on file: (951) 281-7360
+
   * ### [Empire Pool Construction](https://capoolbuilders.com/company/california/corona/empire-pool-construction-corona/)Active
 
 License #910152 · C-36, C-53 · licensed since 2008 · Sole Owner
+
+Phone on file: (951) 847-8402
 
   * ### [Enriquez Pools LLC](https://capoolbuilders.com/company/california/corona/enriquez-pools-llc-corona/)Active
 
 License #1085880 · C-27, C-53 · licensed since 2022 · Limited Liability
 
+Phone on file: (949) 615-4610
+
+Contractor's bond cancelled December 16, 2026.
+
   * ### [Exotic Waterworlds](https://capoolbuilders.com/company/california/corona/exotic-waterworlds-corona/)Active
 
 License #384563 · C-8, C-29, C-53 · licensed since 1979 · Sole Owner
+
+Phone on file: (714) 936-2703
 
   * ### [Integrity Custom Pools](https://capoolbuilders.com/company/california/corona/integrity-custom-pools-corona/)Active
 
 License #1008800 · C-53 · licensed since 2015 · Sole Owner
 
+Phone on file: (949) 573-1314
+
   * ### [Jenkins Michael D](https://capoolbuilders.com/company/california/corona/jenkins-michael-d-corona/)Active
 
 License #398480 · C-27, C-53 · licensed since 1981 · Sole Owner
+
+Phone on file: (951) 847-6343
 
   * ### [Mahoney Michael Brent](https://capoolbuilders.com/company/california/corona/mahoney-michael-brent-corona/)Active
 
 License #900310 · B, C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (951) 271-0289
+
   * ### [Moyao Swimming Pools](https://capoolbuilders.com/company/california/corona/moyao-swimming-pools-corona/)Suspended
 
 License #1116049 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (951) 283-8749
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -84,45 +128,75 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1042006 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (951) 531-6661
+
   * ### [Onepro Landscape](https://capoolbuilders.com/company/california/corona/onepro-landscape-corona/)Active
 
 License #1047816 · C-27, C-53 · licensed since 2018 · Corporation
+
+Phone on file: (714) 805-1638
 
   * ### [Palazzo Pools](https://capoolbuilders.com/company/california/corona/palazzo-pools-corona/)Active
 
 License #990170 · C-53 · licensed since 2014 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[palazzo-pools.com](http://www.palazzo-pools.com/) · Phone on file: (714) 331-9575
+
   * ### [Platinum Pool Company LLC](https://capoolbuilders.com/company/california/corona/platinum-pool-company-llc-corona/)Active
 
 License #1023429 · C-53 · licensed since 2017 · Limited Liability
+
+Phone on file: (949) 629-4841
 
   * ### [Pool Guy Services Inc](https://capoolbuilders.com/company/california/corona/pool-guy-services-inc-corona/)Active
 
 License #733737 · B, C-53, D-35 · licensed since 1997 · Corporation
 
+Its website mentions: builds new pools.
+
+[coronapoolguy.com](http://www.coronapoolguy.com/) · Phone on file: (951) 817-9437
+
   * ### [Pool Wizard LLC](https://capoolbuilders.com/company/california/corona/pool-wizard-llc-corona/)Active
 
 License #1105778 · C-53 · licensed since 2023 · Limited Liability
+
+Phone on file: (714) 336-2219
 
   * ### [RC Pools Steel Inc](https://capoolbuilders.com/company/california/corona/rc-pools-steel-inc-corona/)Active
 
 License #995849 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (951) 847-1706
+
   * ### [Ranchero Pool and Spas Services](https://capoolbuilders.com/company/california/corona/ranchero-pool-and-spas-services-corona/)Active
 
 License #1055874 · C-53 · licensed since 2019 · Corporation
+
+Its website mentions: builds new pools, offers financing.
+
+[rancheropools.com](https://rancheropools.com/) · Phone on file: (909) 964-8125
 
   * ### [Rock of Ages Landscape](https://capoolbuilders.com/company/california/corona/rock-of-ages-landscape-corona/)Active
 
 License #785277 · C-27, C-53 · licensed since 2000 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[rockofagespools.com](https://www.rockofagespools.com/) · Phone on file: (951) 340-0416
+
   * ### [Socal Pools](https://capoolbuilders.com/company/california/corona/socal-pools-corona/)Active
 
 License #1122053 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (951) 258-3055
+
   * ### [Sunset Outdoor Remodels](https://capoolbuilders.com/company/california/corona/sunset-outdoor-remodels-corona/)Suspended
 
 License #1015422 · C-53 · licensed since 2016 · Corporation
+
+Phone on file: (951) 316-8218
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -130,15 +204,21 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1137174 · C-53 · licensed since 2025 · Limited Liability
 
+Phone on file: (714) 336-9688
+
 License suspended: the license has no qualifying individual. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [The Rock Man "rock Pool Builder"](https://capoolbuilders.com/company/california/corona/the-rock-man-rock-pool-builder-corona/)Active
 
 License #789720 · B, C-53 · licensed since 2001 · Sole Owner
 
+Phone on file: (951) 256-6156
+
   * ### [Tony Doumani Creations](https://capoolbuilders.com/company/california/corona/tony-doumani-creations-corona/)Active
 
 License #774807 · B, C-53 · licensed since 2000 · Corporation
+
+Phone on file: (951) 371-5888
 
 
 

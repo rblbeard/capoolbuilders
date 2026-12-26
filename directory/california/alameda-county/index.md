@@ -36,9 +36,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #933359 · C-53 · licensed since 2009 · Sole Owner
 
+Phone on file: (510) 612-1875
+
   * ### [Builtwell Construction Inc](https://capoolbuilders.com/company/california/fremont/builtwell-construction-inc-fremont/)Active
 
 License #1159719 · A, B, C-8, C-27, C-29, C-47, C-53 · licensed since 2026 · Corporation
+
+[builtwellconstruction.com](http://www.builtwellconstruction.com/) · Phone on file: (209) 815-3309
 
 
 
@@ -49,9 +53,15 @@ License #1159719 · A, B, C-8, C-27, C-29, C-47, C-53 · licensed since 2026 · 
 
 License #572235 · C-53 · licensed since 1989 · Corporation
 
+Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+
+[labellaspoolservice.com](https://labellaspoolservice.com/) · Phone on file: (510) 886-3020
+
   * ### [Paramount Pool Plaster](https://capoolbuilders.com/company/california/hayward/paramount-pool-plaster-hayward/)Active
 
 License #768449 · C-35, C-53 · licensed since 1999 · Sole Owner
+
+Phone on file: (510) 582-2705
 
 
 
@@ -61,6 +71,8 @@ License #768449 · C-35, C-53 · licensed since 1999 · Sole Owner
   * ### [Barboza Pool Remodeling](https://capoolbuilders.com/company/california/oakland/barboza-pool-remodeling-oakland/)Active
 
 License #1163071 · C-53 · licensed since 2026 · Sole Owner
+
+Phone on file: (925) 948-6355
 
 
 

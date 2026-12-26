@@ -18,29 +18,43 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #999576 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (818) 335-6179
+
   * ### [Cardiel Carlos](https://capoolbuilders.com/company/california/pacoima/cardiel-carlos-pacoima/)Active
 
 License #1053050 · C-27, C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (818) 521-9232
 
   * ### [Champion Pools Inc](https://capoolbuilders.com/company/california/pacoima/champion-pools-inc-pacoima/)Active
 
 License #1105426 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (818) 317-3028
+
   * ### [Cruz Swimmimg Pool Plastering](https://capoolbuilders.com/company/california/pacoima/cruz-swimmimg-pool-plastering-pacoima/)Active
 
 License #805327 · B, C-53 · licensed since 2002 · Sole Owner
+
+Phone on file: (818) 335-9771
 
   * ### [Custom Pools By J&J Inc](https://capoolbuilders.com/company/california/pacoima/custom-pools-by-j-j-inc-pacoima/)Active
 
 License #1096772 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (818) 770-1958
+
   * ### [Erp Group Inc](https://capoolbuilders.com/company/california/pacoima/erp-group-inc-pacoima/)Active
 
 License #1105285 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (818) 620-3681
+
   * ### [Gonzalez Pedro](https://capoolbuilders.com/company/california/pacoima/gonzalez-pedro-pacoima/)Suspended
 
 License #984383 · B, C-53 · licensed since 2013 · Sole Owner
+
+Phone on file: (818) 400-4590
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -48,21 +62,31 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #908419 · A, B, C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (818) 201-8292
+
   * ### [J & A Pools Inc](https://capoolbuilders.com/company/california/pacoima/j-a-pools-inc-pacoima/)Active
 
 License #1083573 · C-53 · licensed since 2021 · Corporation
+
+Phone on file: (818) 291-3794
 
   * ### [Jimenez Javier](https://capoolbuilders.com/company/california/pacoima/jimenez-javier-pacoima/)Active
 
 License #1072425 · A, B, C-12, C-53, Hazardous · licensed since 2021 · Sole Owner
 
+Phone on file: (818) 402-2908
+
   * ### [L C Pools](https://capoolbuilders.com/company/california/pacoima/l-c-pools-pacoima/)Active
 
 License #538317 · C-53 · licensed since 1988 · Corporation
 
+Phone on file: (310) 770-7428
+
   * ### [L E H Creations](https://capoolbuilders.com/company/california/pacoima/l-e-h-creations-pacoima/)Suspended
 
 License #898567 · B, C-27, C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (818) 282-3170
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -70,31 +94,45 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1129858 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (818) 799-2296
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Majestic Blue Pools Inc](https://capoolbuilders.com/company/california/pacoima/majestic-blue-pools-inc-pacoima/)Active
 
 License #1146515 · C-35, C-53 · licensed since 2025 · Corporation
 
+Phone on file: (818) 938-7691
+
   * ### [PG Pools & Construction Corp](https://capoolbuilders.com/company/california/pacoima/pg-pools-construction-corp-pacoima/)Active
 
 License #1147872 · B, C-53 · licensed since 2025 · Corporation
+
+Phone on file: (818) 400-4590
 
   * ### [Pedro Gonzalez Pools & Construction](https://capoolbuilders.com/company/california/pacoima/pedro-gonzalez-pools-construction-pacoima/)Active
 
 License #1058560 · B, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (818) 400-4590
+
   * ### [Plascencia Pools & Landscaping](https://capoolbuilders.com/company/california/pacoima/plascencia-pools-landscaping-pacoima/)Active
 
 License #790546 · C-27, C-53 · licensed since 2001 · Sole Owner
+
+Phone on file: (818) 899-2780
 
   * ### [Rodolfo's Pool Plastering Inc](https://capoolbuilders.com/company/california/pacoima/rodolfo-s-pool-plastering-inc-pacoima/)Active
 
 License #1125769 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (818) 863-0659
+
   * ### [S C Pool Plastering](https://capoolbuilders.com/company/california/pacoima/s-c-pool-plastering-pacoima/)Active
 
 License #1056854 · B, C-53 · licensed since 2019 · Corporation
+
+Phone on file: (818) 335-9771
 
 
 

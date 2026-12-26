@@ -34,9 +34,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #953888 · C-53 · licensed since 2010 · Corporation
 
+Phone on file: (707) 342-2945
+
   * ### [Julian's Pool Service Inc](https://capoolbuilders.com/company/california/american-canyon/julian-s-pool-service-inc-american-canyon/)Suspended
 
 License #1034203 · C-53 · licensed since 2017 · Corporation
+
+Phone on file: (707) 302-8355
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -49,6 +53,10 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #699946 · C-53, D-35 · licensed since 1994 · Corporation
 
+Its website mentions: water and fire features, mentions a warranty.
+
+[diamondqualitywaterscapes.com](http://diamondqualitywaterscapes.com/) · Phone on file: (707) 942-4772
+
 
 
 
@@ -57,6 +65,10 @@ License #699946 · C-53, D-35 · licensed since 1994 · Corporation
   * ### [Elite Dream Pools](https://capoolbuilders.com/company/california/st-helena/elite-dream-pools-st-helena/)Active
 
 License #1138570 · C-53 · licensed since 2025 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[elitedreampools.com](https://elitedreampools.com/) · Phone on file: (707) 805-6135
 
 
 

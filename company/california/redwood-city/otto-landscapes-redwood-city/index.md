@@ -17,7 +17,7 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-27 Landscaping, C-53 Swimming Pool  
-First licensed| December 21, 2005 (20 years)  
+First licensed| December 21, 2005 (21 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, American Contractors Indemnity Company  
 Workers' comp| License does not have current W/C, Pie Insurance Company (the), through September 26, 2026  

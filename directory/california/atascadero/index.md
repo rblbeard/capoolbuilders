@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/atascadero/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Atascadero (San Luis Obispo County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Atascadero at a glance.** 2 of 6 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Atascadero at a glance.** 2 of 6 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 4 for ten years or more, and 1 for less than two. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention fiberglass pools, 1 mention remodels and replastering, 1 mention spas and hot tubs, 1 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #905089 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (805) 550-7944
+
   * ### [Atkinson Concrete Construction Incorporated](https://capoolbuilders.com/company/california/atascadero/atkinson-concrete-construction-incorporated-atascadero/)Active
 
 License #929726 · A, C-53 · licensed since 2009 · Corporation
+
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[atkinsonconcrete.org](https://www.atkinsonconcrete.org/) · Phone on file: (805) 462-2715
 
   * ### [Backyard Visions Inc](https://capoolbuilders.com/company/california/atascadero/backyard-visions-inc-atascadero/)Active
 
 License #919199 · C-53 · licensed since 2008 · Corporation
 
+Its website mentions: builds new pools, fiberglass pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[backyardvisions.net](https://www.backyardvisions.net/) · Phone on file: (805) 466-5142
+
   * ### [Crystal Pools](https://capoolbuilders.com/company/california/atascadero/crystal-pools-atascadero/)Active
 
 License #857385 · C-53, D-35 · licensed since 2005 · Sole Owner
+
+[crystalpoolsbybrad.com](http://www.crystalpoolsbybrad.com/) · Phone on file: (805) 610-7117
 
   * ### [JSB General Engineering Inc](https://capoolbuilders.com/company/california/atascadero/jsb-general-engineering-inc-atascadero/)Active
 
 License #1105386 · A, B, C-53 · licensed since 2023 · Corporation
 
+Phone on file: (805) 458-4433
+
   * ### [Nbpi](https://capoolbuilders.com/company/california/atascadero/nbpi-atascadero/)Active
 
 License #1144166 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (805) 400-7754
 
 
 

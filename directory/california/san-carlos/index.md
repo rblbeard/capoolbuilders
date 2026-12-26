@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #723465 · C-53 · licensed since 1996 · Corporation
 
+Phone on file: (650) 368-7946
+
   * ### [Serenity Pools Inc](https://capoolbuilders.com/company/california/san-carlos/serenity-pools-inc-san-carlos/)Active
 
 License #859925 · C-53, D-35 · licensed since 2005 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs.
+
+[serenitypoolsinc.com](http://www.serenitypoolsinc.com/) · Phone on file: (650) 593-2300
+
   * ### [W P C Construction](https://capoolbuilders.com/company/california/san-carlos/w-p-c-construction-san-carlos/)Active
 
 License #858549 · B, C-53 · licensed since 2005 · Sole Owner
+
+Phone on file: (650) 593-2300
 
 
 

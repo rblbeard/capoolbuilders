@@ -10,8 +10,6 @@ Source: https://capoolbuilders.com/company/california/long-beach/premier-pools-s
 
 Pool contractor in Long Beach, Los Angeles County · CSLB license #1130814 Active
 
-License first issued December 23, 2024, less than two years ago.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -19,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Limited Liability  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 23, 2024 (1 year)  
+First licensed| December 23, 2024 (2 years)  
 License expires| December 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through December 10, 2027  

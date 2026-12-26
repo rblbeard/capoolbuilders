@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/folsom/
 
 7 contractors with a CSLB C-53 Swimming Pool license list a business address in Folsom (Sacramento County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Folsom at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 6 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Folsom at a glance.** 6 of 7 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 25 years; 6 for ten years or more. 1 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 2 mention gunite or shotcrete pools, 1 mention fiberglass pools, 2 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,9 +18,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #756456 · C-53 · licensed since 1998 · Corporation
 
+Phone on file: (916) 985-0880
+
   * ### [Cookie Cutter Pools Inc](https://capoolbuilders.com/company/california/folsom/cookie-cutter-pools-inc-folsom/)Active
 
 License #295133 · B, C-53, D63 · licensed since 1974 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, fiberglass pools, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty, commercial pool work.
+
+[cookiecutterpools.com](https://www.cookiecutterpools.com/) · Phone on file: (916) 824-6899
 
 CSLB record: a disciplinary bond is on this license since November 28, 2025 (CSLB case #2020000264). CSLB requires a disciplinary bond when it issues, reinstates or continues a license after disciplinary action involving the license or a person on it. This is a fact from the state record, not a judgment of the builder's current work. Ask the builder about it, and look up the case on the CSLB license page.
 
@@ -28,21 +34,37 @@ CSLB record: a disciplinary bond is on this license since November 28, 2025 (CSL
 
 License #793793 · C-53 · licensed since 2001 · Corporation
 
+Phone on file: (925) 766-1095
+
   * ### [Greenland Pools & Landscape Inc](https://capoolbuilders.com/company/california/folsom/greenland-pools-landscape-inc-folsom/)Active
 
 License #1014992 · C-8, C-27, C-53 · licensed since 2016 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[greenlandinnovations.com](http://greenlandinnovations.com/) · Phone on file: (916) 260-1599
 
   * ### [Mike the Poolman Inc](https://capoolbuilders.com/company/california/folsom/mike-the-poolman-inc-folsom/)Active
 
 License #731809 · C-46, C-53 · licensed since 1997 · Corporation
 
+Its website mentions: builds new pools, repairs and equipment.
+
+[mikethepoolman.com](https://mikethepoolman.com/) · Phone on file: (916) 985-7665
+
   * ### [The Pool Company](https://capoolbuilders.com/company/california/folsom/the-pool-company-folsom/)Active
 
 License #833275 · C-8, C-53 · licensed since 2004 · Corporation
 
+Phone on file: (916) 882-0669
+
   * ### [Tim's Pool Service Inc](https://capoolbuilders.com/company/california/folsom/tim-s-pool-service-inc-folsom/)Active
 
 License #1055427 · C-53, D-35 · licensed since 2019 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[timspoolservice.com](https://www.timspoolservice.com/) · Phone on file: (916) 727-9945
 
 
 

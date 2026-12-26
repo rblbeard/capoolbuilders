@@ -12,8 +12,6 @@ Pool contractor in Poway, San Diego County · CSLB license #1130773 Active
 
 License renewal is due December 31, 2026.
 
-License first issued December 20, 2024, less than two years ago.
-
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 
 ## License record
@@ -21,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Corporation  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 20, 2024 (1 year)  
+First licensed| December 20, 2024 (2 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Pie Insurance Company (the), through January 26, 2027  

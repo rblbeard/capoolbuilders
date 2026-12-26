@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1028468 · C-27, C-53 · licensed since 2017 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing, mentions a warranty.
+
+[develoscapes.com](https://www.develoscapes.com/?utm_campaign=GBP_Listing&utm_source=Google&utm_medium=Organic&utm_content=Main_Location) · Phone on file: (760) 294-2666
+
   * ### [Poolworks Design Inc](https://capoolbuilders.com/company/california/valley-center/poolworks-design-inc-valley-center/)Active
 
 License #597631 · C-53 · licensed since 1990 · Corporation
 
+Phone on file: (310) 749-9257
+
   * ### [Tropical Pools](https://capoolbuilders.com/company/california/valley-center/tropical-pools-valley-center/)Suspended
 
 License #689730 · C-53, D-35 · licensed since 1994 · Corporation
+
+Phone on file: (619) 997-7425
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 

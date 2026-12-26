@@ -18,11 +18,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #862306 · C-53, D-06 · licensed since 2005 · Corporation
 
+Phone on file: (209) 599-3317
+
 Contractor's bond cancelled May 22, 2008.
 
   * ### [Burkett's Pool Plastering Inc](https://capoolbuilders.com/company/california/salida/burkett-s-pool-plastering-inc-salida/)Active
 
 License #608182 · B, C-35, C-53 · licensed since 1990 · Corporation
+
+Phone on file: (209) 599-3317
 
 Contractor's bond cancelled May 18, 2008.
 
@@ -30,19 +34,31 @@ Contractor's bond cancelled May 18, 2008.
 
 License #890167 · C-53 · licensed since 2007 · Corporation
 
+Phone on file: (209) 599-3317
+
 Contractor's bond cancelled June 5, 2008.
 
   * ### [Fire & Ice Pool & Spa](https://capoolbuilders.com/company/california/salida/fire-ice-pool-spa-salida/)Active
 
 License #1022567 · B, C-53 · licensed since 2017 · Corporation
 
+Phone on file: (209) 605-2686
+
   * ### [Trademark Pool and Spa Inc](https://capoolbuilders.com/company/california/salida/trademark-pool-and-spa-inc-salida/)Active
 
 License #952093 · C-53 · licensed since 2010 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+
+[atrademarkpool.com](http://www.atrademarkpool.com/) · Phone on file: (209) 988-9388
+
   * ### [Trademark Shotcrete and Plastering](https://capoolbuilders.com/company/california/salida/trademark-shotcrete-and-plastering-salida/)Active
 
 License #997586 · C-53 · licensed since 2014 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, commercial pool work.
+
+[atrademarkpool.com](http://www.atrademarkpool.com/) · Phone on file: (209) 988-9388
 
 
 

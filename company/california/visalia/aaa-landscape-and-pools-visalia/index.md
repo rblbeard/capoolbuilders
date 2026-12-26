@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-8, C-27 Landscaping, C-53 Swimming Pool, D63  
-First licensed| December 27, 2017 (8 years)  
+First licensed| December 27, 2017 (9 years)  
 License expires| September 30, 2027  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Employers Preferred Insurance Company, through January 24, 2027  

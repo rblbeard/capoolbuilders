@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/santa-barbara/
 
 25 contractors with a CSLB C-53 Swimming Pool license list a business address in Santa Barbara (Santa Barbara County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 20 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Santa Barbara at a glance.** 20 of 25 carry workers' compensation insurance; the other 5 have told CSLB they have no employees. The typical builder here has been licensed 15 years; 20 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 11 of these builders: 1 mention gunite or shotcrete pools, 8 mention remodels and replastering, 4 mention spas and hot tubs, 1 mention offers financing, 2 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,77 +18,129 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1068204 · C-53 · licensed since 2020 · Corporation
 
+Phone on file: (805) 708-4245
+
   * ### [Arroyo Seco Construction](https://capoolbuilders.com/company/california/santa-barbara/arroyo-seco-construction-santa-barbara/)Active
 
 License #664167 · A, B, C-27, C-53, D-34 · licensed since 1993 · Corporation
+
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[arroyosecoconstruction.com](http://www.arroyosecoconstruction.com/) · Phone on file: (805) 966-2907
 
   * ### [BW Pools Inc](https://capoolbuilders.com/company/california/santa-barbara/bw-pools-inc-santa-barbara/)Active
 
 License #1012874 · C-53 · licensed since 2016 · Corporation
 
+Its website mentions: repairs and equipment.
+
+[bluewatersb.com](https://www.bluewatersb.com/) · Phone on file: (805) 962-3351
+
   * ### [Becker Studios Construction](https://capoolbuilders.com/company/california/santa-barbara/becker-studios-construction-santa-barbara/)Active
 
 License #713248 · B, C-53 · licensed since 1995 · Corporation
+
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[beckerstudiosinc.com](http://beckerstudiosinc.com/) · Phone on file: (805) 965-9555
 
   * ### [Boones Pool Repair](https://capoolbuilders.com/company/california/santa-barbara/boones-pool-repair-santa-barbara/)Active
 
 License #805245 · C-53 · licensed since 2002 · Sole Owner
 
+Phone on file: (805) 637-2002
+
   * ### [Cal - Real Pools Inc](https://capoolbuilders.com/company/california/santa-barbara/cal-real-pools-inc-santa-barbara/)Active
 
 License #302295 · C-53 · licensed since 1975 · Corporation
+
+Phone on file: (805) 705-5759
 
   * ### [Chase David Construction Inc](https://capoolbuilders.com/company/california/santa-barbara/chase-david-construction-inc-santa-barbara/)Active
 
 License #797029 · A, B, C-27, C-53 · licensed since 2001 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[davidchaseconstruction.com](http://www.davidchaseconstruction.com/) · Phone on file: (805) 451-1461
+
   * ### [Gordon & Grant Hot Tubs & Spas](https://capoolbuilders.com/company/california/santa-barbara/gordon-grant-hot-tubs-spas-santa-barbara/)Active
 
 License #732766 · C-53 · licensed since 1997 · Corporation
+
+Its website mentions: spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[gordonandgrant.com](http://www.gordonandgrant.com/) · Phone on file: (805) 963-5353
 
   * ### [Grace La Pools](https://capoolbuilders.com/company/california/santa-barbara/grace-la-pools-santa-barbara/)Active
 
 License #1110651 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (805) 403-7937
+
   * ### [H 2 O Platinum Pools](https://capoolbuilders.com/company/california/santa-barbara/h-2-o-platinum-pools-santa-barbara/)Active
 
 License #1001851 · C-53 · licensed since 2015 · Sole Owner
+
+Phone on file: (805) 403-7937
 
   * ### [H20 Platinum Pools Inc](https://capoolbuilders.com/company/california/santa-barbara/h20-platinum-pools-inc-santa-barbara/)Active
 
 License #1010928 · C-53 · licensed since 2016 · Corporation
 
+Phone on file: (805) 403-7937
+
   * ### [Headwaters Pool Company](https://capoolbuilders.com/company/california/santa-barbara/headwaters-pool-company-santa-barbara/)Active
 
 License #989140 · C-53 · licensed since 2013 · Corporation
+
+Phone on file: (805) 680-9387
 
   * ### [Jay's Pools](https://capoolbuilders.com/company/california/santa-barbara/jay-s-pools-santa-barbara/)Active
 
 License #964468 · C-53 · licensed since 2011 · Sole Owner
 
+Phone on file: (805) 708-7055
+
   * ### [Mason Nicholas Walter](https://capoolbuilders.com/company/california/santa-barbara/mason-nicholas-walter-santa-barbara/)Active
 
 License #1019070 · B, C-53 · licensed since 2016 · Sole Owner
+
+Phone on file: (805) 252-6800
 
   * ### [Nautilus Pools](https://capoolbuilders.com/company/california/santa-barbara/nautilus-pools-santa-barbara/)Active
 
 License #656959 · C-10, C-53 · licensed since 1992 · Sole Owner
 
+Phone on file: (805) 451-2169
+
   * ### [Perfect Pools Inc](https://capoolbuilders.com/company/california/santa-barbara/perfect-pools-inc-santa-barbara/)Active
 
 License #933765 · C-53 · licensed since 2009 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[perfectpoolsinc.com](https://www.perfectpoolsinc.com/) · Phone on file: (805) 896-6886
 
   * ### [Pure Aquatic Solutions Inc](https://capoolbuilders.com/company/california/santa-barbara/pure-aquatic-solutions-inc-santa-barbara/)Active
 
 License #1076958 · C-53 · licensed since 2021 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[pureaquaticsolutions.com](https://pureaquaticsolutions.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=883171233502476391) · Phone on file: (805) 448-3288
+
   * ### [Santa Barbara Koi Kompany Inc](https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-koi-kompany-inc-santa-barbara/)Active
 
 License #1047701 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (805) 882-2256
+
   * ### [Santa Barbara Ponds](https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-ponds-santa-barbara/)Active
 
 License #574976 · C-53 · licensed since 1989 · Sole Owner
+
+Phone on file: (805) 570-2725
 
 Contractor's bond cancelled December 30, 2004.
 
@@ -96,25 +148,45 @@ Contractor's bond cancelled December 30, 2004.
 
 License #973190 · C-53 · licensed since 2012 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering.
+
+[santabarbarapoolservice.com](https://www.santabarbarapoolservice.com/) · Phone on file: (805) 252-3983
+
   * ### [Santa Barbara Pools Design Build](https://capoolbuilders.com/company/california/santa-barbara/santa-barbara-pools-design-build-santa-barbara/)Active
 
 License #1129965 · C-53 · licensed since 2024 · Limited Liability
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[santabarbarapoolsca.com](https://www.santabarbarapoolsca.com/?utm_source=gbp&utm_medium=organic) · Phone on file: (631) 276-1783
 
   * ### [Sparkling Pools](https://capoolbuilders.com/company/california/santa-barbara/sparkling-pools-santa-barbara/)Active
 
 License #988917 · C-53 · licensed since 2013 · Corporation
 
+Phone on file: (805) 964-9743
+
   * ### [Tropical Pool and Spa Services](https://capoolbuilders.com/company/california/santa-barbara/tropical-pool-and-spa-services-santa-barbara/)Active
 
 License #849745 · C-53, D-35 · licensed since 2004 · Sole Owner
+
+Its website mentions: remodels and replastering, repairs and equipment, commercial pool work.
+
+[tropicalpools.net](http://www.tropicalpools.net/) · Phone on file: (805) 886-1677
 
   * ### [VB Construction](https://capoolbuilders.com/company/california/santa-barbara/vb-construction-santa-barbara/)Active
 
 License #968368 · A, B, C-27, C-53 · licensed since 2011 · Sole Owner
 
+Phone on file: (805) 895-3350
+
   * ### [Village Pool Supply Inc](https://capoolbuilders.com/company/california/santa-barbara/village-pool-supply-inc-santa-barbara/)Active
 
 License #342321 · C-53 · licensed since 1977 · Corporation
+
+Its website mentions: remodels and replastering, spas and hot tubs, mentions a warranty.
+
+[sbvillagepoolsupply.com](http://www.sbvillagepoolsupply.com/) · Phone on file: (805) 963-4747
 
 
 

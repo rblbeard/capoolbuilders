@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-10 Electrical, C-53 Swimming Pool  
-First licensed| December 31, 2004 (21 years)  
+First licensed| December 31, 2004 (22 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through May 11, 2027  

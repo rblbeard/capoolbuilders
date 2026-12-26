@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #778539 · C-35, C-53 · licensed since 2000 · Corporation
 
+Phone on file: (916) 439-0672
+
   * ### [Rodriguez Swimming Pool Specialties](https://capoolbuilders.com/company/california/west-sacramento/rodriguez-swimming-pool-specialties-west-sacramento/)Active
 
 License #1121371 · C-35, C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (916) 803-5535
+
   * ### [Tropical Island Fiberglass Pools](https://capoolbuilders.com/company/california/west-sacramento/tropical-island-fiberglass-pools-west-sacramento/)Active
 
 License #933158 · C-53, D-35 · licensed since 2009 · Sole Owner
+
+Phone on file: (916) 207-2402
 
 
 

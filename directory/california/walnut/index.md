@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #919398 · C-53 · licensed since 2008 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, mentions a warranty.
+
+[rainbowpoolandspa.net](http://www.rainbowpoolandspa.net/) · Phone on file: (626) 608-8881
+
   * ### [Rainbow Pool & Spa Replaster Inc the](https://capoolbuilders.com/company/california/walnut/rainbow-pool-spa-replaster-inc-the-walnut/)Active
 
 License #977152 · C-53 · licensed since 2012 · Corporation
 
+Phone on file: (626) 608-8881
+
   * ### [Sung Pacific Inc](https://capoolbuilders.com/company/california/walnut/sung-pacific-inc-walnut/)Active
 
 License #529045 · B, C-27, C-53 · licensed since 1988 · Corporation
+
+Phone on file: (818) 416-8439
 
 
 

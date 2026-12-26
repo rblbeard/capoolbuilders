@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #726779 · C-53 · licensed since 1996 · Corporation
 
+Phone on file: (925) 828-3100
+
   * ### [Diablo Oasis Pools](https://capoolbuilders.com/company/california/pleasanton/diablo-oasis-pools-pleasanton/)Active
 
 License #874273 · C-53 · licensed since 2006 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[diablooasispools.com](https://www.diablooasispools.com/) · Phone on file: (510) 919-0319
+
   * ### [International Swim Center-2026 LLC](https://capoolbuilders.com/company/california/pleasanton/international-swim-center-2026-llc-pleasanton/)Active
 
 License #1146215 · A, B, C-53 · licensed since 2025 · JointVenture
+
+Phone on file: (925) 828-3100
 
 
 

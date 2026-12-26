@@ -17,7 +17,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Sole Owner  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 14, 2013 (12 years)  
+First licensed| December 14, 2013 (13 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Atlantic Specialty Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 26, 2027  

@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1098880 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (408) 204-6185
+
   * ### [MC2 Pool & Spa Inc](https://capoolbuilders.com/company/california/san-martin/mc2-pool-spa-inc-san-martin/)Active
 
 License #765546 · C-53, D-35 · licensed since 1999 · Corporation
 
+Phone on file: (408) 559-3505
+
   * ### [Martinez & Son Pools & Spa Inc](https://capoolbuilders.com/company/california/san-martin/martinez-son-pools-spa-inc-san-martin/)Active
 
 License #1082428 · C-53 · licensed since 2021 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[martinezandsonpools.com](https://martinezandsonpools.com/) · Phone on file: (408) 841-1288
 
 
 

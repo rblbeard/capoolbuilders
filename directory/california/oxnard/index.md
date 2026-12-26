@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #996542 · C-53, D-35 · licensed since 2014 · Corporation
 
+Phone on file: (805) 290-2780
+
   * ### [Mondragon Chavez Gustavo](https://capoolbuilders.com/company/california/oxnard/mondragon-chavez-gustavo-oxnard/)Active
 
 License #1051474 · C-29, C-53 · licensed since 2019 · Sole Owner
 
+Phone on file: (805) 816-3530
+
   * ### [Whiteswan's Superior Pool and Spa Inc](https://capoolbuilders.com/company/california/oxnard/whiteswan-s-superior-pool-and-spa-inc-oxnard/)Active
 
 License #1045170 · C-53 · licensed since 2018 · Corporation
+
+Its website mentions: gunite or shotcrete pools, spas and hot tubs, mentions a warranty.
+
+[whiteswanspas.com](http://whiteswanspas.com/) · Phone on file: (805) 981-8112
 
 
 

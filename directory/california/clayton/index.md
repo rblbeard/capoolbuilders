@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/clayton/
 
 5 contractors with a CSLB C-53 Swimming Pool license list a business address in Clayton (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Clayton at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 5 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Clayton at a glance.** 3 of 5 carry workers' compensation insurance; the other 2 have told CSLB they have no employees. The typical builder here has been licensed 33 years; 5 for ten years or more. 3 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,21 +18,37 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #671549 · C-53, D-35 · licensed since 1993 · Corporation
 
+Phone on file: (925) 673-7000
+
   * ### [Bravo Building Co Inc](https://capoolbuilders.com/company/california/clayton/bravo-building-co-inc-clayton/)Active
 
 License #716268 · A, B, C-53 · licensed since 1995 · Corporation
+
+Its website mentions: remodels and replastering, commercial pool work.
+
+[bravobuildingco.com](https://bravobuildingco.com/) · Phone on file: (925) 432-1314
 
   * ### [Majestic Landscape](https://capoolbuilders.com/company/california/clayton/majestic-landscape-clayton/)Active
 
 License #373538 · B, C-8, C-27, C-53 · licensed since 1979 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[majestic-poolsandlandscapes.com](https://www.majestic-poolsandlandscapes.com/) · Phone on file: (925) 676-1545
+
   * ### [Pacheco Landscape and Pool Construction](https://capoolbuilders.com/company/california/clayton/pacheco-landscape-and-pool-construction-clayton/)Active
 
 License #987689 · B, C-27, C-53 · licensed since 2013 · Sole Owner
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[pachecolandscapeandpool.com](http://www.pachecolandscapeandpool.com/) · Phone on file: (925) 276-2106
+
   * ### [Pool Company the](https://capoolbuilders.com/company/california/clayton/pool-company-the-clayton/)Active
 
 License #547312 · C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (925) 672-7445
 
 
 

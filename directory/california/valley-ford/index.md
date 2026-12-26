@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #421212 · B, C-53 · licensed since 1982 · Corporation
 
+Phone on file: (831) 747-7099
+
   * ### [Mcdonald Pools Inc](https://capoolbuilders.com/company/california/valley-ford/mcdonald-pools-inc-valley-ford/)Active
 
 License #1041994 · A, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (707) 333-8104
+
   * ### [Minadeo Pool Construction](https://capoolbuilders.com/company/california/valley-ford/minadeo-pool-construction-valley-ford/)Active
 
 License #876611 · C-53 · licensed since 2006 · Sole Owner
+
+Phone on file: (707) 523-9687
 
 
 

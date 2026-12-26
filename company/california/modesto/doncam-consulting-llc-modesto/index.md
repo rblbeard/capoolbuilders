@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Limited Liability  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-36 Plumbing, C-53 Swimming Pool  
-First licensed| December 17, 2014 (11 years)  
+First licensed| December 17, 2014 (12 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Western Surety Company  
 Workers' comp| Workers' Compensation Insurance, Everest Premier Insurance Company, through June 8, 2027  

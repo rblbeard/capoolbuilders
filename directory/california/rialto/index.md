@@ -18,19 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1158733 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (909) 999-1416
+
 License suspended: a claim was paid from the bond and not repaid. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Pepe's Swimming Pools](https://capoolbuilders.com/company/california/rialto/pepe-s-swimming-pools-rialto/)Active
 
 License #846335 · B, C-53 · licensed since 2004 · Sole Owner
 
+Phone on file: (909) 289-3914
+
   * ### [Tonys Landscape](https://capoolbuilders.com/company/california/rialto/tonys-landscape-rialto/)Active
 
 License #1011255 · C-27, C-53 · licensed since 2016 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[tonyslandscapeinc.com](https://tonyslandscapeinc.com/) · Phone on file: (909) 838-7823
+
   * ### [Wonderful Pools & Spas](https://capoolbuilders.com/company/california/rialto/wonderful-pools-spas-rialto/)Active
 
 License #902812 · B, C-53 · licensed since 2007 · Corporation
+
+Phone on file: (951) 823-6829
 
 
 

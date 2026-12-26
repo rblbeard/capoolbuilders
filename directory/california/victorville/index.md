@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/victorville/
 
 6 contractors with a CSLB C-53 Swimming Pool license list a business address in Victorville (San Bernardino County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Victorville at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Victorville at a glance.** 3 of 6 carry workers' compensation insurance; the other 3 have told CSLB they have no employees. The typical builder here has been licensed 10 years; 3 for ten years or more. 2 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention remodels and replastering, 1 mention spas and hot tubs, 2 mention offers financing.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #741360 · C-53 · licensed since 1997 · Corporation
 
+Phone on file: (888) 293-8488
+
   * ### [Elevated Pool Concepts](https://capoolbuilders.com/company/california/victorville/elevated-pool-concepts-victorville/)Active
 
 License #1094567 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[elevatedpoolconcepts.com](http://elevatedpoolconcepts.com/) · Phone on file: (909) 905-0835
 
   * ### [J P Builders Group](https://capoolbuilders.com/company/california/victorville/j-p-builders-group-victorville/)Active
 
 License #1056611 · B, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (909) 953-6366
+
   * ### [Rivas Curb 4 Less Landscaping](https://capoolbuilders.com/company/california/victorville/rivas-curb-4-less-landscaping-victorville/)Active
 
 License #1018564 · C-27, C-53 · licensed since 2016 · Sole Owner
+
+Its website mentions: water and fire features, offers financing.
+
+[rivascurb4lesslandscaping.com](http://www.rivascurb4lesslandscaping.com/) · Phone on file: (760) 965-9421
 
   * ### [S B C Pool](https://capoolbuilders.com/company/california/victorville/s-b-c-pool-victorville/)Active
 
 License #933027 · B, C-53 · licensed since 2009 · Corporation
 
+[sbcpool.com](http://sbcpool.com/) · Phone on file: (800) 310-5572
+
   * ### [W & W Pool & Spas Inc](https://capoolbuilders.com/company/california/victorville/w-w-pool-spas-inc-victorville/)Active
 
 License #1036943 · C-53, D-35 · licensed since 2018 · Corporation
+
+Phone on file: (760) 946-4811
 
 
 

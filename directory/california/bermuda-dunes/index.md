@@ -18,9 +18,15 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1098611 · C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, offers financing, commercial pool work.
+
+[atlantispoolsandoutdoorsinc.com](https://www.atlantispoolsandoutdoorsinc.com/) · Phone on file: (760) 870-8468
+
   * ### [Black Diamond Pools & Design](https://capoolbuilders.com/company/california/bermuda-dunes/black-diamond-pools-design-bermuda-dunes/)Suspended
 
 License #977341 · C-29, C-53 · licensed since 2012 · Corporation
+
+Phone on file: (760) 619-1362
 
 License suspended: required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,25 +34,39 @@ License suspended: required liability insurance lapsed. A suspended contractor m
 
 License #838188 · C-53 · licensed since 2004 · Corporation
 
+Phone on file: (760) 360-6254
+
   * ### [Desert Pool and Turf](https://capoolbuilders.com/company/california/bermuda-dunes/desert-pool-and-turf-bermuda-dunes/)Active
 
 License #1045465 · C-27, C-53 · licensed since 2018 · Corporation
+
+Phone on file: (951) 333-5317
 
   * ### [G J M Pools](https://capoolbuilders.com/company/california/bermuda-dunes/g-j-m-pools-bermuda-dunes/)Active
 
 License #1045787 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (760) 899-7540
+
   * ### [Handels Pool Service](https://capoolbuilders.com/company/california/bermuda-dunes/handels-pool-service-bermuda-dunes/)Active
 
 License #1039675 · C-53, D-35 · licensed since 2018 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, mentions a warranty.
+
+[handelspoolservice.com](https://handelspoolservice.com/) · Phone on file: (760) 427-9422
 
   * ### [Purrfect Pools & Construction Inc](https://capoolbuilders.com/company/california/bermuda-dunes/purrfect-pools-construction-inc-bermuda-dunes/)Active
 
 License #483498 · B, C-53 · licensed since 1985 · Corporation
 
+Phone on file: (760) 238-8758
+
   * ### [Total Dynamics](https://capoolbuilders.com/company/california/bermuda-dunes/total-dynamics-bermuda-dunes/)Active
 
 License #1059534 · C-53, D-35 · licensed since 2019 · Sole Owner
+
+Phone on file: (855) 760-7665
 
 
 

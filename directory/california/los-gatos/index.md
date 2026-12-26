@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #889592 · B, C-27, C-53 · licensed since 2007 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens.
+
+[jonandersonbuilds.com](https://jonandersonbuilds.com/) · Phone on file: (408) 300-1231
+
   * ### [Paradise Pools and Gardens](https://capoolbuilders.com/company/california/los-gatos/paradise-pools-and-gardens-los-gatos/)Active
 
 License #773752 · C-27, C-53 · licensed since 2000 · Corporation
+
+[paradisepoolsandgardens.com](http://www.paradisepoolsandgardens.com/) · Phone on file: (408) 370-4759
 
   * ### [Skyblue Pool Supply 'N Service Inc](https://capoolbuilders.com/company/california/los-gatos/skyblue-pool-supply-n-service-inc-los-gatos/)Active
 
 License #272389 · C-53, D-35 · licensed since 1971 · Corporation
 
+Phone on file: (408) 395-7626
+
   * ### [Tsunami Pool & Spa Inc](https://capoolbuilders.com/company/california/los-gatos/tsunami-pool-spa-inc-los-gatos/)Active
 
 License #1128464 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (408) 724-1622
 
 
 

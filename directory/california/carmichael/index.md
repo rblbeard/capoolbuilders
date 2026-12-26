@@ -18,17 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1099173 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (916) 591-0060
+
   * ### [Cmdesign](https://capoolbuilders.com/company/california/carmichael/cmdesign-carmichael/)Active
 
 License #1075604 · B, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (916) 769-3450
 
   * ### [M & M Pool Construction Inc](https://capoolbuilders.com/company/california/carmichael/m-m-pool-construction-inc-carmichael/)Active
 
 License #934321 · C-53 · licensed since 2009 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, mentions a warranty.
+
+[mmpoolconstruction.com](http://mmpoolconstruction.com/) · Phone on file: (916) 484-2042
+
   * ### [Oracle Properties Development Inc](https://capoolbuilders.com/company/california/carmichael/oracle-properties-development-inc-carmichael/)Active
 
 License #572233 · A, B, C-33, C-53 · licensed since 1989 · Corporation
+
+Phone on file: (916) 768-4729
 
 
 

@@ -18,9 +18,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #906751 · C-53 · licensed since 2007 · Corporation
 
+Phone on file: (562) 942-9791
+
   * ### [Downtown Pools](https://capoolbuilders.com/company/california/pico-rivera/downtown-pools-pico-rivera/)Suspended
 
 License #990127 · C-53, D-35 · licensed since 2014 · Corporation
+
+Phone on file: (310) 341-6123
 
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -28,9 +32,13 @@ License suspended: workers' compensation coverage lapsed. A suspended contractor
 
 License #1161199 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (562) 212-0570
+
   * ### [Pools By Franco](https://capoolbuilders.com/company/california/pico-rivera/pools-by-franco-pico-rivera/)Active
 
 License #953577 · C-53 · licensed since 2010 · Sole Owner
+
+Phone on file: (562) 205-7336
 
 
 

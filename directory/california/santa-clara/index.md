@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #575404 · C-53 · licensed since 1989 · Corporation
 
+Phone on file: (408) 243-1929
+
   * ### [Clarity Pool and Solar Service](https://capoolbuilders.com/company/california/santa-clara/clarity-pool-and-solar-service-santa-clara/)Active
 
 License #900603 · C-53, D-35 · licensed since 2007 · Sole Owner
 
+Phone on file: (650) 704-8899
+
   * ### [Dane's Swimming Pools](https://capoolbuilders.com/company/california/santa-clara/dane-s-swimming-pools-santa-clara/)Active
 
 License #791311 · C-53 · licensed since 2001 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[danesswimmingpools.com](http://danesswimmingpools.com/) · Phone on file: (408) 640-9268
 
 
 

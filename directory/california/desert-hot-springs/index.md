@@ -18,49 +18,77 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1149393 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (760) 660-7325
+
   * ### [Boyle David](https://capoolbuilders.com/company/california/desert-hot-springs/boyle-david-desert-hot-springs/)Active
 
 License #997307 · C-53 · licensed since 2014 · Sole Owner
+
+Phone on file: (760) 578-6511
 
   * ### [Creative Ocean Blue Pool & Spa Inc](https://capoolbuilders.com/company/california/desert-hot-springs/creative-ocean-blue-pool-spa-inc-desert-hot-springs/)Active
 
 License #1053509 · C-53, D-06, D-35 · licensed since 2019 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
+
   * ### [Desert Sunrise Pools Inc](https://capoolbuilders.com/company/california/desert-hot-springs/desert-sunrise-pools-inc-desert-hot-springs/)Active
 
 License #1089719 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (760) 898-0676
 
   * ### [Gary & Son's Leak Detectors Inc](https://capoolbuilders.com/company/california/desert-hot-springs/gary-son-s-leak-detectors-inc-desert-hot-springs/)Active
 
 License #866518 · C-53 · licensed since 2005 · Corporation
 
+Phone on file: (760) 413-4867
+
   * ### [Indio Hills Pool Construction](https://capoolbuilders.com/company/california/desert-hot-springs/indio-hills-pool-construction-desert-hot-springs/)Active
 
 License #816170 · C-27, C-29, C-53 · licensed since 2002 · Sole Owner
+
+Phone on file: (760) 393-6720
 
   * ### [JSV Pools Inc](https://capoolbuilders.com/company/california/desert-hot-springs/jsv-pools-inc-desert-hot-springs/)Active
 
 License #1107561 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (760) 673-0143
+
   * ### [Meneses Pool and Spa Inc](https://capoolbuilders.com/company/california/desert-hot-springs/meneses-pool-and-spa-inc-desert-hot-springs/)Active
 
 License #1036467 · C-53 · licensed since 2018 · Corporation
+
+Phone on file: (760) 391-7597
 
   * ### [Nery Pool Plaster LLC](https://capoolbuilders.com/company/california/desert-hot-springs/nery-pool-plaster-llc-desert-hot-springs/)Active
 
 License #1144432 · C-53 · licensed since 2025 · Limited Liability
 
+Phone on file: (760) 507-9204
+
   * ### [Ocean Springs Tech Inc](https://capoolbuilders.com/company/california/desert-hot-springs/ocean-springs-tech-inc-desert-hot-springs/)Active
 
 License #920435 · C-53, D-06, D-35 · licensed since 2008 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing, mentions a warranty, commercial pool work.
+
+[oceanspringstech.com](http://www.oceanspringstech.com/) · Phone on file: (760) 329-8933
 
   * ### [Pacific Line Pool Service Inc](https://capoolbuilders.com/company/california/desert-hot-springs/pacific-line-pool-service-inc-desert-hot-springs/)Active
 
 License #1103607 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (760) 296-4295
+
   * ### [R & D Pool Service A Partnership](https://capoolbuilders.com/company/california/desert-hot-springs/r-d-pool-service-a-partnership-desert-hot-springs/)Active
 
 License #1116116 · C-53 · licensed since 2024 · Partnership
+
+Phone on file: (442) 284-5085
 
 
 

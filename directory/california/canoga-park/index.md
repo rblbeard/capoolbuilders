@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1036204 · C-53, D-35 · licensed since 2018 · Partnership
 
+Phone on file: (818) 963-8842
+
   * ### [Cherrytree Pools](https://capoolbuilders.com/company/california/canoga-park/cherrytree-pools-canoga-park/)Active
 
 License #1091988 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: mentions a warranty.
+
+[mycherrytree.com](https://mycherrytree.com/) · Phone on file: (818) 459-9555
 
   * ### [Jonathon's Pool Service](https://capoolbuilders.com/company/california/canoga-park/jonathon-s-pool-service-canoga-park/)Active
 
 License #729376 · C-53, D-35 · licensed since 1996 · Sole Owner
 
+Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty, commercial pool work.
+
+[swimming-pool-information.com](http://www.swimming-pool-information.com/) · Phone on file: (818) 345-7665
+
   * ### [MBS Swimming Pools Inc](https://capoolbuilders.com/company/california/canoga-park/mbs-swimming-pools-inc-canoga-park/)Active
 
 License #1128860 · C-27, C-53 · licensed since 2024 · Corporation
 
+Phone on file: (818) 425-4155
+
   * ### [Steel Design Inc](https://capoolbuilders.com/company/california/canoga-park/steel-design-inc-canoga-park/)Active
 
 License #1033228 · C-50, C-53 · licensed since 2017 · Corporation
+
+Phone on file: (818) 854-1685
 
 
 

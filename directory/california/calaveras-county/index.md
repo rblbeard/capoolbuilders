@@ -26,6 +26,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1136933 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (209) 630-8003
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
 
@@ -37,6 +39,8 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #969646 · C-53 · licensed since 2012 · Sole Owner
 
+Phone on file: (209) 993-1228
+
 
 
 
@@ -45,6 +49,10 @@ License #969646 · C-53 · licensed since 2012 · Sole Owner
   * ### [Adams Construction](https://capoolbuilders.com/company/california/burson/adams-construction-burson/)Active
 
 License #1077880 · A, B, C-47, C-53 · licensed since 2021 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[adamsconstructioninc.com](https://www.adamsconstructioninc.com/) · Phone on file: (209) 217-6315
 
 
 
@@ -55,6 +63,8 @@ License #1077880 · A, B, C-47, C-53 · licensed since 2021 · Sole Owner
 
 License #677672 · C-53 · licensed since 1993 · Sole Owner
 
+Phone on file: (209) 785-9616
+
 
 
 
@@ -64,9 +74,13 @@ License #677672 · C-53 · licensed since 1993 · Sole Owner
 
 License #782907 · C-53 · licensed since 2000 · Partnership
 
+Phone on file: (925) 525-4868
+
   * ### [Spring Creek Water Gardens and Landscape](https://capoolbuilders.com/company/california/valley-springs/spring-creek-water-gardens-and-landscape-valley-springs/)Active
 
 License #1001731 · C-27, C-53 · licensed since 2015 · Corporation
+
+Phone on file: (209) 772-2766
 
 
 

@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-36 Plumbing, C-53 Swimming Pool  
-First licensed| January 2, 1974 (52 years)  
+First licensed| January 2, 1974 (53 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, Jet Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Insurance Company of the West, through January 1, 2027  

@@ -18,17 +18,29 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1054835 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (831) 325-4736
+
   * ### [Lane Todd Pool & Spa Inc](https://capoolbuilders.com/company/california/santa-cruz/lane-todd-pool-spa-inc-santa-cruz/)Active
 
 License #672841 · B, C-53 · licensed since 1993 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[tlpoolandspa.com](https://www.tlpoolandspa.com/contact) · Phone on file: (831) 566-0783
 
   * ### [Roddick Pool Products Inc](https://capoolbuilders.com/company/california/santa-cruz/roddick-pool-products-inc-santa-cruz/)Active
 
 License #1060206 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (831) 476-6363
+
   * ### [Roddick R Pool Construction Inc](https://capoolbuilders.com/company/california/santa-cruz/roddick-r-pool-construction-inc-santa-cruz/)Active
 
 License #592190 · C-46, C-53 · licensed since 1990 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[rroddickpoolconstruction.net](https://www.rroddickpoolconstruction.net/) · Phone on file: (831) 588-9262
 
 
 

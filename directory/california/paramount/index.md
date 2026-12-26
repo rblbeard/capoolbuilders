@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1134718 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (661) 313-0870
+
   * ### [Angels Landscape Inc](https://capoolbuilders.com/company/california/paramount/angels-landscape-inc-paramount/)Active
 
 License #835924 · C-27, C-33, C-53 · licensed since 2004 · Corporation
 
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[angelslandscape.com](https://angelslandscape.com/) · Phone on file: (562) 477-4313
+
   * ### [Definite Pool Construction](https://capoolbuilders.com/company/california/paramount/definite-pool-construction-paramount/)Active
 
 License #1154913 · C-53 · licensed since 2026 · Sole Owner
+
+Phone on file: (562) 321-7370
 
 
 

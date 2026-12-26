@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1041315 · B, C-53, D-35 · licensed since 2018 · Corporation
 
+Phone on file: (530) 363-6717
+
   * ### [MJ Pools & Spas](https://capoolbuilders.com/company/california/shingle-springs/mj-pools-spas-shingle-springs/)Active
 
 License #1055812 · C-12, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (530) 672-0322
+
   * ### [Watkins Construction](https://capoolbuilders.com/company/california/shingle-springs/watkins-construction-shingle-springs/)Active
 
 License #495603 · B, C-53 · licensed since 1986 · Sole Owner
+
+Phone on file: (916) 719-6057
 
 
 

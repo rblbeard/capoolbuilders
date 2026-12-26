@@ -18,21 +18,35 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #793334 · C-8, C-53 · licensed since 2001 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+
+[advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
+
   * ### [Advanced Pools Service and Repair LLC](https://capoolbuilders.com/company/california/hanford/advanced-pools-service-and-repair-llc-hanford/)Active
 
 License #1146929 · C-53 · licensed since 2025 · Limited Liability
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, offers financing.
+
+[advancedpoolshanford.com](https://www.advancedpoolshanford.com/) · Phone on file: (559) 582-1625
 
   * ### [C R E 8 Custom Pool and Spa](https://capoolbuilders.com/company/california/hanford/c-r-e-8-custom-pool-and-spa-hanford/)Active
 
 License #1095721 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (559) 381-0732
+
   * ### [Lago Del Sol LLC](https://capoolbuilders.com/company/california/hanford/lago-del-sol-llc-hanford/)Active
 
 License #1159894 · B, C-53 · licensed since 2026 · Limited Liability
 
+Phone on file: (559) 582-1625
+
   * ### [Neighborhood Pool Service LLC](https://capoolbuilders.com/company/california/hanford/neighborhood-pool-service-llc-hanford/)Active
 
 License #1139527 · C-53, D-35 · licensed since 2025 · Limited Liability
+
+Phone on file: (805) 391-9839
 
 
 

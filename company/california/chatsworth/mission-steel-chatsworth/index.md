@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| C-50 Reinforcing Steel, C-53 Swimming Pool  
-First licensed| December 20, 1985 (40 years)  
+First licensed| December 20, 1985 (41 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Travelers Casualty and Surety Company of America  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through September 1, 2027  

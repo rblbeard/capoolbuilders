@@ -39,6 +39,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #931160 · C-27, C-53 · licensed since 2009 · Limited Liability
 
+Phone on file: (209) 242-3663
+
 
 
 
@@ -48,6 +50,8 @@ License #931160 · C-27, C-53 · licensed since 2009 · Limited Liability
 
 License #907458 · C-53, C-54 · licensed since 2007 · Corporation
 
+[gdstileandpoolplasteringinc.com](https://gdstileandpoolplasteringinc.com/) · Phone on file: (209) 727-0659
+
 
 
 
@@ -56,6 +60,8 @@ License #907458 · C-53, C-54 · licensed since 2007 · Corporation
   * ### [Legendary Pool Plastering](https://capoolbuilders.com/company/california/victor/legendary-pool-plastering-victor/)Active
 
 License #1117105 · C-35, C-53 · licensed since 2024 · Sole Owner
+
+Phone on file: (209) 400-1709
 
 
 

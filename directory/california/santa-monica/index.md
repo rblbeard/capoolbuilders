@@ -18,13 +18,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1137391 · C-53 · licensed since 2025 · Corporation
 
+Its website mentions: remodels and replastering, repairs and equipment.
+
+[biglarpool.com](https://biglarpool.com/contact/) · Phone on file: (424) 330-2141
+
   * ### [On Golden Pond Inc](https://capoolbuilders.com/company/california/santa-monica/on-golden-pond-inc-santa-monica/)Active
 
 License #986600 · C-27, C-53 · licensed since 2013 · Corporation
 
+Its website mentions: remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment, mentions a warranty.
+
+[ongoldenpondinc.com](http://www.ongoldenpondinc.com/) · Phone on file: (310) 922-5817
+
   * ### [Waterstone Pools Corp](https://capoolbuilders.com/company/california/santa-monica/waterstone-pools-corp-santa-monica/)Active
 
 License #1095680 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (714) 404-0602
 
 
 

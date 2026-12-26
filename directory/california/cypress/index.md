@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #898452 · C-53 · licensed since 2007 · Corporation
 
+Its website mentions: water and fire features, repairs and equipment.
+
+[amazingpools.net](http://www.amazingpools.net/) · Phone on file: (714) 717-7932
+
   * ### [Leahy's Pool Service](https://capoolbuilders.com/company/california/cypress/leahy-s-pool-service-cypress/)Active
 
 License #782788 · C-53 · licensed since 2000 · Sole Owner
 
+Phone on file: (714) 401-4124
+
   * ### [Oasis Pools and Spas](https://capoolbuilders.com/company/california/cypress/oasis-pools-and-spas-cypress/)Active
 
 License #1061234 · C-53 · licensed since 2019 · Sole Owner
+
+Phone on file: (714) 943-8794
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/canyon-country/
 
 12 contractors with a CSLB C-53 Swimming Pool license list a business address in Canyon Country (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Canyon Country at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 6 for ten years or more, and 4 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Canyon Country at a glance.** 8 of 12 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 13 years; 6 for ten years or more, and 4 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 2 mention remodels and replastering, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,49 +18,79 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #740182 · C-36, C-53, D64 · licensed since 1997 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, repairs and equipment, mentions a warranty, commercial pool work.
+
+[ap1leakdetection.net](http://www.ap1leakdetection.net/) · Phone on file: (818) 675-2135
+
   * ### [Blue Jay Construction Inc](https://capoolbuilders.com/company/california/canyon-country/blue-jay-construction-inc-canyon-country/)Active
 
 License #924191 · B, C-10, C-20, C-27, C-29, C-53 · licensed since 2008 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[bluejayconstruct.com](http://www.bluejayconstruct.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=12538234444685746780) · Phone on file: (661) 298-0568
 
   * ### [Bright Maintenance Service Inc](https://capoolbuilders.com/company/california/canyon-country/bright-maintenance-service-inc-canyon-country/)Active
 
 License #430202 · B, C-10, C-53 · licensed since 1982 · Corporation
 
+Phone on file: (661) 810-0822
+
   * ### [California Style Construction Inc](https://capoolbuilders.com/company/california/canyon-country/california-style-construction-inc-canyon-country/)Active
 
 License #700080 · B, C-53 · licensed since 1994 · Corporation
+
+Phone on file: (661) 251-0743
 
   * ### [Calixpert Pools LLC](https://capoolbuilders.com/company/california/canyon-country/calixpert-pools-llc-canyon-country/)Active
 
 License #1114247 · C-53 · licensed since 2023 · Limited Liability
 
+Phone on file: (661) 219-3941
+
   * ### [Custom Pools Construction Inc](https://capoolbuilders.com/company/california/canyon-country/custom-pools-construction-inc-canyon-country/)Active
 
 License #981213 · C-53 · licensed since 2013 · Corporation
+
+Phone on file: (818) 438-6703
 
   * ### [J M C Construction & Renovation Inc](https://capoolbuilders.com/company/california/canyon-country/j-m-c-construction-renovation-inc-canyon-country/)Active
 
 License #1045733 · B, C-53, D-12 · licensed since 2018 · Corporation
 
+Phone on file: (661) 670-4801
+
   * ### [New Era Pools](https://capoolbuilders.com/company/california/canyon-country/new-era-pools-canyon-country/)Active
 
 License #1143412 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (818) 233-4247
 
   * ### [Olane Pools Inc](https://capoolbuilders.com/company/california/canyon-country/olane-pools-inc-canyon-country/)Active
 
 License #1133566 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (818) 940-0017
+
   * ### [Pro Pools & Spa Inc](https://capoolbuilders.com/company/california/canyon-country/pro-pools-spa-inc-canyon-country/)Active
 
 License #1162746 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (661) 803-2401
 
   * ### [SP & S Inc](https://capoolbuilders.com/company/california/canyon-country/sp-s-inc-canyon-country/)Active
 
 License #1142238 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (818) 331-6953
+
   * ### [San Rock Pool Plastering Inc](https://capoolbuilders.com/company/california/canyon-country/san-rock-pool-plastering-inc-canyon-country/)Active
 
 License #300252 · C-35, C-53, D-35 · licensed since 1974 · Corporation
+
+[sanrockpoolplastering.com](http://www.sanrockpoolplastering.com/) · Phone on file: (661) 250-3377
+
+Contractor's bond cancelled December 24, 2026.
 
 
 

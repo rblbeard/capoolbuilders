@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #450752 · C-53 · licensed since 1984 · Corporation
 
+Phone on file: (707) 584-0436
+
   * ### [General Pools and Spa Inc](https://capoolbuilders.com/company/california/rohnert-park/general-pools-and-spa-inc-rohnert-park/)Active
 
 License #1142974 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (707) 484-6999
+
   * ### [Sonoma HD Pool and Spa Inc](https://capoolbuilders.com/company/california/rohnert-park/sonoma-hd-pool-and-spa-inc-rohnert-park/)Active
 
 License #1158713 · C-53 · licensed since 2026 · Corporation
+
+Phone on file: (707) 478-5433
 
 
 

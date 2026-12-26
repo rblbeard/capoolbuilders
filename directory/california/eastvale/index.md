@@ -18,29 +18,47 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1090836 · B, C-27, C-53 · licensed since 2022 · Corporation
 
+Phone on file: (949) 278-5060
+
   * ### [G 6 Designs Pools](https://capoolbuilders.com/company/california/eastvale/g-6-designs-pools-eastvale/)Active
 
 License #1045583 · C-53 · licensed since 2018 · Sole Owner
+
+Phone on file: (626) 705-5770
 
   * ### [Hansen Pool Construction Inc](https://capoolbuilders.com/company/california/eastvale/hansen-pool-construction-inc-eastvale/)Active
 
 License #991006 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (626) 482-9203
+
   * ### [J P Custom Pools](https://capoolbuilders.com/company/california/eastvale/j-p-custom-pools-eastvale/)Active
 
 License #933947 · C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (626) 991-3823
 
   * ### [Jet Aquatics](https://capoolbuilders.com/company/california/eastvale/jet-aquatics-eastvale/)Active
 
 License #1132464 · B, C-53 · licensed since 2025 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, offers financing.
+
+[jetaquatics.com](http://www.jetaquatics.com/) · Phone on file: (714) 730-1610
+
   * ### [Rosales Pool & Spa Construction](https://capoolbuilders.com/company/california/eastvale/rosales-pool-spa-construction-eastvale/)Active
 
 License #1037946 · C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, commercial pool work.
+
+[rosalespoolandspaconstruction.com](https://www.rosalespoolandspaconstruction.com/) · Phone on file: (714) 296-0644
+
   * ### [Windsor Construction Co](https://capoolbuilders.com/company/california/eastvale/windsor-construction-co-eastvale/)Active
 
 License #522298 · B, C-53, D38 · licensed since 1988 · Sole Owner
+
+Phone on file: (661) 857-0160
 
 
 

@@ -36,9 +36,13 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1151520 · C-27, C-53 · licensed since 2026 · JointVenture
 
+Phone on file: (530) 444-2031
+
   * ### [Confluence Studio the](https://capoolbuilders.com/company/california/cool/confluence-studio-the-cool/)Active
 
 License #1147049 · C-53 · licensed since 2025 · Sole Owner
+
+Phone on file: (530) 444-2031
 
 
 
@@ -49,6 +53,10 @@ License #1147049 · C-53 · licensed since 2025 · Sole Owner
 
 License #775687 · B, C-10, C-17, C-20, C-27, C-46, C-53 · licensed since 2000 · Corporation
 
+Its website mentions: remodels and replastering.
+
+[nextlevelhomeperformance.com](https://www.nextlevelhomeperformance.com/) · Phone on file: (916) 851-9999
+
 
 
 
@@ -57,6 +65,10 @@ License #775687 · B, C-10, C-17, C-20, C-27, C-46, C-53 · licensed since 2000 
   * ### [Western Water Features Inc](https://capoolbuilders.com/company/california/el-dorado/western-water-features-inc-el-dorado/)Active
 
 License #710366 · A, B, C-53 · licensed since 1995 · Corporation
+
+Its website mentions: gunite or shotcrete pools, remodels and replastering, water and fire features, commercial pool work.
+
+[westernwaterfeatures.com](https://www.westernwaterfeatures.com/) · Phone on file: (916) 939-1600
 
 
 
@@ -67,6 +79,10 @@ License #710366 · A, B, C-53 · licensed since 1995 · Corporation
 
 License #1087287 · C-53 · licensed since 2022 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, repairs and equipment.
+
+[bluecurlpoolservice.com](http://www.bluecurlpoolservice.com/) · Phone on file: (530) 401-7346
+
 
 
 
@@ -75,6 +91,8 @@ License #1087287 · C-53 · licensed since 2022 · Sole Owner
   * ### [Brenner Pools](https://capoolbuilders.com/company/california/placerville/brenner-pools-placerville/)Active
 
 License #1087156 · C-53 · licensed since 2022 · Sole Owner
+
+Phone on file: (916) 529-9528
 
 
 
@@ -85,9 +103,13 @@ License #1087156 · C-53 · licensed since 2022 · Sole Owner
 
 License #1018896 · C-12, C-53 · licensed since 2016 · Corporation
 
+Phone on file: (916) 790-8667
+
   * ### [Universal Designs](https://capoolbuilders.com/company/california/pollock-pines/universal-designs-pollock-pines/)Active
 
 License #792595 · B, C-15, C-53 · licensed since 2001 · Sole Owner
+
+Phone on file: (916) 224-6308
 
 
 
@@ -98,9 +120,13 @@ License #792595 · B, C-15, C-53 · licensed since 2001 · Sole Owner
 
 License #1039065 · C-53 · licensed since 2018 · Corporation
 
+Phone on file: (530) 417-1454
+
   * ### [Zack's Custom Pools](https://capoolbuilders.com/company/california/rescue/zack-s-custom-pools-rescue/)Active
 
 License #975241 · C-53 · licensed since 2012 · Sole Owner
+
+Phone on file: (916) 220-4847
 
 
 
@@ -110,6 +136,8 @@ License #975241 · C-53 · licensed since 2012 · Sole Owner
   * ### [Amphibious Aquatics](https://capoolbuilders.com/company/california/somerset/amphibious-aquatics-somerset/)Active
 
 License #1068563 · C-53 · licensed since 2020 · Sole Owner
+
+Phone on file: (916) 390-1852
 
 
 

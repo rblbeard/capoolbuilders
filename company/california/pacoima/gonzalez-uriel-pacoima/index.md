@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| A General Engineering, B General Building, C-53 Swimming Pool  
-First licensed| December 26, 2007 (18 years)  
+First licensed| December 26, 2007 (19 years)  
 License expires| October 31, 2027  
 Bond| $25,000 contractor's bond, Ace American Insurance Company  
 Workers' comp| Workers' Compensation Insurance,   

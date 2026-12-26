@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/glendora/
 
 13 contractors with a CSLB C-53 Swimming Pool license list a business address in Glendora (Los Angeles County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Glendora at a glance.** 9 of 13 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Glendora at a glance.** 9 of 13 carry workers' compensation insurance; the other 4 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 8 for ten years or more. 5 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 5 of these builders: 4 mention remodels and replastering, 2 mention spas and hot tubs, 1 mention offers financing, 1 mention commercial pool work.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,33 +18,55 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1085175 · C-53 · licensed since 2021 · Corporation
 
+Phone on file: (626) 422-0641
+
   * ### [Aloha Pools](https://capoolbuilders.com/company/california/glendora/aloha-pools-glendora/)Active
 
 License #589967 · B, C-53 · licensed since 1990 · Corporation
+
+Phone on file: (626) 780-0495
 
   * ### [Aqua Construction Inc](https://capoolbuilders.com/company/california/glendora/aqua-construction-inc-glendora/)Active
 
 License #992227 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (951) 538-6247
+
   * ### [Cali Coast Pools](https://capoolbuilders.com/company/california/glendora/cali-coast-pools-glendora/)Active
 
 License #1094298 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: remodels and replastering, repairs and equipment, offers financing.
+
+[calicoastpools.com](http://calicoastpools.com/) · Phone on file: (626) 221-6391
 
   * ### [California Commercial Pools Inc](https://capoolbuilders.com/company/california/glendora/california-commercial-pools-inc-glendora/)Active
 
 License #415172 · B, C-53 · licensed since 1981 · Corporation
 
+Phone on file: (909) 394-1280
+
   * ### [Picture Perfect Construction Inc](https://capoolbuilders.com/company/california/glendora/picture-perfect-construction-inc-glendora/)Active
 
 License #867699 · A, B, C-27, C-53 · licensed since 2005 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, commercial pool work.
+
+[pictureperfectconstruction.com](https://pictureperfectconstruction.com/) · Phone on file: (626) 303-5902
 
   * ### [Platinum Waterscapes](https://capoolbuilders.com/company/california/glendora/platinum-waterscapes-glendora/)Active
 
 License #1004416 · C-53 · licensed since 2015 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[platinumwaterscapes.com](http://www.platinumwaterscapes.com/) · Phone on file: (626) 975-0549
+
   * ### [Pool Pro Maintenance & Repair the](https://capoolbuilders.com/company/california/glendora/pool-pro-maintenance-repair-the-glendora/)Active
 
 License #763741 · C-53, D-35 · licensed since 1999 · Sole Owner
+
+Phone on file: (626) 914-8066
 
   * ### [Refined Pools](https://capoolbuilders.com/company/california/glendora/refined-pools-glendora/)Active
 
@@ -54,17 +76,29 @@ License #1098208 · C-53 · licensed since 2022 · Corporation
 
 License #862239 · B, C-53 · licensed since 2005 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[scpoolbuilder.com](https://www.scpoolbuilder.com/) · Phone on file: (909) 599-7820
+
   * ### [So Cal Pool Company](https://capoolbuilders.com/company/california/glendora/so-cal-pool-company-glendora/)Active
 
 License #845392 · C-53, D-12 · licensed since 2004 · Corporation
+
+Phone on file: (877) 670-7665
 
   * ### [Trinity Pool & Spa Care](https://capoolbuilders.com/company/california/glendora/trinity-pool-spa-care-glendora/)Active
 
 License #1028469 · C-53 · licensed since 2017 · Sole Owner
 
+Phone on file: (626) 869-7665
+
   * ### [Westmod](https://capoolbuilders.com/company/california/glendora/westmod-glendora/)Active
 
 License #1053685 · B, C-53 · licensed since 2019 · Corporation
+
+Its website mentions: builds new pools.
+
+[westmod.com](https://www.westmod.com/?utm_source=google&utm_medium=google+business+page&utm_campaign=Pasadena&utm_id=002) · Phone on file: (626) 261-0825
 
 
 

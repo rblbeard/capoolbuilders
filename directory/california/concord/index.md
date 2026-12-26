@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/concord/
 
 8 contractors with a CSLB C-53 Swimming Pool license list a business address in Concord (Contra Costa County). All are active as of this date. Listed alphabetically. Nobody pays to be here.
 
-**Concord at a glance.** 7 of 8 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 5 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Concord at a glance.** 7 of 8 carry workers' compensation insurance; the other 1 have told CSLB they have no employees. The typical builder here has been licensed 23 years; 5 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 4 of these builders: 3 mention remodels and replastering.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,33 +18,57 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #874020 · C-53, D-35 · licensed since 2006 · Corporation
 
+Its website mentions: remodels and replastering, repairs and equipment.
+
+[apsconcord.com](http://www.apsconcord.com/Contact-Us.html) · Phone on file: (925) 689-5291
+
   * ### [All Clear Pools & Spa Maintenance](https://capoolbuilders.com/company/california/concord/all-clear-pools-spa-maintenance-concord/)Active
 
 License #702710 · C-53, D-35 · licensed since 1995 · Corporation
+
+Its website mentions: remodels and replastering, repairs and equipment, mentions a warranty.
+
+[allclearpoolsandspas.com](http://www.allclearpoolsandspas.com/) · Phone on file: (925) 283-1087
 
   * ### [Aqua Pool Construction LLC](https://capoolbuilders.com/company/california/concord/aqua-pool-construction-llc-concord/)Active
 
 License #816824 · C-53 · licensed since 2003 · Limited Liability
 
+Phone on file: (925) 890-1596
+
   * ### [Geo's Pool Company](https://capoolbuilders.com/company/california/concord/geo-s-pool-company-concord/)Active
 
 License #1121687 · C-53 · licensed since 2024 · Sole Owner
+
+Phone on file: (925) 234-8087
 
   * ### [In-depth Leak Detection LLC](https://capoolbuilders.com/company/california/concord/in-depth-leak-detection-llc-concord/)Active
 
 License #681549 · C-36, C-53 · licensed since 1993 · Limited Liability
 
+Its website mentions: builds new pools, water and fire features, repairs and equipment.
+
+[indepthleakdetection.com](http://www.indepthleakdetection.com/) · Phone on file: (925) 934-1500
+
   * ### [King's Pools](https://capoolbuilders.com/company/california/concord/king-s-pools-concord/)Active
 
 License #819412 · C-53 · licensed since 2003 · Sole Owner
+
+Phone on file: (925) 212-0789
 
   * ### [Lincoln Aquatics](https://capoolbuilders.com/company/california/concord/lincoln-aquatics-concord/)Active
 
 License #1030530 · C-53, C-55 · licensed since 2017 · Limited Liability
 
+Phone on file: (925) 687-9500
+
   * ### [Skim N Dip LLC](https://capoolbuilders.com/company/california/concord/skim-n-dip-llc-concord/)Active
 
 License #1072978 · C-53 · licensed since 2021 · Limited Liability
+
+Its website mentions: remodels and replastering.
+
+[skimndipllc.com](http://www.skimndipllc.com/) · Phone on file: (925) 348-5609
 
 
 

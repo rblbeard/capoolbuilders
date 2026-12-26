@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool, D-06 Concrete Related Services  
-First licensed| December 12, 2017 (8 years)  
+First licensed| December 12, 2017 (9 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Platte River Insurance Company  
 Workers' comp| Workers' Compensation Insurance, American Casualty Company of Reading Pa, through March 10, 2027  

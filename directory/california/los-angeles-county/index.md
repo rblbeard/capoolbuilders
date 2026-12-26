@@ -100,6 +100,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1056461 · C-29, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (661) 510-3108
+
 
 
 
@@ -109,9 +111,13 @@ License #1056461 · C-29, C-53 · licensed since 2019 · Corporation
 
 License #1131449 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (626) 316-3329
+
   * ### [Premier Pools & Spas of Los Angeles](https://capoolbuilders.com/company/california/alhambra/premier-pools-spas-of-los-angeles-alhambra/)Active
 
 License #1059954 · C-53 · licensed since 2019 · Corporation
+
+Phone on file: (213) 459-7909
 
 
 
@@ -122,6 +128,10 @@ License #1059954 · C-53 · licensed since 2019 · Corporation
 
 License #902300 · B, C-8, C-27, C-53 · licensed since 2007 · Corporation
 
+Its website mentions: water and fire features, decks, hardscape and outdoor kitchens.
+
+[environmentallandscapedevelopment.com](https://environmentallandscapedevelopment.com/) · Phone on file: (818) 790-8607
+
 
 
 
@@ -130,6 +140,8 @@ License #902300 · B, C-8, C-27, C-53 · licensed since 2007 · Corporation
   * ### [Gonzalez Gilbert Pool Plastering](https://capoolbuilders.com/company/california/artesia/gonzalez-gilbert-pool-plastering-artesia/)Active
 
 License #1023499 · C-53 · licensed since 2017 · Sole Owner
+
+Phone on file: (562) 682-5252
 
 
 
@@ -140,6 +152,10 @@ License #1023499 · C-53 · licensed since 2017 · Sole Owner
 
 License #702889 · C-53 · licensed since 1995 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features.
+
+[ultimatewatercreations.net](https://ultimatewatercreations.net/) · Phone on file: (310) 446-1614
+
 
 
 
@@ -149,9 +165,13 @@ License #702889 · C-53 · licensed since 1995 · Corporation
 
 License #1055663 · C-27, C-29, C-53 · licensed since 2019 · Corporation
 
+Phone on file: (323) 447-1383
+
   * ### [Reyes Pool](https://capoolbuilders.com/company/california/bell-gardens/reyes-pool-bell-gardens/)Active
 
 License #938503 · C-53 · licensed since 2009 · Sole Owner
+
+Phone on file: (562) 805-5101
 
 
 
@@ -162,6 +182,8 @@ License #938503 · C-53 · licensed since 2009 · Sole Owner
 
 License #1111250 · C-53 · licensed since 2023 · Corporation
 
+Phone on file: (562) 787-9663
+
 
 
 
@@ -171,9 +193,13 @@ License #1111250 · C-53 · licensed since 2023 · Corporation
 
 License #618710 · C-27, C-53 · licensed since 1991 · Sole Owner
 
+Phone on file: (562) 708-0911
+
   * ### [Doctor Pool Service](https://capoolbuilders.com/company/california/cerritos/doctor-pool-service-cerritos/)Active
 
 License #951738 · C-53, D-35 · licensed since 2010 · Sole Owner
+
+Phone on file: (714) 603-4014
 
 
 
@@ -183,6 +209,8 @@ License #951738 · C-53, D-35 · licensed since 2010 · Sole Owner
   * ### [Diamond Springs Pools](https://capoolbuilders.com/company/california/diamond-bar/diamond-springs-pools-diamond-bar/)Suspended
 
 License #1102367 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (909) 268-1120
 
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -195,9 +223,13 @@ License suspended: the contractor's bond was cancelled. A suspended contractor m
 
 License #1124085 · C-53 · licensed since 2024 · Sole Owner
 
+Phone on file: (562) 484-1013
+
   * ### [Tropical Coast Pool Plastering Inc](https://capoolbuilders.com/company/california/downey/tropical-coast-pool-plastering-inc-downey/)Active
 
 License #1135032 · C-53 · licensed since 2025 · Corporation
+
+Phone on file: (562) 658-9256
 
 
 
@@ -208,9 +240,15 @@ License #1135032 · C-53 · licensed since 2025 · Corporation
 
 License #932656 · C-27, C-53 · licensed since 2009 · Corporation
 
+Its website mentions: remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[meierbrotherslandscape.com](http://meierbrotherslandscape.com/) · Phone on file: (626) 303-1495
+
   * ### [Risley Michael R](https://capoolbuilders.com/company/california/duarte/risley-michael-r-duarte/)Active
 
 License #697878 · C-53 · licensed since 1994 · Sole Owner
+
+Phone on file: (626) 633-2737
 
 
 
@@ -221,6 +259,8 @@ License #697878 · C-53 · licensed since 1994 · Sole Owner
 
 License #812288 · A, B, C-53 · licensed since 2002 · Corporation
 
+Phone on file: (626) 455-0050
+
 
 
 
@@ -229,6 +269,8 @@ License #812288 · A, B, C-53 · licensed since 2002 · Corporation
   * ### [Terra Form Inc](https://capoolbuilders.com/company/california/flintridge/terra-form-inc-flintridge/)Active
 
 License #727623 · C-27, C-53, D49 · licensed since 1996 · Corporation
+
+Phone on file: (818) 252-6401
 
 
 
@@ -239,9 +281,15 @@ License #727623 · C-27, C-53, D49 · licensed since 1996 · Corporation
 
 License #1017461 · B, C-53 · licensed since 2016 · Corporation
 
+Phone on file: (323) 253-5686
+
   * ### [Baccaro Pool Service](https://capoolbuilders.com/company/california/hacienda-heights/baccaro-pool-service-hacienda-heights/)Active
 
 License #478840 · C-53 · licensed since 1985 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment, offers financing.
+
+[baccaropool.com](http://baccaropool.com/) · Phone on file: (909) 869-9427
 
 
 
@@ -252,9 +300,13 @@ License #478840 · C-53 · licensed since 1985 · Sole Owner
 
 License #955939 · C-27, C-53 · licensed since 2010 · Corporation
 
+Phone on file: (714) 933-0506
+
   * ### [Quinn J Construction Inc](https://capoolbuilders.com/company/california/harbor-city/quinn-j-construction-inc-harbor-city/)Active
 
 License #775677 · B, C-8, C-53 · licensed since 2000 · Corporation
+
+Phone on file: (310) 325-6790
 
 
 
@@ -265,6 +317,8 @@ License #775677 · B, C-8, C-53 · licensed since 2000 · Corporation
 
 License #995518 · C-53 · licensed since 2014 · Corporation
 
+Phone on file: (562) 833-5883
+
 
 
 
@@ -274,9 +328,13 @@ License #995518 · C-53 · licensed since 2014 · Corporation
 
 License #1164138 · C-53 · licensed since 2026 · Sole Owner
 
+Phone on file: (424) 200-0273
+
   * ### [Shimizu Curtis](https://capoolbuilders.com/company/california/hawthorne/shimizu-curtis-hawthorne/)Active
 
 License #901908 · C-53 · licensed since 2007 · Sole Owner
+
+Phone on file: (424) 442-9258
 
 
 
@@ -287,6 +345,10 @@ License #901908 · C-53 · licensed since 2007 · Sole Owner
 
 License #315709 · C-53 · licensed since 1976 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[superiorpools-inc.com](https://superiorpools-inc.com/) · Phone on file: (310) 370-4669
+
 
 
 
@@ -295,6 +357,8 @@ License #315709 · C-53 · licensed since 1976 · Corporation
   * ### [Lionelli Masonry Inc](https://capoolbuilders.com/company/california/hidden-hills/lionelli-masonry-inc-hidden-hills/)Active
 
 License #367772 · B, C-29, C-53, D-06 · licensed since 1978 · Corporation
+
+Phone on file: (818) 772-9411
 
 
 
@@ -305,6 +369,8 @@ License #367772 · B, C-29, C-53, D-06 · licensed since 1978 · Corporation
 
 License #1052851 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (323) 896-2532
+
 
 
 
@@ -313,6 +379,10 @@ License #1052851 · C-53 · licensed since 2019 · Corporation
   * ### [La Canada Pool & Patio](https://capoolbuilders.com/company/california/la-canada/la-canada-pool-patio-la-canada/)Active
 
 License #839718 · C-53 · licensed since 2004 · Corporation
+
+Its website mentions: repairs and equipment, commercial pool work.
+
+[lacanadapoolandpatio.com](https://lacanadapoolandpatio.com/) · Phone on file: (818) 790-9882
 
 
 
@@ -323,6 +393,8 @@ License #839718 · C-53 · licensed since 2004 · Corporation
 
 License #1067323 · B, C-53 · licensed since 2020 · Corporation
 
+Phone on file: (626) 831-7800
+
 
 
 
@@ -332,9 +404,13 @@ License #1067323 · B, C-53 · licensed since 2020 · Corporation
 
 License #555866 · B, C-29, C-53 · licensed since 1989 · Sole Owner
 
+Phone on file: (818) 521-1320
+
   * ### [Hales Kendall Joseph](https://capoolbuilders.com/company/california/la-crescenta/hales-kendall-joseph-la-crescenta/)Active
 
 License #625928 · B, C-6, C-53 · licensed since 1991 · Sole Owner
+
+Phone on file: (818) 249-6455
 
 
 
@@ -345,9 +421,13 @@ License #625928 · B, C-6, C-53 · licensed since 1991 · Sole Owner
 
 License #1056043 · C-53 · licensed since 2019 · Corporation
 
+Phone on file: (562) 310-9005
+
   * ### [Javi's Pool Inc](https://capoolbuilders.com/company/california/la-puente/javi-s-pool-inc-la-puente/)Active
 
 License #1002554 · C-53, D-35 · licensed since 2015 · Corporation
+
+Phone on file: (626) 423-3770
 
 
 
@@ -358,9 +438,15 @@ License #1002554 · C-53, D-35 · licensed since 2015 · Corporation
 
 License #1041840 · C-53 · licensed since 2018 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, repairs and equipment.
+
+[carljacksonpools.com](https://carljacksonpools.com/) · Phone on file: (818) 897-7814
+
   * ### [Villa Waterworks Inc](https://capoolbuilders.com/company/california/lake-view-terrace/villa-waterworks-inc-lake-view-terrace/)Active
 
 License #760160 · C-36, C-53 · licensed since 1999 · Corporation
+
+Phone on file: (818) 890-9931
 
 
 
@@ -371,9 +457,13 @@ License #760160 · C-36, C-53 · licensed since 1999 · Corporation
 
 License #825185 · B, C-29, C-53 · licensed since 2003 · Sole Owner
 
+Phone on file: (310) 420-9987
+
   * ### [Palms Pools](https://capoolbuilders.com/company/california/lakewood/palms-pools-lakewood/)Active
 
 License #1079150 · C-27, C-29, C-53 · licensed since 2021 · Corporation
+
+Phone on file: (562) 881-9561
 
 
 
@@ -384,6 +474,8 @@ License #1079150 · C-27, C-29, C-53 · licensed since 2021 · Corporation
 
 License #780766 · C-53, D-35 · licensed since 2000 · Sole Owner
 
+Phone on file: (661) 510-0820
+
 
 
 
@@ -393,9 +485,15 @@ License #780766 · C-53, D-35 · licensed since 2000 · Sole Owner
 
 License #1108177 · C-53 · licensed since 2023 · Partnership
 
+Phone on file: (661) 390-1233
+
   * ### [Frontier Pools](https://capoolbuilders.com/company/california/littlerock/frontier-pools-littlerock/)Active
 
 License #292893 · C-10, C-36, C-53 · licensed since 1974 · Sole Owner
+
+Its website mentions: builds new pools, water and fire features.
+
+[frontierpools.biz](http://frontierpools.biz/) · Phone on file: (661) 944-9288
 
 
 
@@ -406,9 +504,13 @@ License #292893 · C-10, C-36, C-53 · licensed since 1974 · Sole Owner
 
 License #1147759 · C-53 · licensed since 2025 · Corporation
 
+Phone on file: (626) 428-0813
+
   * ### [Sarian Enterprises Inc](https://capoolbuilders.com/company/california/montebello/sarian-enterprises-inc-montebello/)Active
 
 License #901693 · C-53 · licensed since 2007 · Corporation
+
+Phone on file: (323) 707-5915
 
 
 
@@ -419,6 +521,10 @@ License #901693 · C-53 · licensed since 2007 · Corporation
 
 License #1028041 · C-53 · licensed since 2017 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[pepespools.com](http://pepespools.com/) · Phone on file: (626) 390-1135
+
 
 
 
@@ -428,9 +534,15 @@ License #1028041 · C-53 · licensed since 2017 · Corporation
 
 License #1022120 · C-53 · licensed since 2016 · Limited Liability
 
+Phone on file: (714) 348-2175
+
   * ### [Hernandez Pool & Spa Maintenance](https://capoolbuilders.com/company/california/norwalk/hernandez-pool-spa-maintenance-norwalk/)Active
 
 License #854829 · C-53, D-35 · licensed since 2005 · Sole Owner
+
+Phone on file: (310) 988-6680
+
+Contractor's bond cancelled December 17, 2026.
 
 
 
@@ -441,6 +553,10 @@ License #854829 · C-53, D-35 · licensed since 2005 · Sole Owner
 
 License #881346 · C-53 · licensed since 2006 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[wavecrestpools.com](https://www.wavecrestpools.com/) · Phone on file: (818) 835-4301
+
 
 
 
@@ -449,6 +565,8 @@ License #881346 · C-53 · licensed since 2006 · Corporation
   * ### [Marten Darin Construction Company](https://capoolbuilders.com/company/california/pacific-palisades/marten-darin-construction-company-pacific-palisades/)Active
 
 License #525472 · C-8, C-29, C-53, D-35 · licensed since 1988 · Corporation
+
+Phone on file: (818) 881-4907
 
 
 
@@ -459,6 +577,8 @@ License #525472 · C-8, C-29, C-53, D-35 · licensed since 1988 · Corporation
 
 License #1042351 · B, C-53 · licensed since 2018 · Sole Owner
 
+Phone on file: (661) 241-8480
+
 
 
 
@@ -467,6 +587,8 @@ License #1042351 · B, C-53 · licensed since 2018 · Sole Owner
   * ### [Yb Construction Inc](https://capoolbuilders.com/company/california/quartz-hill/yb-construction-inc-quartz-hill/)Active
 
 License #1115964 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (469) 993-9495
 
 
 
@@ -477,9 +599,13 @@ License #1115964 · B, C-53 · licensed since 2024 · Corporation
 
 License #1093397 · C-53 · licensed since 2022 · Sole Owner
 
+Phone on file: (310) 408-0907
+
   * ### [Horusicky Michael LLC](https://capoolbuilders.com/company/california/rancho-palos-verdes/horusicky-michael-llc-rancho-palos-verdes/)Suspended
 
 License #1113118 · C-53 · licensed since 2023 · Limited Liability
+
+Phone on file: (310) 938-9489
 
 License suspended: the LLC's required liability insurance lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
@@ -492,9 +618,15 @@ License suspended: the LLC's required liability insurance lapsed. A suspended co
 
 License #1039902 · B, C-53 · licensed since 2018 · Corporation
 
+Phone on file: (310) 683-8919
+
   * ### [T C'S Pool Service](https://capoolbuilders.com/company/california/rolling-hills-estates/t-c-s-pool-service-rolling-hills-estates/)Active
 
 License #928527 · C-53, D-35 · licensed since 2009 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment, offers financing.
+
+[tcpoolservice.com](http://tcpoolservice.com/) · Phone on file: (310) 941-1187
 
 
 
@@ -505,11 +637,15 @@ License #928527 · C-53, D-35 · licensed since 2009 · Sole Owner
 
 License #1043752 · C-53, D-35 · licensed since 2018 · Corporation
 
+Phone on file: (626) 228-8775
+
 License suspended: workers' compensation coverage lapsed. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Joshua Swimming Pool Construction](https://capoolbuilders.com/company/california/rowland-heights/joshua-swimming-pool-construction-rowland-heights/)Active
 
 License #1106732 · C-53 · licensed since 2023 · Sole Owner
+
+Phone on file: (562) 458-1029
 
 
 
@@ -520,6 +656,10 @@ License #1106732 · C-53 · licensed since 2023 · Sole Owner
 
 License #1088061 · C-53 · licensed since 2022 · Limited Liability
 
+Its website mentions: fiberglass pools.
+
+[sgpoolcompany.com](https://www.sgpoolcompany.com/) · Phone on file: (213) 952-2216
+
 
 
 
@@ -528,6 +668,8 @@ License #1088061 · C-53 · licensed since 2022 · Limited Liability
   * ### [Caribbean Waves Pools & Spas Inc](https://capoolbuilders.com/company/california/santa-fe-springs/caribbean-waves-pools-spas-inc-santa-fe-springs/)Active
 
 License #1097085 · C-53 · licensed since 2022 · Corporation
+
+Phone on file: (562) 248-8890
 
 
 
@@ -538,9 +680,15 @@ License #1097085 · C-53 · licensed since 2022 · Corporation
 
 License #345193 · B, C-53 · licensed since 1977 · Sole Owner
 
+Phone on file: (714) 225-0209
+
   * ### [Poseidon Pools](https://capoolbuilders.com/company/california/saugus/poseidon-pools-saugus/)Active
 
 License #838031 · C-53 · licensed since 2004 · Sole Owner
+
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, offers financing.
+
+[poseidonpools.us](https://www.poseidonpools.us/) · Phone on file: (855) 661-7665
 
 
 
@@ -551,6 +699,8 @@ License #838031 · C-53 · licensed since 2004 · Sole Owner
 
 License #1079123 · C-27, C-29, C-53 · licensed since 2021 · Corporation
 
+Phone on file: (562) 427-1838
+
 
 
 
@@ -559,6 +709,10 @@ License #1079123 · C-27, C-29, C-53 · licensed since 2021 · Corporation
   * ### [Summer Pools & Spas](https://capoolbuilders.com/company/california/south-gate/summer-pools-spas-south-gate/)Active
 
 License #1136492 · C-53 · licensed since 2025 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[summerpoolsandspa.com](https://www.summerpoolsandspa.com/) · Phone on file: (714) 926-4599
 
 
 
@@ -569,6 +723,8 @@ License #1136492 · C-53 · licensed since 2025 · Corporation
 
 License #1007667 · C-53 · licensed since 2015 · Corporation
 
+Phone on file: (626) 390-2041
+
 
 
 
@@ -577,6 +733,8 @@ License #1007667 · C-53 · licensed since 2015 · Corporation
   * ### [Luxury Estates Builders](https://capoolbuilders.com/company/california/studio-city/luxury-estates-builders-studio-city/)Active
 
 License #1117110 · B, C-53 · licensed since 2024 · Corporation
+
+Phone on file: (818) 300-5921
 
 
 
@@ -587,9 +745,15 @@ License #1117110 · B, C-53 · licensed since 2024 · Corporation
 
 License #1021177 · C-53 · licensed since 2016 · Sole Owner
 
+Its website mentions: spas and hot tubs.
+
+[sparklingtouchpools.com](http://www.sparklingtouchpools.com/) · Phone on file: (818) 298-2060
+
   * ### [Sunland Pool & Spa Inc](https://capoolbuilders.com/company/california/sunland/sunland-pool-spa-inc-sunland/)Active
 
 License #1128852 · C-53 · licensed since 2024 · Corporation
+
+Phone on file: (818) 814-0209
 
 
 
@@ -600,6 +764,10 @@ License #1128852 · C-53 · licensed since 2024 · Corporation
 
 License #1009743 · C-53 · licensed since 2015 · Sole Owner
 
+Its website mentions: remodels and replastering.
+
+[citypoolandspa.com](https://www.citypoolandspa.com/) · Phone on file: (626) 641-1071
+
 
 
 
@@ -608,6 +776,8 @@ License #1009743 · C-53 · licensed since 2015 · Sole Owner
   * ### [Crestline Pools and Construction LLC](https://capoolbuilders.com/company/california/toluca-lake/crestline-pools-and-construction-llc-toluca-lake/)Active
 
 License #1132673 · C-53 · licensed since 2025 · Limited Liability
+
+Phone on file: (661) 670-7005
 
 
 
@@ -618,6 +788,8 @@ License #1132673 · C-53 · licensed since 2025 · Limited Liability
 
 License #1136364 · C-53 · licensed since 2025 · Sole Owner
 
+Phone on file: (310) 844-8311
+
 
 
 
@@ -627,9 +799,13 @@ License #1136364 · C-53 · licensed since 2025 · Sole Owner
 
 License #570305 · C-53 · licensed since 1989 · Corporation
 
+Phone on file: (818) 352-2995
+
   * ### [CM Construction Inc](https://capoolbuilders.com/company/california/tujunga/cm-construction-inc-tujunga/)Active
 
 License #1030804 · B, C-10, C-16, C-36, C-53 · licensed since 2017 · Corporation
+
+Phone on file: (818) 353-6381
 
 
 
@@ -640,6 +816,8 @@ License #1030804 · B, C-10, C-16, C-36, C-53 · licensed since 2017 · Corporat
 
 License #901495 · C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (310) 663-7665
+
 
 
 
@@ -649,9 +827,13 @@ License #901495 · C-53 · licensed since 2007 · Sole Owner
 
 License #1156897 · C-53 · licensed since 2026 · Corporation
 
+Phone on file: (714) 926-0434
+
   * ### [Joe's Construction Company LLC](https://capoolbuilders.com/company/california/west-hollywood/joe-s-construction-company-llc-west-hollywood/)Active
 
 License #907687 · B, C-53 · licensed since 2007 · Limited Liability
+
+Phone on file: (858) 294-6868
 
 
 

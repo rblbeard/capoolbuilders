@@ -19,7 +19,7 @@ This license is C-53 only. A pool project that also includes a patio cover, outd
 Business type| Partnership  
 ---|---  
 Licenses held| C-53 Swimming Pool  
-First licensed| December 21, 2012 (13 years)  
+First licensed| December 21, 2012 (14 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, North River Insurance Company (the)  
 Workers' comp| Workers' Compensation Insurance, Service American Indemnity Company, through September 20, 2027  

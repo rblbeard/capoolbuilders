@@ -17,7 +17,7 @@ No flags in the CSLB record as of this date.
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-27 Landscaping, C-53 Swimming Pool, D-12 Synthetic Products  
-First licensed| December 23, 1988 (37 years)  
+First licensed| December 23, 1988 (38 years)  
 License expires| March 31, 2028  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, State Compensation Insurance Fund, through March 14, 2027  

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/el-cajon/sol-pacific-pool-
 
 Pool contractor in El Cajon, San Diego County · CSLB license #1003193 Active
 
-Contractor's bond is set to cancel December 23, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 23, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 

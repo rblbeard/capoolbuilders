@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1064880 · C-53 · licensed since 2020 · Sole Owner
 
+Phone on file: (562) 274-1716
+
   * ### [Ocean Pool's Plastering Co](https://capoolbuilders.com/company/california/bellflower/ocean-pool-s-plastering-co-bellflower/)Active
 
 License #769096 · C-53, D-35 · licensed since 1999 · Sole Owner
 
+Its website mentions: remodels and replastering, repairs and equipment.
+
+[oceanpoolsreplaster.com](https://oceanpoolsreplaster.com/ocean-pools) · Phone on file: (562) 927-1491
+
   * ### [Vergara Joaquin](https://capoolbuilders.com/company/california/bellflower/vergara-joaquin-bellflower/)Active
 
 License #540999 · C-8, C-29, C-53 · licensed since 1988 · Sole Owner
+
+Phone on file: (818) 447-9063
 
 
 

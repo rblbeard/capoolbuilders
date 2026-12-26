@@ -34,6 +34,10 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #324433 · A, B, C-53 · licensed since 1976 · Corporation
 
+Its website mentions: builds new pools, fiberglass pools, remodels and replastering, repairs and equipment, commercial pool work.
+
+[poolsdiy.net](http://poolsdiy.net/?y_source=1_NjcyMzg5ODMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) · Phone on file: (831) 373-7330
+
 
 
 
@@ -42,6 +46,8 @@ License #324433 · A, B, C-53 · licensed since 1976 · Corporation
   * ### [Hersi Deluxe Construction Inc](https://capoolbuilders.com/company/california/royal-oaks/hersi-deluxe-construction-inc-royal-oaks/)Active
 
 License #1113914 · B, C-53 · licensed since 2023 · Corporation
+
+Phone on file: (831) 359-7339
 
 
 

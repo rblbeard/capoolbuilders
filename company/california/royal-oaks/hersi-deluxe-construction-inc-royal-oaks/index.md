@@ -17,7 +17,7 @@ Workers' comp: exempt. The contractor has certified to CSLB that it has no emplo
 Business type| Corporation  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 13, 2023 (2 years)  
+First licensed| December 13, 2023 (3 years)  
 License expires| December 31, 2027  
 Bond| $25,000 contractor's bond, Allegheny Casualty Company  
 Workers' comp| Exempt (no employees reported to CSLB)  

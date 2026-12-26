@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/directory/california/laguna-hills/
 
 3 contractors with a CSLB C-53 Swimming Pool license list a business address in Laguna Hills (Orange County). 1 of them is currently suspended. Listed alphabetically. Nobody pays to be here.
 
-**Laguna Hills at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 1 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool.
+**Laguna Hills at a glance.** 3 of 3 carry workers' compensation insurance; the other 0 have told CSLB they have no employees. The typical builder here has been licensed 4 years; 1 for ten years or more. 0 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 3 of these builders: 1 mention gunite or shotcrete pools, 2 mention remodels and replastering, 1 mention spas and hot tubs.
 
 CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbuilders.com/about/)
 
@@ -18,15 +18,27 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1098622 · C-27, C-53 · licensed since 2022 · Corporation
 
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens, mentions a warranty.
+
+[aquaterralandscape.com](http://aquaterralandscape.com/) · Phone on file: (949) 386-6217
+
 License suspended: the contractor's bond was cancelled. A suspended contractor may not contract for or perform work until CSLB reinstates the license.
 
   * ### [Modern Element Pools](https://capoolbuilders.com/company/california/laguna-hills/modern-element-pools-laguna-hills/)Active
 
 License #1108332 · C-53 · licensed since 2023 · Corporation
 
+Its website mentions: builds new pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens.
+
+[modernelement.net](https://modernelement.net/) · Phone on file: (714) 916-1634
+
   * ### [Palmers Landscape Installation Inc](https://capoolbuilders.com/company/california/laguna-hills/palmers-landscape-installation-inc-laguna-hills/)Active
 
 License #740852 · C-27, C-53 · licensed since 1997 · Corporation
+
+Its website mentions: decks, hardscape and outdoor kitchens.
+
+[palmerslandscape.com](http://www.palmerslandscape.com/) · Phone on file: (949) 697-2451
 
 
 

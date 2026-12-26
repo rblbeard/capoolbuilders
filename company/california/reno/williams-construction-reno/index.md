@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/company/california/reno/williams-construction
 
 Pool contractor in Reno, Based outside California · CSLB license #915179 Active
 
-Contractor's bond is set to cancel December 22, 2026. Check the license again before you sign.
+Contractor's bond cancelled December 22, 2026.
 
 This license is C-53 only. A pool project that also includes a patio cover, outdoor kitchen electrical, or work on the house may need other licensed trades.
 

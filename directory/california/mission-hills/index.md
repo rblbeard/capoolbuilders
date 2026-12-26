@@ -18,25 +18,41 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1081424 · C-53 · licensed since 2021 · Corporation
 
+Phone on file: (818) 818-2768
+
   * ### [H & H Pools and Spa Inc](https://capoolbuilders.com/company/california/mission-hills/h-h-pools-and-spa-inc-mission-hills/)Active
 
 License #1056975 · C-53 · licensed since 2019 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering.
+
+[h-h-pools-and-spas-inc.ueniweb.com](https://h-h-pools-and-spas-inc.ueniweb.com/?utm_campaign=gmb) · Phone on file: (818) 579-3003
 
   * ### [M C Pools and Spa Service Inc](https://capoolbuilders.com/company/california/mission-hills/m-c-pools-and-spa-service-inc-mission-hills/)Active
 
 License #976944 · C-53 · licensed since 2012 · Corporation
 
+Phone on file: (818) 384-4257
+
   * ### [Prestige Builders](https://capoolbuilders.com/company/california/mission-hills/prestige-builders-mission-hills/)Active
 
 License #849683 · B, C-27, C-53 · licensed since 2004 · Sole Owner
+
+Phone on file: (818) 745-7814
 
   * ### [Socal Splash Pools Inc](https://capoolbuilders.com/company/california/mission-hills/socal-splash-pools-inc-mission-hills/)Active
 
 License #1122678 · C-53 · licensed since 2024 · Corporation
 
+Phone on file: (818) 400-6295
+
   * ### [Yaku Pools Inc](https://capoolbuilders.com/company/california/mission-hills/yaku-pools-inc-mission-hills/)Active
 
 License #1065151 · B, C-53 · licensed since 2020 · Corporation
+
+Its website mentions: builds new pools, remodels and replastering, spas and hot tubs, water and fire features, decks, hardscape and outdoor kitchens.
+
+[yakuconstruction.com](https://yakuconstruction.com/) · Phone on file: (818) 419-3018
 
 
 

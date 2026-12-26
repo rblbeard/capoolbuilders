@@ -17,7 +17,7 @@ License renewal is due December 31, 2026.
 Business type| Sole Owner  
 ---|---  
 Licenses held| B General Building, C-53 Swimming Pool  
-First licensed| December 14, 2010 (15 years)  
+First licensed| December 14, 2010 (16 years)  
 License expires| December 31, 2026  
 Bond| $25,000 contractor's bond, Philadelphia Indemnity Insurance Company  
 Workers' comp| Workers' Compensation Insurance, Technology Insurance Company Inc, through July 19, 2027  

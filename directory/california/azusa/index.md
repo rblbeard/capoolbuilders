@@ -18,13 +18,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #1097358 · C-53 · licensed since 2022 · Corporation
 
+Phone on file: (951) 538-6247
+
   * ### [Avilucea Gerardo V](https://capoolbuilders.com/company/california/azusa/avilucea-gerardo-v-azusa/)Active
 
 License #831101 · C-53 · licensed since 2004 · Sole Owner
 
+Phone on file: (626) 923-4960
+
   * ### [J & M Pool Contractors](https://capoolbuilders.com/company/california/azusa/j-m-pool-contractors-azusa/)Active
 
 License #737666 · C-53 · licensed since 1997 · Partnership
+
+Phone on file: (626) 324-7323
 
 
 

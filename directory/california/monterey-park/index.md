@@ -18,13 +18,21 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #897202 · B, C-53 · licensed since 2007 · Sole Owner
 
+Phone on file: (626) 688-8739
+
   * ### [Lost West Pools](https://capoolbuilders.com/company/california/monterey-park/lost-west-pools-monterey-park/)Active
 
 License #854278 · C-53 · licensed since 2005 · Corporation
 
+Phone on file: (323) 258-8214
+
   * ### [Y P S Pool Construction Corp](https://capoolbuilders.com/company/california/monterey-park/y-p-s-pool-construction-corp-monterey-park/)Active
 
 License #1091182 · C-53 · licensed since 2022 · Corporation
+
+Its website mentions: builds new pools, gunite or shotcrete pools, remodels and replastering, water and fire features, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[yps.construction](https://www.yps.construction/) · Phone on file: (626) 228-7394
 
 
 

@@ -18,13 +18,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 License #966998 · C-53 · licensed since 2011 · Sole Owner
 
+Its website mentions: builds new pools, remodels and replastering, decks, hardscape and outdoor kitchens, repairs and equipment.
+
+[meridianpoolandspa.com](https://www.meridianpoolandspa.com/) · Phone on file: (559) 358-0295
+
   * ### [Prestige Plastering](https://capoolbuilders.com/company/california/tulare/prestige-plastering-tulare/)Active
 
 License #1013547 · C-35, C-53 · licensed since 2016 · Corporation
 
+Phone on file: (559) 920-4395
+
   * ### [Quinn Landscape Pool Construction](https://capoolbuilders.com/company/california/tulare/quinn-landscape-pool-construction-tulare/)Active
 
 License #833997 · C-27, C-53 · licensed since 2004 · Sole Owner
+
+Its website mentions: builds new pools, gunite or shotcrete pools, water and fire features, commercial pool work.
+
+[quinnlandscape.net](https://www.quinnlandscape.net/) · Phone on file: (559) 686-6361
 
 
 
