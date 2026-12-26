@@ -20,6 +20,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **10** city pages
 
+**Santa Clara County at a glance.** 60 of 82 carry workers' compensation insurance; the other 22 have told CSLB they have no employees. The typical builder here has been licensed 18 years; 47 for ten years or more, and 13 for less than two. 11 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 33 of these builders: 7 mention gunite or shotcrete pools, 5 mention fiberglass pools, 21 mention remodels and replastering, 6 mention spas and hot tubs, 2 mention financing, 7 mention commercial pool work.
+
 ## Cities
 
   * [San Jose40 builders](https://capoolbuilders.com/directory/california/san-jose/)
@@ -34,6 +36,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
   * [Santa Clara3 builders](https://capoolbuilders.com/directory/california/santa-clara/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Campbell](https://capoolbuilders.com/directory/california/campbell/)| 6| 1| 5| 5| 3  
+[Gilroy](https://capoolbuilders.com/directory/california/gilroy/)| 6| 0| 5| 2| 1  
+[Los Altos](https://capoolbuilders.com/directory/california/los-altos/)| 3| 0| 0| 3| 0  
+[Los Gatos](https://capoolbuilders.com/directory/california/los-gatos/)| 4| 0| 3| 3| 2  
+[Morgan Hill](https://capoolbuilders.com/directory/california/morgan-hill/)| 4| 0| 1| 2| 0  
+[Mountain View](https://capoolbuilders.com/directory/california/mountain-view/)| 5| 0| 3| 4| 5  
+[San Jose](https://capoolbuilders.com/directory/california/san-jose/)| 40| 1| 32| 18| 18  
+[San Martin](https://capoolbuilders.com/directory/california/san-martin/)| 3| 0| 3| 1| 1  
+[Santa Clara](https://capoolbuilders.com/directory/california/santa-clara/)| 3| 0| 3| 3| 1  
+[Sunnyvale](https://capoolbuilders.com/directory/california/sunnyvale/)| 3| 0| 2| 1| 0  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -91,8 +110,14 @@ Phone on file: (408) 213-9526
 
 
 
+## Hiring a pool builder in Santa Clara County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

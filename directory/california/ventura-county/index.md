@@ -20,6 +20,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **9** city pages
 
+**Ventura County at a glance.** 69 of 134 carry workers' compensation insurance; the other 65 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 97 for ten years or more, and 3 for less than two. 40 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 39 of these builders: 5 mention gunite or shotcrete pools, 2 mention fiberglass pools, 25 mention remodels and replastering, 8 mention spas and hot tubs, 6 mention financing, 5 mention commercial pool work.
+
 ## Cities
 
   * [Simi Valley41 builders](https://capoolbuilders.com/directory/california/simi-valley/)
@@ -33,6 +35,22 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
   * [Oxnard3 builders](https://capoolbuilders.com/directory/california/oxnard/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Camarillo](https://capoolbuilders.com/directory/california/camarillo/)| 12| 0| 4| 8| 1  
+[Moorpark](https://capoolbuilders.com/directory/california/moorpark/)| 9| 1| 5| 7| 2  
+[Newbury Park](https://capoolbuilders.com/directory/california/newbury-park/)| 17| 0| 9| 11| 3  
+[Oxnard](https://capoolbuilders.com/directory/california/oxnard/)| 3| 0| 1| 1| 1  
+[Santa Paula](https://capoolbuilders.com/directory/california/santa-paula/)| 4| 0| 3| 3| 1  
+[Simi Valley](https://capoolbuilders.com/directory/california/simi-valley/)| 41| 2| 21| 33| 14  
+[Thousand Oaks](https://capoolbuilders.com/directory/california/thousand-oaks/)| 16| 0| 9| 12| 5  
+[Ventura](https://capoolbuilders.com/directory/california/ventura/)| 12| 0| 7| 8| 4  
+[Westlake Village](https://capoolbuilders.com/directory/california/westlake-village/)| 14| 0| 6| 11| 7  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -94,8 +112,14 @@ Phone on file: (805) 794-6270
 
 
 
+## Hiring a pool builder in Ventura County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -20,6 +20,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **67** city pages
 
+**Los Angeles County at a glance.** 360 of 660 carry workers' compensation insurance; the other 300 have told CSLB they have no employees. The typical builder here has been licensed 12 years; 372 for ten years or more, and 72 for less than two. 198 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 181 of these builders: 27 mention gunite or shotcrete pools, 3 mention fiberglass pools, 138 mention remodels and replastering, 59 mention spas and hot tubs, 33 mention financing, 44 mention commercial pool work.
+
 ## Cities
 
   * [Sylmar46 builders](https://capoolbuilders.com/directory/california/sylmar/)
@@ -91,6 +93,80 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
   * [Stevenson Ranch3 builders](https://capoolbuilders.com/directory/california/stevenson-ranch/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Acton](https://capoolbuilders.com/directory/california/acton/)| 5| 0| 2| 3| 0  
+[Agoura Hills](https://capoolbuilders.com/directory/california/agoura-hills/)| 12| 1| 5| 8| 3  
+[Arcadia](https://capoolbuilders.com/directory/california/arcadia/)| 3| 0| 1| 1| 0  
+[Arleta](https://capoolbuilders.com/directory/california/arleta/)| 3| 1| 1| 2| 0  
+[Azusa](https://capoolbuilders.com/directory/california/azusa/)| 3| 0| 1| 2| 0  
+[Bellflower](https://capoolbuilders.com/directory/california/bellflower/)| 3| 0| 3| 2| 1  
+[Beverly Hills](https://capoolbuilders.com/directory/california/beverly-hills/)| 8| 1| 5| 5| 2  
+[Burbank](https://capoolbuilders.com/directory/california/burbank/)| 11| 0| 5| 7| 2  
+[Calabasas](https://capoolbuilders.com/directory/california/calabasas/)| 8| 0| 4| 6| 3  
+[Canoga Park](https://capoolbuilders.com/directory/california/canoga-park/)| 5| 0| 2| 1| 2  
+[Canyon Country](https://capoolbuilders.com/directory/california/canyon-country/)| 12| 0| 8| 6| 3  
+[Castaic](https://capoolbuilders.com/directory/california/castaic/)| 12| 0| 6| 6| 3  
+[Chatsworth](https://capoolbuilders.com/directory/california/chatsworth/)| 6| 0| 4| 4| 0  
+[Claremont](https://capoolbuilders.com/directory/california/claremont/)| 5| 0| 2| 3| 0  
+[Covina](https://capoolbuilders.com/directory/california/covina/)| 3| 0| 2| 2| 0  
+[Culver City](https://capoolbuilders.com/directory/california/culver-city/)| 5| 1| 5| 4| 2  
+[Encino](https://capoolbuilders.com/directory/california/encino/)| 9| 2| 2| 6| 2  
+[Glendale](https://capoolbuilders.com/directory/california/glendale/)| 8| 0| 6| 4| 5  
+[Glendora](https://capoolbuilders.com/directory/california/glendora/)| 13| 0| 9| 8| 5  
+[Granada Hills](https://capoolbuilders.com/directory/california/granada-hills/)| 10| 0| 3| 7| 4  
+[La Habra Heights](https://capoolbuilders.com/directory/california/la-habra-heights/)| 4| 0| 2| 2| 1  
+[La Mirada](https://capoolbuilders.com/directory/california/la-mirada/)| 5| 0| 2| 2| 1  
+[La Verne](https://capoolbuilders.com/directory/california/la-verne/)| 5| 1| 3| 5| 2  
+[Lancaster](https://capoolbuilders.com/directory/california/lancaster/)| 17| 3| 5| 9| 3  
+[Lomita](https://capoolbuilders.com/directory/california/lomita/)| 7| 1| 4| 4| 4  
+[Long Beach](https://capoolbuilders.com/directory/california/long-beach/)| 11| 0| 7| 5| 2  
+[Los Angeles](https://capoolbuilders.com/directory/california/los-angeles/)| 35| 2| 23| 25| 6  
+[Malibu](https://capoolbuilders.com/directory/california/malibu/)| 5| 0| 0| 0| 3  
+[Manhattan Beach](https://capoolbuilders.com/directory/california/manhattan-beach/)| 4| 0| 3| 3| 1  
+[Mission Hills](https://capoolbuilders.com/directory/california/mission-hills/)| 6| 0| 3| 2| 2  
+[Monrovia](https://capoolbuilders.com/directory/california/monrovia/)| 9| 0| 4| 7| 4  
+[Monterey Park](https://capoolbuilders.com/directory/california/monterey-park/)| 3| 0| 2| 2| 1  
+[Newhall](https://capoolbuilders.com/directory/california/newhall/)| 6| 0| 3| 2| 2  
+[North Hills](https://capoolbuilders.com/directory/california/north-hills/)| 5| 0| 2| 2| 0  
+[North Hollywood](https://capoolbuilders.com/directory/california/north-hollywood/)| 10| 1| 2| 3| 0  
+[Northridge](https://capoolbuilders.com/directory/california/northridge/)| 10| 0| 5| 6| 5  
+[Pacoima](https://capoolbuilders.com/directory/california/pacoima/)| 19| 3| 10| 7| 0  
+[Palmdale](https://capoolbuilders.com/directory/california/palmdale/)| 13| 1| 4| 5| 4  
+[Palos Verdes Estates](https://capoolbuilders.com/directory/california/palos-verdes-estates/)| 4| 0| 3| 3| 2  
+[Panorama City](https://capoolbuilders.com/directory/california/panorama-city/)| 4| 1| 3| 2| 1  
+[Paramount](https://capoolbuilders.com/directory/california/paramount/)| 3| 0| 1| 1| 1  
+[Pasadena](https://capoolbuilders.com/directory/california/pasadena/)| 8| 0| 5| 7| 4  
+[Pico Rivera](https://capoolbuilders.com/directory/california/pico-rivera/)| 4| 1| 2| 3| 0  
+[Pomona](https://capoolbuilders.com/directory/california/pomona/)| 7| 0| 3| 3| 1  
+[Porter Ranch](https://capoolbuilders.com/directory/california/porter-ranch/)| 3| 0| 1| 2| 0  
+[Redondo Beach](https://capoolbuilders.com/directory/california/redondo-beach/)| 5| 0| 3| 4| 3  
+[Reseda](https://capoolbuilders.com/directory/california/reseda/)| 8| 1| 3| 5| 4  
+[San Dimas](https://capoolbuilders.com/directory/california/san-dimas/)| 7| 0| 3| 4| 4  
+[San Fernando](https://capoolbuilders.com/directory/california/san-fernando/)| 6| 1| 5| 2| 2  
+[San Pedro](https://capoolbuilders.com/directory/california/san-pedro/)| 3| 0| 1| 3| 0  
+[Santa Clarita](https://capoolbuilders.com/directory/california/santa-clarita/)| 12| 0| 6| 7| 1  
+[Santa Monica](https://capoolbuilders.com/directory/california/santa-monica/)| 3| 0| 3| 1| 2  
+[Sherman Oaks](https://capoolbuilders.com/directory/california/sherman-oaks/)| 17| 1| 9| 6| 7  
+[Stevenson Ranch](https://capoolbuilders.com/directory/california/stevenson-ranch/)| 3| 0| 1| 3| 1  
+[Sun Valley](https://capoolbuilders.com/directory/california/sun-valley/)| 8| 2| 6| 4| 3  
+[Sylmar](https://capoolbuilders.com/directory/california/sylmar/)| 46| 2| 25| 26| 9  
+[Tarzana](https://capoolbuilders.com/directory/california/tarzana/)| 7| 0| 4| 3| 3  
+[Torrance](https://capoolbuilders.com/directory/california/torrance/)| 14| 0| 9| 10| 5  
+[Valencia](https://capoolbuilders.com/directory/california/valencia/)| 15| 0| 10| 11| 7  
+[Valley Village](https://capoolbuilders.com/directory/california/valley-village/)| 7| 0| 5| 3| 4  
+[Van Nuys](https://capoolbuilders.com/directory/california/van-nuys/)| 15| 0| 10| 10| 7  
+[Walnut](https://capoolbuilders.com/directory/california/walnut/)| 3| 0| 3| 3| 1  
+[West Covina](https://capoolbuilders.com/directory/california/west-covina/)| 4| 1| 1| 2| 0  
+[West Hills](https://capoolbuilders.com/directory/california/west-hills/)| 9| 0| 6| 5| 2  
+[Whittier](https://capoolbuilders.com/directory/california/whittier/)| 17| 2| 9| 11| 4  
+[Winnetka](https://capoolbuilders.com/directory/california/winnetka/)| 6| 0| 4| 2| 2  
+[Woodland Hills](https://capoolbuilders.com/directory/california/woodland-hills/)| 20| 0| 9| 9| 7  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -838,8 +914,14 @@ Phone on file: (858) 294-6868
 
 
 
+## Hiring a pool builder in Los Angeles County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

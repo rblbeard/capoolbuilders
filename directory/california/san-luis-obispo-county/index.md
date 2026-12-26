@@ -20,12 +20,23 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **2** city pages
 
+**San Luis Obispo County at a glance.** 15 of 25 carry workers' compensation insurance; the other 10 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 14 for ten years or more, and 5 for less than two. 4 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 7 of these builders: 2 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 3 mention remodels and replastering, 2 mention spas and hot tubs, 2 mention financing, 1 mentions commercial pool work.
+
 ## Cities
 
   * [Paso Robles8 builders](https://capoolbuilders.com/directory/california/paso-robles/)
   * [Atascadero6 builders](https://capoolbuilders.com/directory/california/atascadero/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Atascadero](https://capoolbuilders.com/directory/california/atascadero/)| 6| 0| 2| 4| 3  
+[Paso Robles](https://capoolbuilders.com/directory/california/paso-robles/)| 8| 0| 5| 4| 2  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -148,8 +159,14 @@ Phone on file: (805) 423-5933
 
 
 
+## Hiring a pool builder in San Luis Obispo County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

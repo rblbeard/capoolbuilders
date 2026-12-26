@@ -20,6 +20,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **9** city pages
 
+**Sacramento County at a glance.** 71 of 94 carry workers' compensation insurance; the other 23 have told CSLB they have no employees. The typical builder here has been licensed 17 years; 63 for ten years or more, and 5 for less than two. 18 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 37 of these builders: 9 mention gunite or shotcrete pools, 1 mentions fiberglass pools, 24 mention remodels and replastering, 10 mention spas and hot tubs, 12 mention financing, 6 mention commercial pool work.
+
 ## Cities
 
   * [Sacramento30 builders](https://capoolbuilders.com/directory/california/sacramento/)
@@ -33,6 +35,22 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
   * [Antelope3 builders](https://capoolbuilders.com/directory/california/antelope/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Antelope](https://capoolbuilders.com/directory/california/antelope/)| 3| 0| 1| 1| 0  
+[Carmichael](https://capoolbuilders.com/directory/california/carmichael/)| 4| 0| 3| 2| 1  
+[Citrus Heights](https://capoolbuilders.com/directory/california/citrus-heights/)| 5| 1| 2| 5| 0  
+[Elk Grove](https://capoolbuilders.com/directory/california/elk-grove/)| 7| 0| 6| 4| 5  
+[Fair Oaks](https://capoolbuilders.com/directory/california/fair-oaks/)| 4| 0| 2| 3| 0  
+[Folsom](https://capoolbuilders.com/directory/california/folsom/)| 7| 0| 6| 6| 4  
+[Orangevale](https://capoolbuilders.com/directory/california/orangevale/)| 10| 0| 7| 7| 4  
+[Rancho Cordova](https://capoolbuilders.com/directory/california/rancho-cordova/)| 13| 0| 10| 11| 7  
+[Sacramento](https://capoolbuilders.com/directory/california/sacramento/)| 30| 1| 24| 18| 12  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -150,8 +168,14 @@ Phone on file: (916) 366-7130
 
 
 
+## Hiring a pool builder in Sacramento County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.

@@ -20,6 +20,8 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
 
 **6** city pages
 
+**Sonoma County at a glance.** 27 of 45 carry workers' compensation insurance; the other 18 have told CSLB they have no employees. The typical builder here has been licensed 24 years; 36 for ten years or more, and 2 for less than two. 9 also hold a B General Building license, which lets them take on the house-side work that often comes with a pool. We read the websites of 10 of these builders: 4 mention gunite or shotcrete pools, 3 mention fiberglass pools, 5 mention remodels and replastering, 3 mention spas and hot tubs, 3 mention financing, 2 mention commercial pool work.
+
 ## Cities
 
   * [Santa Rosa14 builders](https://capoolbuilders.com/directory/california/santa-rosa/)
@@ -30,6 +32,19 @@ CSLB data as of December 8, 2026 · Published by [Randy Beard](https://capoolbui
   * [Rohnert Park3 builders](https://capoolbuilders.com/directory/california/rohnert-park/)
 
 
+
+## City by city
+
+City| Licensed builders| Suspended now| Carry workers' comp| Licensed 10+ years| Websites we read  
+---|---|---|---|---|---  
+[Petaluma](https://capoolbuilders.com/directory/california/petaluma/)| 8| 0| 5| 7| 1  
+[Rohnert Park](https://capoolbuilders.com/directory/california/rohnert-park/)| 3| 0| 1| 1| 0  
+[Santa Rosa](https://capoolbuilders.com/directory/california/santa-rosa/)| 14| 0| 8| 12| 5  
+[Sebastopol](https://capoolbuilders.com/directory/california/sebastopol/)| 3| 0| 3| 2| 0  
+[Valley Ford](https://capoolbuilders.com/directory/california/valley-ford/)| 3| 0| 2| 2| 0  
+[Windsor](https://capoolbuilders.com/directory/california/windsor/)| 4| 0| 3| 3| 2  
+  
+Counts come from the CSLB record. "Websites we read" is how many builders in that city have a website whose services are shown on the city page.
 
 ## Smaller towns
 
@@ -129,8 +144,14 @@ Phone on file: (707) 235-3428
 
 
 
+## Hiring a pool builder in Sonoma County
+
+A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).
+
 ## About to sign a pool contract?
 
 Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show. Flat price: $495 for one bid, with a written summary and a 30-minute call. [How contract review works](https://capoolbuilders.com/contract-review/)   
 Free: [download the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/).   
 No bids yet? [Have the pool specified first](https://capoolbuilders.com/plan-before-you-bid/) so every builder bids the same job ($1,495). · (949) 264-3466
+
+Builders are grouped by the city on their CSLB mailing address, which may not be where they work. Source: CSLB Statewide Public Database Files, December 8, 2026.
