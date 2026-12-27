@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="msvalidate.01" content="1C1B3ECA032D3898263D9ABE99394980">
+<title>California Pool Down Payment and Payment Schedule Checker (Free) | CA Pool Builders</title><meta name="description" content="Free tool: enter your pool contract&#x27;s price, down payment and progress payments and compare them with California&#x27;s limit of $1,000 or 10 percent, whichever is less.">
+<link rel="canonical" href="https://capoolbuilders.com/pool-payment-checker/"><meta name="robots" content="index,follow">
+<meta property="og:title" content="California Pool Down Payment and Payment Schedule Checker (Free) | CA Pool Builders"><meta property="og:description" content="Free tool: enter your pool contract&#x27;s price, down payment and progress payments and compare them with California&#x27;s limit of $1,000 or 10 percent, whichever is less.">
+<meta property="og:url" content="https://capoolbuilders.com/pool-payment-checker/"><meta property="og:type" content="article">
+<meta property="og:site_name" content="CA Pool Builders"><meta property="og:image" content="https://capoolbuilders.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="stylesheet" href="/style.css?v=5b302198"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "California Pool Payment Schedule Checker", "url": "https://capoolbuilders.com/pool-payment-checker/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Randy Beard", "url": "https://exteriorart.com/about/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://capoolbuilders.com/"}, {"@type": "ListItem", "position": 2, "name": "Pool payment checker", "item": "https://capoolbuilders.com/pool-payment-checker/"}]}</script></head><body>
+<header class="top"><div class="in"><a class="brand" href="/">CA Pool Builders</a>
+<nav class="nav"><a href="/search/">Search</a><a href="/directory/california/">Counties</a><a href="/before-you-sign/">Before you sign</a>
+<a href="/services/">Services</a><a href="/guides/">Guides</a><a href="/faq/">FAQ</a><a href="/plan-before-you-bid/">Plan &amp; spec</a><a href="/contract-review/">Contract review</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><nav class="crumbs"><a href="/">Home</a> / Pool payment checker</nav><style>
+.tool{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px 14px;margin:14px 0}
+.tool h3{color:var(--navy);margin:16px 0 6px;font-size:18px}
+.row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}
+.row .it{flex:1}.row .ch{display:flex;gap:12px;white-space:nowrap;font-size:14px}
+.row label{cursor:pointer}.row input{width:18px;height:18px;vertical-align:-3px;margin-right:4px}
+.row.in{background:var(--okbg)}.row.na{color:var(--muted)}
+.bar{position:sticky;bottom:0;background:#fff;border-top:2px solid var(--teal);padding:10px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button.b{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:16px;font-weight:700;cursor:pointer}
+button.b.alt{background:#fff;color:var(--navy);border:1px solid var(--navy);font-weight:600}
+#out h2{margin-top:20px}#out ul{padding-left:20px}#out li{margin:5px 0}
+.f{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}.f label{min-width:210px;font-weight:600}
+.f input,.f select{font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;max-width:100%}
+.f input{width:170px}table.run{border-collapse:collapse;width:100%;margin:10px 0}
+table.run th,table.run td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}
+table.run th:first-child,table.run td:first-child{text-align:left}
+@media(max-width:600px){.row{flex-direction:column;gap:4px}.f label{min-width:0;width:100%}}
+@media print{header.top,footer,.crumbs,elevenlabs-convai,.noprint,.cta,.next,.bar,#form{display:none!important}body{background:#fff}}
+</style><h1>California pool down payment and payment schedule checker</h1>
+<p class="lead">Type in the price, the down payment and the progress payments from your pool contract. This page compares
+them with California's down payment limit and shows how much of the price is paid at each stage.</p>
+<p>By Randy Beard, licensed California pool contractor (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping). Free, no sign-up.</p>
+<p class="asof">General information, not legal advice and not a review of your contract. Nothing you tick or type on this page is sent anywhere or saved by us; it stays in your own browser.</p>
+<noscript><p class="flag amber">This checker needs JavaScript. The rule it checks: the down payment on a California pool
+contract can be no more than $1,000 or 10 percent of the price, whichever is less.</p></noscript>
+<div class="tool" id="form">
+<h3>From your contract</h3>
+<div class="f"><label for="price">Total contract price</label><input id="price" inputmode="decimal" placeholder="$"></div>
+<div class="f"><label for="down">Down payment</label><input id="down" inputmode="decimal" placeholder="$"></div>
+<h3>Progress payments, in the order the contract lists them</h3>
+<div id="pays"></div>
+<p class="noprint"><button class="b alt" id="add">Add another payment</button></p>
+<div class="bar noprint"><button class="b" id="go">Check it</button><button class="b alt" id="reset">Start over</button></div></div>
+<div id="out"></div>
+<template id="tp"><div class="f pay"><select aria-label="When is this payment due?"><option>At signing or before work starts</option><option>Excavation</option><option>Steel and plumbing</option><option>Gunite or shotcrete (the shell)</option><option>Tile and coping</option><option>Decking</option><option>Equipment set</option><option>Plaster or interior finish</option><option>Final payment at completion</option><option>Other</option></select><input inputmode="decimal" placeholder="$" aria-label="Payment amount"></div></template>
+<script>
+(function(){
+var pays=document.getElementById('pays'),tp=document.getElementById('tp');
+function add(i){var n=tp.content.cloneNode(true);if(i!=null)n.querySelector('select').selectedIndex=i;pays.appendChild(n)}
+[1,3,5,7,8].forEach(add);
+document.getElementById('add').onclick=function(){add(9)};
+function num(v){var x=parseFloat(String(v).replace(/[^0-9.]/g,''));return isNaN(x)?0:x}
+function usd(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:x%1?2:0,maximumFractionDigits:2})}
+function pct(x,p){return p?Math.round(x/p*1000)/10+'%':''}
+function go(){var price=num(document.getElementById('price').value),down=num(document.getElementById('down').value),o=document.getElementById('out');
+if(!price){o.innerHTML='<p class="flag amber">Enter the total contract price first.</p>';return}
+var list=[].slice.call(pays.querySelectorAll('.pay')).map(function(r){return {s:r.querySelector('select').value,a:num(r.querySelector('input').value)}}).filter(function(p){return p.a>0});
+var cap=Math.min(1000,price*0.10),before=down,h='<h2>Your result</h2>';
+list.forEach(function(p){if(p.s.indexOf('At signing')==0)before+=p.a});
+h+='<h3>Down payment</h3>';
+if(before>cap+0.005)h+='<p class="flag red"><b>The money due before work starts is '+usd(before)+'.</b> California limits the down payment on a home improvement contract, which includes a swimming pool, to $1,000 or 10 percent of the contract price, whichever is less. For a '+usd(price)+' contract that is <b>'+usd(cap)+'</b> (Business and Professions Code 7159.5). Ask the builder to change the down payment to that amount before you sign.</p>';
+else if(before>0)h+='<p class="flag clear">The money due before work starts is '+usd(before)+'. That is within California\'s limit of $1,000 or 10 percent of the price, whichever is less ('+usd(cap)+' for this contract).</p>';
+else h+='<p class="flag info">You entered no down payment. California\'s limit for this contract would be '+usd(cap)+' ($1,000 or 10 percent of the price, whichever is less).</p>';
+var tot=down,rowsH='<tr><td>Down payment</td><td>'+usd(down)+'</td><td>'+usd(down)+'</td><td>'+pct(down,price)+'</td></tr>',beforeFinish=down,seenFinish=false,last=null;
+list.forEach(function(p){tot+=p.a;if(p.s.indexOf('Plaster')==0||p.s.indexOf('Final')==0)seenFinish=true;if(!seenFinish)beforeFinish+=p.a;last=p;
+rowsH+='<tr><td>'+p.s+'</td><td>'+usd(p.a)+'</td><td>'+usd(tot)+'</td><td>'+pct(tot,price)+'</td></tr>'});
+h+='<h3>Payment schedule</h3>';
+if(!list.length)h+='<p class="flag amber">You entered no progress payments. If the contract has payments before the job is finished, California requires a schedule of them in dollars, each one tied to the work to be done by then.</p>';
+else{h+='<table class="run"><tr><th>Payment</th><th>Amount</th><th>Paid so far</th><th>Of the price</th></tr>'+rowsH+'</table>';
+var diff=Math.round((price-tot)*100)/100;
+if(Math.abs(diff)>=1)h+='<p class="flag amber">The payments you entered add up to '+usd(tot)+', and the contract price is '+usd(price)+'. That is '+usd(Math.abs(diff))+(diff>0?' short of':' more than')+' the price. Check for a payment you missed, or ask the builder which figure is right.</p>';
+else h+='<p class="flag clear">The payments add up to the contract price.</p>';
+if(seenFinish)h+='<p class="flag info"><b>'+usd(beforeFinish)+' ('+pct(beforeFinish,price)+' of the price) is paid before the interior finish goes on.</b> Compare that with how much of the pool will actually be built by then.</p>';
+if(last)h+='<p class="flag info">The last payment you entered is '+usd(last.a)+' ('+pct(last.a,price)+' of the price), due at: '+last.s.toLowerCase()+'. That is the money you still hold when the builder is finishing the job.</p>'}
+h+='<h3>What to ask the builder</h3><ul><li>What work will be finished, and what materials will be on site, when each payment is due?</li><li>Will each payment wait until that stage has passed its city inspection?</li><li>Will I get a lien release from you, your subcontractors and your suppliers with each payment?</li></ul>';
+h+='<p class="noprint"><button class="b" id="pr">Print this result</button></p>';
+h+='<p class="asof">This compares the numbers you typed with the limits in Business and Professions Code 7159.5. It is general information, not legal advice and not a review of your contract.</p>';
+o.innerHTML=h;o.scrollIntoView({behavior:'smooth'});document.getElementById('pr').onclick=function(){window.print()}}
+document.getElementById('go').onclick=go;
+document.getElementById('reset').onclick=function(){document.getElementById('price').value='';document.getElementById('down').value='';pays.innerHTML='';[1,3,5,7,8].forEach(add);document.getElementById('out').innerHTML='';window.scrollTo(0,0)};
+})();
+</script>
+<h2>The rules this page checks</h2>
+<ul><li><b>Down payment.</b> No more than $1,000 or 10 percent of the contract price, whichever is less. On almost any new pool that
+means $1,000.</li>
+<li><b>Progress payments.</b> The contract must list them in dollars, and say what work or materials each one is for.</li>
+<li><b>No payment ahead of the work.</b> Other than the down payment, a contractor may not ask for or accept a payment that is more
+than the value of the work done or the materials delivered.</li></ul>
+<p>These rules are in California Business and Professions Code sections 7159 and 7159.5. They do not apply where the contractor
+has furnished a bond or joint control, approved by CSLB, that covers full performance and payment of the contract. That is
+uncommon. If a builder tells you it applies, ask to see it in writing.</p>
+<p>A schedule can follow these rules and still be front-loaded. The safest schedule is one where, if the builder stopped today,
+what you have paid matches what is in the ground. If a builder has already stopped, read
+<a href="/guides/pool-builder-stopped-showing-up/">what to do in the first 10 days</a>.</p>
+<p>Next: check the scope with the <a href="/pool-bid-checker/">pool bid checker</a>, and read the
+<a href="/before-you-sign/">before-you-sign checklist</a>.</p><div class="cta"><h2>About to sign a pool contract?</h2>
+Have a licensed pool contractor read it first. Randy Beard (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) reviews pool contracts and plans
+before you sign: what the contract must contain under California law, what this one leaves out, and what the plans don't show.
+Flat price: $495 for one bid, with a written summary and a 30-minute call. <a href="/contract-review/">How contract review works</a>
+<br>Free: <a href="/free-pool-bid-kit/">download the California Pool Bid Kit (PDF)</a>.
+<br>No bids yet? <a href="/plan-before-you-bid/">Have the pool specified first</a> so every builder bids the same job ($1,495).
+· (949) 264-3466</div></main>
+<footer><div class="in">CA Pool Builders (California pool builder license check) is published by <a href="/about/">Randy Beard</a>, licensed California pool
+contractor (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping). License facts come from the Contractors State License Board's public data,
+as of December 8, 2026. No builder pays to be listed and none is ranked.
+· <a href="/contact/">Contact</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a></div></footer>
+<elevenlabs-convai agent-id="agent_6801m7105q5hff6t633wyhhtjfdq"></elevenlabs-convai><script>if(window.innerWidth<=600){document.querySelector("elevenlabs-convai").setAttribute("variant","tiny")}</script><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script></body></html>

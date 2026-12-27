@@ -79,6 +79,14 @@ _Get the free kit →_](https://capoolbuilders.com/free-pool-bid-kit/)
 
 [Licensed pool plastering and remodel contractors](https://capoolbuilders.com/pool-remodeling-replastering-contractors/) by county, and [what to check on a pool remodel](https://capoolbuilders.com/guides/pool-remodeling-replastering/).
 
+## Free tools for your bid
+
+[**What's missing from my bid?** Tick what your pool bid lists and see what it leaves out, with the questions to ask the builder.  
+_Check a bid →_](https://capoolbuilders.com/pool-bid-checker/) [**Down payment and payment checker** Type in the price and the payments. See them against California's down payment limit.  
+_Check the payments →_](https://capoolbuilders.com/pool-payment-checker/)
+
+Free, no sign-up. Nothing you enter leaves your browser.
+
 ## Homeowner guides
 
   * [Your pool builder stopped showing up: the first 10 days](https://capoolbuilders.com/guides/pool-builder-stopped-showing-up/)

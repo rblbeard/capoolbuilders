@@ -76,12 +76,13 @@ More builders nearby: [all of Los Angeles County](https://capoolbuilders.com/dir
 ## Your next steps
 
   1. **Free download:** [the California Pool Bid Kit (PDF)](https://capoolbuilders.com/free-pool-bid-kit/): every line item a complete bid should list, a 3-builder comparison sheet and 25 questions to ask.
-  2. **No bids yet?** [Get a written pool specification first](https://capoolbuilders.com/plan-before-you-bid/), so every builder prices the same pool.
-  3. **Got a bid or a contract?** [Have a licensed pool contractor review it before you sign](https://capoolbuilders.com/contract-review/).
-  4. [What's not in your pool contract](https://capoolbuilders.com/guides/whats-not-in-your-pool-contract/): the items most often left out.
-  5. [Pool builder stopped showing up?](https://capoolbuilders.com/guides/pool-builder-stopped-showing-up/) What to do in the first 10 days.
-  6. [Which pool equipment should I get?](https://capoolbuilders.com/guides/pool-equipment-pentair-hayward-jandy/) Pentair, Hayward or Jandy.
-  7. [The before-you-sign checklist](https://capoolbuilders.com/before-you-sign/): what California requires in the contract.
+  2. **Free tools:** [check what your bid is missing](https://capoolbuilders.com/pool-bid-checker/) and [check the down payment and payment schedule](https://capoolbuilders.com/pool-payment-checker/). Nothing you enter leaves your browser.
+  3. **No bids yet?** [Get a written pool specification first](https://capoolbuilders.com/plan-before-you-bid/), so every builder prices the same pool.
+  4. **Got a bid or a contract?** [Have a licensed pool contractor review it before you sign](https://capoolbuilders.com/contract-review/).
+  5. [What's not in your pool contract](https://capoolbuilders.com/guides/whats-not-in-your-pool-contract/): the items most often left out.
+  6. [Pool builder stopped showing up?](https://capoolbuilders.com/guides/pool-builder-stopped-showing-up/) What to do in the first 10 days.
+  7. [Which pool equipment should I get?](https://capoolbuilders.com/guides/pool-equipment-pentair-hayward-jandy/) Pentair, Hayward or Jandy.
+  8. [The before-you-sign checklist](https://capoolbuilders.com/before-you-sign/): what California requires in the contract.
 
 
 

@@ -10,7 +10,7 @@ Source: https://capoolbuilders.com/before-you-sign/
 
 A checklist from Randy Beard, licensed pool contractor (CSLB #871188, C-53 Swimming Pool and C-27 Landscaping) and pool construction expert witness. These are the things he finds missing in the contracts that end up in litigation.
 
-Updated December 26, 2026
+Updated December 27, 2026
 
 ## Check the builder
 
