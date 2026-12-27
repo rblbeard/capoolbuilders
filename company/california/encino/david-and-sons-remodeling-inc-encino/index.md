@@ -1,4 +1,4 @@
-# David and Sons Remodeling Inc | Pool Contractor in Encino, CA | License #1035864
+# David and Sons Remodeling Inc | Encino, CA Pool License #1035864
 
 > CSLB license record for David and Sons Remodeling Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

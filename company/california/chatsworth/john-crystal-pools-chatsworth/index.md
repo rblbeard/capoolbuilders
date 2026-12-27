@@ -1,4 +1,4 @@
-# John Crystal Pools | Pool Contractor in Chatsworth, CA | License #1008762
+# John Crystal Pools | Chatsworth, CA Pool License #1008762
 
 > CSLB license record for John Crystal Pools, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Deed's Pools | Pool Contractor in North Hollywood, CA | License #1036304
+# Deed's Pools | North Hollywood, CA Pool License #1036304
 
 > CSLB license record for Deed's Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

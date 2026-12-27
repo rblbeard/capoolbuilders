@@ -1,4 +1,4 @@
-# Meier Brothers Landscape | Pool Contractor in Duarte, CA | License #932656
+# Meier Brothers Landscape | Duarte, CA Pool License #932656
 
 > CSLB license record for Meier Brothers Landscape, Duarte: status, classifications, bond and workers' comp, as of December 8, 2026.
 

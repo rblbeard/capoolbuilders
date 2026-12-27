@@ -1,4 +1,4 @@
-# Terranova Pool Inspection Inc | Pool Contractor in Santa Clarita, CA | License #1083128
+# Terranova Pool Inspection Inc | Santa Clarita, CA Pool License #1083128
 
 > CSLB license record for Terranova Pool Inspection Inc, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

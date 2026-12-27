@@ -1,4 +1,4 @@
-# Romo's Pools | Pool Contractor in Modesto, CA | License #1076115
+# Romo's Pools | Modesto, CA Pool License #1076115
 
 > CSLB license record for Romo's Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

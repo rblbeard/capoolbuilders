@@ -1,4 +1,4 @@
-# Ciro's Landscaping Inc | Pool Contractor in Escondido, CA | License #526847
+# Ciro's Landscaping Inc | Escondido, CA Pool License #526847
 
 > CSLB license record for Ciro's Landscaping Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

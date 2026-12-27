@@ -1,4 +1,4 @@
-# Crystal Pools | Pool Contractor in Atascadero, CA | License #857385
+# Crystal Pools | Atascadero, CA Pool License #857385
 
 > CSLB license record for Crystal Pools, Atascadero: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Douglas Rashi Construction | Pool Contractor in Lake Elsinore, CA | License #539513
+# Douglas Rashi Construction | Lake Elsinore, CA Pool License #539513
 
 > CSLB license record for Douglas Rashi Construction, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

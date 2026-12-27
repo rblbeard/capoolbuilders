@@ -1,4 +1,4 @@
-# Premier Landscape Construction Inc | Pool Contractor in Madera, CA | License #895671
+# Premier Landscape Construction Inc | Madera, CA Pool License #895671
 
 > CSLB license record for Premier Landscape Construction Inc, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

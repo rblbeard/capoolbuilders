@@ -1,4 +1,4 @@
-# E T Development Inc | Pool Contractor in Van Nuys, CA | License #994749
+# E T Development Inc | Van Nuys, CA Pool License #994749
 
 > CSLB license record for E T Development Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

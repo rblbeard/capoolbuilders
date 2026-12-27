@@ -1,4 +1,4 @@
-# B&M Civil LLC | Pool Contractor in Rancho Cordova, CA | License #861848
+# B&M Civil LLC | Rancho Cordova, CA Pool License #861848
 
 > CSLB license record for B&M Civil LLC, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

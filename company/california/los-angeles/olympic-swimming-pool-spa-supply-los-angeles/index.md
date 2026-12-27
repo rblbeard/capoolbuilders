@@ -1,4 +1,4 @@
-# Olympic Swimming Pool & Spa Supply | Pool Contractor in Los Angeles, CA | License #362205
+# Olympic Swimming Pool & Spa Supply | Los Angeles, CA Pool License #362205
 
 > CSLB license record for Olympic Swimming Pool & Spa Supply, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

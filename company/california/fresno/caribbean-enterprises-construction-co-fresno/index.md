@@ -1,4 +1,4 @@
-# Caribbean Enterprises Construction Co | Pool Contractor in Fresno, CA | License #442881
+# Caribbean Enterprises Construction Co | Fresno, CA Pool License #442881
 
 > CSLB license record for Caribbean Enterprises Construction Co, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

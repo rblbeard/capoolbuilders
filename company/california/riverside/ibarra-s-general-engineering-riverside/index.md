@@ -1,4 +1,4 @@
-# Ibarra's General Engineering | Pool Contractor in Riverside, CA | License #635365
+# Ibarra's General Engineering | Riverside, CA Pool License #635365
 
 > CSLB license record for Ibarra's General Engineering, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Stoneage Masons | Pool Contractor in Agua Dulce, CA | License #1056461
+# Stoneage Masons | Agua Dulce, CA Pool License #1056461
 
 > CSLB license record for Stoneage Masons, Agua Dulce: status, classifications, bond and workers' comp, as of December 8, 2026.
 

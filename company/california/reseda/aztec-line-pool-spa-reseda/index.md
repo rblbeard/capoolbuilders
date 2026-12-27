@@ -1,4 +1,4 @@
-# Aztec Line Pool & Spa | Pool Contractor in Reseda, CA | License #1063775
+# Aztec Line Pool & Spa | Reseda, CA Pool License #1063775
 
 > CSLB license record for Aztec Line Pool & Spa, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

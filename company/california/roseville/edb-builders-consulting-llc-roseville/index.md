@@ -1,4 +1,4 @@
-# Edb Builders & Consulting LLC | Pool Contractor in Roseville, CA | License #1145705
+# Edb Builders & Consulting LLC | Roseville, CA Pool License #1145705
 
 > CSLB license record for Edb Builders & Consulting LLC, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

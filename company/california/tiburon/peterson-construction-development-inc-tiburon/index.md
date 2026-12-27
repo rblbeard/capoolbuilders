@@ -1,4 +1,4 @@
-# Peterson Construction & Development Inc | Pool Contractor in Tiburon, CA | License #983999
+# Peterson Construction & Development Inc | Tiburon, CA Pool License #983999
 
 > CSLB license record for Peterson Construction & Development Inc, Tiburon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

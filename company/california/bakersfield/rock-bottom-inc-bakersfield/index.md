@@ -1,4 +1,4 @@
-# Rock Bottom Inc | Pool Contractor in Bakersfield, CA | License #646895
+# Rock Bottom Inc | Bakersfield, CA Pool License #646895
 
 > CSLB license record for Rock Bottom Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Land Creations Inc | Pool Contractor in Sylmar, CA | License #820400
+# Land Creations Inc | Sylmar, CA Pool License #820400
 
 > CSLB license record for Land Creations Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

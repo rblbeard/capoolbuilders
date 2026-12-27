@@ -1,4 +1,4 @@
-# California Waters | Pool Contractor in Yorba Linda, CA | License #958960
+# California Waters | Yorba Linda, CA Pool License #958960
 
 > CSLB license record for California Waters, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

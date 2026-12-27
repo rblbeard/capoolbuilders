@@ -1,4 +1,4 @@
-# Shell Sea's Pool's and Spa's Inc | Pool Contractor in Rancho Santa Margarita, CA | License #767612
+# Shell Sea's Pool's and Spa's Inc | Rancho Santa Margarita, CA Pool License #767612
 
 > CSLB license record for Shell Sea's Pool's and Spa's Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

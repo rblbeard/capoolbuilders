@@ -1,4 +1,4 @@
-# Nelson Construction | Pool Contractor in Chico, CA | License #1005007
+# Nelson Construction | Chico, CA Pool License #1005007
 
 > CSLB license record for Nelson Construction, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

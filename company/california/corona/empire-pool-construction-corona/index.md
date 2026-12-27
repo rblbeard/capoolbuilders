@@ -1,4 +1,4 @@
-# Empire Pool Construction | Pool Contractor in Corona, CA | License #910152
+# Empire Pool Construction | Corona, CA Pool License #910152
 
 > CSLB license record for Empire Pool Construction, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

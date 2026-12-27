@@ -1,4 +1,4 @@
-# Pool Tyme Inc | Pool Contractor in San Bernardino, CA | License #805237
+# Pool Tyme Inc | San Bernardino, CA Pool License #805237
 
 > CSLB license record for Pool Tyme Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

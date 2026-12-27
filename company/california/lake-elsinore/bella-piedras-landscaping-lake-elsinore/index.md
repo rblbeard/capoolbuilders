@@ -1,4 +1,4 @@
-# Bella Piedras Landscaping | Pool Contractor in Lake Elsinore, CA | License #951026
+# Bella Piedras Landscaping | Lake Elsinore, CA Pool License #951026
 
 > CSLB license record for Bella Piedras Landscaping, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

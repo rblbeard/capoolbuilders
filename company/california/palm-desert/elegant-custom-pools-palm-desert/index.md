@@ -1,4 +1,4 @@
-# Elegant Custom Pools | Pool Contractor in Palm Desert, CA | License #590692
+# Elegant Custom Pools | Palm Desert, CA Pool License #590692
 
 > CSLB license record for Elegant Custom Pools, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

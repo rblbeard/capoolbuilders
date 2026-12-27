@@ -1,4 +1,4 @@
-# Trademark Shotcrete and Plastering | Pool Contractor in Salida, CA | License #997586
+# Trademark Shotcrete and Plastering | Salida, CA Pool License #997586
 
 > CSLB license record for Trademark Shotcrete and Plastering, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 

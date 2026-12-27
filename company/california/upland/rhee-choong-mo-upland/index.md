@@ -1,4 +1,4 @@
-# Rhee Choong Mo | Pool Contractor in Upland, CA | License #539796
+# Rhee Choong Mo | Upland, CA Pool License #539796
 
 > CSLB license record for Rhee Choong Mo, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

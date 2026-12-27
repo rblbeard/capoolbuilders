@@ -1,4 +1,4 @@
-# JLR Development | Pool Contractor in Perris, CA | License #715582
+# JLR Development | Perris, CA Pool License #715582
 
 > CSLB license record for JLR Development, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

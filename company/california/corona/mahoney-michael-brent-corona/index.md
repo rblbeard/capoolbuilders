@@ -1,4 +1,4 @@
-# Mahoney Michael Brent | Pool Contractor in Corona, CA | License #900310
+# Mahoney Michael Brent | Corona, CA Pool License #900310
 
 > CSLB license record for Mahoney Michael Brent, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

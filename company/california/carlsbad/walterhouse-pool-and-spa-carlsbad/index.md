@@ -1,4 +1,4 @@
-# Walterhouse Pool and Spa | Pool Contractor in Carlsbad, CA | License #1018323
+# Walterhouse Pool and Spa | Carlsbad, CA Pool License #1018323
 
 > CSLB license record for Walterhouse Pool and Spa, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Valinor Pools | Pool Contractor in Fresno, CA | License #1114156
+# Valinor Pools | Fresno, CA Pool License #1114156
 
 > CSLB license record for Valinor Pools, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

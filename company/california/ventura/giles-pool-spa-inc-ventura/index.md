@@ -1,4 +1,4 @@
-# Giles Pool & Spa Inc | Pool Contractor in Ventura, CA | License #1001658
+# Giles Pool & Spa Inc | Ventura, CA Pool License #1001658
 
 > CSLB license record for Giles Pool & Spa Inc, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# RSC Pools Inc | Pool Contractor in Lake Elsinore, CA | License #1127637
+# RSC Pools Inc | Lake Elsinore, CA Pool License #1127637
 
 > CSLB license record for RSC Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

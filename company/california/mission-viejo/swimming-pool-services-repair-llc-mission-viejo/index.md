@@ -1,4 +1,4 @@
-# Swimming Pool Services & Repair LLC | Pool Contractor in Mission Viejo, CA | License #1056393
+# Swimming Pool Services & Repair LLC | Mission Viejo, CA Pool License #1056393
 
 > CSLB license record for Swimming Pool Services & Repair LLC, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

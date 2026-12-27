@@ -1,4 +1,4 @@
-# Pacific West Rockscape Inc | Pool Contractor in Murrieta, CA | License #922239
+# Pacific West Rockscape Inc | Murrieta, CA Pool License #922239
 
 > CSLB license record for Pacific West Rockscape Inc, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

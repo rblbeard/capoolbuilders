@@ -1,4 +1,4 @@
-# Portalia Construction | Pool Contractor in Fairfield, CA | License #1081147
+# Portalia Construction | Fairfield, CA Pool License #1081147
 
 > CSLB license record for Portalia Construction, Fairfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

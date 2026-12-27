@@ -1,4 +1,4 @@
-# Martinez Excavating | Pool Contractor in Sylmar, CA | License #855861
+# Martinez Excavating | Sylmar, CA Pool License #855861
 
 > CSLB license record for Martinez Excavating, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

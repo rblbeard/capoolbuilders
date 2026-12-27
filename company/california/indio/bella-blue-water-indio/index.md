@@ -1,4 +1,4 @@
-# Bella Blue Water | Pool Contractor in Indio, CA | License #1023986
+# Bella Blue Water | Indio, CA Pool License #1023986
 
 > CSLB license record for Bella Blue Water, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

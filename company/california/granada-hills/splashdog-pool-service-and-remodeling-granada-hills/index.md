@@ -1,4 +1,4 @@
-# Splashdog Pool Service and Remodeling | Pool Contractor in Granada Hills, CA | License #951403
+# Splashdog Pool Service and Remodeling | Granada Hills, CA Pool License #951403
 
 > CSLB license record for Splashdog Pool Service and Remodeling, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

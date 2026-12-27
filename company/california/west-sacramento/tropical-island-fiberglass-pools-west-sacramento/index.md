@@ -1,4 +1,4 @@
-# Tropical Island Fiberglass Pools | Pool Contractor in West Sacramento, CA | License #933158
+# Tropical Island Fiberglass Pools | West Sacramento, CA Pool License #933158
 
 > CSLB license record for Tropical Island Fiberglass Pools, West Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

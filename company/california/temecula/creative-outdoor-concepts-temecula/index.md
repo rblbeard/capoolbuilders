@@ -1,4 +1,4 @@
-# Creative Outdoor Concepts | Pool Contractor in Temecula, CA | License #985533
+# Creative Outdoor Concepts | Temecula, CA Pool License #985533
 
 > CSLB license record for Creative Outdoor Concepts, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

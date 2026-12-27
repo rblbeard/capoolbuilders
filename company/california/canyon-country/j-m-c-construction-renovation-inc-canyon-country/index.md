@@ -1,4 +1,4 @@
-# J M C Construction & Renovation Inc | Pool Contractor in Canyon Country, CA | License #1045733
+# J M C Construction & Renovation Inc | Canyon Country, CA Pool License #1045733
 
 > CSLB license record for J M C Construction & Renovation Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

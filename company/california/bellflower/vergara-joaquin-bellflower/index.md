@@ -1,4 +1,4 @@
-# Vergara Joaquin | Pool Contractor in Bellflower, CA | License #540999
+# Vergara Joaquin | Bellflower, CA Pool License #540999
 
 > CSLB license record for Vergara Joaquin, Bellflower: status, classifications, bond and workers' comp, as of December 8, 2026.
 

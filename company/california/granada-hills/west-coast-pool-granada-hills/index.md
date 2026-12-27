@@ -1,4 +1,4 @@
-# West Coast Pool | Pool Contractor in Granada Hills, CA | License #670401
+# West Coast Pool | Granada Hills, CA Pool License #670401
 
 > CSLB license record for West Coast Pool, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

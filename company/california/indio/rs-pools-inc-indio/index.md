@@ -1,4 +1,4 @@
-# RS Pools Inc | Pool Contractor in Indio, CA | License #1106939
+# RS Pools Inc | Indio, CA Pool License #1106939
 
 > CSLB license record for RS Pools Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

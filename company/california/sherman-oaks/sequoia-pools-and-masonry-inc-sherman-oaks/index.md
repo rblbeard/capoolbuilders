@@ -1,4 +1,4 @@
-# Sequoia Pools and Masonry Inc | Pool Contractor in Sherman Oaks, CA | License #1088959
+# Sequoia Pools and Masonry Inc | Sherman Oaks, CA Pool License #1088959
 
 > CSLB license record for Sequoia Pools and Masonry Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

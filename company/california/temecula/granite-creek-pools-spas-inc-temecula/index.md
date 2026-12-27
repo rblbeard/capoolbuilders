@@ -1,4 +1,4 @@
-# Granite Creek Pools & Spas Inc | Pool Contractor in Temecula, CA | License #691888
+# Granite Creek Pools & Spas Inc | Temecula, CA Pool License #691888
 
 > CSLB license record for Granite Creek Pools & Spas Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sierra Creek Pools and Spas Corp | Pool Contractor in Santa Clarita, CA | License #993352
+# Sierra Creek Pools and Spas Corp | Santa Clarita, CA Pool License #993352
 
 > CSLB license record for Sierra Creek Pools and Spas Corp, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

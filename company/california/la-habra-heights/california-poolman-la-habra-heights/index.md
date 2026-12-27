@@ -1,4 +1,4 @@
-# California Poolman | Pool Contractor in La Habra Heights, CA | License #1072732
+# California Poolman | La Habra Heights, CA Pool License #1072732
 
 > CSLB license record for California Poolman, La Habra Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Bakersfield Concrete Pool Decks | Pool Contractor in Bakersfield, CA | License #1078469
+# Bakersfield Concrete Pool Decks | Bakersfield, CA Pool License #1078469
 
 > CSLB license record for Bakersfield Concrete Pool Decks, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

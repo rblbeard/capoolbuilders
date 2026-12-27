@@ -1,4 +1,4 @@
-# Ryan Burress Inc | Pool Contractor in Costa Mesa, CA | License #946479
+# Ryan Burress Inc | Costa Mesa, CA Pool License #946479
 
 > CSLB license record for Ryan Burress Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

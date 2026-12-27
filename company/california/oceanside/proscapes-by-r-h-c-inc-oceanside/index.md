@@ -1,4 +1,4 @@
-# Proscapes By R H C Inc | Pool Contractor in Oceanside, CA | License #895836
+# Proscapes By R H C Inc | Oceanside, CA Pool License #895836
 
 > CSLB license record for Proscapes By R H C Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

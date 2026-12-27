@@ -1,4 +1,4 @@
-# Pool Protectors Inc | Pool Contractor in Fallbrook, CA | License #1124420
+# Pool Protectors Inc | Fallbrook, CA Pool License #1124420
 
 > CSLB license record for Pool Protectors Inc, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 

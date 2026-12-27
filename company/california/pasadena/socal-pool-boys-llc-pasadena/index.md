@@ -1,4 +1,4 @@
-# Socal Pool Boys LLC | Pool Contractor in Pasadena, CA | License #1124173
+# Socal Pool Boys LLC | Pasadena, CA Pool License #1124173
 
 > CSLB license record for Socal Pool Boys LLC, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

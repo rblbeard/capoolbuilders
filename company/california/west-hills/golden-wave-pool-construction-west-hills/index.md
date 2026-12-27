@@ -1,4 +1,4 @@
-# Golden Wave Pool Construction | Pool Contractor in West Hills, CA | License #1152668
+# Golden Wave Pool Construction | West Hills, CA Pool License #1152668
 
 > CSLB license record for Golden Wave Pool Construction, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

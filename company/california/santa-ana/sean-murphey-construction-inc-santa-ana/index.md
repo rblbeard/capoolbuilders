@@ -1,4 +1,4 @@
-# Sean Murphey Construction, Inc. | Pool Contractor in Santa Ana, CA | License #699262
+# Sean Murphey Construction, Inc. | Santa Ana, CA Pool License #699262
 
 > CSLB license record for Sean Murphey Construction, Inc., Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

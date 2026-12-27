@@ -1,4 +1,4 @@
-# Landmark Custom Landscape | Pool Contractor in Irvine, CA | License #725317
+# Landmark Custom Landscape | Irvine, CA Pool License #725317
 
 > CSLB license record for Landmark Custom Landscape, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

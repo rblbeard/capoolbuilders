@@ -1,4 +1,4 @@
-# Pure Aquatic Solutions Inc | Pool Contractor in Santa Barbara, CA | License #1076958
+# Pure Aquatic Solutions Inc | Santa Barbara, CA Pool License #1076958
 
 > CSLB license record for Pure Aquatic Solutions Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Oceanside Pools Inc | Pool Contractor in Redondo Beach, CA | License #830499
+# Oceanside Pools Inc | Redondo Beach, CA Pool License #830499
 
 > CSLB license record for Oceanside Pools Inc, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

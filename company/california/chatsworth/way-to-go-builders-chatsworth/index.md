@@ -1,4 +1,4 @@
-# Way To Go Builders | Pool Contractor in Chatsworth, CA | License #1043721
+# Way To Go Builders | Chatsworth, CA Pool License #1043721
 
 > CSLB license record for Way To Go Builders, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

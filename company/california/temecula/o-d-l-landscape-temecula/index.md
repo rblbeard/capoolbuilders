@@ -1,4 +1,4 @@
-# O D L Landscape | Pool Contractor in Temecula, CA | License #960578
+# O D L Landscape | Temecula, CA Pool License #960578
 
 > CSLB license record for O D L Landscape, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# In-depth Leak Detection LLC | Pool Contractor in Concord, CA | License #681549
+# In-depth Leak Detection LLC | Concord, CA Pool License #681549
 
 > CSLB license record for In-depth Leak Detection LLC, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

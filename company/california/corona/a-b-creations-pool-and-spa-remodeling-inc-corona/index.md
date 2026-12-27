@@ -1,4 +1,4 @@
-# A & B Creations Pool and Spa Remodeling Inc | Pool Contractor in Corona, CA | License #1055880
+# A & B Creations Pool and Spa Remodeling Inc | Corona, CA Pool License #1055880
 
 > CSLB license record for A & B Creations Pool and Spa Remodeling Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

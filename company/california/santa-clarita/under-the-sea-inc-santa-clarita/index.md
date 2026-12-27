@@ -1,4 +1,4 @@
-# Under the Sea Inc | Pool Contractor in Santa Clarita, CA | License #840713
+# Under the Sea Inc | Santa Clarita, CA Pool License #840713
 
 > CSLB license record for Under the Sea Inc, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

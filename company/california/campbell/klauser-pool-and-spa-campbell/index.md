@@ -1,4 +1,4 @@
-# Klauser Pool and Spa | Pool Contractor in Campbell, CA | License #379999
+# Klauser Pool and Spa | Campbell, CA Pool License #379999
 
 > CSLB license record for Klauser Pool and Spa, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

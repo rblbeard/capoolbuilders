@@ -1,4 +1,4 @@
-# Pool & Spa Innovations | Pool Contractor in Huntington Beach, CA | License #711255
+# Pool & Spa Innovations | Huntington Beach, CA Pool License #711255
 
 > CSLB license record for Pool & Spa Innovations, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

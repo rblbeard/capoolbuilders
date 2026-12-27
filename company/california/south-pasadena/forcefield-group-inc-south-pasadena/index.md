@@ -1,4 +1,4 @@
-# Forcefield Group Inc | Pool Contractor in South Pasadena, CA | License #1007667
+# Forcefield Group Inc | South Pasadena, CA Pool License #1007667
 
 > CSLB license record for Forcefield Group Inc, South Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

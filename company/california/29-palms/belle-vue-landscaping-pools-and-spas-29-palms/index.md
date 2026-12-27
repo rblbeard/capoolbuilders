@@ -1,4 +1,4 @@
-# Belle Vue Landscaping Pools and Spas | Pool Contractor in 29 Palms, CA | License #499370
+# Belle Vue Landscaping Pools and Spas | 29 Palms, CA Pool License #499370
 
 > CSLB license record for Belle Vue Landscaping Pools and Spas, 29 Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

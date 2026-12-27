@@ -1,4 +1,4 @@
-# Pool Haus Inc | Pool Contractor in Newport Beach, CA | License #1067062
+# Pool Haus Inc | Newport Beach, CA Pool License #1067062
 
 > CSLB license record for Pool Haus Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

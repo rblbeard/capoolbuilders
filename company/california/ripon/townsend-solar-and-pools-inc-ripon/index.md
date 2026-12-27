@@ -1,4 +1,4 @@
-# Townsend Solar and Pools Inc | Pool Contractor in Ripon, CA | License #1109302
+# Townsend Solar and Pools Inc | Ripon, CA Pool License #1109302
 
 > CSLB license record for Townsend Solar and Pools Inc, Ripon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

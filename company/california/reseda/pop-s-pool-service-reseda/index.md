@@ -1,4 +1,4 @@
-# Pop's Pool Service | Pool Contractor in Reseda, CA | License #1150411
+# Pop's Pool Service | Reseda, CA Pool License #1150411
 
 > CSLB license record for Pop's Pool Service, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rodz Swimming Pool Construction | Pool Contractor in Fresno, CA | License #1003329
+# Rodz Swimming Pool Construction | Fresno, CA Pool License #1003329
 
 > CSLB license record for Rodz Swimming Pool Construction, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

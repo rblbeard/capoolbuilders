@@ -1,4 +1,4 @@
-# Leslie's Landscape & Maintenance Inc | Pool Contractor in Vista, CA | License #990469
+# Leslie's Landscape & Maintenance Inc | Vista, CA Pool License #990469
 
 > CSLB license record for Leslie's Landscape & Maintenance Inc, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

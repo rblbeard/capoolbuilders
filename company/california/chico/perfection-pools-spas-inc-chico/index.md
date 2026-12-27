@@ -1,4 +1,4 @@
-# Perfection Pools & Spas Inc | Pool Contractor in Chico, CA | License #566654
+# Perfection Pools & Spas Inc | Chico, CA Pool License #566654
 
 > CSLB license record for Perfection Pools & Spas Inc, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

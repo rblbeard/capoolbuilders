@@ -1,4 +1,4 @@
-# Deep Blue Pool Services LLC | Pool Contractor in Ramona, CA | License #1117904
+# Deep Blue Pool Services LLC | Ramona, CA Pool License #1117904
 
 > CSLB license record for Deep Blue Pool Services LLC, Ramona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

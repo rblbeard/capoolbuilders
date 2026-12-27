@@ -1,4 +1,4 @@
-# Yeager Pools | Pool Contractor in Simi Valley, CA | License #909336
+# Yeager Pools | Simi Valley, CA Pool License #909336
 
 > CSLB license record for Yeager Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

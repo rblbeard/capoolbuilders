@@ -1,4 +1,4 @@
-# Sparkling Pools | Pool Contractor in Santa Barbara, CA | License #988917
+# Sparkling Pools | Santa Barbara, CA Pool License #988917
 
 > CSLB license record for Sparkling Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

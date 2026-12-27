@@ -1,4 +1,4 @@
-# Ramos & Son's Pool Co | Pool Contractor in San Diego, CA | License #1095012
+# Ramos & Son's Pool Co | San Diego, CA Pool License #1095012
 
 > CSLB license record for Ramos & Son's Pool Co, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

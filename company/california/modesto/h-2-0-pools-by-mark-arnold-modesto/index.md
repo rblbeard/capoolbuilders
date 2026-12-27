@@ -1,4 +1,4 @@
-# H 2 0 Pools By Mark Arnold | Pool Contractor in Modesto, CA | License #903099
+# H 2 0 Pools By Mark Arnold | Modesto, CA Pool License #903099
 
 > CSLB license record for H 2 0 Pools By Mark Arnold, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

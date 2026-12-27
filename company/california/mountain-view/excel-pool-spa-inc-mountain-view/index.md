@@ -1,4 +1,4 @@
-# Excel Pool & Spa Inc | Pool Contractor in Mountain View, CA | License #846710
+# Excel Pool & Spa Inc | Mountain View, CA Pool License #846710
 
 > CSLB license record for Excel Pool & Spa Inc, Mountain View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

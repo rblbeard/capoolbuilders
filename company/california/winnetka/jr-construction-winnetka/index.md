@@ -1,4 +1,4 @@
-# JR Construction | Pool Contractor in Winnetka, CA | License #873557
+# JR Construction | Winnetka, CA Pool License #873557
 
 > CSLB license record for JR Construction, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

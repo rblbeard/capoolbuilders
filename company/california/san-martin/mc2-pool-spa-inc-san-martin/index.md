@@ -1,4 +1,4 @@
-# MC2 Pool & Spa Inc | Pool Contractor in San Martin, CA | License #765546
+# MC2 Pool & Spa Inc | San Martin, CA Pool License #765546
 
 > CSLB license record for MC2 Pool & Spa Inc, San Martin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

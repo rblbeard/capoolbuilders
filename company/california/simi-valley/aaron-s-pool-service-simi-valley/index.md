@@ -1,4 +1,4 @@
-# Aaron's Pool Service | Pool Contractor in Simi Valley, CA | License #777889
+# Aaron's Pool Service | Simi Valley, CA Pool License #777889
 
 > CSLB license record for Aaron's Pool Service, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

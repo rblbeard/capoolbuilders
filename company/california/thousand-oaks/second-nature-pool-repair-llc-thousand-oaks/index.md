@@ -1,4 +1,4 @@
-# Second Nature Pool Repair LLC | Pool Contractor in Thousand Oaks, CA | License #1069031
+# Second Nature Pool Repair LLC | Thousand Oaks, CA Pool License #1069031
 
 > CSLB license record for Second Nature Pool Repair LLC, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

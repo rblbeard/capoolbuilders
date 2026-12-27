@@ -1,4 +1,4 @@
-# Gearhart Pools | Pool Contractor in Menifee, CA | License #963278
+# Gearhart Pools | Menifee, CA Pool License #963278
 
 > CSLB license record for Gearhart Pools, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

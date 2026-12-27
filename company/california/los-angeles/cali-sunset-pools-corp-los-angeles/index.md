@@ -1,4 +1,4 @@
-# Cali Sunset Pools Corp | Pool Contractor in Los Angeles, CA | License #1104107
+# Cali Sunset Pools Corp | Los Angeles, CA Pool License #1104107
 
 > CSLB license record for Cali Sunset Pools Corp, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

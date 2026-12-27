@@ -1,4 +1,4 @@
-# Advanced Pools | Pool Contractor in Atascadero, CA | License #905089
+# Advanced Pools | Atascadero, CA Pool License #905089
 
 > CSLB license record for Advanced Pools, Atascadero: status, classifications, bond and workers' comp, as of December 8, 2026.
 

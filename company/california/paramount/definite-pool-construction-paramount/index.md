@@ -1,4 +1,4 @@
-# Definite Pool Construction | Pool Contractor in Paramount, CA | License #1154913
+# Definite Pool Construction | Paramount, CA Pool License #1154913
 
 > CSLB license record for Definite Pool Construction, Paramount: status, classifications, bond and workers' comp, as of December 8, 2026.
 

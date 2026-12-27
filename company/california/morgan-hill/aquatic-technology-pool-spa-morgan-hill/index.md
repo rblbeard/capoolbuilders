@@ -1,4 +1,4 @@
-# Aquatic Technology Pool & Spa | Pool Contractor in Morgan Hill, CA | License #721117
+# Aquatic Technology Pool & Spa | Morgan Hill, CA Pool License #721117
 
 > CSLB license record for Aquatic Technology Pool & Spa, Morgan Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

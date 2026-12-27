@@ -1,4 +1,4 @@
-# M & M Pool Construction Inc | Pool Contractor in Carmichael, CA | License #934321
+# M & M Pool Construction Inc | Carmichael, CA Pool License #934321
 
 > CSLB license record for M & M Pool Construction Inc, Carmichael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

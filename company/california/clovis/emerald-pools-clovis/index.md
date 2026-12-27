@@ -1,4 +1,4 @@
-# Emerald Pools | Pool Contractor in Clovis, CA | License #438400
+# Emerald Pools | Clovis, CA Pool License #438400
 
 > CSLB license record for Emerald Pools, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

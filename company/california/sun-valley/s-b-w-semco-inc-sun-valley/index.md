@@ -1,4 +1,4 @@
-# S B W Semco Inc | Pool Contractor in Sun Valley, CA | License #1027701
+# S B W Semco Inc | Sun Valley, CA Pool License #1027701
 
 > CSLB license record for S B W Semco Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

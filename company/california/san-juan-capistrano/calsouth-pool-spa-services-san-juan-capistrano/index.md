@@ -1,4 +1,4 @@
-# Calsouth Pool & Spa Services | Pool Contractor in San Juan Capistrano, CA | License #995618
+# Calsouth Pool & Spa Services | San Juan Capistrano, CA Pool License #995618
 
 > CSLB license record for Calsouth Pool & Spa Services, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

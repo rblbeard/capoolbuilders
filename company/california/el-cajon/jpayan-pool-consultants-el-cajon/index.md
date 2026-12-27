@@ -1,4 +1,4 @@
-# Jpayan Pool Consultants | Pool Contractor in El Cajon, CA | License #738950
+# Jpayan Pool Consultants | El Cajon, CA Pool License #738950
 
 > CSLB license record for Jpayan Pool Consultants, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

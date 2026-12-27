@@ -1,4 +1,4 @@
-# Roddick R Pool Construction Inc | Pool Contractor in Santa Cruz, CA | License #592190
+# Roddick R Pool Construction Inc | Santa Cruz, CA Pool License #592190
 
 > CSLB license record for Roddick R Pool Construction Inc, Santa Cruz: status, classifications, bond and workers' comp, as of December 8, 2026.
 

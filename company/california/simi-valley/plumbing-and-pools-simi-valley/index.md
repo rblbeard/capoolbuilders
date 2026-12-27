@@ -1,4 +1,4 @@
-# Plumbing and Pools | Pool Contractor in Simi Valley, CA | License #1111841
+# Plumbing and Pools | Simi Valley, CA Pool License #1111841
 
 > CSLB license record for Plumbing and Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

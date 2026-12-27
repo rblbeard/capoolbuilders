@@ -1,4 +1,4 @@
-# Olane Pools Inc | Pool Contractor in Canyon Country, CA | License #1133566
+# Olane Pools Inc | Canyon Country, CA Pool License #1133566
 
 > CSLB license record for Olane Pools Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

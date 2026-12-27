@@ -1,4 +1,4 @@
-# La Canada Pool & Patio | Pool Contractor in La Canada, CA | License #839718
+# La Canada Pool & Patio | La Canada, CA Pool License #839718
 
 > CSLB license record for La Canada Pool & Patio, La Canada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

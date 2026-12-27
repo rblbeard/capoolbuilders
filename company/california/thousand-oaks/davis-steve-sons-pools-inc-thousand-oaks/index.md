@@ -1,4 +1,4 @@
-# Davis Steve & Sons Pools Inc | Pool Contractor in Thousand Oaks, CA | License #586825
+# Davis Steve & Sons Pools Inc | Thousand Oaks, CA Pool License #586825
 
 > CSLB license record for Davis Steve & Sons Pools Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

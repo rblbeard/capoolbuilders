@@ -1,4 +1,4 @@
-# Martinez Pools and Spas | Pool Contractor in Los Angeles, CA | License #955334
+# Martinez Pools and Spas | Los Angeles, CA Pool License #955334
 
 > CSLB license record for Martinez Pools and Spas, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

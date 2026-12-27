@@ -1,4 +1,4 @@
-# Black Stallion Pools | Pool Contractor in Pacoima, CA | License #999576
+# Black Stallion Pools | Pacoima, CA Pool License #999576
 
 > CSLB license record for Black Stallion Pools, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

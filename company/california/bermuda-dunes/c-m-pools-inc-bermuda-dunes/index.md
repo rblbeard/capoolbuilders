@@ -1,4 +1,4 @@
-# C & M Pools Inc | Pool Contractor in Bermuda Dunes, CA | License #838188
+# C & M Pools Inc | Bermuda Dunes, CA Pool License #838188
 
 > CSLB license record for C & M Pools Inc, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

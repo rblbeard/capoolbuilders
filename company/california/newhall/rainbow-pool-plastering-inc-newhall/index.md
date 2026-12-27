@@ -1,4 +1,4 @@
-# Rainbow Pool Plastering Inc | Pool Contractor in Newhall, CA | License #866151
+# Rainbow Pool Plastering Inc | Newhall, CA Pool License #866151
 
 > CSLB license record for Rainbow Pool Plastering Inc, Newhall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

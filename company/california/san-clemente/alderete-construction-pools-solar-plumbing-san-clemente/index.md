@@ -1,4 +1,4 @@
-# Alderete Construction, Pools & Solar Plumbing | Pool Contractor in San Clemente, CA | License #830602
+# Alderete Construction, Pools & Solar Plumbing | San Clemente, CA Pool License #830602
 
 > CSLB license record for Alderete Construction, Pools & Solar Plumbing, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Honor Built Pools Inc | Pool Contractor in Hemet, CA | License #919504
+# Honor Built Pools Inc | Hemet, CA Pool License #919504
 
 > CSLB license record for Honor Built Pools Inc, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

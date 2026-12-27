@@ -1,4 +1,4 @@
-# Kurts Pools | Pool Contractor in Poway, CA | License #1068115
+# Kurts Pools | Poway, CA Pool License #1068115
 
 > CSLB license record for Kurts Pools, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 

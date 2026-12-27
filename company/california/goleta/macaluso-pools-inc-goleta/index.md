@@ -1,4 +1,4 @@
-# Macaluso Pools Inc | Pool Contractor in Goleta, CA | License #592149
+# Macaluso Pools Inc | Goleta, CA Pool License #592149
 
 > CSLB license record for Macaluso Pools Inc, Goleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

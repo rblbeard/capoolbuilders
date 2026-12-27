@@ -1,4 +1,4 @@
-# Tahiti Pools Inc | Pool Contractor in Springville, CA | License #590195
+# Tahiti Pools Inc | Springville, CA Pool License #590195
 
 > CSLB license record for Tahiti Pools Inc, Springville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

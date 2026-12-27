@@ -1,4 +1,4 @@
-# Sarian Enterprises Inc | Pool Contractor in Montebello, CA | License #901693
+# Sarian Enterprises Inc | Montebello, CA Pool License #901693
 
 > CSLB license record for Sarian Enterprises Inc, Montebello: status, classifications, bond and workers' comp, as of December 8, 2026.
 

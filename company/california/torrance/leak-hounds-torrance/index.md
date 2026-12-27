@@ -1,4 +1,4 @@
-# Leak Hounds | Pool Contractor in Torrance, CA | License #998219
+# Leak Hounds | Torrance, CA Pool License #998219
 
 > CSLB license record for Leak Hounds, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

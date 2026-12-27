@@ -1,4 +1,4 @@
-# Kaliscapes | Pool Contractor in Irvine, CA | License #1040436
+# Kaliscapes | Irvine, CA Pool License #1040436
 
 > CSLB license record for Kaliscapes, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Don Spratt Landscape | Pool Contractor in Simi Valley, CA | License #852730
+# Don Spratt Landscape | Simi Valley, CA Pool License #852730
 
 > CSLB license record for Don Spratt Landscape, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

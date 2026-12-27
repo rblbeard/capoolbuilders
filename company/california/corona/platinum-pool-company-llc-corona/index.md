@@ -1,4 +1,4 @@
-# Platinum Pool Company LLC | Pool Contractor in Corona, CA | License #1023429
+# Platinum Pool Company LLC | Corona, CA Pool License #1023429
 
 > CSLB license record for Platinum Pool Company LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

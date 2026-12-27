@@ -1,4 +1,4 @@
-# Mister Poolman | Pool Contractor in Sherman Oaks, CA | License #1050454
+# Mister Poolman | Sherman Oaks, CA Pool License #1050454
 
 > CSLB license record for Mister Poolman, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

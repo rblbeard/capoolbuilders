@@ -1,4 +1,4 @@
-# Hamlet & Son Inc | Pool Contractor in Glendale, CA | License #544769
+# Hamlet & Son Inc | Glendale, CA Pool License #544769
 
 > CSLB license record for Hamlet & Son Inc, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

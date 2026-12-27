@@ -1,4 +1,4 @@
-# Elemental Construction Inc | Pool Contractor in Westlake Village, CA | License #1014393
+# Elemental Construction Inc | Westlake Village, CA Pool License #1014393
 
 > CSLB license record for Elemental Construction Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pinnacle Pools Inc | Pool Contractor in Lake Elsinore, CA | License #966951
+# Pinnacle Pools Inc | Lake Elsinore, CA Pool License #966951
 
 > CSLB license record for Pinnacle Pools Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

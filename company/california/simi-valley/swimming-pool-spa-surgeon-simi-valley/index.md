@@ -1,4 +1,4 @@
-# Swimming Pool & Spa Surgeon | Pool Contractor in Simi Valley, CA | License #466383
+# Swimming Pool & Spa Surgeon | Simi Valley, CA Pool License #466383
 
 > CSLB license record for Swimming Pool & Spa Surgeon, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

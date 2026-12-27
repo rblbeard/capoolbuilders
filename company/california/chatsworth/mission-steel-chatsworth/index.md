@@ -1,4 +1,4 @@
-# Mission Steel | Pool Contractor in Chatsworth, CA | License #484412
+# Mission Steel | Chatsworth, CA Pool License #484412
 
 > CSLB license record for Mission Steel, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

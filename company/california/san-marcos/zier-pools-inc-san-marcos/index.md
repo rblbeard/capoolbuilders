@@ -1,4 +1,4 @@
-# Zier Pools Inc | Pool Contractor in San Marcos, CA | License #996589
+# Zier Pools Inc | San Marcos, CA Pool License #996589
 
 > CSLB license record for Zier Pools Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

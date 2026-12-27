@@ -1,4 +1,4 @@
-# Performance Pool Works | Pool Contractor in Marysville, CA | License #786813
+# Performance Pool Works | Marysville, CA Pool License #786813
 
 > CSLB license record for Performance Pool Works, Marysville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

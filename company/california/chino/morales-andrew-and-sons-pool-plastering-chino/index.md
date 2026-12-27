@@ -1,4 +1,4 @@
-# Morales Andrew and Sons Pool Plastering | Pool Contractor in Chino, CA | License #675963
+# Morales Andrew and Sons Pool Plastering | Chino, CA Pool License #675963
 
 > CSLB license record for Morales Andrew and Sons Pool Plastering, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Gregory Cacan | Pool Contractor in Goleta, CA | License #1093331
+# Gregory Cacan | Goleta, CA Pool License #1093331
 
 > CSLB license record for Gregory Cacan, Goleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

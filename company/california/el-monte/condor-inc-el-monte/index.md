@@ -1,4 +1,4 @@
-# Condor Inc | Pool Contractor in El Monte, CA | License #812288
+# Condor Inc | El Monte, CA Pool License #812288
 
 > CSLB license record for Condor Inc, El Monte: status, classifications, bond and workers' comp, as of December 8, 2026.
 

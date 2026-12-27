@@ -1,4 +1,4 @@
-# Creative Design Landscape | Pool Contractor in Beaumont, CA | License #929858
+# Creative Design Landscape | Beaumont, CA Pool License #929858
 
 > CSLB license record for Creative Design Landscape, Beaumont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

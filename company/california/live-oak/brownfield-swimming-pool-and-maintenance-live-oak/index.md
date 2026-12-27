@@ -1,4 +1,4 @@
-# Brownfield Swimming Pool and Maintenance | Pool Contractor in Live Oak, CA | License #575383
+# Brownfield Swimming Pool and Maintenance | Live Oak, CA Pool License #575383
 
 > CSLB license record for Brownfield Swimming Pool and Maintenance, Live Oak: status, classifications, bond and workers' comp, as of December 8, 2026.
 

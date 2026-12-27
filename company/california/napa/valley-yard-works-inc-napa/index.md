@@ -1,4 +1,4 @@
-# Valley Yard Works Inc | Pool Contractor in Napa, CA | License #1040183
+# Valley Yard Works Inc | Napa, CA Pool License #1040183
 
 > CSLB license record for Valley Yard Works Inc, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

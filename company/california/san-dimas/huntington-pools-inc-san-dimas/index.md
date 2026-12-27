@@ -1,4 +1,4 @@
-# Huntington Pools Inc | Pool Contractor in San Dimas, CA | License #985267
+# Huntington Pools Inc | San Dimas, CA Pool License #985267
 
 > CSLB license record for Huntington Pools Inc, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

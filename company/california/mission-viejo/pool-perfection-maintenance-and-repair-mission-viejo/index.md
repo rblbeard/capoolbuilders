@@ -1,4 +1,4 @@
-# Pool Perfection Maintenance and Repair | Pool Contractor in Mission Viejo, CA | License #973440
+# Pool Perfection Maintenance and Repair | Mission Viejo, CA Pool License #973440
 
 > CSLB license record for Pool Perfection Maintenance and Repair, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

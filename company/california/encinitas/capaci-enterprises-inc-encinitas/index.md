@@ -1,4 +1,4 @@
-# Capaci Enterprises Inc | Pool Contractor in Encinitas, CA | License #868248
+# Capaci Enterprises Inc | Encinitas, CA Pool License #868248
 
 > CSLB license record for Capaci Enterprises Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

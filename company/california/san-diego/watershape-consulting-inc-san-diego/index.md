@@ -1,4 +1,4 @@
-# Watershape Consulting Inc | Pool Contractor in San Diego, CA | License #840976
+# Watershape Consulting Inc | San Diego, CA Pool License #840976
 
 > CSLB license record for Watershape Consulting Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

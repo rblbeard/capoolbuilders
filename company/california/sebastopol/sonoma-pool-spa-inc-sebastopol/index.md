@@ -1,4 +1,4 @@
-# Sonoma Pool & Spa Inc | Pool Contractor in Sebastopol, CA | License #871679
+# Sonoma Pool & Spa Inc | Sebastopol, CA Pool License #871679
 
 > CSLB license record for Sonoma Pool & Spa Inc, Sebastopol: status, classifications, bond and workers' comp, as of December 8, 2026.
 

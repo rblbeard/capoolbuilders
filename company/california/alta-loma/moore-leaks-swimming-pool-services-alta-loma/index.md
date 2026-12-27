@@ -1,4 +1,4 @@
-# Moore Leaks Swimming Pool Services | Pool Contractor in Alta Loma, CA | License #1093119
+# Moore Leaks Swimming Pool Services | Alta Loma, CA Pool License #1093119
 
 > CSLB license record for Moore Leaks Swimming Pool Services, Alta Loma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

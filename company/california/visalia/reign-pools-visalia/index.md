@@ -1,4 +1,4 @@
-# Reign Pools | Pool Contractor in Visalia, CA | License #1045675
+# Reign Pools | Visalia, CA Pool License #1045675
 
 > CSLB license record for Reign Pools, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

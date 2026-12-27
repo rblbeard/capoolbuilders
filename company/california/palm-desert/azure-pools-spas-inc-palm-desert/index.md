@@ -1,4 +1,4 @@
-# Azure Pools & Spas Inc | Pool Contractor in Palm Desert, CA | License #802919
+# Azure Pools & Spas Inc | Palm Desert, CA Pool License #802919
 
 > CSLB license record for Azure Pools & Spas Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

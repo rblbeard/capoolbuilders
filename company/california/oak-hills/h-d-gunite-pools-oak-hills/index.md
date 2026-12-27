@@ -1,4 +1,4 @@
-# H D Gunite Pools | Pool Contractor in Oak Hills, CA | License #1132352
+# H D Gunite Pools | Oak Hills, CA Pool License #1132352
 
 > CSLB license record for H D Gunite Pools, Oak Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

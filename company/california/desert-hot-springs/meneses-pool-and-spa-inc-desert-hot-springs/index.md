@@ -1,4 +1,4 @@
-# Meneses Pool and Spa Inc | Pool Contractor in Desert Hot Springs, CA | License #1036467
+# Meneses Pool and Spa Inc | Desert Hot Springs, CA Pool License #1036467
 
 > CSLB license record for Meneses Pool and Spa Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

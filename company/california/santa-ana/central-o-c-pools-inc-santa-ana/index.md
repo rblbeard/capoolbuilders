@@ -1,4 +1,4 @@
-# Central O C Pools Inc | Pool Contractor in Santa Ana, CA | License #1029031
+# Central O C Pools Inc | Santa Ana, CA Pool License #1029031
 
 > CSLB license record for Central O C Pools Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

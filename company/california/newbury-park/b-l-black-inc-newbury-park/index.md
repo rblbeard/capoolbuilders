@@ -1,4 +1,4 @@
-# B & L Black Inc | Pool Contractor in Newbury Park, CA | License #656079
+# B & L Black Inc | Newbury Park, CA Pool License #656079
 
 > CSLB license record for B & L Black Inc, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

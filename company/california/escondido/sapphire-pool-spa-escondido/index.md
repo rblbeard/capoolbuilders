@@ -1,4 +1,4 @@
-# Sapphire Pool & Spa | Pool Contractor in Escondido, CA | License #1026085
+# Sapphire Pool & Spa | Escondido, CA Pool License #1026085
 
 > CSLB license record for Sapphire Pool & Spa, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

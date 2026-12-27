@@ -1,4 +1,4 @@
-# 4K Pools | Pool Contractor in Menifee, CA | License #1080191
+# 4K Pools | Menifee, CA Pool License #1080191
 
 > CSLB license record for 4K Pools, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# B N O Builders Inc | Pool Contractor in San Jose, CA | License #1107971
+# B N O Builders Inc | San Jose, CA Pool License #1107971
 
 > CSLB license record for B N O Builders Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

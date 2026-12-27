@@ -1,4 +1,4 @@
-# Tigershark Pools | Pool Contractor in Sylmar, CA | License #1040811
+# Tigershark Pools | Sylmar, CA Pool License #1040811
 
 > CSLB license record for Tigershark Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

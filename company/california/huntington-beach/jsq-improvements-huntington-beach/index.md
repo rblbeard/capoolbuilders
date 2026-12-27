@@ -1,4 +1,4 @@
-# JSQ Improvements | Pool Contractor in Huntington Beach, CA | License #1010088
+# JSQ Improvements | Huntington Beach, CA Pool License #1010088
 
 > CSLB license record for JSQ Improvements, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

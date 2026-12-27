@@ -1,4 +1,4 @@
-# Most Valuable Pools & Spas Inc | Pool Contractor in North Hills, CA | License #1161866
+# Most Valuable Pools & Spas Inc | North Hills, CA Pool License #1161866
 
 > CSLB license record for Most Valuable Pools & Spas Inc, North Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Influence Outdoors Landscape | Pool Contractor in Anaheim, CA | License #1085331
+# Influence Outdoors Landscape | Anaheim, CA Pool License #1085331
 
 > CSLB license record for Influence Outdoors Landscape, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Long Beach Craft Pool & Spa | Pool Contractor in Long Beach, CA | License #1079195
+# Long Beach Craft Pool & Spa | Long Beach, CA Pool License #1079195
 
 > CSLB license record for Long Beach Craft Pool & Spa, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

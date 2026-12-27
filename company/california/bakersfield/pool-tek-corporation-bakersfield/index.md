@@ -1,4 +1,4 @@
-# Pool Tek Corporation | Pool Contractor in Bakersfield, CA | License #1007752
+# Pool Tek Corporation | Bakersfield, CA Pool License #1007752
 
 > CSLB license record for Pool Tek Corporation, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sharkpools Inc | Pool Contractor in Indio, CA | License #956125
+# Sharkpools Inc | Indio, CA Pool License #956125
 
 > CSLB license record for Sharkpools Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# A L D C L A Inc | Pool Contractor in Covina, CA | License #616269
+# A L D C L A Inc | Covina, CA Pool License #616269
 
 > CSLB license record for A L D C L A Inc, Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

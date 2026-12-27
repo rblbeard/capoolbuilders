@@ -1,4 +1,4 @@
-# Douglas Weaver Steel | Pool Contractor in Winchester, CA | License #943028
+# Douglas Weaver Steel | Winchester, CA Pool License #943028
 
 > CSLB license record for Douglas Weaver Steel, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

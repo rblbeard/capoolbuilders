@@ -1,4 +1,4 @@
-# West Coast Fiberglass Pools | Pool Contractor in Santa Rosa, CA | License #462729
+# West Coast Fiberglass Pools | Santa Rosa, CA Pool License #462729
 
 > CSLB license record for West Coast Fiberglass Pools, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

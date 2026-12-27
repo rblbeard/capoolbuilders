@@ -1,4 +1,4 @@
-# Sterling Ray Dees | Pool Contractor in Indio, CA | License #927670
+# Sterling Ray Dees | Indio, CA Pool License #927670
 
 > CSLB license record for Sterling Ray Dees, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

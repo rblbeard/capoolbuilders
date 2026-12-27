@@ -1,4 +1,4 @@
-# G C Pools Inc | Pool Contractor in Ceres, CA | License #1089426
+# G C Pools Inc | Ceres, CA Pool License #1089426
 
 > CSLB license record for G C Pools Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

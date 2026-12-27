@@ -1,4 +1,4 @@
-# Santa Barbara Pool Service | Pool Contractor in Santa Barbara, CA | License #973190
+# Santa Barbara Pool Service | Santa Barbara, CA Pool License #973190
 
 > CSLB license record for Santa Barbara Pool Service, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

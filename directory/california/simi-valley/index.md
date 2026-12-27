@@ -289,6 +289,39 @@ Its website mentions: new pools, remodels and replastering, repairs and equipmen
 
 
 
+## Pool permits in Simi Valley
+
+A new pool or spa in Simi Valley needs a building permit from the City of Simi Valley before any digging starts. Addresses outside the city limits are handled by the county instead.
+
+Who issues the permit| [Department of Environmental Services, Building & Safety Division](https://www.simivalley.org/departments/environmental-services/building-safety-division)  
+---|---  
+Pool permit information| [City of Simi Valley Notes for Swimming Pool Plans](https://www.simivalley.org/home/showpublisheddocument/31691/639094468068970000)  
+Look up or apply online| [Online permit portal](https://selfservice.simivalley.org/)  
+  
+### What plan check usually looks at
+
+  * A plot plan: property lines, setbacks, existing structures, fences and gates, the equipment location and utility lines
+  * The pool plan: shape, dimensions and depths, steps, benches and any spa
+  * Structural engineering for the shell
+  * The drowning-prevention features California requires for a new pool at a home
+  * The heater, pump and cover against California's energy rules
+  * Electrical, including the bonding of the pool steel and equipment
+
+
+
+### When inspectors usually come
+
+  * Before the shell is shot: steel, bonding and plumbing under pressure
+  * Gas and electrical rough-in
+  * Before plaster: the fence, gates, alarms or cover
+  * Final
+
+
+
+Your permit's inspection card lists the exact stops for your job. Three things to do as the owner: make sure the permit is in the contractor's name and not yours as owner-builder, ask for the permit number once it is issued, and do not make the final payment until the final inspection is signed off. Check what your bid says about permits with the [pool bid checker](https://capoolbuilders.com/pool-bid-checker/).
+
+Links go to official Simi Valley pages and were checked December 27, 2026. Requirements change; the city's page is the source.
+
 ## Hiring a pool builder in Simi Valley
 
 A license only tells you the builder is allowed to do the work. It says nothing about the contract you are about to sign, and that contract decides what happens if the shell cracks, the plaster fails or the job stops halfway. California law caps the down payment on a pool at $1,000 or 10 percent, whichever is less, and no payment may run ahead of the work done. [Read the before-you-sign checklist](https://capoolbuilders.com/before-you-sign/).

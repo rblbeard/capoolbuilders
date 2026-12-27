@@ -1,4 +1,4 @@
-# Precision Pool Works | Pool Contractor in Huntington Beach, CA | License #930979
+# Precision Pool Works | Huntington Beach, CA Pool License #930979
 
 > CSLB license record for Precision Pool Works, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

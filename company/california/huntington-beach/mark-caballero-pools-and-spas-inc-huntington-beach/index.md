@@ -1,4 +1,4 @@
-# Mark Caballero Pools and Spas Inc | Pool Contractor in Huntington Beach, CA | License #923171
+# Mark Caballero Pools and Spas Inc | Huntington Beach, CA Pool License #923171
 
 > CSLB license record for Mark Caballero Pools and Spas Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Desert Rays Pools & Spas | Pool Contractor in Cathedral City, CA | License #520724
+# Desert Rays Pools & Spas | Cathedral City, CA Pool License #520724
 
 > CSLB license record for Desert Rays Pools & Spas, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

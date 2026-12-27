@@ -1,4 +1,4 @@
-# Wet Views | Pool Contractor in Arcadia, CA | License #1102556
+# Wet Views | Arcadia, CA Pool License #1102556
 
 > CSLB license record for Wet Views, Arcadia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

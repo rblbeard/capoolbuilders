@@ -1,4 +1,4 @@
-# Shamrock Pool Fiberglass Inc | Pool Contractor in Lafayette, CA | License #909903
+# Shamrock Pool Fiberglass Inc | Lafayette, CA Pool License #909903
 
 > CSLB license record for Shamrock Pool Fiberglass Inc, Lafayette: status, classifications, bond and workers' comp, as of December 8, 2026.
 

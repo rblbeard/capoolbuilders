@@ -1,4 +1,4 @@
-# Foothill Orange Coast Chemical | Pool Contractor in Rancho Cucamonga, CA | License #927376
+# Foothill Orange Coast Chemical | Rancho Cucamonga, CA Pool License #927376
 
 > CSLB license record for Foothill Orange Coast Chemical, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

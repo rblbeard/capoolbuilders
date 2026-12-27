@@ -1,4 +1,4 @@
-# A & R Swimming Pool Co | Pool Contractor in Granada Hills, CA | License #786038
+# A & R Swimming Pool Co | Granada Hills, CA Pool License #786038
 
 > CSLB license record for A & R Swimming Pool Co, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

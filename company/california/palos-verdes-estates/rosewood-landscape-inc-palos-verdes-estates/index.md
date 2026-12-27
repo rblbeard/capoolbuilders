@@ -1,4 +1,4 @@
-# Rosewood Landscape Inc | Pool Contractor in Palos Verdes Estates, CA | License #1034048
+# Rosewood Landscape Inc | Palos Verdes Estates, CA Pool License #1034048
 
 > CSLB license record for Rosewood Landscape Inc, Palos Verdes Estates: status, classifications, bond and workers' comp, as of December 8, 2026.
 

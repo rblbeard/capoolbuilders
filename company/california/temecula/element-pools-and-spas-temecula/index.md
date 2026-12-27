@@ -1,4 +1,4 @@
-# Element Pools and Spas | Pool Contractor in Temecula, CA | License #979766
+# Element Pools and Spas | Temecula, CA Pool License #979766
 
 > CSLB license record for Element Pools and Spas, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

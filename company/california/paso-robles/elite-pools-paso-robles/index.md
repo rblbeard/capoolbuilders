@@ -1,4 +1,4 @@
-# Elite Pools | Pool Contractor in Paso Robles, CA | License #1137437
+# Elite Pools | Paso Robles, CA Pool License #1137437
 
 > CSLB license record for Elite Pools, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ojeda Pool & Spa | Pool Contractor in La Quinta, CA | License #859702
+# Ojeda Pool & Spa | La Quinta, CA Pool License #859702
 
 > CSLB license record for Ojeda Pool & Spa, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

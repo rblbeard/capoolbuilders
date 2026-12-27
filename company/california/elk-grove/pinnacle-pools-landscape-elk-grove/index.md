@@ -1,4 +1,4 @@
-# Pinnacle Pools & Landscape | Pool Contractor in Elk Grove, CA | License #892669
+# Pinnacle Pools & Landscape | Elk Grove, CA Pool License #892669
 
 > CSLB license record for Pinnacle Pools & Landscape, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

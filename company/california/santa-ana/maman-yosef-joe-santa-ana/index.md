@@ -1,4 +1,4 @@
-# Maman Yosef(joe) | Pool Contractor in Santa Ana, CA | License #1067392
+# Maman Yosef(joe) | Santa Ana, CA Pool License #1067392
 
 > CSLB license record for Maman Yosef(joe), Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

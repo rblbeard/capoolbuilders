@@ -1,4 +1,4 @@
-# Mirage Custom Pools | Pool Contractor in Phelan, CA | License #1058427
+# Mirage Custom Pools | Phelan, CA Pool License #1058427
 
 > CSLB license record for Mirage Custom Pools, Phelan: status, classifications, bond and workers' comp, as of December 8, 2026.
 

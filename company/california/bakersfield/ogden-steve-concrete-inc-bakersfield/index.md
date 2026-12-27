@@ -1,4 +1,4 @@
-# Ogden Steve Concrete Inc | Pool Contractor in Bakersfield, CA | License #480632
+# Ogden Steve Concrete Inc | Bakersfield, CA Pool License #480632
 
 > CSLB license record for Ogden Steve Concrete Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

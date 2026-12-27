@@ -1,4 +1,4 @@
-# Tisherman's David Visuals Inc | Pool Contractor in Manhattan Beach, CA | License #453977
+# Tisherman's David Visuals Inc | Manhattan Beach, CA Pool License #453977
 
 > CSLB license record for Tisherman's David Visuals Inc, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

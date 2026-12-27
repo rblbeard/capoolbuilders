@@ -1,4 +1,4 @@
-# A & E Construction & Painting Inc | Pool Contractor in Van Nuys, CA | License #1014539
+# A & E Construction & Painting Inc | Van Nuys, CA Pool License #1014539
 
 > CSLB license record for A & E Construction & Painting Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

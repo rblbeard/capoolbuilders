@@ -1,4 +1,4 @@
-# Coe Crew Pools LLC | Pool Contractor in Oceanside, CA | License #1152726
+# Coe Crew Pools LLC | Oceanside, CA Pool License #1152726
 
 > CSLB license record for Coe Crew Pools LLC, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

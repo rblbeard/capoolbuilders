@@ -1,4 +1,4 @@
-# Calpro Pool and Spa | Pool Contractor in Simi Valley, CA | License #915976
+# Calpro Pool and Spa | Simi Valley, CA Pool License #915976
 
 > CSLB license record for Calpro Pool and Spa, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

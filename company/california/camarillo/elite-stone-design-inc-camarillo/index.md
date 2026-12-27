@@ -1,4 +1,4 @@
-# Elite Stone Design Inc | Pool Contractor in Camarillo, CA | License #955710
+# Elite Stone Design Inc | Camarillo, CA Pool License #955710
 
 > CSLB license record for Elite Stone Design Inc, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

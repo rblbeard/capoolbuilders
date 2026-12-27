@@ -1,4 +1,4 @@
-# Red Rock Pools | Pool Contractor in Santa Rosa, CA | License #480620
+# Red Rock Pools | Santa Rosa, CA Pool License #480620
 
 > CSLB license record for Red Rock Pools, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

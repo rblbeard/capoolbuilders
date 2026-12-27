@@ -1,4 +1,4 @@
-# Terra Firma Landscape Co | Pool Contractor in San Diego, CA | License #495376
+# Terra Firma Landscape Co | San Diego, CA Pool License #495376
 
 > CSLB license record for Terra Firma Landscape Co, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

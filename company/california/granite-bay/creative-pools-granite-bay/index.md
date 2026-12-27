@@ -1,4 +1,4 @@
-# Creative Pools | Pool Contractor in Granite Bay, CA | License #822693
+# Creative Pools | Granite Bay, CA Pool License #822693
 
 > CSLB license record for Creative Pools, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sunset Pool Service | Pool Contractor in Hilmar, CA | License #960151
+# Sunset Pool Service | Hilmar, CA Pool License #960151
 
 > CSLB license record for Sunset Pool Service, Hilmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

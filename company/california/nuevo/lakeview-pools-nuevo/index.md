@@ -1,4 +1,4 @@
-# Lakeview Pools | Pool Contractor in Nuevo, CA | License #1126256
+# Lakeview Pools | Nuevo, CA Pool License #1126256
 
 > CSLB license record for Lakeview Pools, Nuevo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

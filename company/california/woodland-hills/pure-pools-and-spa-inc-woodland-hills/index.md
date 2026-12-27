@@ -1,4 +1,4 @@
-# Pure Pools and Spa Inc | Pool Contractor in Woodland Hills, CA | License #1149122
+# Pure Pools and Spa Inc | Woodland Hills, CA Pool License #1149122
 
 > CSLB license record for Pure Pools and Spa Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

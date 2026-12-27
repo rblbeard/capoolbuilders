@@ -1,4 +1,4 @@
-# Ark Pool Plaster | Pool Contractor in La Puente, CA | License #1056043
+# Ark Pool Plaster | La Puente, CA Pool License #1056043
 
 > CSLB license record for Ark Pool Plaster, La Puente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pacific West Construction | Pool Contractor in Riverside, CA | License #1103335
+# Pacific West Construction | Riverside, CA Pool License #1103335
 
 > CSLB license record for Pacific West Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

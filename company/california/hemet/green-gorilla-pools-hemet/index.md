@@ -1,4 +1,4 @@
-# Green Gorilla Pools | Pool Contractor in Hemet, CA | License #1135185
+# Green Gorilla Pools | Hemet, CA Pool License #1135185
 
 > CSLB license record for Green Gorilla Pools, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

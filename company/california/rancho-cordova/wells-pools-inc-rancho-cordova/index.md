@@ -1,4 +1,4 @@
-# Wells Pools Inc | Pool Contractor in Rancho Cordova, CA | License #890910
+# Wells Pools Inc | Rancho Cordova, CA Pool License #890910
 
 > CSLB license record for Wells Pools Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# A J & T Plumbing & Electric Inc | Pool Contractor in Clovis, CA | License #901854
+# A J & T Plumbing & Electric Inc | Clovis, CA Pool License #901854
 
 > CSLB license record for A J & T Plumbing & Electric Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

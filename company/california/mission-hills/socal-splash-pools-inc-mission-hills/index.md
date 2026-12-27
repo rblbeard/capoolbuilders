@@ -1,4 +1,4 @@
-# Socal Splash Pools Inc | Pool Contractor in Mission Hills, CA | License #1122678
+# Socal Splash Pools Inc | Mission Hills, CA Pool License #1122678
 
 > CSLB license record for Socal Splash Pools Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

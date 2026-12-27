@@ -1,4 +1,4 @@
-# Blue Dream Builder | Pool Contractor in Encino, CA | License #1004912
+# Blue Dream Builder | Encino, CA Pool License #1004912
 
 > CSLB license record for Blue Dream Builder, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

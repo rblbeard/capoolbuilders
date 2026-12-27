@@ -1,4 +1,4 @@
-# G D and Sons Inc | Pool Contractor in Thousand Oaks, CA | License #621944
+# G D and Sons Inc | Thousand Oaks, CA Pool License #621944
 
 > CSLB license record for G D and Sons Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

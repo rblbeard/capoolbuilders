@@ -1,4 +1,4 @@
-# Pools + Spas By Costom Builders Inc | Pool Contractor in San Bernardino, CA | License #337702
+# Pools + Spas By Costom Builders Inc | San Bernardino, CA Pool License #337702
 
 > CSLB license record for Pools + Spas By Costom Builders Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

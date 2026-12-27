@@ -1,4 +1,4 @@
-# New Creation Pools Inc | Pool Contractor in Visalia, CA | License #1101655
+# New Creation Pools Inc | Visalia, CA Pool License #1101655
 
 > CSLB license record for New Creation Pools Inc, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

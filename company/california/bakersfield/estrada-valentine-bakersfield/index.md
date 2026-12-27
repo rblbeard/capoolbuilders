@@ -1,4 +1,4 @@
-# Estrada Valentine | Pool Contractor in Bakersfield, CA | License #948738
+# Estrada Valentine | Bakersfield, CA Pool License #948738
 
 > CSLB license record for Estrada Valentine, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

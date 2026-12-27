@@ -1,4 +1,4 @@
-# A-z Pool & Spa | Pool Contractor in Torrance, CA | License #352500
+# A-z Pool & Spa | Torrance, CA Pool License #352500
 
 > CSLB license record for A-z Pool & Spa, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

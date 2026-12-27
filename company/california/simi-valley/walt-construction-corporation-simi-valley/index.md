@@ -1,4 +1,4 @@
-# Walt Construction Corporation | Pool Contractor in Simi Valley, CA | License #310770
+# Walt Construction Corporation | Simi Valley, CA Pool License #310770
 
 > CSLB license record for Walt Construction Corporation, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

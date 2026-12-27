@@ -1,4 +1,4 @@
-# Water Extremes Pool Plumbing Inc | Pool Contractor in Sylmar, CA | License #826228
+# Water Extremes Pool Plumbing Inc | Sylmar, CA Pool License #826228
 
 > CSLB license record for Water Extremes Pool Plumbing Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

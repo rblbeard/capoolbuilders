@@ -1,4 +1,4 @@
-# Locke Pool & Spa | Pool Contractor in La Mesa, CA | License #1088176
+# Locke Pool & Spa | La Mesa, CA Pool License #1088176
 
 > CSLB license record for Locke Pool & Spa, La Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

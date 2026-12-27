@@ -1,4 +1,4 @@
-# Blue Legacy Pools LLC | Pool Contractor in La Quinta, CA | License #1156469
+# Blue Legacy Pools LLC | La Quinta, CA Pool License #1156469
 
 > CSLB license record for Blue Legacy Pools LLC, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

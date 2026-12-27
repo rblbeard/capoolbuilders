@@ -1,4 +1,4 @@
-# Tropical Breeze Custom Pools Inc | Pool Contractor in Fontana, CA | License #793818
+# Tropical Breeze Custom Pools Inc | Fontana, CA Pool License #793818
 
 > CSLB license record for Tropical Breeze Custom Pools Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

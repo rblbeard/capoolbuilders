@@ -1,4 +1,4 @@
-# Sun Worx | Pool Contractor in Sacramento, CA | License #1129581
+# Sun Worx | Sacramento, CA Pool License #1129581
 
 > CSLB license record for Sun Worx, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

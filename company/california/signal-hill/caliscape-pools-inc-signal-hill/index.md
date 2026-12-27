@@ -1,4 +1,4 @@
-# Caliscape Pools Inc | Pool Contractor in Signal Hill, CA | License #1079123
+# Caliscape Pools Inc | Signal Hill, CA Pool License #1079123
 
 > CSLB license record for Caliscape Pools Inc, Signal Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

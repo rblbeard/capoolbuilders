@@ -1,4 +1,4 @@
-# Muir Pool Works Inc | Pool Contractor in Elk Grove, CA | License #1091449
+# Muir Pool Works Inc | Elk Grove, CA Pool License #1091449
 
 > CSLB license record for Muir Pool Works Inc, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

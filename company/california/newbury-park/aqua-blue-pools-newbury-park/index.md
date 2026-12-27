@@ -1,4 +1,4 @@
-# Aqua Blue Pools | Pool Contractor in Newbury Park, CA | License #759633
+# Aqua Blue Pools | Newbury Park, CA Pool License #759633
 
 > CSLB license record for Aqua Blue Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

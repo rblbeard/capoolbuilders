@@ -1,4 +1,4 @@
-# Whispering Winds Construction | Pool Contractor in Santa Ana, CA | License #1120805
+# Whispering Winds Construction | Santa Ana, CA Pool License #1120805
 
 > CSLB license record for Whispering Winds Construction, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

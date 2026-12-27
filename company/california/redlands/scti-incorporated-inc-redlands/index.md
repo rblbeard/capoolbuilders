@@ -1,4 +1,4 @@
-# Scti Incorporated Inc | Pool Contractor in Redlands, CA | License #964111
+# Scti Incorporated Inc | Redlands, CA Pool License #964111
 
 > CSLB license record for Scti Incorporated Inc, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

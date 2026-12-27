@@ -1,4 +1,4 @@
-# Orange County Pools Inc | Pool Contractor in Norco, CA | License #839719
+# Orange County Pools Inc | Norco, CA Pool License #839719
 
 > CSLB license record for Orange County Pools Inc, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

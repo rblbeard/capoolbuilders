@@ -1,4 +1,4 @@
-# Pat's Pool Service Inc | Pool Contractor in Granada Hills, CA | License #825333
+# Pat's Pool Service Inc | Granada Hills, CA Pool License #825333
 
 > CSLB license record for Pat's Pool Service Inc, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

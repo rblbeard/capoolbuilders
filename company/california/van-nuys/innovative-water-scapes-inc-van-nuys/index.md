@@ -1,4 +1,4 @@
-# Innovative Water Scapes Inc | Pool Contractor in Van Nuys, CA | License #935761
+# Innovative Water Scapes Inc | Van Nuys, CA Pool License #935761
 
 > CSLB license record for Innovative Water Scapes Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Oracle Properties Development Inc | Pool Contractor in Carmichael, CA | License #572233
+# Oracle Properties Development Inc | Carmichael, CA Pool License #572233
 
 > CSLB license record for Oracle Properties Development Inc, Carmichael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

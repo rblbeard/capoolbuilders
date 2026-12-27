@@ -1,4 +1,4 @@
-# Babcock Designs & Development International Inc | Pool Contractor in Beverly Hills, CA | License #1164747
+# Babcock Designs & Development International Inc | Beverly Hills, CA Pool License #1164747
 
 > CSLB license record for Babcock Designs & Development International Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

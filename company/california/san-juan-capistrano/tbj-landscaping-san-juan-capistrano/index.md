@@ -1,4 +1,4 @@
-# TBJ Landscaping | Pool Contractor in San Juan Capistrano, CA | License #1131052
+# TBJ Landscaping | San Juan Capistrano, CA Pool License #1131052
 
 > CSLB license record for TBJ Landscaping, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

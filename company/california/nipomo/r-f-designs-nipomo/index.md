@@ -1,4 +1,4 @@
-# R F Designs | Pool Contractor in Nipomo, CA | License #593993
+# R F Designs | Nipomo, CA Pool License #593993
 
 > CSLB license record for R F Designs, Nipomo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

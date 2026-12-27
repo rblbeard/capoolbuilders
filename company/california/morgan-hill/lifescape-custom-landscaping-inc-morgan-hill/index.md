@@ -1,4 +1,4 @@
-# Lifescape Custom Landscaping Inc | Pool Contractor in Morgan Hill, CA | License #913269
+# Lifescape Custom Landscaping Inc | Morgan Hill, CA Pool License #913269
 
 > CSLB license record for Lifescape Custom Landscaping Inc, Morgan Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

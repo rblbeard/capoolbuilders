@@ -1,4 +1,4 @@
-# California Pools of San Luis Obispo | Pool Contractor in Santa Margarita, CA | License #1059810
+# California Pools of San Luis Obispo | Santa Margarita, CA Pool License #1059810
 
 > CSLB license record for California Pools of San Luis Obispo, Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

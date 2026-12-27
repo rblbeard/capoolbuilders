@@ -1,4 +1,4 @@
-# A V Pools Inc | Pool Contractor in San Jose, CA | License #1165515
+# A V Pools Inc | San Jose, CA Pool License #1165515
 
 > CSLB license record for A V Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

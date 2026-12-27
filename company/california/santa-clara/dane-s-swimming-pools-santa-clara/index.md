@@ -1,4 +1,4 @@
-# Dane's Swimming Pools | Pool Contractor in Santa Clara, CA | License #791311
+# Dane's Swimming Pools | Santa Clara, CA Pool License #791311
 
 > CSLB license record for Dane's Swimming Pools, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

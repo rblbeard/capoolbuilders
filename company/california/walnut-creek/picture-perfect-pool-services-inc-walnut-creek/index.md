@@ -1,4 +1,4 @@
-# Picture Perfect Pool Services Inc | Pool Contractor in Walnut Creek, CA | License #719904
+# Picture Perfect Pool Services Inc | Walnut Creek, CA Pool License #719904
 
 > CSLB license record for Picture Perfect Pool Services Inc, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

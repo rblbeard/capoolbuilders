@@ -1,4 +1,4 @@
-# Diamond Pools & Spas Inc | Pool Contractor in Vacaville, CA | License #923575
+# Diamond Pools & Spas Inc | Vacaville, CA Pool License #923575
 
 > CSLB license record for Diamond Pools & Spas Inc, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

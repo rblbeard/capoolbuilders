@@ -1,4 +1,4 @@
-# Elite Custom Pools Inc | Pool Contractor in San Jose, CA | License #1075086
+# Elite Custom Pools Inc | San Jose, CA Pool License #1075086
 
 > CSLB license record for Elite Custom Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rick Pools | Pool Contractor in Adelanto, CA | License #1105867
+# Rick Pools | Adelanto, CA Pool License #1105867
 
 > CSLB license record for Rick Pools, Adelanto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

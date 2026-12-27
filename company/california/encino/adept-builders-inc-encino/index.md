@@ -1,4 +1,4 @@
-# Adept Builders Inc | Pool Contractor in Encino, CA | License #1143531
+# Adept Builders Inc | Encino, CA Pool License #1143531
 
 > CSLB license record for Adept Builders Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

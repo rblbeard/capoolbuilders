@@ -1,4 +1,4 @@
-# Blue Horizon Pools | Pool Contractor in Martinez, CA | License #1149957
+# Blue Horizon Pools | Martinez, CA Pool License #1149957
 
 > CSLB license record for Blue Horizon Pools, Martinez: status, classifications, bond and workers' comp, as of December 8, 2026.
 

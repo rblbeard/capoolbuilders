@@ -1,4 +1,4 @@
-# Barefoot Enterprises Inc | Pool Contractor in Paso Robles, CA | License #568901
+# Barefoot Enterprises Inc | Paso Robles, CA Pool License #568901
 
 > CSLB license record for Barefoot Enterprises Inc, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

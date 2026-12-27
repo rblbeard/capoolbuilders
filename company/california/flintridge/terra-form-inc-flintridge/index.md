@@ -1,4 +1,4 @@
-# Terra Form Inc | Pool Contractor in Flintridge, CA | License #727623
+# Terra Form Inc | Flintridge, CA Pool License #727623
 
 > CSLB license record for Terra Form Inc, Flintridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

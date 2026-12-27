@@ -1,4 +1,4 @@
-# Premier Pools & Spa | Pool Contractor in Carlsbad, CA | License #992714
+# Premier Pools & Spa | Carlsbad, CA Pool License #992714
 
 > CSLB license record for Premier Pools & Spa, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

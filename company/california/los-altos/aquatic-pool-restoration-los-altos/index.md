@@ -1,4 +1,4 @@
-# Aquatic Pool Restoration | Pool Contractor in Los Altos, CA | License #1003550
+# Aquatic Pool Restoration | Los Altos, CA Pool License #1003550
 
 > CSLB license record for Aquatic Pool Restoration, Los Altos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Island Pools & Waterscapes | Pool Contractor in Los Angeles, CA | License #584288
+# Island Pools & Waterscapes | Los Angeles, CA Pool License #584288
 
 > CSLB license record for Island Pools & Waterscapes, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rincon Pools and Consulting | Pool Contractor in Pismo Beach, CA | License #1152255
+# Rincon Pools and Consulting | Pismo Beach, CA Pool License #1152255
 
 > CSLB license record for Rincon Pools and Consulting, Pismo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# High Level Services | Pool Contractor in Newhall, CA | License #1103464
+# High Level Services | Newhall, CA Pool License #1103464
 
 > CSLB license record for High Level Services, Newhall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

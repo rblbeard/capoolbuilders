@@ -1,4 +1,4 @@
-# Custom Built Pools & Spas | Pool Contractor in Fontana, CA | License #408796
+# Custom Built Pools & Spas | Fontana, CA Pool License #408796
 
 > CSLB license record for Custom Built Pools & Spas, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

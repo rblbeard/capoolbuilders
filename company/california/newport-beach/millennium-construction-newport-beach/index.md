@@ -1,4 +1,4 @@
-# Millennium Construction | Pool Contractor in Newport Beach, CA | License #804132
+# Millennium Construction | Newport Beach, CA Pool License #804132
 
 > CSLB license record for Millennium Construction, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

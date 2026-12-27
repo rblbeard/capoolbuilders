@@ -1,4 +1,4 @@
-# Western Water Features Inc | Pool Contractor in El Dorado, CA | License #710366
+# Western Water Features Inc | El Dorado, CA Pool License #710366
 
 > CSLB license record for Western Water Features Inc, El Dorado: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Big Matt 'S Pool Service & Repair Inc | Pool Contractor in Madera, CA | License #937318
+# Big Matt 'S Pool Service & Repair Inc | Madera, CA Pool License #937318
 
 > CSLB license record for Big Matt 'S Pool Service & Repair Inc, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# G & L Pools Inc | Pool Contractor in Tracy, CA | License #1059044
+# G & L Pools Inc | Tracy, CA Pool License #1059044
 
 > CSLB license record for G & L Pools Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Alliance Electric | Pool Contractor in Fullerton, CA | License #936107
+# Alliance Electric | Fullerton, CA Pool License #936107
 
 > CSLB license record for Alliance Electric, Fullerton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

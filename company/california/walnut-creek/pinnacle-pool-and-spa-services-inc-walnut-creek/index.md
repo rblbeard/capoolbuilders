@@ -1,4 +1,4 @@
-# Pinnacle Pool and Spa Services Inc | Pool Contractor in Walnut Creek, CA | License #1013439
+# Pinnacle Pool and Spa Services Inc | Walnut Creek, CA Pool License #1013439
 
 > CSLB license record for Pinnacle Pool and Spa Services Inc, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

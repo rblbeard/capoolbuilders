@@ -1,4 +1,4 @@
-# All Seasons Custom Pools | Pool Contractor in La Habra Heights, CA | License #1114754
+# All Seasons Custom Pools | La Habra Heights, CA Pool License #1114754
 
 > CSLB license record for All Seasons Custom Pools, La Habra Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

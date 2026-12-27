@@ -1,4 +1,4 @@
-# Jonathon's Pool Service | Pool Contractor in Canoga Park, CA | License #729376
+# Jonathon's Pool Service | Canoga Park, CA Pool License #729376
 
 > CSLB license record for Jonathon's Pool Service, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

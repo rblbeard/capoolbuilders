@@ -1,4 +1,4 @@
-# JSB General Engineering Inc | Pool Contractor in Atascadero, CA | License #1105386
+# JSB General Engineering Inc | Atascadero, CA Pool License #1105386
 
 > CSLB license record for JSB General Engineering Inc, Atascadero: status, classifications, bond and workers' comp, as of December 8, 2026.
 

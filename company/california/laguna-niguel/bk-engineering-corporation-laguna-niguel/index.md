@@ -1,4 +1,4 @@
-# BK Engineering Corporation | Pool Contractor in Laguna Niguel, CA | License #824687
+# BK Engineering Corporation | Laguna Niguel, CA Pool License #824687
 
 > CSLB license record for BK Engineering Corporation, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

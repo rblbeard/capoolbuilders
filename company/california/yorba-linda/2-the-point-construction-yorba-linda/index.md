@@ -1,4 +1,4 @@
-# 2 the Point Construction | Pool Contractor in Yorba Linda, CA | License #1019612
+# 2 the Point Construction | Yorba Linda, CA Pool License #1019612
 
 > CSLB license record for 2 the Point Construction, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

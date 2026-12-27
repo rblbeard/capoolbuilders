@@ -1,4 +1,4 @@
-# Aloha Pools | Pool Contractor in Glendora, CA | License #589967
+# Aloha Pools | Glendora, CA Pool License #589967
 
 > CSLB license record for Aloha Pools, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

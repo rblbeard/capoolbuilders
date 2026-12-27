@@ -1,4 +1,4 @@
-# Paradise Custom Pools Inc | Pool Contractor in Santee, CA | License #713305
+# Paradise Custom Pools Inc | Santee, CA Pool License #713305
 
 > CSLB license record for Paradise Custom Pools Inc, Santee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

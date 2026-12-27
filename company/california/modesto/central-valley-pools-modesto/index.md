@@ -1,4 +1,4 @@
-# Central Valley Pools | Pool Contractor in Modesto, CA | License #748474
+# Central Valley Pools | Modesto, CA Pool License #748474
 
 > CSLB license record for Central Valley Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

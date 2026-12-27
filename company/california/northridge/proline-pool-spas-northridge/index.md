@@ -1,4 +1,4 @@
-# Proline Pool & Spas | Pool Contractor in Northridge, CA | License #507962
+# Proline Pool & Spas | Northridge, CA Pool License #507962
 
 > CSLB license record for Proline Pool & Spas, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

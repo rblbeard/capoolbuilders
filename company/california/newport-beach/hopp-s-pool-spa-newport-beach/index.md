@@ -1,4 +1,4 @@
-# Hopp's Pool & Spa | Pool Contractor in Newport Beach, CA | License #791887
+# Hopp's Pool & Spa | Newport Beach, CA Pool License #791887
 
 > CSLB license record for Hopp's Pool & Spa, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

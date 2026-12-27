@@ -1,4 +1,4 @@
-# Emerge Pools Inc | Pool Contractor in Panorama City, CA | License #1010243
+# Emerge Pools Inc | Panorama City, CA Pool License #1010243
 
 > CSLB license record for Emerge Pools Inc, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

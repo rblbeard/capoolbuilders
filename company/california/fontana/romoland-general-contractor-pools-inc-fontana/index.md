@@ -1,4 +1,4 @@
-# Romoland General Contractor & Pools Inc | Pool Contractor in Fontana, CA | License #1040947
+# Romoland General Contractor & Pools Inc | Fontana, CA Pool License #1040947
 
 > CSLB license record for Romoland General Contractor & Pools Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

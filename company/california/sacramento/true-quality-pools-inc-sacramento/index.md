@@ -1,4 +1,4 @@
-# True Quality Pools Inc | Pool Contractor in Sacramento, CA | License #1047440
+# True Quality Pools Inc | Sacramento, CA Pool License #1047440
 
 > CSLB license record for True Quality Pools Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

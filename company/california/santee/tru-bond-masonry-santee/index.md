@@ -1,4 +1,4 @@
-# Tru-bond Masonry | Pool Contractor in Santee, CA | License #1082720
+# Tru-bond Masonry | Santee, CA Pool License #1082720
 
 > CSLB license record for Tru-bond Masonry, Santee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

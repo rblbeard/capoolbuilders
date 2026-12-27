@@ -1,4 +1,4 @@
-# Landscape By Design | Pool Contractor in Cathedral City, CA | License #1006109
+# Landscape By Design | Cathedral City, CA Pool License #1006109
 
 > CSLB license record for Landscape By Design, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Garza Pool's | Pool Contractor in La Mesa, CA | License #1137608
+# Garza Pool's | La Mesa, CA Pool License #1137608
 
 > CSLB license record for Garza Pool's, La Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

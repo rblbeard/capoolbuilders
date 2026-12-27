@@ -1,4 +1,4 @@
-# Agua Azul Pools | Pool Contractor in Redlands, CA | License #1123719
+# Agua Azul Pools | Redlands, CA Pool License #1123719
 
 > CSLB license record for Agua Azul Pools, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

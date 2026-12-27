@@ -1,4 +1,4 @@
-# Rodolfo's Pool Plastering Inc | Pool Contractor in Pacoima, CA | License #1125769
+# Rodolfo's Pool Plastering Inc | Pacoima, CA Pool License #1125769
 
 > CSLB license record for Rodolfo's Pool Plastering Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

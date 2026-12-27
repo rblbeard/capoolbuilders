@@ -1,4 +1,4 @@
-# MC Callum Pools | Pool Contractor in Indio, CA | License #818835
+# MC Callum Pools | Indio, CA Pool License #818835
 
 > CSLB license record for MC Callum Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

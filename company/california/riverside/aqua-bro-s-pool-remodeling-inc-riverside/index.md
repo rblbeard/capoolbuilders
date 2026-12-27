@@ -1,4 +1,4 @@
-# Aqua Bro's Pool Remodeling Inc | Pool Contractor in Riverside, CA | License #1067913
+# Aqua Bro's Pool Remodeling Inc | Riverside, CA Pool License #1067913
 
 > CSLB license record for Aqua Bro's Pool Remodeling Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

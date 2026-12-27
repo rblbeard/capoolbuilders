@@ -1,4 +1,4 @@
-# Pacific Coast Pool Builders Inc | Pool Contractor in Upland, CA | License #1085176
+# Pacific Coast Pool Builders Inc | Upland, CA Pool License #1085176
 
 > CSLB license record for Pacific Coast Pool Builders Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

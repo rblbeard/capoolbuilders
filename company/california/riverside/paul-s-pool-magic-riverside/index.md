@@ -1,4 +1,4 @@
-# Paul's Pool Magic | Pool Contractor in Riverside, CA | License #1016190
+# Paul's Pool Magic | Riverside, CA Pool License #1016190
 
 > CSLB license record for Paul's Pool Magic, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

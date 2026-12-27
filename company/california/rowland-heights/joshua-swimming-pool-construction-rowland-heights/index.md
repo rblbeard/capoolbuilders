@@ -1,4 +1,4 @@
-# Joshua Swimming Pool Construction | Pool Contractor in Rowland Heights, CA | License #1106732
+# Joshua Swimming Pool Construction | Rowland Heights, CA Pool License #1106732
 
 > CSLB license record for Joshua Swimming Pool Construction, Rowland Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

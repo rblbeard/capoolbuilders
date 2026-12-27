@@ -1,4 +1,4 @@
-# Serenity Pools By Yuri | Pool Contractor in Orangevale, CA | License #906918
+# Serenity Pools By Yuri | Orangevale, CA Pool License #906918
 
 > CSLB license record for Serenity Pools By Yuri, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# I W V Landscaping | Pool Contractor in Ridgecrest, CA | License #1019724
+# I W V Landscaping | Ridgecrest, CA Pool License #1019724
 
 > CSLB license record for I W V Landscaping, Ridgecrest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

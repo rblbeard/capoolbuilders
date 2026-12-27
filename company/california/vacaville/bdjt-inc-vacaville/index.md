@@ -1,4 +1,4 @@
-# Bdjt Inc | Pool Contractor in Vacaville, CA | License #1152993
+# Bdjt Inc | Vacaville, CA Pool License #1152993
 
 > CSLB license record for Bdjt Inc, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

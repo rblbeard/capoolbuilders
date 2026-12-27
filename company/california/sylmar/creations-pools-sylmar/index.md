@@ -1,4 +1,4 @@
-# Creations Pools | Pool Contractor in Sylmar, CA | License #1148722
+# Creations Pools | Sylmar, CA Pool License #1148722
 
 > CSLB license record for Creations Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

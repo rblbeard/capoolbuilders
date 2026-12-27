@@ -1,4 +1,4 @@
-# L & L Construction Co | Pool Contractor in Manteca, CA | License #1158347
+# L & L Construction Co | Manteca, CA Pool License #1158347
 
 > CSLB license record for L & L Construction Co, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

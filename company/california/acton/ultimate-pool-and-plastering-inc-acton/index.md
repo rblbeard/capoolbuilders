@@ -1,4 +1,4 @@
-# Ultimate Pool and Plastering Inc | Pool Contractor in Acton, CA | License #1062175
+# Ultimate Pool and Plastering Inc | Acton, CA Pool License #1062175
 
 > CSLB license record for Ultimate Pool and Plastering Inc, Acton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

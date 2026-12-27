@@ -1,4 +1,4 @@
-# Wet Edge Pools | Pool Contractor in Oceanside, CA | License #960704
+# Wet Edge Pools | Oceanside, CA Pool License #960704
 
 > CSLB license record for Wet Edge Pools, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

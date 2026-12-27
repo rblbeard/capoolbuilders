@@ -1,4 +1,4 @@
-# All American Pool Company | Pool Contractor in Lemoore, CA | License #929670
+# All American Pool Company | Lemoore, CA Pool License #929670
 
 > CSLB license record for All American Pool Company, Lemoore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

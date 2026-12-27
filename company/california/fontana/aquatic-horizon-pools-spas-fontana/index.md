@@ -1,4 +1,4 @@
-# Aquatic Horizon Pools & Spas | Pool Contractor in Fontana, CA | License #1059467
+# Aquatic Horizon Pools & Spas | Fontana, CA Pool License #1059467
 
 > CSLB license record for Aquatic Horizon Pools & Spas, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# California Horticulture Landscape Construction Inc | Pool Contractor in Campbell, CA | License #641851
+# California Horticulture Landscape Construction Inc | Campbell, CA Pool License #641851
 
 > CSLB license record for California Horticulture Landscape Construction Inc, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

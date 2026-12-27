@@ -1,4 +1,4 @@
-# W & W Pool & Spas Inc | Pool Contractor in Victorville, CA | License #1036943
+# W & W Pool & Spas Inc | Victorville, CA Pool License #1036943
 
 > CSLB license record for W & W Pool & Spas Inc, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

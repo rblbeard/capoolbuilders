@@ -1,4 +1,4 @@
-# Tom's Pools | Pool Contractor in Vacaville, CA | License #934350
+# Tom's Pools | Vacaville, CA Pool License #934350
 
 > CSLB license record for Tom's Pools, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Brothers Pool Service | Pool Contractor in Northridge, CA | License #841096
+# Brothers Pool Service | Northridge, CA Pool License #841096
 
 > CSLB license record for Brothers Pool Service, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

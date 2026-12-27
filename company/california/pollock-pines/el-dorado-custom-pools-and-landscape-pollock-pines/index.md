@@ -1,4 +1,4 @@
-# El Dorado Custom Pools and Landscape | Pool Contractor in Pollock Pines, CA | License #1018896
+# El Dorado Custom Pools and Landscape | Pollock Pines, CA Pool License #1018896
 
 > CSLB license record for El Dorado Custom Pools and Landscape, Pollock Pines: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Shamrock Solutions Construction Inc | Pool Contractor in Highland, CA | License #1082008
+# Shamrock Solutions Construction Inc | Highland, CA Pool License #1082008
 
 > CSLB license record for Shamrock Solutions Construction Inc, Highland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

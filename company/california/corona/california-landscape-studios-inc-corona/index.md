@@ -1,4 +1,4 @@
-# California Landscape Studios Inc | Pool Contractor in Corona, CA | License #935016
+# California Landscape Studios Inc | Corona, CA Pool License #935016
 
 > CSLB license record for California Landscape Studios Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

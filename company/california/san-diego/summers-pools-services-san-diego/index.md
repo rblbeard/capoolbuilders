@@ -1,4 +1,4 @@
-# Summers Pools Services | Pool Contractor in San Diego, CA | License #772331
+# Summers Pools Services | San Diego, CA Pool License #772331
 
 > CSLB license record for Summers Pools Services, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

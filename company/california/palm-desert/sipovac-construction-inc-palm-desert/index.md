@@ -1,4 +1,4 @@
-# Sipovac Construction Inc | Pool Contractor in Palm Desert, CA | License #581636
+# Sipovac Construction Inc | Palm Desert, CA Pool License #581636
 
 > CSLB license record for Sipovac Construction Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

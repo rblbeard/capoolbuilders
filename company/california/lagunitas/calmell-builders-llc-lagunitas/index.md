@@ -1,4 +1,4 @@
-# Calmell Builders LLC | Pool Contractor in Lagunitas, CA | License #1156573
+# Calmell Builders LLC | Lagunitas, CA Pool License #1156573
 
 > CSLB license record for Calmell Builders LLC, Lagunitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Refresh Pools and Spas | Pool Contractor in Chino Hills, CA | License #1049418
+# Refresh Pools and Spas | Chino Hills, CA Pool License #1049418
 
 > CSLB license record for Refresh Pools and Spas, Chino Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

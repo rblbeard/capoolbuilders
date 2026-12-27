@@ -1,4 +1,4 @@
-# Eastvale Concrete | Pool Contractor in Ontario, CA | License #1080040
+# Eastvale Concrete | Ontario, CA Pool License #1080040
 
 > CSLB license record for Eastvale Concrete, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

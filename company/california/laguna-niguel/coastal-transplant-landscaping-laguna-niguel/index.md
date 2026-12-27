@@ -1,4 +1,4 @@
-# Coastal Transplant Landscaping | Pool Contractor in Laguna Niguel, CA | License #1076160
+# Coastal Transplant Landscaping | Laguna Niguel, CA Pool License #1076160
 
 > CSLB license record for Coastal Transplant Landscaping, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

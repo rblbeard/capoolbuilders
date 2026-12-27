@@ -1,4 +1,4 @@
-# Golden Valley Development | Pool Contractor in Loomis, CA | License #1030793
+# Golden Valley Development | Loomis, CA Pool License #1030793
 
 > CSLB license record for Golden Valley Development, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

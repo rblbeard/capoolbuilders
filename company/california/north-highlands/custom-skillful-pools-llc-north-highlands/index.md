@@ -1,4 +1,4 @@
-# Custom & Skillful Pools LLC | Pool Contractor in North Highlands, CA | License #1117656
+# Custom & Skillful Pools LLC | North Highlands, CA Pool License #1117656
 
 > CSLB license record for Custom & Skillful Pools LLC, North Highlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Brian Scanlan Pro-create Pools | Pool Contractor in Lancaster, CA | License #1051873
+# Brian Scanlan Pro-create Pools | Lancaster, CA Pool License #1051873
 
 > CSLB license record for Brian Scanlan Pro-create Pools, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Paradise Pools and Gardens | Pool Contractor in Los Gatos, CA | License #773752
+# Paradise Pools and Gardens | Los Gatos, CA Pool License #773752
 
 > CSLB license record for Paradise Pools and Gardens, Los Gatos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

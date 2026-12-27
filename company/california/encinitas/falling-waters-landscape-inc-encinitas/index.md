@@ -1,4 +1,4 @@
-# Falling Waters Landscape Inc | Pool Contractor in Encinitas, CA | License #915424
+# Falling Waters Landscape Inc | Encinitas, CA Pool License #915424
 
 > CSLB license record for Falling Waters Landscape Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

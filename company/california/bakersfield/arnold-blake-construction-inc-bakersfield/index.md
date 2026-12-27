@@ -1,4 +1,4 @@
-# Arnold Blake Construction Inc | Pool Contractor in Bakersfield, CA | License #629441
+# Arnold Blake Construction Inc | Bakersfield, CA Pool License #629441
 
 > CSLB license record for Arnold Blake Construction Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

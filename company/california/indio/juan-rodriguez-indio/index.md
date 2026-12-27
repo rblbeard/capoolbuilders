@@ -1,4 +1,4 @@
-# Juan Rodriguez | Pool Contractor in Indio, CA | License #904127
+# Juan Rodriguez | Indio, CA Pool License #904127
 
 > CSLB license record for Juan Rodriguez, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

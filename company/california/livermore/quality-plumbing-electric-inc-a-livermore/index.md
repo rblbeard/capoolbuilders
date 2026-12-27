@@ -1,4 +1,4 @@
-# Quality Plumbing & Electric Inc A | Pool Contractor in Livermore, CA | License #993411
+# Quality Plumbing & Electric Inc A | Livermore, CA Pool License #993411
 
 > CSLB license record for Quality Plumbing & Electric Inc A, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

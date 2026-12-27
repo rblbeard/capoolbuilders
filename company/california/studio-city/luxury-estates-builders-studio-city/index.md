@@ -1,4 +1,4 @@
-# Luxury Estates Builders | Pool Contractor in Studio City, CA | License #1117110
+# Luxury Estates Builders | Studio City, CA Pool License #1117110
 
 > CSLB license record for Luxury Estates Builders, Studio City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

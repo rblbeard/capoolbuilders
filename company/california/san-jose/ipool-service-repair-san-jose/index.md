@@ -1,4 +1,4 @@
-# Ipool Service & Repair | Pool Contractor in San Jose, CA | License #1005315
+# Ipool Service & Repair | San Jose, CA Pool License #1005315
 
 > CSLB license record for Ipool Service & Repair, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

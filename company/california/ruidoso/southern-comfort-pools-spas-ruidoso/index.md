@@ -1,4 +1,4 @@
-# Southern Comfort Pools & Spas | Pool Contractor in Ruidoso, NM | License #873711
+# Southern Comfort Pools & Spas | Ruidoso, NM Pool License #873711
 
 > CSLB license record for Southern Comfort Pools & Spas, Ruidoso: status, classifications, bond and workers' comp, as of December 8, 2026.
 

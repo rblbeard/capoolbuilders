@@ -1,4 +1,4 @@
-# Prime Pool Plastering | Pool Contractor in Perris, CA | License #1110940
+# Prime Pool Plastering | Perris, CA Pool License #1110940
 
 > CSLB license record for Prime Pool Plastering, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

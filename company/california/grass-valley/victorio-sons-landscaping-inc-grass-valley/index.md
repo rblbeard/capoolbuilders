@@ -1,4 +1,4 @@
-# Victorio & Sons Landscaping Inc | Pool Contractor in Grass Valley, CA | License #1040983
+# Victorio & Sons Landscaping Inc | Grass Valley, CA Pool License #1040983
 
 > CSLB license record for Victorio & Sons Landscaping Inc, Grass Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

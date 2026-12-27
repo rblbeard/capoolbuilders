@@ -1,4 +1,4 @@
-# Aloha Construction Inc | Pool Contractor in Calabasas, CA | License #1111515
+# Aloha Construction Inc | Calabasas, CA Pool License #1111515
 
 > CSLB license record for Aloha Construction Inc, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Dreamscape | Pool Contractor in Thousand Oaks, CA | License #598483
+# Dreamscape | Thousand Oaks, CA Pool License #598483
 
 > CSLB license record for Dreamscape, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Steele Pools Inc | Pool Contractor in Orange, CA | License #923975
+# Steele Pools Inc | Orange, CA Pool License #923975
 
 > CSLB license record for Steele Pools Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Biglar Pool Cleaning Services and Repair Inc | Pool Contractor in Santa Monica, CA | License #1137391
+# Biglar Pool Cleaning Services and Repair Inc | Santa Monica, CA Pool License #1137391
 
 > CSLB license record for Biglar Pool Cleaning Services and Repair Inc, Santa Monica: status, classifications, bond and workers' comp, as of December 8, 2026.
 

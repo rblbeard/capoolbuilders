@@ -1,4 +1,4 @@
-# Rangel Jose | Pool Contractor in Pomona, CA | License #1019846
+# Rangel Jose | Pomona, CA Pool License #1019846
 
 > CSLB license record for Rangel Jose, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

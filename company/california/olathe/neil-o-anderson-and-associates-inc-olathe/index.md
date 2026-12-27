@@ -1,4 +1,4 @@
-# Neil O Anderson and Associates Inc | Pool Contractor in Olathe, KS | License #669004
+# Neil O Anderson and Associates Inc | Olathe, KS Pool License #669004
 
 > CSLB license record for Neil O Anderson and Associates Inc, Olathe: status, classifications, bond and workers' comp, as of December 8, 2026.
 

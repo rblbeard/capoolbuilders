@@ -1,4 +1,4 @@
-# Porter Pool & Spa Inc | Pool Contractor in Redlands, CA | License #427470
+# Porter Pool & Spa Inc | Redlands, CA Pool License #427470
 
 > CSLB license record for Porter Pool & Spa Inc, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# D & P Pools | Pool Contractor in Middletown, CA | License #500941
+# D & P Pools | Middletown, CA Pool License #500941
 
 > CSLB license record for D & P Pools, Middletown: status, classifications, bond and workers' comp, as of December 8, 2026.
 

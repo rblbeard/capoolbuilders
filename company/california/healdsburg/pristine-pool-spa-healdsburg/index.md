@@ -1,4 +1,4 @@
-# Pristine Pool & Spa | Pool Contractor in Healdsburg, CA | License #408276
+# Pristine Pool & Spa | Healdsburg, CA Pool License #408276
 
 > CSLB license record for Pristine Pool & Spa, Healdsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

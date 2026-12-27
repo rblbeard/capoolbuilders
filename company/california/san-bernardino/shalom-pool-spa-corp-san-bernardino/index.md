@@ -1,4 +1,4 @@
-# Shalom Pool & Spa Corp | Pool Contractor in San Bernardino, CA | License #1144271
+# Shalom Pool & Spa Corp | San Bernardino, CA Pool License #1144271
 
 > CSLB license record for Shalom Pool & Spa Corp, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

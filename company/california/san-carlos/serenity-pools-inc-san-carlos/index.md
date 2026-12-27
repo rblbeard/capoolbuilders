@@ -1,4 +1,4 @@
-# Serenity Pools Inc | Pool Contractor in San Carlos, CA | License #859925
+# Serenity Pools Inc | San Carlos, CA Pool License #859925
 
 > CSLB license record for Serenity Pools Inc, San Carlos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

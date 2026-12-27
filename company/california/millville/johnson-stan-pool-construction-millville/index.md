@@ -1,4 +1,4 @@
-# Johnson Stan Pool Construction | Pool Contractor in Millville, CA | License #888838
+# Johnson Stan Pool Construction | Millville, CA Pool License #888838
 
 > CSLB license record for Johnson Stan Pool Construction, Millville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

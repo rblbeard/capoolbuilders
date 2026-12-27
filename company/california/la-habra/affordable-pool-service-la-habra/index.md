@@ -1,4 +1,4 @@
-# Affordable Pool Service | Pool Contractor in La Habra, CA | License #694594
+# Affordable Pool Service | La Habra, CA Pool License #694594
 
 > CSLB license record for Affordable Pool Service, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

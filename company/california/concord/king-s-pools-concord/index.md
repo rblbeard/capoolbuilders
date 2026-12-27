@@ -1,4 +1,4 @@
-# King's Pools | Pool Contractor in Concord, CA | License #819412
+# King's Pools | Concord, CA Pool License #819412
 
 > CSLB license record for King's Pools, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rodriguez Pool Service Inc | Pool Contractor in Friant, CA | License #1069158
+# Rodriguez Pool Service Inc | Friant, CA Pool License #1069158
 
 > CSLB license record for Rodriguez Pool Service Inc, Friant: status, classifications, bond and workers' comp, as of December 8, 2026.
 

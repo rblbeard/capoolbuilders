@@ -1,4 +1,4 @@
-# E P I C Landscape Construction | Pool Contractor in Jamul, CA | License #955524
+# E P I C Landscape Construction | Jamul, CA Pool License #955524
 
 > CSLB license record for E P I C Landscape Construction, Jamul: status, classifications, bond and workers' comp, as of December 8, 2026.
 

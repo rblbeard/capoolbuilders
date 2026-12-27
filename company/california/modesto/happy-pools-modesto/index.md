@@ -1,4 +1,4 @@
-# Happy Pools | Pool Contractor in Modesto, CA | License #1114282
+# Happy Pools | Modesto, CA Pool License #1114282
 
 > CSLB license record for Happy Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

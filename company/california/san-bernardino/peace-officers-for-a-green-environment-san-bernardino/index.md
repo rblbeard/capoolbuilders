@@ -1,4 +1,4 @@
-# Peace Officers For A Green Environment | Pool Contractor in San Bernardino, CA | License #936656
+# Peace Officers For A Green Environment | San Bernardino, CA Pool License #936656
 
 > CSLB license record for Peace Officers For A Green Environment, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

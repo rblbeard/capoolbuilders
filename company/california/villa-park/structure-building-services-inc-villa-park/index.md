@@ -1,4 +1,4 @@
-# Structure Building Services Inc | Pool Contractor in Villa Park, CA | License #937578
+# Structure Building Services Inc | Villa Park, CA Pool License #937578
 
 > CSLB license record for Structure Building Services Inc, Villa Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

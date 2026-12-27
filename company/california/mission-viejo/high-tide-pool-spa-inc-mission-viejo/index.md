@@ -1,4 +1,4 @@
-# High Tide Pool & Spa Inc | Pool Contractor in Mission Viejo, CA | License #961227
+# High Tide Pool & Spa Inc | Mission Viejo, CA Pool License #961227
 
 > CSLB license record for High Tide Pool & Spa Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

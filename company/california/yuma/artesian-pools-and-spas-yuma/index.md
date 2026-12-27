@@ -1,4 +1,4 @@
-# Artesian Pools and Spas | Pool Contractor in Yuma, AZ | License #818102
+# Artesian Pools and Spas | Yuma, AZ Pool License #818102
 
 > CSLB license record for Artesian Pools and Spas, Yuma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

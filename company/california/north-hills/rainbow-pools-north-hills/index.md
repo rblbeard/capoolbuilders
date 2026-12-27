@@ -1,4 +1,4 @@
-# Rainbow Pools | Pool Contractor in North Hills, CA | License #863312
+# Rainbow Pools | North Hills, CA Pool License #863312
 
 > CSLB license record for Rainbow Pools, North Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

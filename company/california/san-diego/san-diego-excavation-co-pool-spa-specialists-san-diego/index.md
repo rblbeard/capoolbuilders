@@ -1,4 +1,4 @@
-# San Diego Excavation Co -pool & Spa Specialists | Pool Contractor in San Diego, CA | License #402134
+# San Diego Excavation Co -pool & Spa Specialists | San Diego, CA Pool License #402134
 
 > CSLB license record for San Diego Excavation Co -pool & Spa Specialists, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Black Stone River Pools Inc | Pool Contractor in Tracy, CA | License #1100174
+# Black Stone River Pools Inc | Tracy, CA Pool License #1100174
 
 > CSLB license record for Black Stone River Pools Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

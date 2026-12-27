@@ -1,4 +1,4 @@
-# Mex-stone Landscape | Pool Contractor in Oakley, CA | License #1079295
+# Mex-stone Landscape | Oakley, CA Pool License #1079295
 
 > CSLB license record for Mex-stone Landscape, Oakley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

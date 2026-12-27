@@ -1,4 +1,4 @@
-# Neuman Pools Inc | Pool Contractor in Beaver Dam, WI | License #762920
+# Neuman Pools Inc | Beaver Dam, WI Pool License #762920
 
 > CSLB license record for Neuman Pools Inc, Beaver Dam: status, classifications, bond and workers' comp, as of December 8, 2026.
 

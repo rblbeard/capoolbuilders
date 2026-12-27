@@ -1,4 +1,4 @@
-# Pete's Pools | Pool Contractor in Walnut Creek, CA | License #716930
+# Pete's Pools | Walnut Creek, CA Pool License #716930
 
 > CSLB license record for Pete's Pools, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Onepro Landscape | Pool Contractor in Corona, CA | License #1047816
+# Onepro Landscape | Corona, CA Pool License #1047816
 
 > CSLB license record for Onepro Landscape, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

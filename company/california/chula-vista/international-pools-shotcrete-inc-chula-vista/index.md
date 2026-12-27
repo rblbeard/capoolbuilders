@@ -1,4 +1,4 @@
-# International Pools & Shotcrete Inc | Pool Contractor in Chula Vista, CA | License #1038873
+# International Pools & Shotcrete Inc | Chula Vista, CA Pool License #1038873
 
 > CSLB license record for International Pools & Shotcrete Inc, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

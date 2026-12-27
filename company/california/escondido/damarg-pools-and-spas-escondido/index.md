@@ -1,4 +1,4 @@
-# Damarg Pools and Spas | Pool Contractor in Escondido, CA | License #1031533
+# Damarg Pools and Spas | Escondido, CA Pool License #1031533
 
 > CSLB license record for Damarg Pools and Spas, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

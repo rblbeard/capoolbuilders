@@ -1,4 +1,4 @@
-# Encore Builders Inc | Pool Contractor in Woodland Hills, CA | License #1054239
+# Encore Builders Inc | Woodland Hills, CA Pool License #1054239
 
 > CSLB license record for Encore Builders Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

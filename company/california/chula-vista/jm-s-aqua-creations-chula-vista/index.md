@@ -1,4 +1,4 @@
-# Jm's Aqua Creations | Pool Contractor in Chula Vista, CA | License #842225
+# Jm's Aqua Creations | Chula Vista, CA Pool License #842225
 
 > CSLB license record for Jm's Aqua Creations, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

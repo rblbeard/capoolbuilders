@@ -1,4 +1,4 @@
-# Aquapure Pools | Pool Contractor in Huntington Beach, CA | License #530566
+# Aquapure Pools | Huntington Beach, CA Pool License #530566
 
 > CSLB license record for Aquapure Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

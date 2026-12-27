@@ -1,4 +1,4 @@
-# Trujillo Masonery & Pools | Pool Contractor in Bakersfield, CA | License #1038800
+# Trujillo Masonery & Pools | Bakersfield, CA Pool License #1038800
 
 > CSLB license record for Trujillo Masonery & Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

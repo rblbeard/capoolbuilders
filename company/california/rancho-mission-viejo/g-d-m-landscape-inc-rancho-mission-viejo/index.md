@@ -1,4 +1,4 @@
-# G D M Landscape Inc | Pool Contractor in Rancho Mission Viejo, CA | License #881282
+# G D M Landscape Inc | Rancho Mission Viejo, CA Pool License #881282
 
 > CSLB license record for G D M Landscape Inc, Rancho Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

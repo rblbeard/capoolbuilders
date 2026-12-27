@@ -1,4 +1,4 @@
-# Blue Coral Pools | Pool Contractor in Arcadia, CA | License #538923
+# Blue Coral Pools | Arcadia, CA Pool License #538923
 
 > CSLB license record for Blue Coral Pools, Arcadia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

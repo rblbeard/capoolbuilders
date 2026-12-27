@@ -1,4 +1,4 @@
-# Art - Tistic Pools | Pool Contractor in Bakersfield, CA | License #886466
+# Art - Tistic Pools | Bakersfield, CA Pool License #886466
 
 > CSLB license record for Art - Tistic Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

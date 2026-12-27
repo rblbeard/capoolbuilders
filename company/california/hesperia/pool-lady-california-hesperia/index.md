@@ -1,4 +1,4 @@
-# Pool Lady California | Pool Contractor in Hesperia, CA | License #1098953
+# Pool Lady California | Hesperia, CA Pool License #1098953
 
 > CSLB license record for Pool Lady California, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

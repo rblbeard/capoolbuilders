@@ -1,4 +1,4 @@
-# Black Stone Pools | Pool Contractor in Yuba City, CA | License #1112947
+# Black Stone Pools | Yuba City, CA Pool License #1112947
 
 > CSLB license record for Black Stone Pools, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

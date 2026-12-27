@@ -1,4 +1,4 @@
-# American Swimming Pool | Pool Contractor in Anaheim, CA | License #955323
+# American Swimming Pool | Anaheim, CA Pool License #955323
 
 > CSLB license record for American Swimming Pool, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

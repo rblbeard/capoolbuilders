@@ -1,4 +1,4 @@
-# 3 Palms Pool and Spa | Pool Contractor in Moreno Valley, CA | License #1116194
+# 3 Palms Pool and Spa | Moreno Valley, CA Pool License #1116194
 
 > CSLB license record for 3 Palms Pool and Spa, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

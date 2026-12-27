@@ -1,4 +1,4 @@
-# Mike's Quality Pool & Spa Repair | Pool Contractor in Nipomo, CA | License #704109
+# Mike's Quality Pool & Spa Repair | Nipomo, CA Pool License #704109
 
 > CSLB license record for Mike's Quality Pool & Spa Repair, Nipomo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# At Last Pool and Spa Services Inc | Pool Contractor in Lomita, CA | License #1150002
+# At Last Pool and Spa Services Inc | Lomita, CA Pool License #1150002
 
 > CSLB license record for At Last Pool and Spa Services Inc, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

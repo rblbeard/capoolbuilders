@@ -1,4 +1,4 @@
-# Deluxe Builders | Pool Contractor in Tarzana, CA | License #1076199
+# Deluxe Builders | Tarzana, CA Pool License #1076199
 
 > CSLB license record for Deluxe Builders, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

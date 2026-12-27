@@ -1,4 +1,4 @@
-# Complete Pool Services | Pool Contractor in Ontario, CA | License #952530
+# Complete Pool Services | Ontario, CA Pool License #952530
 
 > CSLB license record for Complete Pool Services, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

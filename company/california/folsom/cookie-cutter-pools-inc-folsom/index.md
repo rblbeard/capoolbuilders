@@ -1,4 +1,4 @@
-# Cookie Cutter Pools Inc | Pool Contractor in Folsom, CA | License #295133
+# Cookie Cutter Pools Inc | Folsom, CA Pool License #295133
 
 > CSLB license record for Cookie Cutter Pools Inc, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

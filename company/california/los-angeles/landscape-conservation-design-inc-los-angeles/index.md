@@ -1,4 +1,4 @@
-# Landscape Conservation Design Inc | Pool Contractor in Los Angeles, CA | License #974083
+# Landscape Conservation Design Inc | Los Angeles, CA Pool License #974083
 
 > CSLB license record for Landscape Conservation Design Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

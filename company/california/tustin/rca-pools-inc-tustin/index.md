@@ -1,4 +1,4 @@
-# Rca Pools Inc | Pool Contractor in Tustin, CA | License #1105562
+# Rca Pools Inc | Tustin, CA Pool License #1105562
 
 > CSLB license record for Rca Pools Inc, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

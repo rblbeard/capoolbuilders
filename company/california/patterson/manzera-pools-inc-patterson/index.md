@@ -1,4 +1,4 @@
-# Manzera Pools Inc | Pool Contractor in Patterson, CA | License #1132951
+# Manzera Pools Inc | Patterson, CA Pool License #1132951
 
 > CSLB license record for Manzera Pools Inc, Patterson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

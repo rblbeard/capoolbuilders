@@ -1,4 +1,4 @@
-# Norris Pools Inc | Pool Contractor in Encinitas, CA | License #687800
+# Norris Pools Inc | Encinitas, CA Pool License #687800
 
 > CSLB license record for Norris Pools Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Friendly Hills Pools and Spas | Pool Contractor in Whittier, CA | License #558688
+# Friendly Hills Pools and Spas | Whittier, CA Pool License #558688
 
 > CSLB license record for Friendly Hills Pools and Spas, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

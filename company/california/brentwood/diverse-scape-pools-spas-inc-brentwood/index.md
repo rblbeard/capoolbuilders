@@ -1,4 +1,4 @@
-# Diverse Scape Pools & Spas Inc | Pool Contractor in Brentwood, CA | License #1062244
+# Diverse Scape Pools & Spas Inc | Brentwood, CA Pool License #1062244
 
 > CSLB license record for Diverse Scape Pools & Spas Inc, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

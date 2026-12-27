@@ -1,4 +1,4 @@
-# Aquos Pools Com | Pool Contractor in Manteca, CA | License #335403
+# Aquos Pools Com | Manteca, CA Pool License #335403
 
 > CSLB license record for Aquos Pools Com, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

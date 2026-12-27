@@ -1,4 +1,4 @@
-# Progressive Pools and Spas | Pool Contractor in El Dorado Hills, CA | License #970596
+# Progressive Pools and Spas | El Dorado Hills, CA Pool License #970596
 
 > CSLB license record for Progressive Pools and Spas, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sunset Pools and Spas Inc | Pool Contractor in Villa Park, CA | License #473735
+# Sunset Pools and Spas Inc | Villa Park, CA Pool License #473735
 
 > CSLB license record for Sunset Pools and Spas Inc, Villa Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

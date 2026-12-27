@@ -1,4 +1,4 @@
-# JB Pools Inc | Pool Contractor in Simi Valley, CA | License #983126
+# JB Pools Inc | Simi Valley, CA Pool License #983126
 
 > CSLB license record for JB Pools Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

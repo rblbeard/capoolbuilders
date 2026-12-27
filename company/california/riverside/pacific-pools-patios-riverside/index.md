@@ -1,4 +1,4 @@
-# Pacific Pools & Patios | Pool Contractor in Riverside, CA | License #652876
+# Pacific Pools & Patios | Riverside, CA Pool License #652876
 
 > CSLB license record for Pacific Pools & Patios, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

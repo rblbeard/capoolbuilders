@@ -1,4 +1,4 @@
-# Holter Pools LLC | Pool Contractor in Canyon Lake, CA | License #1070927
+# Holter Pools LLC | Canyon Lake, CA Pool License #1070927
 
 > CSLB license record for Holter Pools LLC, Canyon Lake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

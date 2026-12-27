@@ -1,4 +1,4 @@
-# Covi Hardscape and Landscape | Pool Contractor in Garden Grove, CA | License #1021035
+# Covi Hardscape and Landscape | Garden Grove, CA Pool License #1021035
 
 > CSLB license record for Covi Hardscape and Landscape, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

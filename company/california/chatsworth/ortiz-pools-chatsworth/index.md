@@ -1,4 +1,4 @@
-# Ortiz Pools | Pool Contractor in Chatsworth, CA | License #574346
+# Ortiz Pools | Chatsworth, CA Pool License #574346
 
 > CSLB license record for Ortiz Pools, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

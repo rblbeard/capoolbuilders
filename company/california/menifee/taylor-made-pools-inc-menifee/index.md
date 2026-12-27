@@ -1,4 +1,4 @@
-# Taylor Made Pools Inc | Pool Contractor in Menifee, CA | License #795053
+# Taylor Made Pools Inc | Menifee, CA Pool License #795053
 
 > CSLB license record for Taylor Made Pools Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

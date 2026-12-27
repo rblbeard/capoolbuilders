@@ -1,4 +1,4 @@
-# Pool Care Solutions | Pool Contractor in Palm Springs, CA | License #595205
+# Pool Care Solutions | Palm Springs, CA Pool License #595205
 
 > CSLB license record for Pool Care Solutions, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

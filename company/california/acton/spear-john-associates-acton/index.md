@@ -1,4 +1,4 @@
-# Spear John & Associates | Pool Contractor in Acton, CA | License #338388
+# Spear John & Associates | Acton, CA Pool License #338388
 
 > CSLB license record for Spear John & Associates, Acton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

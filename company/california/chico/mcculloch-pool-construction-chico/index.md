@@ -1,4 +1,4 @@
-# Mcculloch Pool Construction | Pool Contractor in Chico, CA | License #1001942
+# Mcculloch Pool Construction | Chico, CA Pool License #1001942
 
 > CSLB license record for Mcculloch Pool Construction, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

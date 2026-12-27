@@ -1,4 +1,4 @@
-# Conklin Timothe Walter | Pool Contractor in Torrance, CA | License #1053567
+# Conklin Timothe Walter | Torrance, CA Pool License #1053567
 
 > CSLB license record for Conklin Timothe Walter, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

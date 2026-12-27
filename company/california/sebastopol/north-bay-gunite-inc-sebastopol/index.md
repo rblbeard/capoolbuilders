@@ -1,4 +1,4 @@
-# North Bay Gunite Inc | Pool Contractor in Sebastopol, CA | License #1102071
+# North Bay Gunite Inc | Sebastopol, CA Pool License #1102071
 
 > CSLB license record for North Bay Gunite Inc, Sebastopol: status, classifications, bond and workers' comp, as of December 8, 2026.
 

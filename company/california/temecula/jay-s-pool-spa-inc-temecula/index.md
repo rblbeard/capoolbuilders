@@ -1,4 +1,4 @@
-# Jay's Pool & Spa Inc | Pool Contractor in Temecula, CA | License #790301
+# Jay's Pool & Spa Inc | Temecula, CA Pool License #790301
 
 > CSLB license record for Jay's Pool & Spa Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

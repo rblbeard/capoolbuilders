@@ -1,4 +1,4 @@
-# Blue Dream Pools & Spas Corporation | Pool Contractor in Palm Desert, CA | License #1051102
+# Blue Dream Pools & Spas Corporation | Palm Desert, CA Pool License #1051102
 
 > CSLB license record for Blue Dream Pools & Spas Corporation, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

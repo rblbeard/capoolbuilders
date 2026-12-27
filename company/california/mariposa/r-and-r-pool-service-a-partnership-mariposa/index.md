@@ -1,4 +1,4 @@
-# R and R Pool Service A Partnership | Pool Contractor in Mariposa, CA | License #956545
+# R and R Pool Service A Partnership | Mariposa, CA Pool License #956545
 
 > CSLB license record for R and R Pool Service A Partnership, Mariposa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

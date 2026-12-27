@@ -1,4 +1,4 @@
-# RPM Pools Inc | Pool Contractor in Rocklin, CA | License #1040384
+# RPM Pools Inc | Rocklin, CA Pool License #1040384
 
 > CSLB license record for RPM Pools Inc, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

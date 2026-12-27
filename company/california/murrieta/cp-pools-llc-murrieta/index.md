@@ -1,4 +1,4 @@
-# CP Pools LLC | Pool Contractor in Murrieta, CA | License #1132524
+# CP Pools LLC | Murrieta, CA Pool License #1132524
 
 > CSLB license record for CP Pools LLC, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

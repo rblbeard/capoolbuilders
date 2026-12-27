@@ -1,4 +1,4 @@
-# Orange County Pool Remodeling Jeff Lucas Construction | Pool Contractor in Yorba Linda, CA | License #1017073
+# Orange County Pool Remodeling Jeff Lucas Construction | Yorba Linda, CA Pool License #1017073
 
 > CSLB license record for Orange County Pool Remodeling Jeff Lucas Construction, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

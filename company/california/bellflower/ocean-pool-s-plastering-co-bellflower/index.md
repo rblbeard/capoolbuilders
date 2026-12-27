@@ -1,4 +1,4 @@
-# Ocean Pool's Plastering Co | Pool Contractor in Bellflower, CA | License #769096
+# Ocean Pool's Plastering Co | Bellflower, CA Pool License #769096
 
 > CSLB license record for Ocean Pool's Plastering Co, Bellflower: status, classifications, bond and workers' comp, as of December 8, 2026.
 

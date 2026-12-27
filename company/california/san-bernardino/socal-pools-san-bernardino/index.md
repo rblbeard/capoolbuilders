@@ -1,4 +1,4 @@
-# Socal Pools | Pool Contractor in San Bernardino, CA | License #877295
+# Socal Pools | San Bernardino, CA Pool License #877295
 
 > CSLB license record for Socal Pools, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

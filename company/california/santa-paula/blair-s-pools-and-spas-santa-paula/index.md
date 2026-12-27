@@ -1,4 +1,4 @@
-# Blair's Pools and Spas | Pool Contractor in Santa Paula, CA | License #541420
+# Blair's Pools and Spas | Santa Paula, CA Pool License #541420
 
 > CSLB license record for Blair's Pools and Spas, Santa Paula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

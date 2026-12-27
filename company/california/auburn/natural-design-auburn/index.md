@@ -1,4 +1,4 @@
-# Natural Design | Pool Contractor in Auburn, CA | License #426266
+# Natural Design | Auburn, CA Pool License #426266
 
 > CSLB license record for Natural Design, Auburn: status, classifications, bond and workers' comp, as of December 8, 2026.
 

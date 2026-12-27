@@ -1,4 +1,4 @@
-# Visual Waters | Pool Contractor in Fullerton, CA | License #1111306
+# Visual Waters | Fullerton, CA Pool License #1111306
 
 > CSLB license record for Visual Waters, Fullerton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

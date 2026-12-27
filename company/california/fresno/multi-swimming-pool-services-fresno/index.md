@@ -1,4 +1,4 @@
-# Multi Swimming Pool Services | Pool Contractor in Fresno, CA | License #1086007
+# Multi Swimming Pool Services | Fresno, CA Pool License #1086007
 
 > CSLB license record for Multi Swimming Pool Services, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

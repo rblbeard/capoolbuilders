@@ -1,4 +1,4 @@
-# Total Pool Care | Pool Contractor in Whittier, CA | License #874953
+# Total Pool Care | Whittier, CA Pool License #874953
 
 > CSLB license record for Total Pool Care, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

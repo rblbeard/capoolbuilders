@@ -1,4 +1,4 @@
-# Dorado Perez Gerardo | Pool Contractor in Buena Park, CA | License #1078085
+# Dorado Perez Gerardo | Buena Park, CA Pool License #1078085
 
 > CSLB license record for Dorado Perez Gerardo, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

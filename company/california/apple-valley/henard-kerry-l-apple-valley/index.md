@@ -1,4 +1,4 @@
-# Henard Kerry L | Pool Contractor in Apple Valley, CA | License #311367
+# Henard Kerry L | Apple Valley, CA Pool License #311367
 
 > CSLB license record for Henard Kerry L, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

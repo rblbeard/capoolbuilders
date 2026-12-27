@@ -1,4 +1,4 @@
-# Certified Pool Construction | Pool Contractor in Arleta, CA | License #1009004
+# Certified Pool Construction | Arleta, CA Pool License #1009004
 
 > CSLB license record for Certified Pool Construction, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

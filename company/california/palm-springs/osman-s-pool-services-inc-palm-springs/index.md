@@ -1,4 +1,4 @@
-# Osman's Pool Services Inc | Pool Contractor in Palm Springs, CA | License #1000225
+# Osman's Pool Services Inc | Palm Springs, CA Pool License #1000225
 
 > CSLB license record for Osman's Pool Services Inc, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Chung Kenneth HM | Pool Contractor in Monterey Park, CA | License #897202
+# Chung Kenneth HM | Monterey Park, CA Pool License #897202
 
 > CSLB license record for Chung Kenneth HM, Monterey Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

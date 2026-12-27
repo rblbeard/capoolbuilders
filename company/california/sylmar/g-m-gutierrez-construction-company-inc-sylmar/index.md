@@ -1,4 +1,4 @@
-# G M Gutierrez Construction Company Inc | Pool Contractor in Sylmar, CA | License #945894
+# G M Gutierrez Construction Company Inc | Sylmar, CA Pool License #945894
 
 > CSLB license record for G M Gutierrez Construction Company Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

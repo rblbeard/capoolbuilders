@@ -1,4 +1,4 @@
-# Blue Rebel Construction Inc | Pool Contractor in Los Angeles, CA | License #1136377
+# Blue Rebel Construction Inc | Los Angeles, CA Pool License #1136377
 
 > CSLB license record for Blue Rebel Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

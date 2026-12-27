@@ -1,4 +1,4 @@
-# MC Laughlin Custom Works Inc | Pool Contractor in West Hills, CA | License #474611
+# MC Laughlin Custom Works Inc | West Hills, CA Pool License #474611
 
 > CSLB license record for MC Laughlin Custom Works Inc, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

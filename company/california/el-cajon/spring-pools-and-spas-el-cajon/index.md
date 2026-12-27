@@ -1,4 +1,4 @@
-# Spring Pools and Spas | Pool Contractor in El Cajon, CA | License #1112503
+# Spring Pools and Spas | El Cajon, CA Pool License #1112503
 
 > CSLB license record for Spring Pools and Spas, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Thomas Pools & Spas | Pool Contractor in Ceres, CA | License #883640
+# Thomas Pools & Spas | Ceres, CA Pool License #883640
 
 > CSLB license record for Thomas Pools & Spas, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

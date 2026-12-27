@@ -1,4 +1,4 @@
-# Green Land Co | Pool Contractor in Carlsbad, CA | License #616929
+# Green Land Co | Carlsbad, CA Pool License #616929
 
 > CSLB license record for Green Land Co, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

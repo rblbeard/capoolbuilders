@@ -1,4 +1,4 @@
-# Mission Landscape and Design Pools & Spas | Pool Contractor in Lake Forest, CA | License #441548
+# Mission Landscape and Design Pools & Spas | Lake Forest, CA Pool License #441548
 
 > CSLB license record for Mission Landscape and Design Pools & Spas, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

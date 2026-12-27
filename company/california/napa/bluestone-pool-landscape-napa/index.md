@@ -1,4 +1,4 @@
-# Bluestone Pool & Landscape | Pool Contractor in Napa, CA | License #875362
+# Bluestone Pool & Landscape | Napa, CA Pool License #875362
 
 > CSLB license record for Bluestone Pool & Landscape, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

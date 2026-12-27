@@ -1,4 +1,4 @@
-# Larry E Long JR | Pool Contractor in Anaheim, CA | License #791468
+# Larry E Long JR | Anaheim, CA Pool License #791468
 
 > CSLB license record for Larry E Long JR, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

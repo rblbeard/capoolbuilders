@@ -1,4 +1,4 @@
-# Paramount Pool Plaster | Pool Contractor in Hayward, CA | License #768449
+# Paramount Pool Plaster | Hayward, CA Pool License #768449
 
 > CSLB license record for Paramount Pool Plaster, Hayward: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blue Island Pool Service | Pool Contractor in Visalia, CA | License #787243
+# Blue Island Pool Service | Visalia, CA Pool License #787243
 
 > CSLB license record for Blue Island Pool Service, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

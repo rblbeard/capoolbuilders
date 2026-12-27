@@ -1,4 +1,4 @@
-# Pool Elegance | Pool Contractor in Woodland Hills, CA | License #1079165
+# Pool Elegance | Woodland Hills, CA Pool License #1079165
 
 > CSLB license record for Pool Elegance, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

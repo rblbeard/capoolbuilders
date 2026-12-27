@@ -1,4 +1,4 @@
-# Tranquility Custom Pools and Spa | Pool Contractor in Temecula, CA | License #778779
+# Tranquility Custom Pools and Spa | Temecula, CA Pool License #778779
 
 > CSLB license record for Tranquility Custom Pools and Spa, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

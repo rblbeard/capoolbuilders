@@ -1,4 +1,4 @@
-# Twin Palms Companies LLC | Pool Contractor in Novato, CA | License #655747
+# Twin Palms Companies LLC | Novato, CA Pool License #655747
 
 > CSLB license record for Twin Palms Companies LLC, Novato: status, classifications, bond and workers' comp, as of December 8, 2026.
 

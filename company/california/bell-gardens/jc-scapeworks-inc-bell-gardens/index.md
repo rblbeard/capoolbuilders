@@ -1,4 +1,4 @@
-# JC Scapeworks Inc | Pool Contractor in Bell Gardens, CA | License #1055663
+# JC Scapeworks Inc | Bell Gardens, CA Pool License #1055663
 
 > CSLB license record for JC Scapeworks Inc, Bell Gardens: status, classifications, bond and workers' comp, as of December 8, 2026.
 

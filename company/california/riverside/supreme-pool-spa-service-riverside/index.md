@@ -1,4 +1,4 @@
-# Supreme Pool & Spa Service | Pool Contractor in Riverside, CA | License #1077913
+# Supreme Pool & Spa Service | Riverside, CA Pool License #1077913
 
 > CSLB license record for Supreme Pool & Spa Service, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

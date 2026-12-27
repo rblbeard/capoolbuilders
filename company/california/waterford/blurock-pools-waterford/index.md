@@ -1,4 +1,4 @@
-# Blurock Pools | Pool Contractor in Waterford, CA | License #950870
+# Blurock Pools | Waterford, CA Pool License #950870
 
 > CSLB license record for Blurock Pools, Waterford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

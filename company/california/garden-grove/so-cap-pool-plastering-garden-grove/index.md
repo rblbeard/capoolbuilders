@@ -1,4 +1,4 @@
-# So Cap Pool Plastering | Pool Contractor in Garden Grove, CA | License #953446
+# So Cap Pool Plastering | Garden Grove, CA Pool License #953446
 
 > CSLB license record for So Cap Pool Plastering, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

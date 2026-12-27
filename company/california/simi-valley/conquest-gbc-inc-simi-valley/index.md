@@ -1,4 +1,4 @@
-# Conquest GBC Inc. | Pool Contractor in Simi Valley, CA | License #460741
+# Conquest GBC Inc. | Simi Valley, CA Pool License #460741
 
 > CSLB license record for Conquest GBC Inc., Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

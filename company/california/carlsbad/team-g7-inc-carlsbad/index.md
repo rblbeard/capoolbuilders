@@ -1,4 +1,4 @@
-# Team G7 Inc | Pool Contractor in Carlsbad, CA | License #969079
+# Team G7 Inc | Carlsbad, CA Pool License #969079
 
 > CSLB license record for Team G7 Inc, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

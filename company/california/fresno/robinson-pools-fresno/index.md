@@ -1,4 +1,4 @@
-# Robinson Pools | Pool Contractor in Fresno, CA | License #574389
+# Robinson Pools | Fresno, CA Pool License #574389
 
 > CSLB license record for Robinson Pools, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

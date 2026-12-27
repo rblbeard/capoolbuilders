@@ -1,4 +1,4 @@
-# Aqua Products Pool & Spa Supplies | Pool Contractor in Lakeport, CA | License #633649
+# Aqua Products Pool & Spa Supplies | Lakeport, CA Pool License #633649
 
 > CSLB license record for Aqua Products Pool & Spa Supplies, Lakeport: status, classifications, bond and workers' comp, as of December 8, 2026.
 

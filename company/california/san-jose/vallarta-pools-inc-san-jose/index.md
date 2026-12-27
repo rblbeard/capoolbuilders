@@ -1,4 +1,4 @@
-# Vallarta Pools Inc | Pool Contractor in San Jose, CA | License #1107877
+# Vallarta Pools Inc | San Jose, CA Pool License #1107877
 
 > CSLB license record for Vallarta Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Exterior Designs Custom Landscape LLC | Pool Contractor in Apple Valley, CA | License #886221
+# Exterior Designs Custom Landscape LLC | Apple Valley, CA Pool License #886221
 
 > CSLB license record for Exterior Designs Custom Landscape LLC, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

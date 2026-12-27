@@ -1,4 +1,4 @@
-# Gold Coast Pool and Spa Inc | Pool Contractor in Thousand Oaks, CA | License #869067
+# Gold Coast Pool and Spa Inc | Thousand Oaks, CA Pool License #869067
 
 > CSLB license record for Gold Coast Pool and Spa Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

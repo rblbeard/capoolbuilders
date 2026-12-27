@@ -1,4 +1,4 @@
-# Espinoza Pool Builders | Pool Contractor in Oakley, CA | License #912576
+# Espinoza Pool Builders | Oakley, CA Pool License #912576
 
 > CSLB license record for Espinoza Pool Builders, Oakley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

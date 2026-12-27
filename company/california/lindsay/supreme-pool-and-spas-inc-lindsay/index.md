@@ -1,4 +1,4 @@
-# Supreme Pool and Spas Inc | Pool Contractor in Lindsay, CA | License #1056564
+# Supreme Pool and Spas Inc | Lindsay, CA Pool License #1056564
 
 > CSLB license record for Supreme Pool and Spas Inc, Lindsay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

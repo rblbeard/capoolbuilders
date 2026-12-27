@@ -1,4 +1,4 @@
-# Pure Pool Pros Inc | Pool Contractor in Carlsbad, CA | License #1053759
+# Pure Pool Pros Inc | Carlsbad, CA Pool License #1053759
 
 > CSLB license record for Pure Pool Pros Inc, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

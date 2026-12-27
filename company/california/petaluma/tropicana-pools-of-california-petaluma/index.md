@@ -1,4 +1,4 @@
-# Tropicana Pools of California | Pool Contractor in Petaluma, CA | License #907012
+# Tropicana Pools of California | Petaluma, CA Pool License #907012
 
 > CSLB license record for Tropicana Pools of California, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

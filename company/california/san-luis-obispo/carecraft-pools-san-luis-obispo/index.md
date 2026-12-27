@@ -1,4 +1,4 @@
-# Carecraft Pools | Pool Contractor in San Luis Obispo, CA | License #1073966
+# Carecraft Pools | San Luis Obispo, CA Pool License #1073966
 
 > CSLB license record for Carecraft Pools, San Luis Obispo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

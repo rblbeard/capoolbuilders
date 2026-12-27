@@ -1,4 +1,4 @@
-# American Pools | Pool Contractor in Folsom, CA | License #756456
+# American Pools | Folsom, CA Pool License #756456
 
 > CSLB license record for American Pools, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

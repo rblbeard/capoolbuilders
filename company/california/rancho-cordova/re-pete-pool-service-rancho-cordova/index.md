@@ -1,4 +1,4 @@
-# Re-pete Pool Service | Pool Contractor in Rancho Cordova, CA | License #1159983
+# Re-pete Pool Service | Rancho Cordova, CA Pool License #1159983
 
 > CSLB license record for Re-pete Pool Service, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

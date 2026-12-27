@@ -1,4 +1,4 @@
-# Pool Guys Remodeling & Repair the | Pool Contractor in Orange, CA | License #798564
+# Pool Guys Remodeling & Repair the | Orange, CA Pool License #798564
 
 > CSLB license record for Pool Guys Remodeling & Repair the, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

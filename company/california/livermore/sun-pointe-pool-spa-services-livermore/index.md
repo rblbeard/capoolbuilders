@@ -1,4 +1,4 @@
-# Sun Pointe Pool & Spa Services | Pool Contractor in Livermore, CA | License #1033996
+# Sun Pointe Pool & Spa Services | Livermore, CA Pool License #1033996
 
 > CSLB license record for Sun Pointe Pool & Spa Services, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

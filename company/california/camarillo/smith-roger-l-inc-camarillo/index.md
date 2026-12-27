@@ -1,4 +1,4 @@
-# Smith Roger L Inc | Pool Contractor in Camarillo, CA | License #495016
+# Smith Roger L Inc | Camarillo, CA Pool License #495016
 
 > CSLB license record for Smith Roger L Inc, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

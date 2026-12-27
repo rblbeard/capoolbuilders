@@ -1,4 +1,4 @@
-# Saddleback Development Corporation | Pool Contractor in Trabuco Canyon, CA | License #870126
+# Saddleback Development Corporation | Trabuco Canyon, CA Pool License #870126
 
 > CSLB license record for Saddleback Development Corporation, Trabuco Canyon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

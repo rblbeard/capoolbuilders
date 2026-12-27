@@ -1,4 +1,4 @@
-# Genesis Stoneworks | Pool Contractor in Sylmar, CA | License #758056
+# Genesis Stoneworks | Sylmar, CA Pool License #758056
 
 > CSLB license record for Genesis Stoneworks, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

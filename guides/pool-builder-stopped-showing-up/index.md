@@ -1,6 +1,6 @@
 # Your Pool Builder Stopped Showing Up: What to Do in the First 10 Days (California) | CA Pool Builders
 
-> A California pool contractor abandoned the job or stopped showing up? The first 10 days, in order: stop paying, document the work, liens, the license bond, the CSLB complaint, and how not to fire a contractor.
+> A California pool contractor abandoned the job or stopped showing up? The first 10 days, in order: stop paying, document the work, liens, the bond and the CSLB complaint.
 
 Source: https://capoolbuilders.com/guides/pool-builder-stopped-showing-up/
 

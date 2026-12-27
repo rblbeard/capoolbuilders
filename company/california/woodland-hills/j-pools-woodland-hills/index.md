@@ -1,4 +1,4 @@
-# J Pools | Pool Contractor in Woodland Hills, CA | License #945840
+# J Pools | Woodland Hills, CA Pool License #945840
 
 > CSLB license record for J Pools, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

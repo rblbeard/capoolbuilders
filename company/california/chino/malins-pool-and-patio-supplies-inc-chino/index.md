@@ -1,4 +1,4 @@
-# Malins Pool and Patio Supplies Inc | Pool Contractor in Chino, CA | License #301170
+# Malins Pool and Patio Supplies Inc | Chino, CA Pool License #301170
 
 > CSLB license record for Malins Pool and Patio Supplies Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

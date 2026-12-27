@@ -1,4 +1,4 @@
-# Wet Creations Pools & Spas Inc | Pool Contractor in Oakley, CA | License #1122365
+# Wet Creations Pools & Spas Inc | Oakley, CA Pool License #1122365
 
 > CSLB license record for Wet Creations Pools & Spas Inc, Oakley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

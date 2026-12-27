@@ -1,4 +1,4 @@
-# Rosas' Luxury Pools | Pool Contractor in Hesperia, CA | License #1153912
+# Rosas' Luxury Pools | Hesperia, CA Pool License #1153912
 
 > CSLB license record for Rosas' Luxury Pools, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Torres Pool Plastering | Pool Contractor in Los Angeles, CA | License #1076391
+# Torres Pool Plastering | Los Angeles, CA Pool License #1076391
 
 > CSLB license record for Torres Pool Plastering, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

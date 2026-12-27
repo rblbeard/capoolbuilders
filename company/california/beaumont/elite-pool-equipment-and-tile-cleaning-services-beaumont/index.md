@@ -1,4 +1,4 @@
-# Elite Pool Equipment and Tile Cleaning Services | Pool Contractor in Beaumont, CA | License #1017595
+# Elite Pool Equipment and Tile Cleaning Services | Beaumont, CA Pool License #1017595
 
 > CSLB license record for Elite Pool Equipment and Tile Cleaning Services, Beaumont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

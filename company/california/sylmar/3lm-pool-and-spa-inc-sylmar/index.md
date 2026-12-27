@@ -1,4 +1,4 @@
-# 3LM Pool and Spa Inc | Pool Contractor in Sylmar, CA | License #1080498
+# 3LM Pool and Spa Inc | Sylmar, CA Pool License #1080498
 
 > CSLB license record for 3LM Pool and Spa Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

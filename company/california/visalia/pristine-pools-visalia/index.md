@@ -1,4 +1,4 @@
-# Pristine Pools | Pool Contractor in Visalia, CA | License #1040840
+# Pristine Pools | Visalia, CA Pool License #1040840
 
 > CSLB license record for Pristine Pools, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

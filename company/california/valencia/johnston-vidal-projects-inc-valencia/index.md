@@ -1,4 +1,4 @@
-# Johnston Vidal Projects Inc | Pool Contractor in Valencia, CA | License #1130643
+# Johnston Vidal Projects Inc | Valencia, CA Pool License #1130643
 
 > CSLB license record for Johnston Vidal Projects Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

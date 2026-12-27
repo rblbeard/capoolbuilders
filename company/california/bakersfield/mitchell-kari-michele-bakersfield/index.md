@@ -1,4 +1,4 @@
-# Mitchell Kari Michele | Pool Contractor in Bakersfield, CA | License #678342
+# Mitchell Kari Michele | Bakersfield, CA Pool License #678342
 
 > CSLB license record for Mitchell Kari Michele, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

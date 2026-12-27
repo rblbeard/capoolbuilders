@@ -1,4 +1,4 @@
-# Sunset Pools Inc | Pool Contractor in Suisun City, CA | License #1156218
+# Sunset Pools Inc | Suisun City, CA Pool License #1156218
 
 > CSLB license record for Sunset Pools Inc, Suisun City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

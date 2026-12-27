@@ -1,4 +1,4 @@
-# Soar Building | Pool Contractor in Turlock, CA | License #1088134
+# Soar Building | Turlock, CA Pool License #1088134
 
 > CSLB license record for Soar Building, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

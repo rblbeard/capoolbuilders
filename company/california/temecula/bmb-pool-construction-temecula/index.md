@@ -1,4 +1,4 @@
-# BMB Pool Construction | Pool Contractor in Temecula, CA | License #992585
+# BMB Pool Construction | Temecula, CA Pool License #992585
 
 > CSLB license record for BMB Pool Construction, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

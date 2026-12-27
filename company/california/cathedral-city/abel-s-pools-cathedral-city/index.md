@@ -1,4 +1,4 @@
-# Abel's Pools | Pool Contractor in Cathedral City, CA | License #1042608
+# Abel's Pools | Cathedral City, CA Pool License #1042608
 
 > CSLB license record for Abel's Pools, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

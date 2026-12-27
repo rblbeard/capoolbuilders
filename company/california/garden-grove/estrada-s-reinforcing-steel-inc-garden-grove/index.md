@@ -1,4 +1,4 @@
-# Estrada's Reinforcing Steel Inc | Pool Contractor in Garden Grove, CA | License #1062605
+# Estrada's Reinforcing Steel Inc | Garden Grove, CA Pool License #1062605
 
 > CSLB license record for Estrada's Reinforcing Steel Inc, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

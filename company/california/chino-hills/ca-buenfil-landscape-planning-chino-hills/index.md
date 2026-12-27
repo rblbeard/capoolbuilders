@@ -1,4 +1,4 @@
-# Ca-buenfil Landscape Planning | Pool Contractor in Chino Hills, CA | License #1085364
+# Ca-buenfil Landscape Planning | Chino Hills, CA Pool License #1085364
 
 > CSLB license record for Ca-buenfil Landscape Planning, Chino Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

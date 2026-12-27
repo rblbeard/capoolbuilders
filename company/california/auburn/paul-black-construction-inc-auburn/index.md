@@ -1,4 +1,4 @@
-# Paul Black Construction Inc | Pool Contractor in Auburn, CA | License #880062
+# Paul Black Construction Inc | Auburn, CA Pool License #880062
 
 > CSLB license record for Paul Black Construction Inc, Auburn: status, classifications, bond and workers' comp, as of December 8, 2026.
 

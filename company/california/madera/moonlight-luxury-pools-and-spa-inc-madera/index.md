@@ -1,4 +1,4 @@
-# Moonlight Luxury Pools and Spa Inc | Pool Contractor in Madera, CA | License #1110512
+# Moonlight Luxury Pools and Spa Inc | Madera, CA Pool License #1110512
 
 > CSLB license record for Moonlight Luxury Pools and Spa Inc, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

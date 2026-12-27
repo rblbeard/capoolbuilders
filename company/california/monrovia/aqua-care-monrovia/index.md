@@ -1,4 +1,4 @@
-# Aqua Care | Pool Contractor in Monrovia, CA | License #927181
+# Aqua Care | Monrovia, CA Pool License #927181
 
 > CSLB license record for Aqua Care, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

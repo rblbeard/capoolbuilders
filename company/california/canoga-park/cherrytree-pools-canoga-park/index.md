@@ -1,4 +1,4 @@
-# Cherrytree Pools | Pool Contractor in Canoga Park, CA | License #1091988
+# Cherrytree Pools | Canoga Park, CA Pool License #1091988
 
 > CSLB license record for Cherrytree Pools, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

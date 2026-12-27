@@ -1,4 +1,4 @@
-# La Bella's Pool Service & Supplies | Pool Contractor in Hayward, CA | License #572235
+# La Bella's Pool Service & Supplies | Hayward, CA Pool License #572235
 
 > CSLB license record for La Bella's Pool Service & Supplies, Hayward: status, classifications, bond and workers' comp, as of December 8, 2026.
 

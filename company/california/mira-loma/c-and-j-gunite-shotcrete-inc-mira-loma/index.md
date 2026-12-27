@@ -1,4 +1,4 @@
-# C and J Gunite & Shotcrete Inc | Pool Contractor in Mira Loma, CA | License #997644
+# C and J Gunite & Shotcrete Inc | Mira Loma, CA Pool License #997644
 
 > CSLB license record for C and J Gunite & Shotcrete Inc, Mira Loma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

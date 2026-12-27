@@ -1,4 +1,4 @@
-# Tom's Concrete Inc | Pool Contractor in Ontario, CA | License #996477
+# Tom's Concrete Inc | Ontario, CA Pool License #996477
 
 > CSLB license record for Tom's Concrete Inc, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Kline Kustom Pools | Pool Contractor in Apple Valley, CA | License #1163057
+# Kline Kustom Pools | Apple Valley, CA Pool License #1163057
 
 > CSLB license record for Kline Kustom Pools, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

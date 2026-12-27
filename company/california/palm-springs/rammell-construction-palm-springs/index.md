@@ -1,4 +1,4 @@
-# Rammell Construction | Pool Contractor in Palm Springs, CA | License #665655
+# Rammell Construction | Palm Springs, CA Pool License #665655
 
 > CSLB license record for Rammell Construction, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

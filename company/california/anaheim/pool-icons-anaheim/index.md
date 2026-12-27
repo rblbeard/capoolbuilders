@@ -1,4 +1,4 @@
-# Pool Icons | Pool Contractor in Anaheim, CA | License #1077783
+# Pool Icons | Anaheim, CA Pool License #1077783
 
 > CSLB license record for Pool Icons, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

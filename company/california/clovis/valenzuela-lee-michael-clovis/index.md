@@ -1,4 +1,4 @@
-# Valenzuela Lee Michael | Pool Contractor in Clovis, CA | License #1133293
+# Valenzuela Lee Michael | Clovis, CA Pool License #1133293
 
 > CSLB license record for Valenzuela Lee Michael, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

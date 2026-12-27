@@ -1,4 +1,4 @@
-# Baymar Co | Pool Contractor in Corona, CA | License #1108765
+# Baymar Co | Corona, CA Pool License #1108765
 
 > CSLB license record for Baymar Co, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

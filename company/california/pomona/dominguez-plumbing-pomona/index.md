@@ -1,4 +1,4 @@
-# Dominguez Plumbing | Pool Contractor in Pomona, CA | License #1065149
+# Dominguez Plumbing | Pomona, CA Pool License #1065149
 
 > CSLB license record for Dominguez Plumbing, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

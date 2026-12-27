@@ -1,4 +1,4 @@
-# S R Consulting | Pool Contractor in Simi Valley, CA | License #983801
+# S R Consulting | Simi Valley, CA Pool License #983801
 
 > CSLB license record for S R Consulting, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

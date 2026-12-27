@@ -1,4 +1,4 @@
-# Cascade Pools | Pool Contractor in Acton, CA | License #260116
+# Cascade Pools | Acton, CA Pool License #260116
 
 > CSLB license record for Cascade Pools, Acton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

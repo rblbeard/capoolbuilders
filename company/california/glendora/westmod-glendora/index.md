@@ -1,4 +1,4 @@
-# Westmod | Pool Contractor in Glendora, CA | License #1053685
+# Westmod | Glendora, CA Pool License #1053685
 
 > CSLB license record for Westmod, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Bush Chuck Construction Inc | Pool Contractor in Modesto, CA | License #1041492
+# Bush Chuck Construction Inc | Modesto, CA Pool License #1041492
 
 > CSLB license record for Bush Chuck Construction Inc, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

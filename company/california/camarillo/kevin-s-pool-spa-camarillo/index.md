@@ -1,4 +1,4 @@
-# Kevin's Pool & Spa | Pool Contractor in Camarillo, CA | License #699103
+# Kevin's Pool & Spa | Camarillo, CA Pool License #699103
 
 > CSLB license record for Kevin's Pool & Spa, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

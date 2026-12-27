@@ -1,4 +1,4 @@
-# Ocean Springs Tech Inc | Pool Contractor in Desert Hot Springs, CA | License #920435
+# Ocean Springs Tech Inc | Desert Hot Springs, CA Pool License #920435
 
 > CSLB license record for Ocean Springs Tech Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

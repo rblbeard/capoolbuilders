@@ -1,4 +1,4 @@
-# Rushford Pools Concrete and Landscape Construction | Pool Contractor in Sacramento, CA | License #1003834
+# Rushford Pools Concrete and Landscape Construction | Sacramento, CA Pool License #1003834
 
 > CSLB license record for Rushford Pools Concrete and Landscape Construction, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# R M Pools | Pool Contractor in Garden Grove, CA | License #1099482
+# R M Pools | Garden Grove, CA Pool License #1099482
 
 > CSLB license record for R M Pools, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

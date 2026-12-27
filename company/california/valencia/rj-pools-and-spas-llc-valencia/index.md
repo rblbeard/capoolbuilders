@@ -1,4 +1,4 @@
-# RJ Pools and Spas LLC | Pool Contractor in Valencia, CA | License #1097948
+# RJ Pools and Spas LLC | Valencia, CA Pool License #1097948
 
 > CSLB license record for RJ Pools and Spas LLC, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

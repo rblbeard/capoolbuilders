@@ -1,4 +1,4 @@
-# S & S Pool Company | Pool Contractor in Castaic, CA | License #949249
+# S & S Pool Company | Castaic, CA Pool License #949249
 
 > CSLB license record for S & S Pool Company, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

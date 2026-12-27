@@ -1,4 +1,4 @@
-# Summit Builders | Pool Contractor in Castaic, CA | License #469846
+# Summit Builders | Castaic, CA Pool License #469846
 
 > CSLB license record for Summit Builders, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

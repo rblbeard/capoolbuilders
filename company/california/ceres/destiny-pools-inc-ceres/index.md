@@ -1,4 +1,4 @@
-# Destiny Pools Inc | Pool Contractor in Ceres, CA | License #1117402
+# Destiny Pools Inc | Ceres, CA Pool License #1117402
 
 > CSLB license record for Destiny Pools Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

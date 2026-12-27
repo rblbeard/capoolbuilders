@@ -1,4 +1,4 @@
-# Geremia Pools | Pool Contractor in Sacramento, CA | License #191966
+# Geremia Pools | Sacramento, CA Pool License #191966
 
 > CSLB license record for Geremia Pools, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

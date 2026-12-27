@@ -1,4 +1,4 @@
-# West Swimming Pool Service | Pool Contractor in Los Angeles, CA | License #737233
+# West Swimming Pool Service | Los Angeles, CA Pool License #737233
 
 > CSLB license record for West Swimming Pool Service, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

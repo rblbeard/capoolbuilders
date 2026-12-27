@@ -1,4 +1,4 @@
-# Elite Pool and Spa | Pool Contractor in Las Vegas, NV | License #1063628
+# Elite Pool and Spa | Las Vegas, NV Pool License #1063628
 
 > CSLB license record for Elite Pool and Spa, Las Vegas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

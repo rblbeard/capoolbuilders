@@ -1,4 +1,4 @@
-# Frank & Sons Landscape Construction Inc | Pool Contractor in El Cajon, CA | License #735014
+# Frank & Sons Landscape Construction Inc | El Cajon, CA Pool License #735014
 
 > CSLB license record for Frank & Sons Landscape Construction Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

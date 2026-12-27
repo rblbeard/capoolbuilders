@@ -1,4 +1,4 @@
-# H20 Technologies | Pool Contractor in Anaheim, CA | License #537930
+# H20 Technologies | Anaheim, CA Pool License #537930
 
 > CSLB license record for H20 Technologies, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

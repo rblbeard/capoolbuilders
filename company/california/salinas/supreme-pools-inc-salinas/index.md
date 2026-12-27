@@ -1,4 +1,4 @@
-# Supreme Pools Inc | Pool Contractor in Salinas, CA | License #1079748
+# Supreme Pools Inc | Salinas, CA Pool License #1079748
 
 > CSLB license record for Supreme Pools Inc, Salinas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

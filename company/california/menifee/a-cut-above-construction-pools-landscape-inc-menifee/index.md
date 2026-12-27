@@ -1,4 +1,4 @@
-# A Cut Above Construction Pools & Landscape Inc | Pool Contractor in Menifee, CA | License #672202
+# A Cut Above Construction Pools & Landscape Inc | Menifee, CA Pool License #672202
 
 > CSLB license record for A Cut Above Construction Pools & Landscape Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

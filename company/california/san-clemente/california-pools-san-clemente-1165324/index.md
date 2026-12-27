@@ -1,4 +1,4 @@
-# California Pools | Pool Contractor in San Clemente, CA | License #1165324
+# California Pools | San Clemente, CA Pool License #1165324
 
 > CSLB license record for California Pools, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

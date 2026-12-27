@@ -1,4 +1,4 @@
-# Solis J Excavation | Pool Contractor in Riverbank, CA | License #906713
+# Solis J Excavation | Riverbank, CA Pool License #906713
 
 > CSLB license record for Solis J Excavation, Riverbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

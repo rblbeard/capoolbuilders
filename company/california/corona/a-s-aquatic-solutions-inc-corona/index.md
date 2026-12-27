@@ -1,4 +1,4 @@
-# A & S Aquatic Solutions Inc | Pool Contractor in Corona, CA | License #963719
+# A & S Aquatic Solutions Inc | Corona, CA Pool License #963719
 
 > CSLB license record for A & S Aquatic Solutions Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

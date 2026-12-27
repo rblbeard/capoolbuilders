@@ -1,4 +1,4 @@
-# Calixpert Pools LLC | Pool Contractor in Canyon Country, CA | License #1114247
+# Calixpert Pools LLC | Canyon Country, CA Pool License #1114247
 
 > CSLB license record for Calixpert Pools LLC, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

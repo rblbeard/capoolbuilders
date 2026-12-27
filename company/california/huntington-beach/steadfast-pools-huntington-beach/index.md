@@ -1,4 +1,4 @@
-# Steadfast Pools | Pool Contractor in Huntington Beach, CA | License #1123444
+# Steadfast Pools | Huntington Beach, CA Pool License #1123444
 
 > CSLB license record for Steadfast Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

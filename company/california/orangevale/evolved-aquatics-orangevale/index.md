@@ -1,4 +1,4 @@
-# Evolved Aquatics | Pool Contractor in Orangevale, CA | License #974786
+# Evolved Aquatics | Orangevale, CA Pool License #974786
 
 > CSLB license record for Evolved Aquatics, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

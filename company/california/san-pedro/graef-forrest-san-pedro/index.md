@@ -1,4 +1,4 @@
-# Graef Forrest | Pool Contractor in San Pedro, CA | License #961828
+# Graef Forrest | San Pedro, CA Pool License #961828
 
 > CSLB license record for Graef Forrest, San Pedro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

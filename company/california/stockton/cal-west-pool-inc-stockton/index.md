@@ -1,4 +1,4 @@
-# Cal - West Pool Inc | Pool Contractor in Stockton, CA | License #1052913
+# Cal - West Pool Inc | Stockton, CA Pool License #1052913
 
 > CSLB license record for Cal - West Pool Inc, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

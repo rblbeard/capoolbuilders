@@ -1,4 +1,4 @@
-# North Star Pools | Pool Contractor in Galt, CA | License #1061115
+# North Star Pools | Galt, CA Pool License #1061115
 
 > CSLB license record for North Star Pools, Galt: status, classifications, bond and workers' comp, as of December 8, 2026.
 

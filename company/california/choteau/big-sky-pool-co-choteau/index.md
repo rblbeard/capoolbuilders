@@ -1,4 +1,4 @@
-# Big Sky Pool Co | Pool Contractor in Choteau, MT | License #552532
+# Big Sky Pool Co | Choteau, MT Pool License #552532
 
 > CSLB license record for Big Sky Pool Co, Choteau: status, classifications, bond and workers' comp, as of December 8, 2026.
 

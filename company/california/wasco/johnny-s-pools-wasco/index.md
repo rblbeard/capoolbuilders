@@ -1,4 +1,4 @@
-# Johnny's Pools | Pool Contractor in Wasco, CA | License #810619
+# Johnny's Pools | Wasco, CA Pool License #810619
 
 > CSLB license record for Johnny's Pools, Wasco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Waterline Pool Services Inc | Pool Contractor in Moorpark, CA | License #848691
+# Waterline Pool Services Inc | Moorpark, CA Pool License #848691
 
 > CSLB license record for Waterline Pool Services Inc, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

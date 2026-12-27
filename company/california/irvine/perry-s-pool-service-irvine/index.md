@@ -1,4 +1,4 @@
-# Perry's Pool Service | Pool Contractor in Irvine, CA | License #1004750
+# Perry's Pool Service | Irvine, CA Pool License #1004750
 
 > CSLB license record for Perry's Pool Service, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

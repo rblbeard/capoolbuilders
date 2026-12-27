@@ -1,4 +1,4 @@
-# Western Outdoor | Pool Contractor in San Marcos, CA | License #592071
+# Western Outdoor | San Marcos, CA Pool License #592071
 
 > CSLB license record for Western Outdoor, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Holiday Pool & Water Creations Inc | Pool Contractor in Santa Rosa, CA | License #790949
+# Holiday Pool & Water Creations Inc | Santa Rosa, CA Pool License #790949
 
 > CSLB license record for Holiday Pool & Water Creations Inc, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

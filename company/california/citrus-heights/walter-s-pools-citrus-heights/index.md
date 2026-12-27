@@ -1,4 +1,4 @@
-# Walter's Pools | Pool Contractor in Citrus Heights, CA | License #723884
+# Walter's Pools | Citrus Heights, CA Pool License #723884
 
 > CSLB license record for Walter's Pools, Citrus Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

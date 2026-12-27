@@ -1,4 +1,4 @@
-# Sena Anthony Leak Detection Co | Pool Contractor in Burbank, CA | License #1010906
+# Sena Anthony Leak Detection Co | Burbank, CA Pool License #1010906
 
 > CSLB license record for Sena Anthony Leak Detection Co, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

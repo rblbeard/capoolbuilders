@@ -1,4 +1,4 @@
-# Advantage Vinyl Pools | Pool Contractor in San Jose, CA | License #799516
+# Advantage Vinyl Pools | San Jose, CA Pool License #799516
 
 > CSLB license record for Advantage Vinyl Pools, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

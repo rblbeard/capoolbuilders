@@ -1,4 +1,4 @@
-# Pacific Coast Pool and Spa | Pool Contractor in Malibu, CA | License #1058975
+# Pacific Coast Pool and Spa | Malibu, CA Pool License #1058975
 
 > CSLB license record for Pacific Coast Pool and Spa, Malibu: status, classifications, bond and workers' comp, as of December 8, 2026.
 

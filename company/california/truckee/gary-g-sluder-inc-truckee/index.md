@@ -1,4 +1,4 @@
-# Gary G Sluder Inc | Pool Contractor in Truckee, CA | License #286919
+# Gary G Sluder Inc | Truckee, CA Pool License #286919
 
 > CSLB license record for Gary G Sluder Inc, Truckee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

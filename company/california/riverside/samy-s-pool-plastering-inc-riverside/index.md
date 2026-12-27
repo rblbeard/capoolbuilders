@@ -1,4 +1,4 @@
-# Samy's Pool Plastering Inc | Pool Contractor in Riverside, CA | License #1107471
+# Samy's Pool Plastering Inc | Riverside, CA Pool License #1107471
 
 > CSLB license record for Samy's Pool Plastering Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Backyard Pool & Spa Repair Inc | Pool Contractor in Pasadena, CA | License #914594
+# Backyard Pool & Spa Repair Inc | Pasadena, CA Pool License #914594
 
 > CSLB license record for Backyard Pool & Spa Repair Inc, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

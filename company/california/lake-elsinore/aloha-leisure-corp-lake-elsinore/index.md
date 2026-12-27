@@ -1,4 +1,4 @@
-# Aloha Leisure Corp | Pool Contractor in Lake Elsinore, CA | License #668826
+# Aloha Leisure Corp | Lake Elsinore, CA Pool License #668826
 
 > CSLB license record for Aloha Leisure Corp, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

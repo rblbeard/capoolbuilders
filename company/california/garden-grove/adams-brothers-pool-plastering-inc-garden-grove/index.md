@@ -1,4 +1,4 @@
-# Adams Brothers Pool Plastering Inc | Pool Contractor in Garden Grove, CA | License #550142
+# Adams Brothers Pool Plastering Inc | Garden Grove, CA Pool License #550142
 
 > CSLB license record for Adams Brothers Pool Plastering Inc, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

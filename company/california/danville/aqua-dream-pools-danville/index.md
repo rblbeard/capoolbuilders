@@ -1,4 +1,4 @@
-# Aqua Dream Pools | Pool Contractor in Danville, CA | License #980396
+# Aqua Dream Pools | Danville, CA Pool License #980396
 
 > CSLB license record for Aqua Dream Pools, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

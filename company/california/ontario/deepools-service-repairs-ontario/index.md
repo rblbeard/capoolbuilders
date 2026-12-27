@@ -1,4 +1,4 @@
-# Deepools Service & Repairs | Pool Contractor in Ontario, CA | License #1118938
+# Deepools Service & Repairs | Ontario, CA Pool License #1118938
 
 > CSLB license record for Deepools Service & Repairs, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

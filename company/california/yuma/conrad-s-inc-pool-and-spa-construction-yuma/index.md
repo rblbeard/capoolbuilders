@@ -1,4 +1,4 @@
-# Conrad's Inc Pool and Spa Construction | Pool Contractor in Yuma, AZ | License #1052938
+# Conrad's Inc Pool and Spa Construction | Yuma, AZ Pool License #1052938
 
 > CSLB license record for Conrad's Inc Pool and Spa Construction, Yuma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

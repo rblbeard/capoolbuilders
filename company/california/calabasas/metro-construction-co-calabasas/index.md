@@ -1,4 +1,4 @@
-# Metro Construction Co | Pool Contractor in Calabasas, CA | License #542733
+# Metro Construction Co | Calabasas, CA Pool License #542733
 
 > CSLB license record for Metro Construction Co, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

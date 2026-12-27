@@ -1,4 +1,4 @@
-# Alta American Pools Inc | Pool Contractor in Danville, CA | License #977864
+# Alta American Pools Inc | Danville, CA Pool License #977864
 
 > CSLB license record for Alta American Pools Inc, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

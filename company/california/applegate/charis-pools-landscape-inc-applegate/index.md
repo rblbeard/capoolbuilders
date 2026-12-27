@@ -1,4 +1,4 @@
-# Charis Pools & Landscape Inc | Pool Contractor in Applegate, CA | License #846026
+# Charis Pools & Landscape Inc | Applegate, CA Pool License #846026
 
 > CSLB license record for Charis Pools & Landscape Inc, Applegate: status, classifications, bond and workers' comp, as of December 8, 2026.
 

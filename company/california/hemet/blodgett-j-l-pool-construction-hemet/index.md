@@ -1,4 +1,4 @@
-# Blodgett J L Pool Construction | Pool Contractor in Hemet, CA | License #498542
+# Blodgett J L Pool Construction | Hemet, CA Pool License #498542
 
 > CSLB license record for Blodgett J L Pool Construction, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

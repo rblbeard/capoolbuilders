@@ -1,4 +1,4 @@
-# Kevin Young Concrete Company Inc | Pool Contractor in Elk Grove, CA | License #699627
+# Kevin Young Concrete Company Inc | Elk Grove, CA Pool License #699627
 
 > CSLB license record for Kevin Young Concrete Company Inc, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

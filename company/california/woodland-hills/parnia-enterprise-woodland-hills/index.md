@@ -1,4 +1,4 @@
-# Parnia Enterprise | Pool Contractor in Woodland Hills, CA | License #741800
+# Parnia Enterprise | Woodland Hills, CA Pool License #741800
 
 > CSLB license record for Parnia Enterprise, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

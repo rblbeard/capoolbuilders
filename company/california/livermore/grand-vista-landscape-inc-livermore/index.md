@@ -1,4 +1,4 @@
-# Grand Vista Landscape Inc | Pool Contractor in Livermore, CA | License #954499
+# Grand Vista Landscape Inc | Livermore, CA Pool License #954499
 
 > CSLB license record for Grand Vista Landscape Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

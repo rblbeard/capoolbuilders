@@ -1,4 +1,4 @@
-# WC Landscapes Inc | Pool Contractor in Bakersfield, CA | License #957654
+# WC Landscapes Inc | Bakersfield, CA Pool License #957654
 
 > CSLB license record for WC Landscapes Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

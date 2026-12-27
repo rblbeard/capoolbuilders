@@ -1,4 +1,4 @@
-# Waterscape Pools & Spas Inc | Pool Contractor in Fontana, CA | License #1124302
+# Waterscape Pools & Spas Inc | Fontana, CA Pool License #1124302
 
 > CSLB license record for Waterscape Pools & Spas Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

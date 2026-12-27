@@ -1,4 +1,4 @@
-# Rios Francisco Javier | Pool Contractor in Long Beach, CA | License #1012037
+# Rios Francisco Javier | Long Beach, CA Pool License #1012037
 
 > CSLB license record for Rios Francisco Javier, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

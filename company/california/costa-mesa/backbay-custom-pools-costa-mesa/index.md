@@ -1,4 +1,4 @@
-# Backbay Custom Pools | Pool Contractor in Costa Mesa, CA | License #813938
+# Backbay Custom Pools | Costa Mesa, CA Pool License #813938
 
 > CSLB license record for Backbay Custom Pools, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

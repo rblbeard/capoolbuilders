@@ -1,4 +1,4 @@
-# California Pool Men Inc | Pool Contractor in Pomona, CA | License #859340
+# California Pool Men Inc | Pomona, CA Pool License #859340
 
 > CSLB license record for California Pool Men Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

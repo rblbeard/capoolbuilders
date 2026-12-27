@@ -1,4 +1,4 @@
-# All In Pool's and Spa's | Pool Contractor in Wildomar, CA | License #1107606
+# All In Pool's and Spa's | Wildomar, CA Pool License #1107606
 
 > CSLB license record for All In Pool's and Spa's, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

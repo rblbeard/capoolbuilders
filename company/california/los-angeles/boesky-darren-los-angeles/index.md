@@ -1,4 +1,4 @@
-# Boesky Darren | Pool Contractor in Los Angeles, CA | License #770801
+# Boesky Darren | Los Angeles, CA Pool License #770801
 
 > CSLB license record for Boesky Darren, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

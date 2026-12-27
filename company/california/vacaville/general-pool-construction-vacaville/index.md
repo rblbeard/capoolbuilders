@@ -1,4 +1,4 @@
-# General Pool Construction | Pool Contractor in Vacaville, CA | License #1093493
+# General Pool Construction | Vacaville, CA Pool License #1093493
 
 > CSLB license record for General Pool Construction, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

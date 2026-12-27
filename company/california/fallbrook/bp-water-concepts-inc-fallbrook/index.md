@@ -1,4 +1,4 @@
-# BP Water Concepts Inc | Pool Contractor in Fallbrook, CA | License #927017
+# BP Water Concepts Inc | Fallbrook, CA Pool License #927017
 
 > CSLB license record for BP Water Concepts Inc, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 

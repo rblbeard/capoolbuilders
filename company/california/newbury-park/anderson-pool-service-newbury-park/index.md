@@ -1,4 +1,4 @@
-# Anderson Pool Service | Pool Contractor in Newbury Park, CA | License #327641
+# Anderson Pool Service | Newbury Park, CA Pool License #327641
 
 > CSLB license record for Anderson Pool Service, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

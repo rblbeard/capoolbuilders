@@ -1,4 +1,4 @@
-# Clements Landscape | Pool Contractor in Alta Loma, CA | License #775851
+# Clements Landscape | Alta Loma, CA Pool License #775851
 
 > CSLB license record for Clements Landscape, Alta Loma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

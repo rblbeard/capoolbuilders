@@ -1,4 +1,4 @@
-# KG Aquatic Design Corp | Pool Contractor in San Bernardino, CA | License #1143039
+# KG Aquatic Design Corp | San Bernardino, CA Pool License #1143039
 
 > CSLB license record for KG Aquatic Design Corp, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

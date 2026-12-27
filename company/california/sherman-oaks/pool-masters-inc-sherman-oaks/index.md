@@ -1,4 +1,4 @@
-# Pool Masters Inc | Pool Contractor in Sherman Oaks, CA | License #1112793
+# Pool Masters Inc | Sherman Oaks, CA Pool License #1112793
 
 > CSLB license record for Pool Masters Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

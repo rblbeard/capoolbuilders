@@ -1,4 +1,4 @@
-# Bibriesca Eduardo | Pool Contractor in Bellflower, CA | License #1064880
+# Bibriesca Eduardo | Bellflower, CA Pool License #1064880
 
 > CSLB license record for Bibriesca Eduardo, Bellflower: status, classifications, bond and workers' comp, as of December 8, 2026.
 

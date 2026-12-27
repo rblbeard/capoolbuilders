@@ -1,4 +1,4 @@
-# Bellagio Pools & Spas Inc | Pool Contractor in Reseda, CA | License #832110
+# Bellagio Pools & Spas Inc | Reseda, CA Pool License #832110
 
 > CSLB license record for Bellagio Pools & Spas Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

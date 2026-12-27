@@ -1,4 +1,4 @@
-# Geo's Pool Service | Pool Contractor in Vineburg, CA | License #648725
+# Geo's Pool Service | Vineburg, CA Pool License #648725
 
 > CSLB license record for Geo's Pool Service, Vineburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

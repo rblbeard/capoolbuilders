@@ -1,4 +1,4 @@
-# All America's Pool Service and Repairs | Pool Contractor in Mecca, CA | License #1104692
+# All America's Pool Service and Repairs | Mecca, CA Pool License #1104692
 
 > CSLB license record for All America's Pool Service and Repairs, Mecca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

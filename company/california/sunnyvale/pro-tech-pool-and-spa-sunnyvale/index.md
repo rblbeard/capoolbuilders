@@ -1,4 +1,4 @@
-# Pro Tech Pool and Spa | Pool Contractor in Sunnyvale, CA | License #810417
+# Pro Tech Pool and Spa | Sunnyvale, CA Pool License #810417
 
 > CSLB license record for Pro Tech Pool and Spa, Sunnyvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

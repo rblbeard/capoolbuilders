@@ -1,4 +1,4 @@
-# Fonseca Pool Builders | Pool Contractor in La Mirada, CA | License #916008
+# Fonseca Pool Builders | La Mirada, CA Pool License #916008
 
 > CSLB license record for Fonseca Pool Builders, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

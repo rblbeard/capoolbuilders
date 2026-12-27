@@ -1,4 +1,4 @@
-# New West Landscapes | Pool Contractor in San Juan Capistrano, CA | License #653313
+# New West Landscapes | San Juan Capistrano, CA Pool License #653313
 
 > CSLB license record for New West Landscapes, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

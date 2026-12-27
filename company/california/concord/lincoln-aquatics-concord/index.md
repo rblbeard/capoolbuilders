@@ -1,4 +1,4 @@
-# Lincoln Aquatics | Pool Contractor in Concord, CA | License #1030530
+# Lincoln Aquatics | Concord, CA Pool License #1030530
 
 > CSLB license record for Lincoln Aquatics, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

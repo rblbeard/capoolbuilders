@@ -1,4 +1,4 @@
-# California Style Construction Inc | Pool Contractor in Canyon Country, CA | License #700080
+# California Style Construction Inc | Canyon Country, CA Pool License #700080
 
 > CSLB license record for California Style Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

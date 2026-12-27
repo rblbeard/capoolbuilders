@@ -1,4 +1,4 @@
-# Blueline Pool Construction | Pool Contractor in Ontario, CA | License #1080691
+# Blueline Pool Construction | Ontario, CA Pool License #1080691
 
 > CSLB license record for Blueline Pool Construction, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

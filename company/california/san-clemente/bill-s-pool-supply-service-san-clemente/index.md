@@ -1,4 +1,4 @@
-# Bill's Pool Supply & Service | Pool Contractor in San Clemente, CA | License #982985
+# Bill's Pool Supply & Service | San Clemente, CA Pool License #982985
 
 > CSLB license record for Bill's Pool Supply & Service, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

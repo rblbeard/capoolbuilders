@@ -1,4 +1,4 @@
-# Legendary Pool Plastering | Pool Contractor in Victor, CA | License #1117105
+# Legendary Pool Plastering | Victor, CA Pool License #1117105
 
 > CSLB license record for Legendary Pool Plastering, Victor: status, classifications, bond and workers' comp, as of December 8, 2026.
 

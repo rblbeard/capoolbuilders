@@ -1,4 +1,4 @@
-# Third Generation Construction Inc | Pool Contractor in Sylmar, CA | License #893694
+# Third Generation Construction Inc | Sylmar, CA Pool License #893694
 
 > CSLB license record for Third Generation Construction Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

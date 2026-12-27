@@ -1,4 +1,4 @@
-# Cerdas Pool Construction | Pool Contractor in Coachella, CA | License #1027453
+# Cerdas Pool Construction | Coachella, CA Pool License #1027453
 
 > CSLB license record for Cerdas Pool Construction, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

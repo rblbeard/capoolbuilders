@@ -1,4 +1,4 @@
-# Prestige Plastering | Pool Contractor in Tulare, CA | License #1013547
+# Prestige Plastering | Tulare, CA Pool License #1013547
 
 > CSLB license record for Prestige Plastering, Tulare: status, classifications, bond and workers' comp, as of December 8, 2026.
 

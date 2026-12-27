@@ -1,4 +1,4 @@
-# Aquascapes Inc | Pool Contractor in Corona, CA | License #854574
+# Aquascapes Inc | Corona, CA Pool License #854574
 
 > CSLB license record for Aquascapes Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

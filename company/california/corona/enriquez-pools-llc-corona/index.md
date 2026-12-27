@@ -1,4 +1,4 @@
-# Enriquez Pools LLC | Pool Contractor in Corona, CA | License #1085880
+# Enriquez Pools LLC | Corona, CA Pool License #1085880
 
 > CSLB license record for Enriquez Pools LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

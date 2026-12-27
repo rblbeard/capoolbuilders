@@ -1,4 +1,4 @@
-# Modern West Inc | Pool Contractor in Encinitas, CA | License #567672
+# Modern West Inc | Encinitas, CA Pool License #567672
 
 > CSLB license record for Modern West Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

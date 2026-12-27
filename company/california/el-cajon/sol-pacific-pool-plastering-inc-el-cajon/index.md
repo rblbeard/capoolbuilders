@@ -1,4 +1,4 @@
-# Sol Pacific Pool Plastering Inc | Pool Contractor in El Cajon, CA | License #1003193
+# Sol Pacific Pool Plastering Inc | El Cajon, CA Pool License #1003193
 
 > CSLB license record for Sol Pacific Pool Plastering Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

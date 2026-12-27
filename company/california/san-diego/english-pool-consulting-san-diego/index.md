@@ -1,4 +1,4 @@
-# English Pool Consulting | Pool Contractor in San Diego, CA | License #416003
+# English Pool Consulting | San Diego, CA Pool License #416003
 
 > CSLB license record for English Pool Consulting, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

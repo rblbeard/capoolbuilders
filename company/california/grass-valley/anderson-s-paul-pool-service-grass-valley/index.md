@@ -1,4 +1,4 @@
-# Anderson's Paul Pool Service | Pool Contractor in Grass Valley, CA | License #995251
+# Anderson's Paul Pool Service | Grass Valley, CA Pool License #995251
 
 > CSLB license record for Anderson's Paul Pool Service, Grass Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

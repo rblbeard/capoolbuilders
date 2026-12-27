@@ -1,4 +1,4 @@
-# Commercial Aquatics Inc | Pool Contractor in San Diego, CA | License #780226
+# Commercial Aquatics Inc | San Diego, CA Pool License #780226
 
 > CSLB license record for Commercial Aquatics Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

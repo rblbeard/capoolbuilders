@@ -1,4 +1,4 @@
-# Pool Time | Pool Contractor in Danville, CA | License #327433
+# Pool Time | Danville, CA Pool License #327433
 
 > CSLB license record for Pool Time, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

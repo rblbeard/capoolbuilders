@@ -1,4 +1,4 @@
-# Oasis Pool and Spa | Pool Contractor in Visalia, CA | License #877307
+# Oasis Pool and Spa | Visalia, CA Pool License #877307
 
 > CSLB license record for Oasis Pool and Spa, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

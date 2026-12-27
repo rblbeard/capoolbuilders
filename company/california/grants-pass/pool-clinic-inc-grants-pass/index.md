@@ -1,4 +1,4 @@
-# Pool-clinic Inc | Pool Contractor in Grants Pass, OR | License #1122305
+# Pool-clinic Inc | Grants Pass, OR Pool License #1122305
 
 > CSLB license record for Pool-clinic Inc, Grants Pass: status, classifications, bond and workers' comp, as of December 8, 2026.
 

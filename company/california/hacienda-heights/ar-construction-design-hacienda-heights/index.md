@@ -1,4 +1,4 @@
-# Ar Construction & Design | Pool Contractor in Hacienda Heights, CA | License #1017461
+# Ar Construction & Design | Hacienda Heights, CA Pool License #1017461
 
 > CSLB license record for Ar Construction & Design, Hacienda Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

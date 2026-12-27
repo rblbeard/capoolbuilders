@@ -1,4 +1,4 @@
-# A B C Pool and Spa Repairs | Pool Contractor in Canoga Park, CA | License #1036204
+# A B C Pool and Spa Repairs | Canoga Park, CA Pool License #1036204
 
 > CSLB license record for A B C Pool and Spa Repairs, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

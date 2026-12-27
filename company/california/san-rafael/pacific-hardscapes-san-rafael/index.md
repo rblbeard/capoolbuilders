@@ -1,4 +1,4 @@
-# Pacific Hardscapes | Pool Contractor in San Rafael, CA | License #1016509
+# Pacific Hardscapes | San Rafael, CA Pool License #1016509
 
 > CSLB license record for Pacific Hardscapes, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

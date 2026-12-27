@@ -1,4 +1,4 @@
-# Jakes Pools | Pool Contractor in Benicia, CA | License #879414
+# Jakes Pools | Benicia, CA Pool License #879414
 
 > CSLB license record for Jakes Pools, Benicia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

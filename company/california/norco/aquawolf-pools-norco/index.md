@@ -1,4 +1,4 @@
-# Aquawolf Pools | Pool Contractor in Norco, CA | License #1123195
+# Aquawolf Pools | Norco, CA Pool License #1123195
 
 > CSLB license record for Aquawolf Pools, Norco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

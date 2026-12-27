@@ -1,4 +1,4 @@
-# Premiere Pool Construction | Pool Contractor in Mission Viejo, CA | License #1047873
+# Premiere Pool Construction | Mission Viejo, CA Pool License #1047873
 
 > CSLB license record for Premiere Pool Construction, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

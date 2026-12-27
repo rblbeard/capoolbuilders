@@ -1,4 +1,4 @@
-# Gonzalez Pedro | Pool Contractor in Pacoima, CA | License #984383
+# Gonzalez Pedro | Pacoima, CA Pool License #984383
 
 > CSLB license record for Gonzalez Pedro, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

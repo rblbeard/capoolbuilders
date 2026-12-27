@@ -1,4 +1,4 @@
-# Golden State Pools | Pool Contractor in Chico, CA | License #1129077
+# Golden State Pools | Chico, CA Pool License #1129077
 
 > CSLB license record for Golden State Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

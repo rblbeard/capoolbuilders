@@ -1,4 +1,4 @@
-# Ultimate Construction | Pool Contractor in Riverside, CA | License #924161
+# Ultimate Construction | Riverside, CA Pool License #924161
 
 > CSLB license record for Ultimate Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

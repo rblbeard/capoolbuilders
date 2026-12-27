@@ -1,4 +1,4 @@
-# Spectrum Pool Care | Pool Contractor in Sherman Oaks, CA | License #873353
+# Spectrum Pool Care | Sherman Oaks, CA Pool License #873353
 
 > CSLB license record for Spectrum Pool Care, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

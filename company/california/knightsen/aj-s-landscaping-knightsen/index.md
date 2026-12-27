@@ -1,4 +1,4 @@
-# Aj's Landscaping | Pool Contractor in Knightsen, CA | License #966319
+# Aj's Landscaping | Knightsen, CA Pool License #966319
 
 > CSLB license record for Aj's Landscaping, Knightsen: status, classifications, bond and workers' comp, as of December 8, 2026.
 

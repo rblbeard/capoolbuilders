@@ -1,4 +1,4 @@
-# Skyblue Pool Supply 'N Service Inc | Pool Contractor in Los Gatos, CA | License #272389
+# Skyblue Pool Supply 'N Service Inc | Los Gatos, CA Pool License #272389
 
 > CSLB license record for Skyblue Pool Supply 'N Service Inc, Los Gatos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

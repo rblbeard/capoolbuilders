@@ -1,4 +1,4 @@
-# JSV Pools Inc | Pool Contractor in Desert Hot Springs, CA | License #1107561
+# JSV Pools Inc | Desert Hot Springs, CA Pool License #1107561
 
 > CSLB license record for JSV Pools Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

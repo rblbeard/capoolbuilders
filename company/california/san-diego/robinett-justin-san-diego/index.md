@@ -1,4 +1,4 @@
-# Robinett Justin | Pool Contractor in San Diego, CA | License #963297
+# Robinett Justin | San Diego, CA Pool License #963297
 
 > CSLB license record for Robinett Justin, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

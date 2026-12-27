@@ -1,4 +1,4 @@
-# La Costa Custom Pools | Pool Contractor in Chula Vista, CA | License #927815
+# La Costa Custom Pools | Chula Vista, CA Pool License #927815
 
 > CSLB license record for La Costa Custom Pools, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

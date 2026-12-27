@@ -1,4 +1,4 @@
-# Canyon Specialties | Pool Contractor in Palm Desert, CA | License #310985
+# Canyon Specialties | Palm Desert, CA Pool License #310985
 
 > CSLB license record for Canyon Specialties, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

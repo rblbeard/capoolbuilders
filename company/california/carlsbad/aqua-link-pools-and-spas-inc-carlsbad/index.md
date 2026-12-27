@@ -1,4 +1,4 @@
-# Aqua - Link Pools and Spas Inc | Pool Contractor in Carlsbad, CA | License #869134
+# Aqua - Link Pools and Spas Inc | Carlsbad, CA Pool License #869134
 
 > CSLB license record for Aqua - Link Pools and Spas Inc, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

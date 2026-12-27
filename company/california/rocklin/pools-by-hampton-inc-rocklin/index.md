@@ -1,4 +1,4 @@
-# Pools By Hampton Inc | Pool Contractor in Rocklin, CA | License #1041422
+# Pools By Hampton Inc | Rocklin, CA Pool License #1041422
 
 > CSLB license record for Pools By Hampton Inc, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

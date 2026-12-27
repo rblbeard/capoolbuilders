@@ -1,4 +1,4 @@
-# Lifescapes LLC | Pool Contractor in Chico, CA | License #1083420
+# Lifescapes LLC | Chico, CA Pool License #1083420
 
 > CSLB license record for Lifescapes LLC, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

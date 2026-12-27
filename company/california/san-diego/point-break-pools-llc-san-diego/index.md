@@ -1,4 +1,4 @@
-# Point Break Pools LLC | Pool Contractor in San Diego, CA | License #1154662
+# Point Break Pools LLC | San Diego, CA Pool License #1154662
 
 > CSLB license record for Point Break Pools LLC, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aquapoolco Pool & Spas | Pool Contractor in Ukiah, CA | License #1067285
+# Aquapoolco Pool & Spas | Ukiah, CA Pool License #1067285
 
 > CSLB license record for Aquapoolco Pool & Spas, Ukiah: status, classifications, bond and workers' comp, as of December 8, 2026.
 

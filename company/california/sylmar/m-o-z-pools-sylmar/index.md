@@ -1,4 +1,4 @@
-# M.o.z Pools | Pool Contractor in Sylmar, CA | License #1138878
+# M.o.z Pools | Sylmar, CA Pool License #1138878
 
 > CSLB license record for M.o.z Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

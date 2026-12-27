@@ -1,4 +1,4 @@
-# Poolmax Inc | Pool Contractor in Fountain Valley, CA | License #945308
+# Poolmax Inc | Fountain Valley, CA Pool License #945308
 
 > CSLB license record for Poolmax Inc, Fountain Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

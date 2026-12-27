@@ -1,4 +1,4 @@
-# Del Valle Custom Pools Inc | Pool Contractor in Elk Grove, CA | License #967590
+# Del Valle Custom Pools Inc | Elk Grove, CA Pool License #967590
 
 > CSLB license record for Del Valle Custom Pools Inc, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

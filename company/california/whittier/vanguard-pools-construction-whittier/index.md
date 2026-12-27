@@ -1,4 +1,4 @@
-# Vanguard Pools + Construction | Pool Contractor in Whittier, CA | License #884700
+# Vanguard Pools + Construction | Whittier, CA Pool License #884700
 
 > CSLB license record for Vanguard Pools + Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

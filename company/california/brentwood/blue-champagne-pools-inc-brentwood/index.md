@@ -1,4 +1,4 @@
-# Blue Champagne Pools Inc | Pool Contractor in Brentwood, CA | License #842511
+# Blue Champagne Pools Inc | Brentwood, CA Pool License #842511
 
 > CSLB license record for Blue Champagne Pools Inc, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

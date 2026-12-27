@@ -1,4 +1,4 @@
-# Rock Creations LLC | Pool Contractor in Lakeport, CA | License #1051953
+# Rock Creations LLC | Lakeport, CA Pool License #1051953
 
 > CSLB license record for Rock Creations LLC, Lakeport: status, classifications, bond and workers' comp, as of December 8, 2026.
 

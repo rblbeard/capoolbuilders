@@ -1,4 +1,4 @@
-# Aquatic Construction | Pool Contractor in Palos Verdes Estates, CA | License #584441
+# Aquatic Construction | Palos Verdes Estates, CA Pool License #584441
 
 > CSLB license record for Aquatic Construction, Palos Verdes Estates: status, classifications, bond and workers' comp, as of December 8, 2026.
 

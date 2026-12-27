@@ -1,4 +1,4 @@
-# Universal General & Engineering Inc | Pool Contractor in Palm Desert, CA | License #998909
+# Universal General & Engineering Inc | Palm Desert, CA Pool License #998909
 
 > CSLB license record for Universal General & Engineering Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

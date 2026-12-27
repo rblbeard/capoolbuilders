@@ -1,4 +1,4 @@
-# Blueray Management LLC | Pool Contractor in Fountain Valley, CA | License #1057057
+# Blueray Management LLC | Fountain Valley, CA Pool License #1057057
 
 > CSLB license record for Blueray Management LLC, Fountain Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

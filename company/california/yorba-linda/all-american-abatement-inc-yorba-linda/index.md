@@ -1,4 +1,4 @@
-# All American Abatement Inc | Pool Contractor in Yorba Linda, CA | License #1132402
+# All American Abatement Inc | Yorba Linda, CA Pool License #1132402
 
 > CSLB license record for All American Abatement Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

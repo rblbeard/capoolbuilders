@@ -1,4 +1,4 @@
-# So Cal Pool Sharks | Pool Contractor in Ventura, CA | License #1023395
+# So Cal Pool Sharks | Ventura, CA Pool License #1023395
 
 > CSLB license record for So Cal Pool Sharks, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

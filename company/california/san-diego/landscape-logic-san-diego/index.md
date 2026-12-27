@@ -1,4 +1,4 @@
-# Landscape Logic | Pool Contractor in San Diego, CA | License #942177
+# Landscape Logic | San Diego, CA Pool License #942177
 
 > CSLB license record for Landscape Logic, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

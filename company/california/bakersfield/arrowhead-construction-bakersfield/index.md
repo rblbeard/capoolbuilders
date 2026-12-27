@@ -1,4 +1,4 @@
-# Arrowhead Construction | Pool Contractor in Bakersfield, CA | License #1098087
+# Arrowhead Construction | Bakersfield, CA Pool License #1098087
 
 > CSLB license record for Arrowhead Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

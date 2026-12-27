@@ -1,4 +1,4 @@
-# A - 1 Pools & Landscape | Pool Contractor in Yuba City, CA | License #868297
+# A - 1 Pools & Landscape | Yuba City, CA Pool License #868297
 
 > CSLB license record for A - 1 Pools & Landscape, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

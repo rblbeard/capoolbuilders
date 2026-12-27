@@ -1,4 +1,4 @@
-# K Corp Enterprises Inc | Pool Contractor in Bakersfield, CA | License #967670
+# K Corp Enterprises Inc | Bakersfield, CA Pool License #967670
 
 > CSLB license record for K Corp Enterprises Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

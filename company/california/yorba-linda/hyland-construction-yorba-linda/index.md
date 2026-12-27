@@ -1,4 +1,4 @@
-# Hyland Construction | Pool Contractor in Yorba Linda, CA | License #1142569
+# Hyland Construction | Yorba Linda, CA Pool License #1142569
 
 > CSLB license record for Hyland Construction, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# New Wave Pool Remodeling Inc | Pool Contractor in Riverside, CA | License #1003181
+# New Wave Pool Remodeling Inc | Riverside, CA Pool License #1003181
 
 > CSLB license record for New Wave Pool Remodeling Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

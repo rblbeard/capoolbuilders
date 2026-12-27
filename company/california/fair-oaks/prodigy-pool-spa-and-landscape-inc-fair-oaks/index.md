@@ -1,4 +1,4 @@
-# Prodigy Pool Spa and Landscape Inc | Pool Contractor in Fair Oaks, CA | License #693224
+# Prodigy Pool Spa and Landscape Inc | Fair Oaks, CA Pool License #693224
 
 > CSLB license record for Prodigy Pool Spa and Landscape Inc, Fair Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

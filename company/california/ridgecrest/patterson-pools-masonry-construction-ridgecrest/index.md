@@ -1,4 +1,4 @@
-# Patterson Pools & Masonry Construction | Pool Contractor in Ridgecrest, CA | License #464594
+# Patterson Pools & Masonry Construction | Ridgecrest, CA Pool License #464594
 
 > CSLB license record for Patterson Pools & Masonry Construction, Ridgecrest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

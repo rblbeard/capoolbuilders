@@ -1,4 +1,4 @@
-# A Plus Pool & Spa Inc | Pool Contractor in Santa Rosa, CA | License #772369
+# A Plus Pool & Spa Inc | Santa Rosa, CA Pool License #772369
 
 > CSLB license record for A Plus Pool & Spa Inc, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

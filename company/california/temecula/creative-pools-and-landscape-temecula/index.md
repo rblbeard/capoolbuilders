@@ -1,4 +1,4 @@
-# Creative Pools and Landscape | Pool Contractor in Temecula, CA | License #1123997
+# Creative Pools and Landscape | Temecula, CA Pool License #1123997
 
 > CSLB license record for Creative Pools and Landscape, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

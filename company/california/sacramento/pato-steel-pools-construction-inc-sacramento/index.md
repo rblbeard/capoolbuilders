@@ -1,4 +1,4 @@
-# Pato Steel Pools Construction Inc | Pool Contractor in Sacramento, CA | License #1092435
+# Pato Steel Pools Construction Inc | Sacramento, CA Pool License #1092435
 
 > CSLB license record for Pato Steel Pools Construction Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

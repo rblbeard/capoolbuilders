@@ -1,4 +1,4 @@
-# Century Pools | Pool Contractor in Orangevale, CA | License #224222
+# Century Pools | Orangevale, CA Pool License #224222
 
 > CSLB license record for Century Pools, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

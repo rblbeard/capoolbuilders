@@ -1,4 +1,4 @@
-# Spa Duck Specialties Inc | Pool Contractor in Soquel, CA | License #983124
+# Spa Duck Specialties Inc | Soquel, CA Pool License #983124
 
 > CSLB license record for Spa Duck Specialties Inc, Soquel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

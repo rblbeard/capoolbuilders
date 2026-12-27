@@ -1,4 +1,4 @@
-# Rio Pools and Spa LLC | Pool Contractor in Santa Ana, CA | License #1087698
+# Rio Pools and Spa LLC | Santa Ana, CA Pool License #1087698
 
 > CSLB license record for Rio Pools and Spa LLC, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

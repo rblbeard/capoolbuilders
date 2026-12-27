@@ -1,4 +1,4 @@
-# Johnson's Pool Service | Pool Contractor in Ridgecrest, CA | License #974100
+# Johnson's Pool Service | Ridgecrest, CA Pool License #974100
 
 > CSLB license record for Johnson's Pool Service, Ridgecrest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

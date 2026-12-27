@@ -1,4 +1,4 @@
-# Lux Oasis Pool Construction | Pool Contractor in Cathedral City, CA | License #1149979
+# Lux Oasis Pool Construction | Cathedral City, CA Pool License #1149979
 
 > CSLB license record for Lux Oasis Pool Construction, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

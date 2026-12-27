@@ -1,4 +1,4 @@
-# West Coast Home Remodeling Inc | Pool Contractor in Fontana, CA | License #1119790
+# West Coast Home Remodeling Inc | Fontana, CA Pool License #1119790
 
 > CSLB license record for West Coast Home Remodeling Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

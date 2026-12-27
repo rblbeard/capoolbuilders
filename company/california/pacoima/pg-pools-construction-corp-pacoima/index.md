@@ -1,4 +1,4 @@
-# PG Pools & Construction Corp | Pool Contractor in Pacoima, CA | License #1147872
+# PG Pools & Construction Corp | Pacoima, CA Pool License #1147872
 
 > CSLB license record for PG Pools & Construction Corp, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

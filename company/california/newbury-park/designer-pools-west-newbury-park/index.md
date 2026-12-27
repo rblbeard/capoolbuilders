@@ -1,4 +1,4 @@
-# Designer Pools West | Pool Contractor in Newbury Park, CA | License #976158
+# Designer Pools West | Newbury Park, CA Pool License #976158
 
 > CSLB license record for Designer Pools West, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

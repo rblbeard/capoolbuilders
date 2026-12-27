@@ -1,4 +1,4 @@
-# Alvarez Arturo | Pool Contractor in Cathedral City, CA | License #1132707
+# Alvarez Arturo | Cathedral City, CA Pool License #1132707
 
 > CSLB license record for Alvarez Arturo, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

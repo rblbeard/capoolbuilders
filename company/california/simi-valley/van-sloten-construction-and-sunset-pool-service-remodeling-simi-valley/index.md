@@ -1,4 +1,4 @@
-# Van Sloten Construction and Sunset Pool Service & Remodeling | Pool Contractor in Simi Valley, CA | License #451338
+# Van Sloten Construction and Sunset Pool Service & Remodeling | Simi Valley, CA Pool License #451338
 
 > CSLB license record for Van Sloten Construction and Sunset Pool Service & Remodeling, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

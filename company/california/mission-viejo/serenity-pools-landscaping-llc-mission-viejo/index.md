@@ -1,4 +1,4 @@
-# Serenity Pools & Landscaping LLC | Pool Contractor in Mission Viejo, CA | License #553699
+# Serenity Pools & Landscaping LLC | Mission Viejo, CA Pool License #553699
 
 > CSLB license record for Serenity Pools & Landscaping LLC, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

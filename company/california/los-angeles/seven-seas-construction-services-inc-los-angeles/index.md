@@ -1,4 +1,4 @@
-# Seven Seas Construction Services Inc | Pool Contractor in Los Angeles, CA | License #1065345
+# Seven Seas Construction Services Inc | Los Angeles, CA Pool License #1065345
 
 > CSLB license record for Seven Seas Construction Services Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Next Level Design Build | Pool Contractor in Diamond Springs, CA | License #775687
+# Next Level Design Build | Diamond Springs, CA Pool License #775687
 
 > CSLB license record for Next Level Design Build, Diamond Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

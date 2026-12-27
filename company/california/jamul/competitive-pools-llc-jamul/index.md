@@ -1,4 +1,4 @@
-# Competitive Pools LLC | Pool Contractor in Jamul, CA | License #1049712
+# Competitive Pools LLC | Jamul, CA Pool License #1049712
 
 > CSLB license record for Competitive Pools LLC, Jamul: status, classifications, bond and workers' comp, as of December 8, 2026.
 

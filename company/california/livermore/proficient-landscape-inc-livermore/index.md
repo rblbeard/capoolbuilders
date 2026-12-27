@@ -1,4 +1,4 @@
-# Proficient Landscape Inc | Pool Contractor in Livermore, CA | License #1056235
+# Proficient Landscape Inc | Livermore, CA Pool License #1056235
 
 > CSLB license record for Proficient Landscape Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

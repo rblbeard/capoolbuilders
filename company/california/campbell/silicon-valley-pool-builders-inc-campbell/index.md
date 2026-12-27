@@ -1,4 +1,4 @@
-# Silicon Valley Pool Builders Inc | Pool Contractor in Campbell, CA | License #1148586
+# Silicon Valley Pool Builders Inc | Campbell, CA Pool License #1148586
 
 > CSLB license record for Silicon Valley Pool Builders Inc, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

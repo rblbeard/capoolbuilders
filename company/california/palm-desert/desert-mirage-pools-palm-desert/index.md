@@ -1,4 +1,4 @@
-# Desert Mirage Pools | Pool Contractor in Palm Desert, CA | License #572256
+# Desert Mirage Pools | Palm Desert, CA Pool License #572256
 
 > CSLB license record for Desert Mirage Pools, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

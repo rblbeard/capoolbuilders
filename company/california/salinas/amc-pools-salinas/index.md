@@ -1,4 +1,4 @@
-# Amc Pools | Pool Contractor in Salinas, CA | License #1031117
+# Amc Pools | Salinas, CA Pool License #1031117
 
 > CSLB license record for Amc Pools, Salinas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

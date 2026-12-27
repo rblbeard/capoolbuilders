@@ -1,4 +1,4 @@
-# Anderson Jon Builds Inc | Pool Contractor in Los Gatos, CA | License #889592
+# Anderson Jon Builds Inc | Los Gatos, CA Pool License #889592
 
 > CSLB license record for Anderson Jon Builds Inc, Los Gatos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

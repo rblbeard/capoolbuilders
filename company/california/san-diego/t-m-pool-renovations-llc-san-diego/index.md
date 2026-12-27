@@ -1,4 +1,4 @@
-# T M Pool Renovations LLC | Pool Contractor in San Diego, CA | License #1013237
+# T M Pool Renovations LLC | San Diego, CA Pool License #1013237
 
 > CSLB license record for T M Pool Renovations LLC, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

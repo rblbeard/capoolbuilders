@@ -1,4 +1,4 @@
-# M&M Pool Repair | Pool Contractor in Modesto, CA | License #1143156
+# M&M Pool Repair | Modesto, CA Pool License #1143156
 
 > CSLB license record for M&M Pool Repair, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

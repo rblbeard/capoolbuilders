@@ -1,4 +1,4 @@
-# H20 Leak Pros | Pool Contractor in Orange, CA | License #571196
+# H20 Leak Pros | Orange, CA Pool License #571196
 
 > CSLB license record for H20 Leak Pros, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

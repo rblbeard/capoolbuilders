@@ -1,4 +1,4 @@
-# Misk Dee | Pool Contractor in Burbank, CA | License #716892
+# Misk Dee | Burbank, CA Pool License #716892
 
 > CSLB license record for Misk Dee, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

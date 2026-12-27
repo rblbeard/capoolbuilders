@@ -1,4 +1,4 @@
-# M A Custom Pools Inc | Pool Contractor in Santa Clarita, CA | License #1067000
+# M A Custom Pools Inc | Santa Clarita, CA Pool License #1067000
 
 > CSLB license record for M A Custom Pools Inc, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

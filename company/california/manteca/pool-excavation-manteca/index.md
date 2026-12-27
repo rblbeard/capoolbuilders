@@ -1,4 +1,4 @@
-# Pool Excavation | Pool Contractor in Manteca, CA | License #563820
+# Pool Excavation | Manteca, CA Pool License #563820
 
 > CSLB license record for Pool Excavation, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

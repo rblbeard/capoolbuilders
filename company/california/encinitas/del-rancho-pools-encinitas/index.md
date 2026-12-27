@@ -1,4 +1,4 @@
-# Del Rancho Pools | Pool Contractor in Encinitas, CA | License #1088075
+# Del Rancho Pools | Encinitas, CA Pool License #1088075
 
 > CSLB license record for Del Rancho Pools, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

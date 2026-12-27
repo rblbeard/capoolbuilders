@@ -1,4 +1,4 @@
-# Corby Pools Inc | Pool Contractor in Mountain View, CA | License #826868
+# Corby Pools Inc | Mountain View, CA Pool License #826868
 
 > CSLB license record for Corby Pools Inc, Mountain View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

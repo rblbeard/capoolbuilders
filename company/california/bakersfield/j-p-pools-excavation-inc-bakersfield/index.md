@@ -1,4 +1,4 @@
-# J P Pools Excavation Inc | Pool Contractor in Bakersfield, CA | License #1010687
+# J P Pools Excavation Inc | Bakersfield, CA Pool License #1010687
 
 > CSLB license record for J P Pools Excavation Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

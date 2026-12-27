@@ -1,4 +1,4 @@
-# Castillos Spa Service & Repairs | Pool Contractor in Minden, NV | License #920418
+# Castillos Spa Service & Repairs | Minden, NV Pool License #920418
 
 > CSLB license record for Castillos Spa Service & Repairs, Minden: status, classifications, bond and workers' comp, as of December 8, 2026.
 

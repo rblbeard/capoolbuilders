@@ -1,4 +1,4 @@
-# Javi's Pool and Spa | Pool Contractor in Panorama City, CA | License #1101820
+# Javi's Pool and Spa | Panorama City, CA Pool License #1101820
 
 > CSLB license record for Javi's Pool and Spa, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

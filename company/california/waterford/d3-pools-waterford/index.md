@@ -1,4 +1,4 @@
-# D3 Pools | Pool Contractor in Waterford, CA | License #1059008
+# D3 Pools | Waterford, CA Pool License #1059008
 
 > CSLB license record for D3 Pools, Waterford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Moby's Pool and Spa | Pool Contractor in West Covina, CA | License #732524
+# Moby's Pool and Spa | West Covina, CA Pool License #732524
 
 > CSLB license record for Moby's Pool and Spa, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Jacoboni Ronald L Plastering Inc | Pool Contractor in Carson City, NV | License #963216
+# Jacoboni Ronald L Plastering Inc | Carson City, NV Pool License #963216
 
 > CSLB license record for Jacoboni Ronald L Plastering Inc, Carson City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

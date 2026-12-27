@@ -1,4 +1,4 @@
-# Finley Zane | Pool Contractor in Cottonwood, CA | License #471942
+# Finley Zane | Cottonwood, CA Pool License #471942
 
 > CSLB license record for Finley Zane, Cottonwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

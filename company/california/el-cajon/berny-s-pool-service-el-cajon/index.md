@@ -1,4 +1,4 @@
-# Berny's Pool Service | Pool Contractor in El Cajon, CA | License #641985
+# Berny's Pool Service | El Cajon, CA Pool License #641985
 
 > CSLB license record for Berny's Pool Service, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# DG Pools Spa & Fountains | Pool Contractor in Oceanside, CA | License #872766
+# DG Pools Spa & Fountains | Oceanside, CA Pool License #872766
 
 > CSLB license record for DG Pools Spa & Fountains, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

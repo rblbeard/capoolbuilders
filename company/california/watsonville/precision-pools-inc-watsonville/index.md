@@ -1,4 +1,4 @@
-# Precision Pools Inc | Pool Contractor in Watsonville, CA | License #291861
+# Precision Pools Inc | Watsonville, CA Pool License #291861
 
 > CSLB license record for Precision Pools Inc, Watsonville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

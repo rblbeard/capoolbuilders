@@ -1,4 +1,4 @@
-# Chandler Jim Pools Inc | Pool Contractor in Penryn, CA | License #585004
+# Chandler Jim Pools Inc | Penryn, CA Pool License #585004
 
 > CSLB license record for Chandler Jim Pools Inc, Penryn: status, classifications, bond and workers' comp, as of December 8, 2026.
 

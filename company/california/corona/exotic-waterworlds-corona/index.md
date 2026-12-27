@@ -1,4 +1,4 @@
-# Exotic Waterworlds | Pool Contractor in Corona, CA | License #384563
+# Exotic Waterworlds | Corona, CA Pool License #384563
 
 > CSLB license record for Exotic Waterworlds, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

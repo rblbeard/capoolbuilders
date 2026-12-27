@@ -1,4 +1,4 @@
-# The Pool Company | Pool Contractor in Folsom, CA | License #833275
+# The Pool Company | Folsom, CA Pool License #833275
 
 > CSLB license record for The Pool Company, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

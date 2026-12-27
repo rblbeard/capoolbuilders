@@ -1,4 +1,4 @@
-# City Pool and Spa Services | Pool Contractor in Santa Ana, CA | License #1127904
+# City Pool and Spa Services | Santa Ana, CA Pool License #1127904
 
 > CSLB license record for City Pool and Spa Services, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

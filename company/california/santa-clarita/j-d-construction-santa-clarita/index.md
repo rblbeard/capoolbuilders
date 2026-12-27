@@ -1,4 +1,4 @@
-# J D Construction | Pool Contractor in Santa Clarita, CA | License #883526
+# J D Construction | Santa Clarita, CA Pool License #883526
 
 > CSLB license record for J D Construction, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Germans Pool and Spa | Pool Contractor in Indio, CA | License #1155540
+# Germans Pool and Spa | Indio, CA Pool License #1155540
 
 > CSLB license record for Germans Pool and Spa, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

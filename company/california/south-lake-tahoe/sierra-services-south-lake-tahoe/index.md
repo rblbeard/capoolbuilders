@@ -1,4 +1,4 @@
-# Sierra Services | Pool Contractor in South Lake Tahoe, CA | License #724989
+# Sierra Services | South Lake Tahoe, CA Pool License #724989
 
 > CSLB license record for Sierra Services, South Lake Tahoe: status, classifications, bond and workers' comp, as of December 8, 2026.
 

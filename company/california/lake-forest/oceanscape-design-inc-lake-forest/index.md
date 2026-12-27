@@ -1,4 +1,4 @@
-# Oceanscape Design Inc | Pool Contractor in Lake Forest, CA | License #749315
+# Oceanscape Design Inc | Lake Forest, CA Pool License #749315
 
 > CSLB license record for Oceanscape Design Inc, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J&S Custom Pools | Pool Contractor in Oak Hills, CA | License #1090975
+# J&S Custom Pools | Oak Hills, CA Pool License #1090975
 
 > CSLB license record for J&S Custom Pools, Oak Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

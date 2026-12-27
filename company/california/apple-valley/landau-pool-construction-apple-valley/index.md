@@ -1,4 +1,4 @@
-# Landau Pool Construction | Pool Contractor in Apple Valley, CA | License #929875
+# Landau Pool Construction | Apple Valley, CA Pool License #929875
 
 > CSLB license record for Landau Pool Construction, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

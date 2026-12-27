@@ -1,4 +1,4 @@
-# Feel Good Pool Services | Pool Contractor in Lake Elsinore, CA | License #1156762
+# Feel Good Pool Services | Lake Elsinore, CA Pool License #1156762
 
 > CSLB license record for Feel Good Pool Services, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

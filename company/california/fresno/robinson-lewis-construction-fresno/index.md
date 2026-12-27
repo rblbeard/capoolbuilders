@@ -1,4 +1,4 @@
-# Robinson Lewis Construction | Pool Contractor in Fresno, CA | License #913145
+# Robinson Lewis Construction | Fresno, CA Pool License #913145
 
 > CSLB license record for Robinson Lewis Construction, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

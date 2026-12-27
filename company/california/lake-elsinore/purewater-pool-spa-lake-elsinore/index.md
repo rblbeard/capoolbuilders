@@ -1,4 +1,4 @@
-# Purewater Pool & Spa | Pool Contractor in Lake Elsinore, CA | License #938046
+# Purewater Pool & Spa | Lake Elsinore, CA Pool License #938046
 
 > CSLB license record for Purewater Pool & Spa, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

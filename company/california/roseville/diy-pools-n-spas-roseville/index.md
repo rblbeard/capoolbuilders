@@ -1,4 +1,4 @@
-# Diy Pools N Spas | Pool Contractor in Roseville, CA | License #1000811
+# Diy Pools N Spas | Roseville, CA Pool License #1000811
 
 > CSLB license record for Diy Pools N Spas, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

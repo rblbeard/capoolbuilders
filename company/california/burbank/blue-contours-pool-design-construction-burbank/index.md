@@ -1,4 +1,4 @@
-# Blue Contours Pool Design & Construction | Pool Contractor in Burbank, CA | License #1075815
+# Blue Contours Pool Design & Construction | Burbank, CA Pool License #1075815
 
 > CSLB license record for Blue Contours Pool Design & Construction, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

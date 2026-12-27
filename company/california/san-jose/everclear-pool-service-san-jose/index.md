@@ -1,4 +1,4 @@
-# Everclear Pool Service | Pool Contractor in San Jose, CA | License #855051
+# Everclear Pool Service | San Jose, CA Pool License #855051
 
 > CSLB license record for Everclear Pool Service, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

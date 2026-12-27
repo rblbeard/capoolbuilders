@@ -1,4 +1,4 @@
-# Harbour Pools Inc | Pool Contractor in Huntington Beach, CA | License #421916
+# Harbour Pools Inc | Huntington Beach, CA Pool License #421916
 
 > CSLB license record for Harbour Pools Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

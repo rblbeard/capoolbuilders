@@ -1,4 +1,4 @@
-# Holiday Pools | Pool Contractor in Chico, CA | License #532127
+# Holiday Pools | Chico, CA Pool License #532127
 
 > CSLB license record for Holiday Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

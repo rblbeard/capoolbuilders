@@ -1,4 +1,4 @@
-# Integrity Custom Pools | Pool Contractor in Corona, CA | License #1008800
+# Integrity Custom Pools | Corona, CA Pool License #1008800
 
 > CSLB license record for Integrity Custom Pools, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

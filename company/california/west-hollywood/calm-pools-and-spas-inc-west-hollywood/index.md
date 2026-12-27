@@ -1,4 +1,4 @@
-# Calm Pools and Spas Inc | Pool Contractor in West Hollywood, CA | License #1156897
+# Calm Pools and Spas Inc | West Hollywood, CA Pool License #1156897
 
 > CSLB license record for Calm Pools and Spas Inc, West Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# National Aquatic Services Inc | Pool Contractor in Brentwood, CA | License #930970
+# National Aquatic Services Inc | Brentwood, CA Pool License #930970
 
 > CSLB license record for National Aquatic Services Inc, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

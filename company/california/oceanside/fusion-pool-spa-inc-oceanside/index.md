@@ -1,4 +1,4 @@
-# Fusion Pool & Spa Inc | Pool Contractor in Oceanside, CA | License #1072927
+# Fusion Pool & Spa Inc | Oceanside, CA Pool License #1072927
 
 > CSLB license record for Fusion Pool & Spa Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

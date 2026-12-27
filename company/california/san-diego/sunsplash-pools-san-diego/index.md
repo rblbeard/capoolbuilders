@@ -1,4 +1,4 @@
-# Sunsplash Pools | Pool Contractor in San Diego, CA | License #1112168
+# Sunsplash Pools | San Diego, CA Pool License #1112168
 
 > CSLB license record for Sunsplash Pools, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

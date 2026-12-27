@@ -1,4 +1,4 @@
-# Pacific Blue Outdoor Builder | Pool Contractor in Anaheim, CA | License #1163588
+# Pacific Blue Outdoor Builder | Anaheim, CA Pool License #1163588
 
 > CSLB license record for Pacific Blue Outdoor Builder, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

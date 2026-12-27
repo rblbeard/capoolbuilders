@@ -1,4 +1,4 @@
-# Dominguez Pool Plastering Corp | Pool Contractor in Lodi, CA | License #900213
+# Dominguez Pool Plastering Corp | Lodi, CA Pool License #900213
 
 > CSLB license record for Dominguez Pool Plastering Corp, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

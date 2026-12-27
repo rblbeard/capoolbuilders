@@ -1,4 +1,4 @@
-# Wateristic Pools & Spas | Pool Contractor in Indio, CA | License #1110391
+# Wateristic Pools & Spas | Indio, CA Pool License #1110391
 
 > CSLB license record for Wateristic Pools & Spas, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

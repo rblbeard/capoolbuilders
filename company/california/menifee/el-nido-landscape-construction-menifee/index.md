@@ -1,4 +1,4 @@
-# El Nido Landscape Construction | Pool Contractor in Menifee, CA | License #1093904
+# El Nido Landscape Construction | Menifee, CA Pool License #1093904
 
 > CSLB license record for El Nido Landscape Construction, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

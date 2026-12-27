@@ -1,4 +1,4 @@
-# Ultra Wave Pools | Pool Contractor in Northridge, CA | License #1117514
+# Ultra Wave Pools | Northridge, CA Pool License #1117514
 
 > CSLB license record for Ultra Wave Pools, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

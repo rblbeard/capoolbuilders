@@ -1,4 +1,4 @@
-# California Construction Company | Pool Contractor in Hollister, CA | License #740519
+# California Construction Company | Hollister, CA Pool License #740519
 
 > CSLB license record for California Construction Company, Hollister: status, classifications, bond and workers' comp, as of December 8, 2026.
 

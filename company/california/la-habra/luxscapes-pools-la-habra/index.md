@@ -1,4 +1,4 @@
-# Luxscapes Pools | Pool Contractor in La Habra, CA | License #1144521
+# Luxscapes Pools | La Habra, CA Pool License #1144521
 
 > CSLB license record for Luxscapes Pools, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

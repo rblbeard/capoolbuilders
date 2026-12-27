@@ -1,4 +1,4 @@
-# Nunez Pools Construction Inc | Pool Contractor in Van Nuys, CA | License #1139122
+# Nunez Pools Construction Inc | Van Nuys, CA Pool License #1139122
 
 > CSLB license record for Nunez Pools Construction Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

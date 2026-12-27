@@ -1,4 +1,4 @@
-# Coastal Pool and Spa Services | Pool Contractor in Carlsbad, CA | License #1129239
+# Coastal Pool and Spa Services | Carlsbad, CA Pool License #1129239
 
 > CSLB license record for Coastal Pool and Spa Services, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

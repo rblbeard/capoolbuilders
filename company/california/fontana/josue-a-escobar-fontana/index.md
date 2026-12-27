@@ -1,4 +1,4 @@
-# Josue A Escobar | Pool Contractor in Fontana, CA | License #1021658
+# Josue A Escobar | Fontana, CA Pool License #1021658
 
 > CSLB license record for Josue A Escobar, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

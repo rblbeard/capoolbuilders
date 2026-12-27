@@ -1,4 +1,4 @@
-# JWB Pools | Pool Contractor in National City, CA | License #932235
+# JWB Pools | National City, CA Pool License #932235
 
 > CSLB license record for JWB Pools, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

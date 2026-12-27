@@ -1,4 +1,4 @@
-# Ranchero Pool and Spas Services | Pool Contractor in Corona, CA | License #1055874
+# Ranchero Pool and Spas Services | Corona, CA Pool License #1055874
 
 > CSLB license record for Ranchero Pool and Spas Services, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

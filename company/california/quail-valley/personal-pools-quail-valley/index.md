@@ -1,4 +1,4 @@
-# Personal Pools | Pool Contractor in Quail Valley, CA | License #409385
+# Personal Pools | Quail Valley, CA Pool License #409385
 
 > CSLB license record for Personal Pools, Quail Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

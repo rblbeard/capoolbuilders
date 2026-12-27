@@ -1,4 +1,4 @@
-# Turner Tim Pools | Pool Contractor in Encinitas, CA | License #1030313
+# Turner Tim Pools | Encinitas, CA Pool License #1030313
 
 > CSLB license record for Turner Tim Pools, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

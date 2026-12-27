@@ -1,4 +1,4 @@
-# Xterior Innovation Design Build Inc | Pool Contractor in Winnetka, CA | License #1114844
+# Xterior Innovation Design Build Inc | Winnetka, CA Pool License #1114844
 
 > CSLB license record for Xterior Innovation Design Build Inc, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

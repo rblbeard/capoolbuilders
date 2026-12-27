@@ -1,4 +1,4 @@
-# Hernandez Vincente Lopez JR | Pool Contractor in Rancho Santa Margarita, CA | License #609106
+# Hernandez Vincente Lopez JR | Rancho Santa Margarita, CA Pool License #609106
 
 > CSLB license record for Hernandez Vincente Lopez JR, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

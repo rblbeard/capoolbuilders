@@ -1,4 +1,4 @@
-# Serene Waters Pool + Spa | Pool Contractor in Placentia, CA | License #968962
+# Serene Waters Pool + Spa | Placentia, CA Pool License #968962
 
 > CSLB license record for Serene Waters Pool + Spa, Placentia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# California Stairs Millworks | Pool Contractor in Sacramento, CA | License #817482
+# California Stairs Millworks | Sacramento, CA Pool License #817482
 
 > CSLB license record for California Stairs Millworks, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

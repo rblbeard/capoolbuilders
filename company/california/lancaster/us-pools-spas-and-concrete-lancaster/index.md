@@ -1,4 +1,4 @@
-# Us Pools, Spas, and Concrete | Pool Contractor in Lancaster, CA | License #1135563
+# Us Pools, Spas, and Concrete | Lancaster, CA Pool License #1135563
 
 > CSLB license record for Us Pools, Spas, and Concrete, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

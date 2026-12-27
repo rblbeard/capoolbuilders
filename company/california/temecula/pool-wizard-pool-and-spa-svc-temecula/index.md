@@ -1,4 +1,4 @@
-# Pool Wizard Pool and Spa SVC | Pool Contractor in Temecula, CA | License #1071445
+# Pool Wizard Pool and Spa SVC | Temecula, CA Pool License #1071445
 
 > CSLB license record for Pool Wizard Pool and Spa SVC, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

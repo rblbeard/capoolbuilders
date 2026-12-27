@@ -1,4 +1,4 @@
-# Swimming Pools | Pool Contractor in San Marcos, CA | License #938295
+# Swimming Pools | San Marcos, CA Pool License #938295
 
 > CSLB license record for Swimming Pools, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

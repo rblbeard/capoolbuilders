@@ -1,4 +1,4 @@
-# Viking Pools of Redding | Pool Contractor in Redding, CA | License #401356
+# Viking Pools of Redding | Redding, CA Pool License #401356
 
 > CSLB license record for Viking Pools of Redding, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

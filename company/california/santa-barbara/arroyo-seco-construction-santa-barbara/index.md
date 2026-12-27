@@ -1,4 +1,4 @@
-# Arroyo Seco Construction | Pool Contractor in Santa Barbara, CA | License #664167
+# Arroyo Seco Construction | Santa Barbara, CA Pool License #664167
 
 > CSLB license record for Arroyo Seco Construction, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

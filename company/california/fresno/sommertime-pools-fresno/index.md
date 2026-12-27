@@ -1,4 +1,4 @@
-# Sommertime Pools | Pool Contractor in Fresno, CA | License #423653
+# Sommertime Pools | Fresno, CA Pool License #423653
 
 > CSLB license record for Sommertime Pools, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

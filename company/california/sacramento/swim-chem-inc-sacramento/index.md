@@ -1,4 +1,4 @@
-# Swim Chem Inc | Pool Contractor in Sacramento, CA | License #249712
+# Swim Chem Inc | Sacramento, CA Pool License #249712
 
 > CSLB license record for Swim Chem Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

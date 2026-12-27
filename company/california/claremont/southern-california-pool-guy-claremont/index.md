@@ -1,4 +1,4 @@
-# Southern California Pool Guy | Pool Contractor in Claremont, CA | License #1023048
+# Southern California Pool Guy | Claremont, CA Pool License #1023048
 
 > CSLB license record for Southern California Pool Guy, Claremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

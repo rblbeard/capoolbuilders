@@ -1,4 +1,4 @@
-# Alvarez Pools | Pool Contractor in Los Angeles, CA | License #458345
+# Alvarez Pools | Los Angeles, CA Pool License #458345
 
 > CSLB license record for Alvarez Pools, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

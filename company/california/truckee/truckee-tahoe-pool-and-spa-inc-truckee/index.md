@@ -1,4 +1,4 @@
-# Truckee Tahoe Pool and Spa Inc | Pool Contractor in Truckee, CA | License #1038058
+# Truckee Tahoe Pool and Spa Inc | Truckee, CA Pool License #1038058
 
 > CSLB license record for Truckee Tahoe Pool and Spa Inc, Truckee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J & A Pool & Spa Construction Inc | Pool Contractor in Rancho Cucamonga, CA | License #918291
+# J & A Pool & Spa Construction Inc | Rancho Cucamonga, CA Pool License #918291
 
 > CSLB license record for J & A Pool & Spa Construction Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

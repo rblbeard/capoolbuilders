@@ -1,4 +1,4 @@
-# Valley Pool | Pool Contractor in Fresno, CA | License #1096515
+# Valley Pool | Fresno, CA Pool License #1096515
 
 > CSLB license record for Valley Pool, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

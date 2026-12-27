@@ -1,4 +1,4 @@
-# Rjjr Construction Corp | Pool Contractor in Beverly Hills, CA | License #607002
+# Rjjr Construction Corp | Beverly Hills, CA Pool License #607002
 
 > CSLB license record for Rjjr Construction Corp, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

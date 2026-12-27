@@ -1,4 +1,4 @@
-# General Pools and Spa Inc | Pool Contractor in Rohnert Park, CA | License #1142974
+# General Pools and Spa Inc | Rohnert Park, CA Pool License #1142974
 
 > CSLB license record for General Pools and Spa Inc, Rohnert Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

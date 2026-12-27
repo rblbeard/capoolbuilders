@@ -1,4 +1,4 @@
-# Rostrata Outdoors Pools and Spas Inc | Pool Contractor in Indio, CA | License #1160155
+# Rostrata Outdoors Pools and Spas Inc | Indio, CA Pool License #1160155
 
 > CSLB license record for Rostrata Outdoors Pools and Spas Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

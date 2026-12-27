@@ -1,4 +1,4 @@
-# Dreamscapes Landscaping Construction | Pool Contractor in Garden Grove, CA | License #1147526
+# Dreamscapes Landscaping Construction | Garden Grove, CA Pool License #1147526
 
 > CSLB license record for Dreamscapes Landscaping Construction, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

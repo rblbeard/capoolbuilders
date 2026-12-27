@@ -1,4 +1,4 @@
-# Fine Finish Builders Inc | Pool Contractor in Simi Valley, CA | License #1019031
+# Fine Finish Builders Inc | Simi Valley, CA Pool License #1019031
 
 > CSLB license record for Fine Finish Builders Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blue Water Pools Inc | Pool Contractor in Palo Alto, CA | License #690545
+# Blue Water Pools Inc | Palo Alto, CA Pool License #690545
 
 > CSLB license record for Blue Water Pools Inc, Palo Alto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

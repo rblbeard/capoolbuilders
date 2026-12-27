@@ -1,4 +1,4 @@
-# Del Valle Pools | Pool Contractor in El Cajon, CA | License #1077355
+# Del Valle Pools | El Cajon, CA Pool License #1077355
 
 > CSLB license record for Del Valle Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Caribbean Pools | Pool Contractor in Escondido, CA | License #1060275
+# Caribbean Pools | Escondido, CA Pool License #1060275
 
 > CSLB license record for Caribbean Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

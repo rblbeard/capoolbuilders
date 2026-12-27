@@ -1,4 +1,4 @@
-# Leak-wise Pool & Spa Repair | Pool Contractor in Simi Valley, CA | License #1002239
+# Leak-wise Pool & Spa Repair | Simi Valley, CA Pool License #1002239
 
 > CSLB license record for Leak-wise Pool & Spa Repair, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

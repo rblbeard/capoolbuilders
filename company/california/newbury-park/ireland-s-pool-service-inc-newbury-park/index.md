@@ -1,4 +1,4 @@
-# Ireland's Pool Service Inc | Pool Contractor in Newbury Park, CA | License #1026309
+# Ireland's Pool Service Inc | Newbury Park, CA Pool License #1026309
 
 > CSLB license record for Ireland's Pool Service Inc, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

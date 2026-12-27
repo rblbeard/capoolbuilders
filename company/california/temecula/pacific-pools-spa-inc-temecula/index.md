@@ -1,4 +1,4 @@
-# Pacific Pools & Spa Inc | Pool Contractor in Temecula, CA | License #1131791
+# Pacific Pools & Spa Inc | Temecula, CA Pool License #1131791
 
 > CSLB license record for Pacific Pools & Spa Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

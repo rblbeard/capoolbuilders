@@ -1,4 +1,4 @@
-# River Mist Pool | Pool Contractor in Lodi, CA | License #921034
+# River Mist Pool | Lodi, CA Pool License #921034
 
 > CSLB license record for River Mist Pool, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

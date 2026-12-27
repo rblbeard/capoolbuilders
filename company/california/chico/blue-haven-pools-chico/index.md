@@ -1,4 +1,4 @@
-# Blue Haven Pools | Pool Contractor in Chico, CA | License #934975
+# Blue Haven Pools | Chico, CA Pool License #934975
 
 > CSLB license record for Blue Haven Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

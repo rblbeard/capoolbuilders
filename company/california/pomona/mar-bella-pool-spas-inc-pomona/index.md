@@ -1,4 +1,4 @@
-# Mar Bella Pool & Spas Inc | Pool Contractor in Pomona, CA | License #1139178
+# Mar Bella Pool & Spas Inc | Pomona, CA Pool License #1139178
 
 > CSLB license record for Mar Bella Pool & Spas Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

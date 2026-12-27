@@ -1,4 +1,4 @@
-# Newcomb Pools & Landworks | Pool Contractor in Menifee, CA | License #1109326
+# Newcomb Pools & Landworks | Menifee, CA Pool License #1109326
 
 > CSLB license record for Newcomb Pools & Landworks, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

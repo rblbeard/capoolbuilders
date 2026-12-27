@@ -1,4 +1,4 @@
-# J P Diamond Pools Inc | Pool Contractor in Vista, CA | License #1043898
+# J P Diamond Pools Inc | Vista, CA Pool License #1043898
 
 > CSLB license record for J P Diamond Pools Inc, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

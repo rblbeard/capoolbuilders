@@ -1,4 +1,4 @@
-# Marbel Pools | Pool Contractor in Winchester, CA | License #1120891
+# Marbel Pools | Winchester, CA Pool License #1120891
 
 > CSLB license record for Marbel Pools, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

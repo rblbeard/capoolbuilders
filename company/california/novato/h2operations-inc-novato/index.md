@@ -1,4 +1,4 @@
-# H2operations Inc | Pool Contractor in Novato, CA | License #885716
+# H2operations Inc | Novato, CA Pool License #885716
 
 > CSLB license record for H2operations Inc, Novato: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Estuardo's Pool & Spa Service | Pool Contractor in Vallejo, CA | License #988922
+# Estuardo's Pool & Spa Service | Vallejo, CA Pool License #988922
 
 > CSLB license record for Estuardo's Pool & Spa Service, Vallejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

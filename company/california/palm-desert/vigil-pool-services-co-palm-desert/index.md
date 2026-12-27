@@ -1,4 +1,4 @@
-# Vigil Pool Services Co | Pool Contractor in Palm Desert, CA | License #1124974
+# Vigil Pool Services Co | Palm Desert, CA Pool License #1124974
 
 > CSLB license record for Vigil Pool Services Co, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

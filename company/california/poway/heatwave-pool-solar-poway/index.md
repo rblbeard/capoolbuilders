@@ -1,4 +1,4 @@
-# Heatwave Pool Solar | Pool Contractor in Poway, CA | License #1140409
+# Heatwave Pool Solar | Poway, CA Pool License #1140409
 
 > CSLB license record for Heatwave Pool Solar, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 

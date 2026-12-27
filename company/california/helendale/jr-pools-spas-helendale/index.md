@@ -1,4 +1,4 @@
-# JR Pools & Spas | Pool Contractor in Helendale, CA | License #1089052
+# JR Pools & Spas | Helendale, CA Pool License #1089052
 
 > CSLB license record for JR Pools & Spas, Helendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

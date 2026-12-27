@@ -1,4 +1,4 @@
-# Laurence Matthew | Pool Contractor in Fresno, CA | License #980234
+# Laurence Matthew | Fresno, CA Pool License #980234
 
 > CSLB license record for Laurence Matthew, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

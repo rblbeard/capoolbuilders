@@ -1,4 +1,4 @@
-# Victory Pools Inc | Pool Contractor in Anaheim, CA | License #976169
+# Victory Pools Inc | Anaheim, CA Pool License #976169
 
 > CSLB license record for Victory Pools Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

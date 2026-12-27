@@ -1,4 +1,4 @@
-# V P Specialty Inc | Pool Contractor in Rancho Cordova, CA | License #347534
+# V P Specialty Inc | Rancho Cordova, CA Pool License #347534
 
 > CSLB license record for V P Specialty Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

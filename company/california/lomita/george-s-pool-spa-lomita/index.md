@@ -1,4 +1,4 @@
-# George's Pool & Spa | Pool Contractor in Lomita, CA | License #978904
+# George's Pool & Spa | Lomita, CA Pool License #978904
 
 > CSLB license record for George's Pool & Spa, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

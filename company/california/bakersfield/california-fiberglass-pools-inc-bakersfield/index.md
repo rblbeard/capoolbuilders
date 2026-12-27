@@ -1,4 +1,4 @@
-# California Fiberglass Pools Inc | Pool Contractor in Bakersfield, CA | License #810940
+# California Fiberglass Pools Inc | Bakersfield, CA Pool License #810940
 
 > CSLB license record for California Fiberglass Pools Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

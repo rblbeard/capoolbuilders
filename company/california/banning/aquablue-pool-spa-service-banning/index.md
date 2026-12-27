@@ -1,4 +1,4 @@
-# Aquablue Pool & Spa Service | Pool Contractor in Banning, CA | License #907309
+# Aquablue Pool & Spa Service | Banning, CA Pool License #907309
 
 > CSLB license record for Aquablue Pool & Spa Service, Banning: status, classifications, bond and workers' comp, as of December 8, 2026.
 

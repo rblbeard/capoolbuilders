@@ -1,4 +1,4 @@
-# S B L Pools | Pool Contractor in Palmdale, CA | License #1053201
+# S B L Pools | Palmdale, CA Pool License #1053201
 
 > CSLB license record for S B L Pools, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

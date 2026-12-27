@@ -1,4 +1,4 @@
-# Cfo Pool & Electrical Contractor | Pool Contractor in Perris, CA | License #851994
+# Cfo Pool & Electrical Contractor | Perris, CA Pool License #851994
 
 > CSLB license record for Cfo Pool & Electrical Contractor, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

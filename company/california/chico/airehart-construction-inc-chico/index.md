@@ -1,4 +1,4 @@
-# Airehart Construction Inc | Pool Contractor in Chico, CA | License #781408
+# Airehart Construction Inc | Chico, CA Pool License #781408
 
 > CSLB license record for Airehart Construction Inc, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

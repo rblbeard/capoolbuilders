@@ -1,4 +1,4 @@
-# R J Landscape Construction Inc | Pool Contractor in Escondido, CA | License #951650
+# R J Landscape Construction Inc | Escondido, CA Pool License #951650
 
 > CSLB license record for R J Landscape Construction Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

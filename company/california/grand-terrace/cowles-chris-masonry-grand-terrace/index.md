@@ -1,4 +1,4 @@
-# Cowles Chris Masonry | Pool Contractor in Grand Terrace, CA | License #932227
+# Cowles Chris Masonry | Grand Terrace, CA Pool License #932227
 
 > CSLB license record for Cowles Chris Masonry, Grand Terrace: status, classifications, bond and workers' comp, as of December 8, 2026.
 

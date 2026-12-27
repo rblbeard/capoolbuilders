@@ -1,4 +1,4 @@
-# U-build-it | Pool Contractor in Granite Bay, CA | License #426577
+# U-build-it | Granite Bay, CA Pool License #426577
 
 > CSLB license record for U-build-it, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

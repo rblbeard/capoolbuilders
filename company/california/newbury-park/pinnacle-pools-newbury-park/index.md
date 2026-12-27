@@ -1,4 +1,4 @@
-# Pinnacle Pools | Pool Contractor in Newbury Park, CA | License #934629
+# Pinnacle Pools | Newbury Park, CA Pool License #934629
 
 > CSLB license record for Pinnacle Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

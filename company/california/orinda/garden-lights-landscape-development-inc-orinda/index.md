@@ -1,4 +1,4 @@
-# Garden Lights Landscape Development Inc | Pool Contractor in Orinda, CA | License #702845
+# Garden Lights Landscape Development Inc | Orinda, CA Pool License #702845
 
 > CSLB license record for Garden Lights Landscape Development Inc, Orinda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

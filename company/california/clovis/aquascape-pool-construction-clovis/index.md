@@ -1,4 +1,4 @@
-# Aquascape Pool Construction | Pool Contractor in Clovis, CA | License #1153676
+# Aquascape Pool Construction | Clovis, CA Pool License #1153676
 
 > CSLB license record for Aquascape Pool Construction, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

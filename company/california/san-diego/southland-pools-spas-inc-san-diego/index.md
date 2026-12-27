@@ -1,4 +1,4 @@
-# Southland Pools / Spas Inc | Pool Contractor in San Diego, CA | License #703906
+# Southland Pools / Spas Inc | San Diego, CA Pool License #703906
 
 > CSLB license record for Southland Pools / Spas Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

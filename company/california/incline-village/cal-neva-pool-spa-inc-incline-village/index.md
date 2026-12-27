@@ -1,4 +1,4 @@
-# Cal Neva Pool & Spa Inc | Pool Contractor in Incline Village, NV | License #1090770
+# Cal Neva Pool & Spa Inc | Incline Village, NV Pool License #1090770
 
 > CSLB license record for Cal Neva Pool & Spa Inc, Incline Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

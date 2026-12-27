@@ -1,4 +1,4 @@
-# Tim's Pool Service Inc | Pool Contractor in Folsom, CA | License #1055427
+# Tim's Pool Service Inc | Folsom, CA Pool License #1055427
 
 > CSLB license record for Tim's Pool Service Inc, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

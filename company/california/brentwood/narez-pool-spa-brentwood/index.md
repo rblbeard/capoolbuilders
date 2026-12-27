@@ -1,4 +1,4 @@
-# Narez Pool & Spa | Pool Contractor in Brentwood, CA | License #834102
+# Narez Pool & Spa | Brentwood, CA Pool License #834102
 
 > CSLB license record for Narez Pool & Spa, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

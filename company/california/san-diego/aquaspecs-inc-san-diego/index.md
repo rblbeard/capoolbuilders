@@ -1,4 +1,4 @@
-# Aquaspecs Inc | Pool Contractor in San Diego, CA | License #789006
+# Aquaspecs Inc | San Diego, CA Pool License #789006
 
 > CSLB license record for Aquaspecs Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

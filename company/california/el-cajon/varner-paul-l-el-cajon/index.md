@@ -1,4 +1,4 @@
-# Varner Paul L | Pool Contractor in El Cajon, CA | License #705603
+# Varner Paul L | El Cajon, CA Pool License #705603
 
 > CSLB license record for Varner Paul L, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

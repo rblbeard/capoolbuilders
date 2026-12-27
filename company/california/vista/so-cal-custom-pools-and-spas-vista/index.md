@@ -1,4 +1,4 @@
-# So - Cal Custom Pools and Spas | Pool Contractor in Vista, CA | License #922972
+# So - Cal Custom Pools and Spas | Vista, CA Pool License #922972
 
 > CSLB license record for So - Cal Custom Pools and Spas, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

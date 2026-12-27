@@ -1,4 +1,4 @@
-# Element Pools Service | Pool Contractor in Huntington Beach, CA | License #1016380
+# Element Pools Service | Huntington Beach, CA Pool License #1016380
 
 > CSLB license record for Element Pools Service, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

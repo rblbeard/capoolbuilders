@@ -1,4 +1,4 @@
-# Aqua Creations | Pool Contractor in Ventura, CA | License #640625
+# Aqua Creations | Ventura, CA Pool License #640625
 
 > CSLB license record for Aqua Creations, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

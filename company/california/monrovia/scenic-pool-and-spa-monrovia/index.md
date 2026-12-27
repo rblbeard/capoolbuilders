@@ -1,4 +1,4 @@
-# Scenic Pool and Spa | Pool Contractor in Monrovia, CA | License #932670
+# Scenic Pool and Spa | Monrovia, CA Pool License #932670
 
 > CSLB license record for Scenic Pool and Spa, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

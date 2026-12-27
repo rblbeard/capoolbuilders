@@ -1,4 +1,4 @@
-# Barboza Pool Remodeling | Pool Contractor in Oakland, CA | License #1163071
+# Barboza Pool Remodeling | Oakland, CA Pool License #1163071
 
 > CSLB license record for Barboza Pool Remodeling, Oakland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

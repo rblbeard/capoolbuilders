@@ -1,4 +1,4 @@
-# L E H Creations | Pool Contractor in Pacoima, CA | License #898567
+# L E H Creations | Pacoima, CA Pool License #898567
 
 > CSLB license record for L E H Creations, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pacific Paradise Pools | Pool Contractor in Huntington Beach, CA | License #522119
+# Pacific Paradise Pools | Huntington Beach, CA Pool License #522119
 
 > CSLB license record for Pacific Paradise Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

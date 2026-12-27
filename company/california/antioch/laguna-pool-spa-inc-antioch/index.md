@@ -1,4 +1,4 @@
-# Laguna Pool & Spa Inc | Pool Contractor in Antioch, CA | License #855315
+# Laguna Pool & Spa Inc | Antioch, CA Pool License #855315
 
 > CSLB license record for Laguna Pool & Spa Inc, Antioch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

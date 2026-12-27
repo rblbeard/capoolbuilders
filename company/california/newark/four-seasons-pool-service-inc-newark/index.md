@@ -1,4 +1,4 @@
-# Four Seasons Pool Service Inc | Pool Contractor in Newark, CA | License #573207
+# Four Seasons Pool Service Inc | Newark, CA Pool License #573207
 
 > CSLB license record for Four Seasons Pool Service Inc, Newark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

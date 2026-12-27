@@ -1,4 +1,4 @@
-# Swim Care Pool Services | Pool Contractor in San Diego, CA | License #1003497
+# Swim Care Pool Services | San Diego, CA Pool License #1003497
 
 > CSLB license record for Swim Care Pool Services, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Golden Empire Pool Construction | Pool Contractor in Bakersfield, CA | License #1153807
+# Golden Empire Pool Construction | Bakersfield, CA Pool License #1153807
 
 > CSLB license record for Golden Empire Pool Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

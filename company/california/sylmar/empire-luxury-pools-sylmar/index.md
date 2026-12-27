@@ -1,4 +1,4 @@
-# Empire Luxury Pools | Pool Contractor in Sylmar, CA | License #1120596
+# Empire Luxury Pools | Sylmar, CA Pool License #1120596
 
 > CSLB license record for Empire Luxury Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

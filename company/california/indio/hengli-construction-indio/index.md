@@ -1,4 +1,4 @@
-# Hengli Construction | Pool Contractor in Indio, CA | License #1031755
+# Hengli Construction | Indio, CA Pool License #1031755
 
 > CSLB license record for Hengli Construction, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

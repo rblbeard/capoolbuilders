@@ -1,4 +1,4 @@
-# Aquatic Leak Detection | Pool Contractor in Danville, CA | License #970728
+# Aquatic Leak Detection | Danville, CA Pool License #970728
 
 > CSLB license record for Aquatic Leak Detection, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

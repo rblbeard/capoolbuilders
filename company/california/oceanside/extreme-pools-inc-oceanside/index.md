@@ -1,4 +1,4 @@
-# Extreme Pools Inc | Pool Contractor in Oceanside, CA | License #920336
+# Extreme Pools Inc | Oceanside, CA Pool License #920336
 
 > CSLB license record for Extreme Pools Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

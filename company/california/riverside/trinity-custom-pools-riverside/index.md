@@ -1,4 +1,4 @@
-# Trinity Custom Pools | Pool Contractor in Riverside, CA | License #897570
+# Trinity Custom Pools | Riverside, CA Pool License #897570
 
 > CSLB license record for Trinity Custom Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

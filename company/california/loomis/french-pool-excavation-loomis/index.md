@@ -1,4 +1,4 @@
-# French Pool Excavation | Pool Contractor in Loomis, CA | License #1111908
+# French Pool Excavation | Loomis, CA Pool License #1111908
 
 > CSLB license record for French Pool Excavation, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# P B P S Inc | Pool Contractor in Huntington Beach, CA | License #733007
+# P B P S Inc | Huntington Beach, CA Pool License #733007
 
 > CSLB license record for P B P S Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

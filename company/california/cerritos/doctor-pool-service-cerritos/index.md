@@ -1,4 +1,4 @@
-# Doctor Pool Service | Pool Contractor in Cerritos, CA | License #951738
+# Doctor Pool Service | Cerritos, CA Pool License #951738
 
 > CSLB license record for Doctor Pool Service, Cerritos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

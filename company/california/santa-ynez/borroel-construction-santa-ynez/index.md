@@ -1,4 +1,4 @@
-# Borroel Construction | Pool Contractor in Santa Ynez, CA | License #962915
+# Borroel Construction | Santa Ynez, CA Pool License #962915
 
 > CSLB license record for Borroel Construction, Santa Ynez: status, classifications, bond and workers' comp, as of December 8, 2026.
 

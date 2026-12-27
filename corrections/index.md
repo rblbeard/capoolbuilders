@@ -1,6 +1,6 @@
 # Corrections | CA Pool Builders
 
-> How to correct a listing.
+> How to correct a pool builder listing on CA Pool Builders: listings repeat CSLB public records and are checked against CSLB when you report an error.
 
 Source: https://capoolbuilders.com/corrections/
 

@@ -1,4 +1,4 @@
-# G R C Company Pools and Spas | Pool Contractor in Thousand Oaks, CA | License #1003257
+# G R C Company Pools and Spas | Thousand Oaks, CA Pool License #1003257
 
 > CSLB license record for G R C Company Pools and Spas, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

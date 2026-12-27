@@ -1,4 +1,4 @@
-# Ojeda Gerardo | Pool Contractor in Indio, CA | License #1128501
+# Ojeda Gerardo | Indio, CA Pool License #1128501
 
 > CSLB license record for Ojeda Gerardo, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

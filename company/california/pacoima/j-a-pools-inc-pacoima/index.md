@@ -1,4 +1,4 @@
-# J & A Pools Inc | Pool Contractor in Pacoima, CA | License #1083573
+# J & A Pools Inc | Pacoima, CA Pool License #1083573
 
 > CSLB license record for J & A Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

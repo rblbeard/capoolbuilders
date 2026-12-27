@@ -1,4 +1,4 @@
-# Pro Rank Pools | Pool Contractor in Riverside, CA | License #1084265
+# Pro Rank Pools | Riverside, CA Pool License #1084265
 
 > CSLB license record for Pro Rank Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

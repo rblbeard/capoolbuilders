@@ -1,4 +1,4 @@
-# Vazquez Francisco | Pool Contractor in Brea, CA | License #732926
+# Vazquez Francisco | Brea, CA Pool License #732926
 
 > CSLB license record for Vazquez Francisco, Brea: status, classifications, bond and workers' comp, as of December 8, 2026.
 

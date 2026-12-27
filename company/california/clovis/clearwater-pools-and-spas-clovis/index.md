@@ -1,4 +1,4 @@
-# Clearwater Pools and Spas | Pool Contractor in Clovis, CA | License #374225
+# Clearwater Pools and Spas | Clovis, CA Pool License #374225
 
 > CSLB license record for Clearwater Pools and Spas, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

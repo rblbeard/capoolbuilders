@@ -1,4 +1,4 @@
-# Nature's Reflections | Pool Contractor in Brentwood, CA | License #561695
+# Nature's Reflections | Brentwood, CA Pool License #561695
 
 > CSLB license record for Nature's Reflections, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

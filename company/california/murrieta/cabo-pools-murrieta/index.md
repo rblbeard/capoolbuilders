@@ -1,4 +1,4 @@
-# Cabo Pools | Pool Contractor in Murrieta, CA | License #796813
+# Cabo Pools | Murrieta, CA Pool License #796813
 
 > CSLB license record for Cabo Pools, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

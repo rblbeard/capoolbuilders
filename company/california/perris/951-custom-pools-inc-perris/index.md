@@ -1,4 +1,4 @@
-# 951 Custom Pools Inc | Pool Contractor in Perris, CA | License #1103653
+# 951 Custom Pools Inc | Perris, CA Pool License #1103653
 
 > CSLB license record for 951 Custom Pools Inc, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

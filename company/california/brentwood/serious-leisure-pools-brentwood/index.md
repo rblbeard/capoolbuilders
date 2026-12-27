@@ -1,4 +1,4 @@
-# Serious Leisure Pools | Pool Contractor in Brentwood, CA | License #268758
+# Serious Leisure Pools | Brentwood, CA Pool License #268758
 
 > CSLB license record for Serious Leisure Pools, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

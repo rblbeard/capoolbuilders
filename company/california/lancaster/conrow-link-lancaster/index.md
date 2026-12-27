@@ -1,4 +1,4 @@
-# Conrow Link | Pool Contractor in Lancaster, CA | License #881709
+# Conrow Link | Lancaster, CA Pool License #881709
 
 > CSLB license record for Conrow Link, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

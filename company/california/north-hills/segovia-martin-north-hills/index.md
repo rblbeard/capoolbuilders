@@ -1,4 +1,4 @@
-# Segovia Martin | Pool Contractor in North Hills, CA | License #967222
+# Segovia Martin | North Hills, CA Pool License #967222
 
 > CSLB license record for Segovia Martin, North Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

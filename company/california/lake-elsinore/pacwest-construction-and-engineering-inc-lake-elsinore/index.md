@@ -1,4 +1,4 @@
-# Pacwest Construction and Engineering Inc | Pool Contractor in Lake Elsinore, CA | License #859034
+# Pacwest Construction and Engineering Inc | Lake Elsinore, CA Pool License #859034
 
 > CSLB license record for Pacwest Construction and Engineering Inc, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

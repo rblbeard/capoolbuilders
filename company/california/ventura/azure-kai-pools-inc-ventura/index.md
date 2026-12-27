@@ -1,4 +1,4 @@
-# Azure Kai Pools Inc | Pool Contractor in Ventura, CA | License #405468
+# Azure Kai Pools Inc | Ventura, CA Pool License #405468
 
 > CSLB license record for Azure Kai Pools Inc, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

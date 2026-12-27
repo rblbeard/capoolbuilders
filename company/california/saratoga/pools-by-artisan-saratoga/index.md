@@ -1,4 +1,4 @@
-# Pools By Artisan | Pool Contractor in Saratoga, CA | License #874890
+# Pools By Artisan | Saratoga, CA Pool License #874890
 
 > CSLB license record for Pools By Artisan, Saratoga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

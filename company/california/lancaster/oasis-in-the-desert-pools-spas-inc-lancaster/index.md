@@ -1,4 +1,4 @@
-# Oasis In the Desert Pools & Spas Inc | Pool Contractor in Lancaster, CA | License #1035866
+# Oasis In the Desert Pools & Spas Inc | Lancaster, CA Pool License #1035866
 
 > CSLB license record for Oasis In the Desert Pools & Spas Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

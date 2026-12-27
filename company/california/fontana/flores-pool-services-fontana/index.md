@@ -1,4 +1,4 @@
-# Flores Pool Services | Pool Contractor in Fontana, CA | License #1024454
+# Flores Pool Services | Fontana, CA Pool License #1024454
 
 > CSLB license record for Flores Pool Services, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

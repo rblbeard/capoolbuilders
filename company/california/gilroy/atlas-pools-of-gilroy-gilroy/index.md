@@ -1,4 +1,4 @@
-# Atlas Pools of Gilroy | Pool Contractor in Gilroy, CA | License #373870
+# Atlas Pools of Gilroy | Gilroy, CA Pool License #373870
 
 > CSLB license record for Atlas Pools of Gilroy, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

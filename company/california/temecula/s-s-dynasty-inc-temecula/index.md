@@ -1,4 +1,4 @@
-# S & S Dynasty Inc | Pool Contractor in Temecula, CA | License #987517
+# S & S Dynasty Inc | Temecula, CA Pool License #987517
 
 > CSLB license record for S & S Dynasty Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

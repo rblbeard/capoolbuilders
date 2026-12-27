@@ -1,4 +1,4 @@
-# Allmark Pool & Spa Construction | Pool Contractor in Whittier, CA | License #862883
+# Allmark Pool & Spa Construction | Whittier, CA Pool License #862883
 
 > CSLB license record for Allmark Pool & Spa Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

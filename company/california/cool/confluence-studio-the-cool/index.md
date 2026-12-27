@@ -1,4 +1,4 @@
-# Confluence Studio the | Pool Contractor in Cool, CA | License #1147049
+# Confluence Studio the | Cool, CA Pool License #1147049
 
 > CSLB license record for Confluence Studio the, Cool: status, classifications, bond and workers' comp, as of December 8, 2026.
 

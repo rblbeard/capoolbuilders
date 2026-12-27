@@ -1,4 +1,4 @@
-# Aquatic Service Inc | Pool Contractor in San Juan Capistrano, CA | License #808306
+# Aquatic Service Inc | San Juan Capistrano, CA Pool License #808306
 
 > CSLB license record for Aquatic Service Inc, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

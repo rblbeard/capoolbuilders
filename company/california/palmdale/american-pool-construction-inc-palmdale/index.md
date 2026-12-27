@@ -1,4 +1,4 @@
-# American Pool Construction Inc | Pool Contractor in Palmdale, CA | License #1087617
+# American Pool Construction Inc | Palmdale, CA Pool License #1087617
 
 > CSLB license record for American Pool Construction Inc, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

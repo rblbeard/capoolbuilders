@@ -1,4 +1,4 @@
-# Greenbee | Pool Contractor in Perris, CA | License #919885
+# Greenbee | Perris, CA Pool License #919885
 
 > CSLB license record for Greenbee, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Morgan Family Pools | Pool Contractor in Vista, CA | License #943162
+# Morgan Family Pools | Vista, CA Pool License #943162
 
 > CSLB license record for Morgan Family Pools, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

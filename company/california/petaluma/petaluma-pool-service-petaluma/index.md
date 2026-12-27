@@ -1,4 +1,4 @@
-# Petaluma Pool Service | Pool Contractor in Petaluma, CA | License #467176
+# Petaluma Pool Service | Petaluma, CA Pool License #467176
 
 > CSLB license record for Petaluma Pool Service, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

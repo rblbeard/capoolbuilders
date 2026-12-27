@@ -1,4 +1,4 @@
-# Spring Creek Pool & Spa Inc | Pool Contractor in Stockton, CA | License #946123
+# Spring Creek Pool & Spa Inc | Stockton, CA Pool License #946123
 
 > CSLB license record for Spring Creek Pool & Spa Inc, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

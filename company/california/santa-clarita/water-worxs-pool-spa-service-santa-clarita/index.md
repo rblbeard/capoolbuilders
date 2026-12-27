@@ -1,4 +1,4 @@
-# Water Worxs Pool & Spa Service | Pool Contractor in Santa Clarita, CA | License #869380
+# Water Worxs Pool & Spa Service | Santa Clarita, CA Pool License #869380
 
 > CSLB license record for Water Worxs Pool & Spa Service, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

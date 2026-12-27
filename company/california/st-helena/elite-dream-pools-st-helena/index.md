@@ -1,4 +1,4 @@
-# Elite Dream Pools | Pool Contractor in ST Helena, CA | License #1138570
+# Elite Dream Pools | ST Helena, CA Pool License #1138570
 
 > CSLB license record for Elite Dream Pools, ST Helena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

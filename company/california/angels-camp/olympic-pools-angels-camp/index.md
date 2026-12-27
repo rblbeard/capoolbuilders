@@ -1,4 +1,4 @@
-# Olympic Pools | Pool Contractor in Angels Camp, CA | License #1136933
+# Olympic Pools | Angels Camp, CA Pool License #1136933
 
 > CSLB license record for Olympic Pools, Angels Camp: status, classifications, bond and workers' comp, as of December 8, 2026.
 

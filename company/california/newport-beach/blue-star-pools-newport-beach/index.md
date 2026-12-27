@@ -1,4 +1,4 @@
-# Blue Star Pools | Pool Contractor in Newport Beach, CA | License #1104532
+# Blue Star Pools | Newport Beach, CA Pool License #1104532
 
 > CSLB license record for Blue Star Pools, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

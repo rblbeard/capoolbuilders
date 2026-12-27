@@ -1,4 +1,4 @@
-# Xyz Sunrise Inc | Pool Contractor in Encino, CA | License #1125539
+# Xyz Sunrise Inc | Encino, CA Pool License #1125539
 
 > CSLB license record for Xyz Sunrise Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

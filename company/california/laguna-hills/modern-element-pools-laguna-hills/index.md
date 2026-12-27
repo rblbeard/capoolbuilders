@@ -1,4 +1,4 @@
-# Modern Element Pools | Pool Contractor in Laguna Hills, CA | License #1108332
+# Modern Element Pools | Laguna Hills, CA Pool License #1108332
 
 > CSLB license record for Modern Element Pools, Laguna Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rustic Pools Inc | Pool Contractor in Orangevale, CA | License #454666
+# Rustic Pools Inc | Orangevale, CA Pool License #454666
 
 > CSLB license record for Rustic Pools Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# California Smartscape Pacific Paradise Pools & Landscape | Pool Contractor in Orange, CA | License #1100519
+# California Smartscape Pacific Paradise Pools & Landscape | Orange, CA Pool License #1100519
 
 > CSLB license record for California Smartscape Pacific Paradise Pools & Landscape, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Drip Fix | Pool Contractor in Rancho Cucamonga, CA | License #1101298
+# Pool Drip Fix | Rancho Cucamonga, CA Pool License #1101298
 
 > CSLB license record for Pool Drip Fix, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

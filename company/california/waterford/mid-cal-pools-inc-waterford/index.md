@@ -1,4 +1,4 @@
-# Mid - Cal Pools Inc | Pool Contractor in Waterford, CA | License #945559
+# Mid - Cal Pools Inc | Waterford, CA Pool License #945559
 
 > CSLB license record for Mid - Cal Pools Inc, Waterford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

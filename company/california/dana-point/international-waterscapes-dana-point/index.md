@@ -1,4 +1,4 @@
-# International Waterscapes | Pool Contractor in Dana Point, CA | License #697675
+# International Waterscapes | Dana Point, CA Pool License #697675
 
 > CSLB license record for International Waterscapes, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

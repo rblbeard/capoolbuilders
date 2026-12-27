@@ -1,4 +1,4 @@
-# Henry Gomez Pool & Spa | Pool Contractor in Valley Ford, CA | License #421212
+# Henry Gomez Pool & Spa | Valley Ford, CA Pool License #421212
 
 > CSLB license record for Henry Gomez Pool & Spa, Valley Ford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

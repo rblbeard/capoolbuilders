@@ -1,4 +1,4 @@
-# Water Expressions Inc | Pool Contractor in Thousand Oaks, CA | License #403583
+# Water Expressions Inc | Thousand Oaks, CA Pool License #403583
 
 > CSLB license record for Water Expressions Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,6 +1,6 @@
 # Pool Bid Checker: What's Missing From My Pool Bid? (Free) | CA Pool Builders
 
-> Free tool from a licensed California pool contractor: tick what your pool bid lists and see the 60 line items it should have, what is missing, and what to ask the builder before you sign.
+> Free tool from a licensed California pool contractor: tick what your pool bid lists, see which of 60 line items are missing, and what to ask the builder.
 
 Source: https://capoolbuilders.com/pool-bid-checker/
 

@@ -1,4 +1,4 @@
-# Swimming Pool Service Solutions Inc | Pool Contractor in Tarzana, CA | License #693514
+# Swimming Pool Service Solutions Inc | Tarzana, CA Pool License #693514
 
 > CSLB license record for Swimming Pool Service Solutions Inc, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

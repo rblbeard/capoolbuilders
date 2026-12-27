@@ -1,4 +1,4 @@
-# Dye Pool Company Inc | Pool Contractor in Moreno Valley, CA | License #1062672
+# Dye Pool Company Inc | Moreno Valley, CA Pool License #1062672
 
 > CSLB license record for Dye Pool Company Inc, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

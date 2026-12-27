@@ -1,4 +1,4 @@
-# MJ Pools & Spas | Pool Contractor in Shingle Springs, CA | License #1055812
+# MJ Pools & Spas | Shingle Springs, CA Pool License #1055812
 
 > CSLB license record for MJ Pools & Spas, Shingle Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

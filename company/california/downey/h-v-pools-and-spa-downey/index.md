@@ -1,4 +1,4 @@
-# H V Pools and Spa | Pool Contractor in Downey, CA | License #1124085
+# H V Pools and Spa | Downey, CA Pool License #1124085
 
 > CSLB license record for H V Pools and Spa, Downey: status, classifications, bond and workers' comp, as of December 8, 2026.
 

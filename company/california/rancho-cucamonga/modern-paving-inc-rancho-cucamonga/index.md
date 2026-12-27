@@ -1,4 +1,4 @@
-# Modern Paving Inc | Pool Contractor in Rancho Cucamonga, CA | License #621339
+# Modern Paving Inc | Rancho Cucamonga, CA Pool License #621339
 
 > CSLB license record for Modern Paving Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

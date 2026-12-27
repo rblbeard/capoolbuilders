@@ -1,4 +1,4 @@
-# Torres A O Construction Co | Pool Contractor in Indio, CA | License #550498
+# Torres A O Construction Co | Indio, CA Pool License #550498
 
 > CSLB license record for Torres A O Construction Co, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

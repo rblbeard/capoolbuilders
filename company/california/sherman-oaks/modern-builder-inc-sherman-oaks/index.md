@@ -1,4 +1,4 @@
-# Modern Builder Inc | Pool Contractor in Sherman Oaks, CA | License #1127445
+# Modern Builder Inc | Sherman Oaks, CA Pool License #1127445
 
 > CSLB license record for Modern Builder Inc, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

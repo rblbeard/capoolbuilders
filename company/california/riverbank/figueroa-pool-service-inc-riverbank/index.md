@@ -1,4 +1,4 @@
-# Figueroa Pool Service Inc | Pool Contractor in Riverbank, CA | License #1068846
+# Figueroa Pool Service Inc | Riverbank, CA Pool License #1068846
 
 > CSLB license record for Figueroa Pool Service Inc, Riverbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

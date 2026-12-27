@@ -1,4 +1,4 @@
-# Bakersfield Pool Remodeling | Pool Contractor in Bakersfield, CA | License #863351
+# Bakersfield Pool Remodeling | Bakersfield, CA Pool License #863351
 
 > CSLB license record for Bakersfield Pool Remodeling, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

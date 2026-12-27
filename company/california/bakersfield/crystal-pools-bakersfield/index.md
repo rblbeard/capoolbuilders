@@ -1,4 +1,4 @@
-# Crystal Pools | Pool Contractor in Bakersfield, CA | License #295378
+# Crystal Pools | Bakersfield, CA Pool License #295378
 
 > CSLB license record for Crystal Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

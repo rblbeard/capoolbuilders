@@ -1,4 +1,4 @@
-# Morales Jesse & Sons | Pool Contractor in Ontario, CA | License #618714
+# Morales Jesse & Sons | Ontario, CA Pool License #618714
 
 > CSLB license record for Morales Jesse & Sons, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

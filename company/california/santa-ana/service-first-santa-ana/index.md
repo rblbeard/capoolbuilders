@@ -1,4 +1,4 @@
-# Service First | Pool Contractor in Santa Ana, CA | License #556812
+# Service First | Santa Ana, CA Pool License #556812
 
 > CSLB license record for Service First, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

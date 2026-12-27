@@ -1,4 +1,4 @@
-# Gold Coast Pool Inc | Pool Contractor in Northridge, CA | License #817094
+# Gold Coast Pool Inc | Northridge, CA Pool License #817094
 
 > CSLB license record for Gold Coast Pool Inc, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

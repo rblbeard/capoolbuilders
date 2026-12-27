@@ -1,4 +1,4 @@
-# Supreme Pools La | Pool Contractor in Sherman Oaks, CA | License #1154336
+# Supreme Pools La | Sherman Oaks, CA Pool License #1154336
 
 > CSLB license record for Supreme Pools La, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

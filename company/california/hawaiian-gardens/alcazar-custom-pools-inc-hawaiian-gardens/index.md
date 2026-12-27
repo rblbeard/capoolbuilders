@@ -1,4 +1,4 @@
-# Alcazar Custom Pools Inc | Pool Contractor in Hawaiian Gardens, CA | License #995518
+# Alcazar Custom Pools Inc | Hawaiian Gardens, CA Pool License #995518
 
 > CSLB license record for Alcazar Custom Pools Inc, Hawaiian Gardens: status, classifications, bond and workers' comp, as of December 8, 2026.
 

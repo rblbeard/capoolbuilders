@@ -1,4 +1,4 @@
-# Vision Pools | Pool Contractor in Wildomar, CA | License #1109312
+# Vision Pools | Wildomar, CA Pool License #1109312
 
 > CSLB license record for Vision Pools, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

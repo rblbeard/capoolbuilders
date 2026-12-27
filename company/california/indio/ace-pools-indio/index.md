@@ -1,4 +1,4 @@
-# Ace Pools | Pool Contractor in Indio, CA | License #869106
+# Ace Pools | Indio, CA Pool License #869106
 
 > CSLB license record for Ace Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

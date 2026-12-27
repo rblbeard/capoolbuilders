@@ -1,4 +1,4 @@
-# Canyon Hills Pools Inc | Pool Contractor in Anaheim Hills, CA | License #774000
+# Canyon Hills Pools Inc | Anaheim Hills, CA Pool License #774000
 
 > CSLB license record for Canyon Hills Pools Inc, Anaheim Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

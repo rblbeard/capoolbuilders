@@ -1,4 +1,4 @@
-# Cardoza's Pool and Concrete | Pool Contractor in Yuba City, CA | License #927598
+# Cardoza's Pool and Concrete | Yuba City, CA Pool License #927598
 
 > CSLB license record for Cardoza's Pool and Concrete, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

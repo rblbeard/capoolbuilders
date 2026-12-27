@@ -1,4 +1,4 @@
-# Bakersfield Pool Supply Inc | Pool Contractor in Bakersfield, CA | License #857381
+# Bakersfield Pool Supply Inc | Bakersfield, CA Pool License #857381
 
 > CSLB license record for Bakersfield Pool Supply Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

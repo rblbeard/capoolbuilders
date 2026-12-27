@@ -1,4 +1,4 @@
-# Zuniga Cruz Jose L | Pool Contractor in Sun Valley, CA | License #1146928
+# Zuniga Cruz Jose L | Sun Valley, CA Pool License #1146928
 
 > CSLB license record for Zuniga Cruz Jose L, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

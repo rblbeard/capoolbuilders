@@ -1,4 +1,4 @@
-# Ap Custom Pools Inc | Pool Contractor in Valencia, CA | License #1102980
+# Ap Custom Pools Inc | Valencia, CA Pool License #1102980
 
 > CSLB license record for Ap Custom Pools Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

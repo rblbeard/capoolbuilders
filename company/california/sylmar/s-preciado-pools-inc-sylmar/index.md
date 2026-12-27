@@ -1,4 +1,4 @@
-# S Preciado Pools Inc | Pool Contractor in Sylmar, CA | License #519050
+# S Preciado Pools Inc | Sylmar, CA Pool License #519050
 
 > CSLB license record for S Preciado Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

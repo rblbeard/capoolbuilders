@@ -1,4 +1,4 @@
-# T C'S Pool Service | Pool Contractor in Rolling Hills Estates, CA | License #928527
+# T C'S Pool Service | Rolling Hills Estates, CA Pool License #928527
 
 > CSLB license record for T C'S Pool Service, Rolling Hills Estates: status, classifications, bond and workers' comp, as of December 8, 2026.
 

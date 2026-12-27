@@ -1,4 +1,4 @@
-# Ultimate Water Creations Inc | Pool Contractor in Bel Air, CA | License #702889
+# Ultimate Water Creations Inc | Bel Air, CA Pool License #702889
 
 > CSLB license record for Ultimate Water Creations Inc, Bel Air: status, classifications, bond and workers' comp, as of December 8, 2026.
 

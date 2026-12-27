@@ -1,4 +1,4 @@
-# Unique Pools Inc | Pool Contractor in Danville, CA | License #824929
+# Unique Pools Inc | Danville, CA Pool License #824929
 
 > CSLB license record for Unique Pools Inc, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

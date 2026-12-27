@@ -1,4 +1,4 @@
-# The Rock Man "rock Pool Builder" | Pool Contractor in Corona, CA | License #789720
+# The Rock Man "rock Pool Builder" | Corona, CA Pool License #789720
 
 > CSLB license record for The Rock Man "rock Pool Builder", Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

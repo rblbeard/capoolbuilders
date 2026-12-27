@@ -1,4 +1,4 @@
-# Pro Pool Plastering Inc | Pool Contractor in Chula Vista, CA | License #1151181
+# Pro Pool Plastering Inc | Chula Vista, CA Pool License #1151181
 
 > CSLB license record for Pro Pool Plastering Inc, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# MC Intyre Pools & Spas Inc | Pool Contractor in Indio, CA | License #614611
+# MC Intyre Pools & Spas Inc | Indio, CA Pool License #614611
 
 > CSLB license record for MC Intyre Pools & Spas Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

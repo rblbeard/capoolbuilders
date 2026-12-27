@@ -1,4 +1,4 @@
-# Duane's Pool Service Inc | Pool Contractor in Valencia, CA | License #690294
+# Duane's Pool Service Inc | Valencia, CA Pool License #690294
 
 > CSLB license record for Duane's Pool Service Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Superhero Pools Corp | Pool Contractor in Granada Hills, CA | License #1132387
+# Superhero Pools Corp | Granada Hills, CA Pool License #1132387
 
 > CSLB license record for Superhero Pools Corp, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

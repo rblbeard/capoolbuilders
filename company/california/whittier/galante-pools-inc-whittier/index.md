@@ -1,4 +1,4 @@
-# Galante Pools Inc | Pool Contractor in Whittier, CA | License #931505
+# Galante Pools Inc | Whittier, CA Pool License #931505
 
 > CSLB license record for Galante Pools Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

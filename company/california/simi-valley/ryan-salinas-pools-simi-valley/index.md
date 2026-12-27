@@ -1,4 +1,4 @@
-# Ryan Salinas Pools | Pool Contractor in Simi Valley, CA | License #1052614
+# Ryan Salinas Pools | Simi Valley, CA Pool License #1052614
 
 > CSLB license record for Ryan Salinas Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

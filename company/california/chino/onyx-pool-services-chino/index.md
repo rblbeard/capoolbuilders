@@ -1,4 +1,4 @@
-# Onyx Pool Services | Pool Contractor in Chino, CA | License #1045338
+# Onyx Pool Services | Chino, CA Pool License #1045338
 
 > CSLB license record for Onyx Pool Services, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

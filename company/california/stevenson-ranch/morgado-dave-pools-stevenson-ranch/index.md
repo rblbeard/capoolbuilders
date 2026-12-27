@@ -1,4 +1,4 @@
-# Morgado Dave Pools | Pool Contractor in Stevenson Ranch, CA | License #910437
+# Morgado Dave Pools | Stevenson Ranch, CA Pool License #910437
 
 > CSLB license record for Morgado Dave Pools, Stevenson Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

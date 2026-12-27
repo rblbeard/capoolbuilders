@@ -1,4 +1,4 @@
-# Edgewater Pool and Spa | Pool Contractor in Glendale, CA | License #830541
+# Edgewater Pool and Spa | Glendale, CA Pool License #830541
 
 > CSLB license record for Edgewater Pool and Spa, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Oasis Blu Pools | Pool Contractor in Anaheim, CA | License #1146158
+# Oasis Blu Pools | Anaheim, CA Pool License #1146158
 
 > CSLB license record for Oasis Blu Pools, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Wonderful Pools & Spas | Pool Contractor in Rialto, CA | License #902812
+# Wonderful Pools & Spas | Rialto, CA Pool License #902812
 
 > CSLB license record for Wonderful Pools & Spas, Rialto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

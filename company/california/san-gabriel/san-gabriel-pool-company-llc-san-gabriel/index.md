@@ -1,4 +1,4 @@
-# San Gabriel Pool Company LLC | Pool Contractor in San Gabriel, CA | License #1088061
+# San Gabriel Pool Company LLC | San Gabriel, CA Pool License #1088061
 
 > CSLB license record for San Gabriel Pool Company LLC, San Gabriel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

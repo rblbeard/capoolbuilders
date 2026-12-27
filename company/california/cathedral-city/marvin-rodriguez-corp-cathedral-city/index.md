@@ -1,4 +1,4 @@
-# Marvin Rodriguez Corp | Pool Contractor in Cathedral City, CA | License #1125822
+# Marvin Rodriguez Corp | Cathedral City, CA Pool License #1125822
 
 > CSLB license record for Marvin Rodriguez Corp, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

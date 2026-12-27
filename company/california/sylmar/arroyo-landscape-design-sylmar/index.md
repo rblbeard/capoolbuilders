@@ -1,4 +1,4 @@
-# Arroyo Landscape Design | Pool Contractor in Sylmar, CA | License #783826
+# Arroyo Landscape Design | Sylmar, CA Pool License #783826
 
 > CSLB license record for Arroyo Landscape Design, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

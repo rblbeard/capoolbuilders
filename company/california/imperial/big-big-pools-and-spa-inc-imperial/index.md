@@ -1,4 +1,4 @@
-# Big Big Pools and Spa Inc | Pool Contractor in Imperial, CA | License #1068032
+# Big Big Pools and Spa Inc | Imperial, CA Pool License #1068032
 
 > CSLB license record for Big Big Pools and Spa Inc, Imperial: status, classifications, bond and workers' comp, as of December 8, 2026.
 

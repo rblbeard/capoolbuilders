@@ -1,4 +1,4 @@
-# Summer Pools Inc | Pool Contractor in El Cajon, CA | License #1149580
+# Summer Pools Inc | El Cajon, CA Pool License #1149580
 
 > CSLB license record for Summer Pools Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

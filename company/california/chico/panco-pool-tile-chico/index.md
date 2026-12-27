@@ -1,4 +1,4 @@
-# Panco Pool Tile | Pool Contractor in Chico, CA | License #1102135
+# Panco Pool Tile | Chico, CA Pool License #1102135
 
 > CSLB license record for Panco Pool Tile, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

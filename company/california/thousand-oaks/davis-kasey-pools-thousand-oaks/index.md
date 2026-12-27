@@ -1,4 +1,4 @@
-# Davis Kasey Pools | Pool Contractor in Thousand Oaks, CA | License #773213
+# Davis Kasey Pools | Thousand Oaks, CA Pool License #773213
 
 > CSLB license record for Davis Kasey Pools, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

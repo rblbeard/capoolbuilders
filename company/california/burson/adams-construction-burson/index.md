@@ -1,4 +1,4 @@
-# Adams Construction | Pool Contractor in Burson, CA | License #1077880
+# Adams Construction | Burson, CA Pool License #1077880
 
 > CSLB license record for Adams Construction, Burson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

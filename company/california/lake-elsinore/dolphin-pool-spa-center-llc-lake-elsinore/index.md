@@ -1,4 +1,4 @@
-# Dolphin Pool & Spa Center LLC | Pool Contractor in Lake Elsinore, CA | License #1115941
+# Dolphin Pool & Spa Center LLC | Lake Elsinore, CA Pool License #1115941
 
 > CSLB license record for Dolphin Pool & Spa Center LLC, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

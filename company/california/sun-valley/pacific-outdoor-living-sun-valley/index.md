@@ -1,4 +1,4 @@
-# Pacific Outdoor Living | Pool Contractor in Sun Valley, CA | License #715731
+# Pacific Outdoor Living | Sun Valley, CA Pool License #715731
 
 > CSLB license record for Pacific Outdoor Living, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

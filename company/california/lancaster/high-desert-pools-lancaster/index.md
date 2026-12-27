@@ -1,4 +1,4 @@
-# High Desert Pools | Pool Contractor in Lancaster, CA | License #959649
+# High Desert Pools | Lancaster, CA Pool License #959649
 
 > CSLB license record for High Desert Pools, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

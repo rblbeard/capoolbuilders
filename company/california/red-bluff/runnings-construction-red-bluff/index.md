@@ -1,4 +1,4 @@
-# Runnings Construction | Pool Contractor in Red Bluff, CA | License #829089
+# Runnings Construction | Red Bluff, CA Pool License #829089
 
 > CSLB license record for Runnings Construction, Red Bluff: status, classifications, bond and workers' comp, as of December 8, 2026.
 

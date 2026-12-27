@@ -1,4 +1,4 @@
-# Dreamscape Design Group | Pool Contractor in Corona, CA | License #1044680
+# Dreamscape Design Group | Corona, CA Pool License #1044680
 
 > CSLB license record for Dreamscape Design Group, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

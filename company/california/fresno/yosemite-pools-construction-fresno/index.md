@@ -1,4 +1,4 @@
-# Yosemite Pools Construction | Pool Contractor in Fresno, CA | License #513239
+# Yosemite Pools Construction | Fresno, CA Pool License #513239
 
 > CSLB license record for Yosemite Pools Construction, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

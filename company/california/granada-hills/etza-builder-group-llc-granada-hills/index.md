@@ -1,4 +1,4 @@
-# Etza Builder Group LLC | Pool Contractor in Granada Hills, CA | License #1063931
+# Etza Builder Group LLC | Granada Hills, CA Pool License #1063931
 
 > CSLB license record for Etza Builder Group LLC, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

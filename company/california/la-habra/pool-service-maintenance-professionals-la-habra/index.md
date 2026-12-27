@@ -1,4 +1,4 @@
-# Pool Service & Maintenance Professionals | Pool Contractor in La Habra, CA | License #872241
+# Pool Service & Maintenance Professionals | La Habra, CA Pool License #872241
 
 > CSLB license record for Pool Service & Maintenance Professionals, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

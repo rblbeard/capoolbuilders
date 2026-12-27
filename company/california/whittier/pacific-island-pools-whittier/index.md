@@ -1,4 +1,4 @@
-# Pacific Island Pools | Pool Contractor in Whittier, CA | License #614124
+# Pacific Island Pools | Whittier, CA Pool License #614124
 
 > CSLB license record for Pacific Island Pools, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

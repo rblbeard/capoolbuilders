@@ -1,4 +1,4 @@
-# Silletti William & Associates | Pool Contractor in Granada Hills, CA | License #518820
+# Silletti William & Associates | Granada Hills, CA Pool License #518820
 
 > CSLB license record for Silletti William & Associates, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

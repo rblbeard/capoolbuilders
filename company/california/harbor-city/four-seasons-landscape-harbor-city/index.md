@@ -1,4 +1,4 @@
-# Four Seasons Landscape | Pool Contractor in Harbor City, CA | License #955939
+# Four Seasons Landscape | Harbor City, CA Pool License #955939
 
 > CSLB license record for Four Seasons Landscape, Harbor City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Briseno Jesus B | Pool Contractor in La Habra, CA | License #1003661
+# Briseno Jesus B | La Habra, CA Pool License #1003661
 
 > CSLB license record for Briseno Jesus B, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

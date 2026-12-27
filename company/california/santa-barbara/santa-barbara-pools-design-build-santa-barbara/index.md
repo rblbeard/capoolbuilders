@@ -1,4 +1,4 @@
-# Santa Barbara Pools Design Build | Pool Contractor in Santa Barbara, CA | License #1129965
+# Santa Barbara Pools Design Build | Santa Barbara, CA Pool License #1129965
 
 > CSLB license record for Santa Barbara Pools Design Build, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

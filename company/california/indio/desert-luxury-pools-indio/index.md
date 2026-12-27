@@ -1,4 +1,4 @@
-# Desert Luxury Pools | Pool Contractor in Indio, CA | License #1060185
+# Desert Luxury Pools | Indio, CA Pool License #1060185
 
 > CSLB license record for Desert Luxury Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

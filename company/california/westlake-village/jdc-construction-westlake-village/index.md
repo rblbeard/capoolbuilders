@@ -1,4 +1,4 @@
-# JDC Construction | Pool Contractor in Westlake Village, CA | License #670550
+# JDC Construction | Westlake Village, CA Pool License #670550
 
 > CSLB license record for JDC Construction, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

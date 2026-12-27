@@ -1,4 +1,4 @@
-# Kinkade Pools | Pool Contractor in Tustin, CA | License #837206
+# Kinkade Pools | Tustin, CA Pool License #837206
 
 > CSLB license record for Kinkade Pools, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Hot Spring Pools | Pool Contractor in San Diego, CA | License #1157499
+# Hot Spring Pools | San Diego, CA Pool License #1157499
 
 > CSLB license record for Hot Spring Pools, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

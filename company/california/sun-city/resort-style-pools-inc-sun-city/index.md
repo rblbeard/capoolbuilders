@@ -1,4 +1,4 @@
-# Resort Style Pools Inc | Pool Contractor in Sun City, CA | License #902146
+# Resort Style Pools Inc | Sun City, CA Pool License #902146
 
 > CSLB license record for Resort Style Pools Inc, Sun City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

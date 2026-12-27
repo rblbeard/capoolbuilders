@@ -1,4 +1,4 @@
-# Greene Andrew Enterprises Inc | Pool Contractor in Valencia, CA | License #817163
+# Greene Andrew Enterprises Inc | Valencia, CA Pool License #817163
 
 > CSLB license record for Greene Andrew Enterprises Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

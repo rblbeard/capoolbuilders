@@ -1,4 +1,4 @@
-# Premier | Pool Contractor in Irvine, CA | License #366752
+# Premier | Irvine, CA Pool License #366752
 
 > CSLB license record for Premier, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Creative Environments | Pool Contractor in Alamo, CA | License #389928
+# Creative Environments | Alamo, CA Pool License #389928
 
 > CSLB license record for Creative Environments, Alamo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

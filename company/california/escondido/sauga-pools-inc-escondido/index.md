@@ -1,4 +1,4 @@
-# Sauga Pools Inc | Pool Contractor in Escondido, CA | License #1078078
+# Sauga Pools Inc | Escondido, CA Pool License #1078078
 
 > CSLB license record for Sauga Pools Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

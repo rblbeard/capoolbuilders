@@ -1,4 +1,4 @@
-# South Bay Pools Inc | Pool Contractor in Gilroy, CA | License #1091433
+# South Bay Pools Inc | Gilroy, CA Pool License #1091433
 
 > CSLB license record for South Bay Pools Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

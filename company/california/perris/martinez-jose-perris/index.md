@@ -1,4 +1,4 @@
-# Martinez Jose | Pool Contractor in Perris, CA | License #1061371
+# Martinez Jose | Perris, CA Pool License #1061371
 
 > CSLB license record for Martinez Jose, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

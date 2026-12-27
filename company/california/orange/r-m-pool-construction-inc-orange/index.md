@@ -1,4 +1,4 @@
-# R&M Pool Construction Inc | Pool Contractor in Orange, CA | License #1002656
+# R&M Pool Construction Inc | Orange, CA Pool License #1002656
 
 > CSLB license record for R&M Pool Construction Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Impeccable Pools & Construction Inc | Pool Contractor in Sanger, CA | License #1062271
+# Impeccable Pools & Construction Inc | Sanger, CA Pool License #1062271
 
 > CSLB license record for Impeccable Pools & Construction Inc, Sanger: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Tuliplandcare Corporation | Pool Contractor in Santa Ana, CA | License #1021553
+# Tuliplandcare Corporation | Santa Ana, CA Pool License #1021553
 
 > CSLB license record for Tuliplandcare Corporation, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Royal Pools By Adams | Pool Contractor in San Jose, CA | License #278052
+# Royal Pools By Adams | San Jose, CA Pool License #278052
 
 > CSLB license record for Royal Pools By Adams, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

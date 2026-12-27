@@ -1,4 +1,4 @@
-# Stanton Pools Inc | Pool Contractor in Westlake Village, CA | License #1009474
+# Stanton Pools Inc | Westlake Village, CA Pool License #1009474
 
 > CSLB license record for Stanton Pools Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

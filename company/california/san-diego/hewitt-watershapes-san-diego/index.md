@@ -1,4 +1,4 @@
-# Hewitt Watershapes | Pool Contractor in San Diego, CA | License #932159
+# Hewitt Watershapes | San Diego, CA Pool License #932159
 
 > CSLB license record for Hewitt Watershapes, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

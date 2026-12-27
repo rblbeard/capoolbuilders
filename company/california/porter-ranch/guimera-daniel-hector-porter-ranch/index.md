@@ -1,4 +1,4 @@
-# Guimera Daniel Hector | Pool Contractor in Porter Ranch, CA | License #960445
+# Guimera Daniel Hector | Porter Ranch, CA Pool License #960445
 
 > CSLB license record for Guimera Daniel Hector, Porter Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

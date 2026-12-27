@@ -1,4 +1,4 @@
-# J M Swimming Pool Contractor | Pool Contractor in Antelope, CA | License #1013513
+# J M Swimming Pool Contractor | Antelope, CA Pool License #1013513
 
 > CSLB license record for J M Swimming Pool Contractor, Antelope: status, classifications, bond and workers' comp, as of December 8, 2026.
 

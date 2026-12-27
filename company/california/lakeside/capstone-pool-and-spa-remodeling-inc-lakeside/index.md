@@ -1,4 +1,4 @@
-# Capstone Pool and Spa Remodeling Inc | Pool Contractor in Lakeside, CA | License #956014
+# Capstone Pool and Spa Remodeling Inc | Lakeside, CA Pool License #956014
 
 > CSLB license record for Capstone Pool and Spa Remodeling Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

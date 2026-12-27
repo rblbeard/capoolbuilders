@@ -1,4 +1,4 @@
-# LR Pools & Spas | Pool Contractor in Indio, CA | License #1114462
+# LR Pools & Spas | Indio, CA Pool License #1114462
 
 > CSLB license record for LR Pools & Spas, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

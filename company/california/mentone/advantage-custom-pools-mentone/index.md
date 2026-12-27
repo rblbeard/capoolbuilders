@@ -1,4 +1,4 @@
-# Advantage Custom Pools | Pool Contractor in Mentone, CA | License #790893
+# Advantage Custom Pools | Mentone, CA Pool License #790893
 
 > CSLB license record for Advantage Custom Pools, Mentone: status, classifications, bond and workers' comp, as of December 8, 2026.
 

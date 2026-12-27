@@ -1,4 +1,4 @@
-# Silver Rock Pools | Pool Contractor in Apple Valley, CA | License #1050016
+# Silver Rock Pools | Apple Valley, CA Pool License #1050016
 
 > CSLB license record for Silver Rock Pools, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

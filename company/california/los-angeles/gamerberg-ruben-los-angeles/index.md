@@ -1,4 +1,4 @@
-# Gamerberg Ruben | Pool Contractor in Los Angeles, CA | License #868230
+# Gamerberg Ruben | Los Angeles, CA Pool License #868230
 
 > CSLB license record for Gamerberg Ruben, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

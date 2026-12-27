@@ -1,4 +1,4 @@
-# Douglas Landscape Construction Inc | Pool Contractor in San Jose, CA | License #695779
+# Douglas Landscape Construction Inc | San Jose, CA Pool License #695779
 
 > CSLB license record for Douglas Landscape Construction Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

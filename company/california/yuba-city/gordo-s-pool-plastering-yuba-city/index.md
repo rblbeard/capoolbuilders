@@ -1,4 +1,4 @@
-# Gordo's Pool Plastering | Pool Contractor in Yuba City, CA | License #1026957
+# Gordo's Pool Plastering | Yuba City, CA Pool License #1026957
 
 > CSLB license record for Gordo's Pool Plastering, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

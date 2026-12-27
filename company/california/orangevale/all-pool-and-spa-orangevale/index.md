@@ -1,4 +1,4 @@
-# All Pool and Spa | Pool Contractor in Orangevale, CA | License #808688
+# All Pool and Spa | Orangevale, CA Pool License #808688
 
 > CSLB license record for All Pool and Spa, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

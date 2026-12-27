@@ -1,4 +1,4 @@
-# Team S P L Inc | Pool Contractor in Chino, CA | License #995287
+# Team S P L Inc | Chino, CA Pool License #995287
 
 > CSLB license record for Team S P L Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

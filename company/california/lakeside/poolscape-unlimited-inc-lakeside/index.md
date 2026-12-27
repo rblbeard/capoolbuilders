@@ -1,4 +1,4 @@
-# Poolscape Unlimited Inc | Pool Contractor in Lakeside, CA | License #494837
+# Poolscape Unlimited Inc | Lakeside, CA Pool License #494837
 
 > CSLB license record for Poolscape Unlimited Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

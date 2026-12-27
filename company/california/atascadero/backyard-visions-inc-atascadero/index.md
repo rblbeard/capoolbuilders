@@ -1,4 +1,4 @@
-# Backyard Visions Inc | Pool Contractor in Atascadero, CA | License #919199
+# Backyard Visions Inc | Atascadero, CA Pool License #919199
 
 > CSLB license record for Backyard Visions Inc, Atascadero: status, classifications, bond and workers' comp, as of December 8, 2026.
 

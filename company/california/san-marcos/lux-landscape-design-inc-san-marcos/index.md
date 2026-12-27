@@ -1,4 +1,4 @@
-# Lux Landscape Design Inc | Pool Contractor in San Marcos, CA | License #982871
+# Lux Landscape Design Inc | San Marcos, CA Pool License #982871
 
 > CSLB license record for Lux Landscape Design Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Lifestyle Landscapes Inc | Pool Contractor in Upland, CA | License #758573
+# Lifestyle Landscapes Inc | Upland, CA Pool License #758573
 
 > CSLB license record for Lifestyle Landscapes Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

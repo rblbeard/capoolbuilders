@@ -1,4 +1,4 @@
-# Tropical Coast Pool Plastering Inc | Pool Contractor in Downey, CA | License #1135032
+# Tropical Coast Pool Plastering Inc | Downey, CA Pool License #1135032
 
 > CSLB license record for Tropical Coast Pool Plastering Inc, Downey: status, classifications, bond and workers' comp, as of December 8, 2026.
 

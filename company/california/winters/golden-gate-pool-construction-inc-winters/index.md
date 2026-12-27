@@ -1,4 +1,4 @@
-# Golden Gate Pool Construction Inc | Pool Contractor in Winters, CA | License #1160019
+# Golden Gate Pool Construction Inc | Winters, CA Pool License #1160019
 
 > CSLB license record for Golden Gate Pool Construction Inc, Winters: status, classifications, bond and workers' comp, as of December 8, 2026.
 

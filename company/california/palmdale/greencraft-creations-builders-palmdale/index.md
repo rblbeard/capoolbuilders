@@ -1,4 +1,4 @@
-# Greencraft Creations Builders | Pool Contractor in Palmdale, CA | License #1146221
+# Greencraft Creations Builders | Palmdale, CA Pool License #1146221
 
 > CSLB license record for Greencraft Creations Builders, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

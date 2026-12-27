@@ -1,4 +1,4 @@
-# R W & S Watershapes Specialties Inc | Pool Contractor in San Jacinto, CA | License #778703
+# R W & S Watershapes Specialties Inc | San Jacinto, CA Pool License #778703
 
 > CSLB license record for R W & S Watershapes Specialties Inc, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

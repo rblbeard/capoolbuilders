@@ -1,4 +1,4 @@
-# Cal - Real Pools Inc | Pool Contractor in Santa Barbara, CA | License #302295
+# Cal - Real Pools Inc | Santa Barbara, CA Pool License #302295
 
 > CSLB license record for Cal - Real Pools Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

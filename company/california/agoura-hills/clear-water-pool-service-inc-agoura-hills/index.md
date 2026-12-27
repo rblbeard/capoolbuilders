@@ -1,4 +1,4 @@
-# Clear Water Pool Service Inc | Pool Contractor in Agoura Hills, CA | License #1098110
+# Clear Water Pool Service Inc | Agoura Hills, CA Pool License #1098110
 
 > CSLB license record for Clear Water Pool Service Inc, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

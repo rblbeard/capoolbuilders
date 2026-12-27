@@ -1,4 +1,4 @@
-# Diaz Marin Pool Services | Pool Contractor in Richmond, CA | License #1145465
+# Diaz Marin Pool Services | Richmond, CA Pool License #1145465
 
 > CSLB license record for Diaz Marin Pool Services, Richmond: status, classifications, bond and workers' comp, as of December 8, 2026.
 

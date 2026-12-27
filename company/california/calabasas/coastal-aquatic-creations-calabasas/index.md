@@ -1,4 +1,4 @@
-# Coastal Aquatic Creations | Pool Contractor in Calabasas, CA | License #697943
+# Coastal Aquatic Creations | Calabasas, CA Pool License #697943
 
 > CSLB license record for Coastal Aquatic Creations, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

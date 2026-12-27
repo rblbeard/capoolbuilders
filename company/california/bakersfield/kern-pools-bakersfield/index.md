@@ -1,4 +1,4 @@
-# Kern Pools | Pool Contractor in Bakersfield, CA | License #990026
+# Kern Pools | Bakersfield, CA Pool License #990026
 
 > CSLB license record for Kern Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

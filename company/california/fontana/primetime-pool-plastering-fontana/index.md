@@ -1,4 +1,4 @@
-# Primetime Pool Plastering | Pool Contractor in Fontana, CA | License #1037720
+# Primetime Pool Plastering | Fontana, CA Pool License #1037720
 
 > CSLB license record for Primetime Pool Plastering, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

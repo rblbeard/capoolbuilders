@@ -1,4 +1,4 @@
-# Barker Dean R | Pool Contractor in Temecula, CA | License #1030595
+# Barker Dean R | Temecula, CA Pool License #1030595
 
 > CSLB license record for Barker Dean R, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

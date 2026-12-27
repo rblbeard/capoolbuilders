@@ -1,4 +1,4 @@
-# Pomer Construction Inc | Pool Contractor in Los Angeles, CA | License #908354
+# Pomer Construction Inc | Los Angeles, CA Pool License #908354
 
 > CSLB license record for Pomer Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aquatech Swimming Pools Inc | Pool Contractor in Redwood City, CA | License #1051260
+# Aquatech Swimming Pools Inc | Redwood City, CA Pool License #1051260
 
 > CSLB license record for Aquatech Swimming Pools Inc, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

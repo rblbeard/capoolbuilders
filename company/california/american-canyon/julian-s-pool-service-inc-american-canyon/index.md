@@ -1,4 +1,4 @@
-# Julian's Pool Service Inc | Pool Contractor in American Canyon, CA | License #1034203
+# Julian's Pool Service Inc | American Canyon, CA Pool License #1034203
 
 > CSLB license record for Julian's Pool Service Inc, American Canyon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aquatech Pools Inc | Pool Contractor in Palm Springs, CA | License #1147943
+# Aquatech Pools Inc | Palm Springs, CA Pool License #1147943
 
 > CSLB license record for Aquatech Pools Inc, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Abc Swimming Pool Products | Pool Contractor in Los Alamitos, CA | License #289078
+# Abc Swimming Pool Products | Los Alamitos, CA Pool License #289078
 
 > CSLB license record for Abc Swimming Pool Products, Los Alamitos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Hydrotech Systems LTD | Pool Contractor in Cohoes, NY | License #618880
+# Hydrotech Systems LTD | Cohoes, NY Pool License #618880
 
 > CSLB license record for Hydrotech Systems LTD, Cohoes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

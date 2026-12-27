@@ -1,4 +1,4 @@
-# Mcmillan Vision Inc | Pool Contractor in Temecula, CA | License #552092
+# Mcmillan Vision Inc | Temecula, CA Pool License #552092
 
 > CSLB license record for Mcmillan Vision Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Prestige Pool Services Inc | Pool Contractor in Mission Viejo, CA | License #767535
+# Prestige Pool Services Inc | Mission Viejo, CA Pool License #767535
 
 > CSLB license record for Prestige Pool Services Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

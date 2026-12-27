@@ -1,4 +1,4 @@
-# MPS Pools | Pool Contractor in Sherman Oaks, CA | License #947884
+# MPS Pools | Sherman Oaks, CA Pool License #947884
 
 > CSLB license record for MPS Pools, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

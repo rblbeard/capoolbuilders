@@ -1,4 +1,4 @@
-# Vertical Pools Inc | Pool Contractor in Upland, CA | License #966963
+# Vertical Pools Inc | Upland, CA Pool License #966963
 
 > CSLB license record for Vertical Pools Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

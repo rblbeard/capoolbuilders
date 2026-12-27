@@ -1,4 +1,4 @@
-# Burkhalter Tim Pool Plastering | Pool Contractor in Garden Grove, CA | License #525619
+# Burkhalter Tim Pool Plastering | Garden Grove, CA Pool License #525619
 
 > CSLB license record for Burkhalter Tim Pool Plastering, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

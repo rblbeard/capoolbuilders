@@ -1,4 +1,4 @@
-# Crystal Pools Inc | Pool Contractor in Camarillo, CA | License #1092714
+# Crystal Pools Inc | Camarillo, CA Pool License #1092714
 
 > CSLB license record for Crystal Pools Inc, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

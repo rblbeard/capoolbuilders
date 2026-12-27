@@ -1,4 +1,4 @@
-# Berger Pool Plumbing Inc | Pool Contractor in Arleta, CA | License #752692
+# Berger Pool Plumbing Inc | Arleta, CA Pool License #752692
 
 > CSLB license record for Berger Pool Plumbing Inc, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

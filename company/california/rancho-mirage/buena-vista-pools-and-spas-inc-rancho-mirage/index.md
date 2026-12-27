@@ -1,4 +1,4 @@
-# Buena Vista Pools and Spas Inc | Pool Contractor in Rancho Mirage, CA | License #934332
+# Buena Vista Pools and Spas Inc | Rancho Mirage, CA Pool License #934332
 
 > CSLB license record for Buena Vista Pools and Spas Inc, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 

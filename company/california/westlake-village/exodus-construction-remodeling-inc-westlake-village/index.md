@@ -1,4 +1,4 @@
-# Exodus Construction & Remodeling Inc | Pool Contractor in Westlake Village, CA | License #1010959
+# Exodus Construction & Remodeling Inc | Westlake Village, CA Pool License #1010959
 
 > CSLB license record for Exodus Construction & Remodeling Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aqua-tek Pool Services | Pool Contractor in Santa Ana, CA | License #937044
+# Aqua-tek Pool Services | Santa Ana, CA Pool License #937044
 
 > CSLB license record for Aqua-tek Pool Services, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

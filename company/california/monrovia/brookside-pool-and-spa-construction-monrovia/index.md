@@ -1,4 +1,4 @@
-# Brookside Pool and Spa Construction | Pool Contractor in Monrovia, CA | License #979798
+# Brookside Pool and Spa Construction | Monrovia, CA Pool License #979798
 
 > CSLB license record for Brookside Pool and Spa Construction, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ardon Eduardo | Pool Contractor in Lancaster, CA | License #1047921
+# Ardon Eduardo | Lancaster, CA Pool License #1047921
 
 > CSLB license record for Ardon Eduardo, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

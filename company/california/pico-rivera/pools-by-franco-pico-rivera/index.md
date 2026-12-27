@@ -1,4 +1,4 @@
-# Pools By Franco | Pool Contractor in Pico Rivera, CA | License #953577
+# Pools By Franco | Pico Rivera, CA Pool License #953577
 
 > CSLB license record for Pools By Franco, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

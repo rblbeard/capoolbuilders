@@ -1,4 +1,4 @@
-# Aguilar Pools | Pool Contractor in Paso Robles, CA | License #1080234
+# Aguilar Pools | Paso Robles, CA Pool License #1080234
 
 > CSLB license record for Aguilar Pools, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

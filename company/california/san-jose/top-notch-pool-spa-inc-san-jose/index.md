@@ -1,4 +1,4 @@
-# Top Notch Pool & Spa Inc | Pool Contractor in San Jose, CA | License #1131138
+# Top Notch Pool & Spa Inc | San Jose, CA Pool License #1131138
 
 > CSLB license record for Top Notch Pool & Spa Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

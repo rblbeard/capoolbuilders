@@ -1,4 +1,4 @@
-# Inland Pool Concepts | Pool Contractor in Perris, CA | License #1042208
+# Inland Pool Concepts | Perris, CA Pool License #1042208
 
 > CSLB license record for Inland Pool Concepts, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

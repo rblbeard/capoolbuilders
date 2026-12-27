@@ -1,4 +1,4 @@
-# Michael's Pool Services Inc | Pool Contractor in Simi Valley, CA | License #679356
+# Michael's Pool Services Inc | Simi Valley, CA Pool License #679356
 
 > CSLB license record for Michael's Pool Services Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

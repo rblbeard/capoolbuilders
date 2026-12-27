@@ -1,4 +1,4 @@
-# Pacific Pool Builders Inc | Pool Contractor in Mentone, CA | License #838048
+# Pacific Pool Builders Inc | Mentone, CA Pool License #838048
 
 > CSLB license record for Pacific Pool Builders Inc, Mentone: status, classifications, bond and workers' comp, as of December 8, 2026.
 

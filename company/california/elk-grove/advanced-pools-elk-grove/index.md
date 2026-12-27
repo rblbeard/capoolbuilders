@@ -1,4 +1,4 @@
-# Advanced Pools | Pool Contractor in Elk Grove, CA | License #663551
+# Advanced Pools | Elk Grove, CA Pool License #663551
 
 > CSLB license record for Advanced Pools, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

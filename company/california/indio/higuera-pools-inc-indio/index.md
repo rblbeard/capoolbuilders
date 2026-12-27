@@ -1,4 +1,4 @@
-# Higuera Pools Inc | Pool Contractor in Indio, CA | License #1040841
+# Higuera Pools Inc | Indio, CA Pool License #1040841
 
 > CSLB license record for Higuera Pools Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Horusicky Michael LLC | Pool Contractor in Rancho Palos Verdes, CA | License #1113118
+# Horusicky Michael LLC | Rancho Palos Verdes, CA Pool License #1113118
 
 > CSLB license record for Horusicky Michael LLC, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

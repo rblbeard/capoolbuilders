@@ -1,4 +1,4 @@
-# Beachfront Pools & Design Inc | Pool Contractor in Malibu, CA | License #1094993
+# Beachfront Pools & Design Inc | Malibu, CA Pool License #1094993
 
 > CSLB license record for Beachfront Pools & Design Inc, Malibu: status, classifications, bond and workers' comp, as of December 8, 2026.
 

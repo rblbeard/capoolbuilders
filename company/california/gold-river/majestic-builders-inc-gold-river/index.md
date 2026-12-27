@@ -1,4 +1,4 @@
-# Majestic Builders Inc | Pool Contractor in Gold River, CA | License #581822
+# Majestic Builders Inc | Gold River, CA Pool License #581822
 
 > CSLB license record for Majestic Builders Inc, Gold River: status, classifications, bond and workers' comp, as of December 8, 2026.
 

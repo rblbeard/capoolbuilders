@@ -1,4 +1,4 @@
-# Premier Builders | Pool Contractor in Garden Grove, CA | License #995068
+# Premier Builders | Garden Grove, CA Pool License #995068
 
 > CSLB license record for Premier Builders, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

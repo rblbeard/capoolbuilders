@@ -1,4 +1,4 @@
-# Plascencia Pools & Landscaping | Pool Contractor in Pacoima, CA | License #790546
+# Plascencia Pools & Landscaping | Pacoima, CA Pool License #790546
 
 > CSLB license record for Plascencia Pools & Landscaping, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

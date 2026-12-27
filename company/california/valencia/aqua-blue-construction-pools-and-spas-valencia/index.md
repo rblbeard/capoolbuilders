@@ -1,4 +1,4 @@
-# Aqua Blue Construction Pools and Spas | Pool Contractor in Valencia, CA | License #964740
+# Aqua Blue Construction Pools and Spas | Valencia, CA Pool License #964740
 
 > CSLB license record for Aqua Blue Construction Pools and Spas, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

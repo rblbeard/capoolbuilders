@@ -1,4 +1,4 @@
-# Pool and Spa Builders Inc | Pool Contractor in Sylmar, CA | License #939545
+# Pool and Spa Builders Inc | Sylmar, CA Pool License #939545
 
 > CSLB license record for Pool and Spa Builders Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

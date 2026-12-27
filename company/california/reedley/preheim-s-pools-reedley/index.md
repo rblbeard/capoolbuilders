@@ -1,4 +1,4 @@
-# Preheim's Pools | Pool Contractor in Reedley, CA | License #1023444
+# Preheim's Pools | Reedley, CA Pool License #1023444
 
 > CSLB license record for Preheim's Pools, Reedley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

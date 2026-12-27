@@ -1,4 +1,4 @@
-# Lujan Gloria Rose | Pool Contractor in San Diego, CA | License #1109785
+# Lujan Gloria Rose | San Diego, CA Pool License #1109785
 
 > CSLB license record for Lujan Gloria Rose, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Oasis Custom Pools | Pool Contractor in Phelan, CA | License #904273
+# Oasis Custom Pools | Phelan, CA Pool License #904273
 
 > CSLB license record for Oasis Custom Pools, Phelan: status, classifications, bond and workers' comp, as of December 8, 2026.
 

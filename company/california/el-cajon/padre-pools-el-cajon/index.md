@@ -1,4 +1,4 @@
-# Padre Pools | Pool Contractor in El Cajon, CA | License #347179
+# Padre Pools | El Cajon, CA Pool License #347179
 
 > CSLB license record for Padre Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

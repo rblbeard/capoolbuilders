@@ -1,4 +1,4 @@
-# Joe's Construction Company LLC | Pool Contractor in West Hollywood, CA | License #907687
+# Joe's Construction Company LLC | West Hollywood, CA Pool License #907687
 
 > CSLB license record for Joe's Construction Company LLC, West Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

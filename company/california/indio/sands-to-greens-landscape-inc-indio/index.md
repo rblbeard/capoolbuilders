@@ -1,4 +1,4 @@
-# Sands To Greens Landscape Inc | Pool Contractor in Indio, CA | License #891251
+# Sands To Greens Landscape Inc | Indio, CA Pool License #891251
 
 > CSLB license record for Sands To Greens Landscape Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

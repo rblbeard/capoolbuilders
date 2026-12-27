@@ -1,4 +1,4 @@
-# Dynamic Pool & Spa Construction Inc | Pool Contractor in Redondo Beach, CA | License #877737
+# Dynamic Pool & Spa Construction Inc | Redondo Beach, CA Pool License #877737
 
 > CSLB license record for Dynamic Pool & Spa Construction Inc, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

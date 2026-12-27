@@ -1,4 +1,4 @@
-# Aqua Unique Pools/cypress Builders | Pool Contractor in Stockton, CA | License #1000570
+# Aqua Unique Pools/cypress Builders | Stockton, CA Pool License #1000570
 
 > CSLB license record for Aqua Unique Pools/cypress Builders, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

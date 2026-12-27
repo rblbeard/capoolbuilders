@@ -1,4 +1,4 @@
-# Central Cal Pools | Pool Contractor in Bakersfield, CA | License #1088857
+# Central Cal Pools | Bakersfield, CA Pool License #1088857
 
 > CSLB license record for Central Cal Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

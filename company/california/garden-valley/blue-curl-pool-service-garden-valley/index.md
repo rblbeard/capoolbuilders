@@ -1,4 +1,4 @@
-# Blue Curl Pool Service | Pool Contractor in Garden Valley, CA | License #1087287
+# Blue Curl Pool Service | Garden Valley, CA Pool License #1087287
 
 > CSLB license record for Blue Curl Pool Service, Garden Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

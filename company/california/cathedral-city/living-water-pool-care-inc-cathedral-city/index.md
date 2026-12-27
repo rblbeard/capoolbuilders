@@ -1,4 +1,4 @@
-# Living Water Pool Care Inc | Pool Contractor in Cathedral City, CA | License #1090935
+# Living Water Pool Care Inc | Cathedral City, CA Pool License #1090935
 
 > CSLB license record for Living Water Pool Care Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

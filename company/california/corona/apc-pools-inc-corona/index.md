@@ -1,4 +1,4 @@
-# Apc Pools Inc | Pool Contractor in Corona, CA | License #1080849
+# Apc Pools Inc | Corona, CA Pool License #1080849
 
 > CSLB license record for Apc Pools Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blustone Pool Construction | Pool Contractor in Plymouth, CA | License #1148261
+# Blustone Pool Construction | Plymouth, CA Pool License #1148261
 
 > CSLB license record for Blustone Pool Construction, Plymouth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

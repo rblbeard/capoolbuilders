@@ -1,4 +1,4 @@
-# Artisan Outdoor and Solena Landscape Co | Pool Contractor in Costa Mesa, CA | License #623523
+# Artisan Outdoor and Solena Landscape Co | Costa Mesa, CA Pool License #623523
 
 > CSLB license record for Artisan Outdoor and Solena Landscape Co, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

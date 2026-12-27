@@ -1,4 +1,4 @@
-# Allegiant Pool Tile Cleaning and Plastering LLC | Pool Contractor in Clovis, CA | License #1134967
+# Allegiant Pool Tile Cleaning and Plastering LLC | Clovis, CA Pool License #1134967
 
 > CSLB license record for Allegiant Pool Tile Cleaning and Plastering LLC, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

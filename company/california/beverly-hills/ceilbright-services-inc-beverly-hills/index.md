@@ -1,4 +1,4 @@
-# Ceilbright Services Inc | Pool Contractor in Beverly Hills, CA | License #957706
+# Ceilbright Services Inc | Beverly Hills, CA Pool License #957706
 
 > CSLB license record for Ceilbright Services Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

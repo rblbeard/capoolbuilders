@@ -1,4 +1,4 @@
-# Amazon Pools | Pool Contractor in Tarzana, CA | License #830886
+# Amazon Pools | Tarzana, CA Pool License #830886
 
 > CSLB license record for Amazon Pools, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

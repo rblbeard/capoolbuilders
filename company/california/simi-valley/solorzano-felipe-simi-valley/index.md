@@ -1,4 +1,4 @@
-# Solorzano Felipe | Pool Contractor in Simi Valley, CA | License #1091677
+# Solorzano Felipe | Simi Valley, CA Pool License #1091677
 
 > CSLB license record for Solorzano Felipe, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Vazquez Pools and Landscape Inc | Pool Contractor in Livermore, CA | License #639617
+# Vazquez Pools and Landscape Inc | Livermore, CA Pool License #639617
 
 > CSLB license record for Vazquez Pools and Landscape Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Desert Pool Renovation Inc | Pool Contractor in Thousand Palms, CA | License #1159934
+# Desert Pool Renovation Inc | Thousand Palms, CA Pool License #1159934
 
 > CSLB license record for Desert Pool Renovation Inc, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

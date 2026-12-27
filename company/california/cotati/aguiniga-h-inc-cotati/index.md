@@ -1,4 +1,4 @@
-# Aguiniga H Inc | Pool Contractor in Cotati, CA | License #1114438
+# Aguiniga H Inc | Cotati, CA Pool License #1114438
 
 > CSLB license record for Aguiniga H Inc, Cotati: status, classifications, bond and workers' comp, as of December 8, 2026.
 

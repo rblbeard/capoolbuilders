@@ -1,4 +1,4 @@
-# Avanti Pools Inc | Pool Contractor in Westlake Village, CA | License #772516
+# Avanti Pools Inc | Westlake Village, CA Pool License #772516
 
 > CSLB license record for Avanti Pools Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

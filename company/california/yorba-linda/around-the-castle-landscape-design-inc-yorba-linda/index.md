@@ -1,4 +1,4 @@
-# Around the Castle Landscape Design Inc | Pool Contractor in Yorba Linda, CA | License #1040059
+# Around the Castle Landscape Design Inc | Yorba Linda, CA Pool License #1040059
 
 > CSLB license record for Around the Castle Landscape Design Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

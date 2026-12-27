@@ -1,4 +1,4 @@
-# Zion Pools | Pool Contractor in Claremont, CA | License #902972
+# Zion Pools | Claremont, CA Pool License #902972
 
 > CSLB license record for Zion Pools, Claremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

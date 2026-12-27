@@ -1,4 +1,4 @@
-# Redlands Pool & Spa Center | Pool Contractor in Redlands, CA | License #494950
+# Redlands Pool & Spa Center | Redlands, CA Pool License #494950
 
 > CSLB license record for Redlands Pool & Spa Center, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

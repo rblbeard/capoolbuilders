@@ -1,4 +1,4 @@
-# V I P Construction | Pool Contractor in Mission Viejo, CA | License #664861
+# V I P Construction | Mission Viejo, CA Pool License #664861
 
 > CSLB license record for V I P Construction, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Diamond Springs Pools | Pool Contractor in Diamond Bar, CA | License #1102367
+# Diamond Springs Pools | Diamond Bar, CA Pool License #1102367
 
 > CSLB license record for Diamond Springs Pools, Diamond Bar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

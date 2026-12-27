@@ -1,4 +1,4 @@
-# Yessmann David Pool and Spa | Pool Contractor in Torrance, CA | License #935516
+# Yessmann David Pool and Spa | Torrance, CA Pool License #935516
 
 > CSLB license record for Yessmann David Pool and Spa, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

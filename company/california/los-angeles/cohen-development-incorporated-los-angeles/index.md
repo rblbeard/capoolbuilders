@@ -1,4 +1,4 @@
-# Cohen Development Incorporated | Pool Contractor in Los Angeles, CA | License #856636
+# Cohen Development Incorporated | Los Angeles, CA Pool License #856636
 
 > CSLB license record for Cohen Development Incorporated, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

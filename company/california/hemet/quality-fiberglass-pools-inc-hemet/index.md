@@ -1,4 +1,4 @@
-# Quality Fiberglass Pools Inc | Pool Contractor in Hemet, CA | License #1111983
+# Quality Fiberglass Pools Inc | Hemet, CA Pool License #1111983
 
 > CSLB license record for Quality Fiberglass Pools Inc, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

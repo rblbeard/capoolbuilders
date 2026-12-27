@@ -1,4 +1,4 @@
-# Personalized Pool Care | Pool Contractor in Napa, CA | License #888791
+# Personalized Pool Care | Napa, CA Pool License #888791
 
 > CSLB license record for Personalized Pool Care, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

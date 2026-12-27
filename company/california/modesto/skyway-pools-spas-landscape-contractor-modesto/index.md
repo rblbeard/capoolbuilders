@@ -1,4 +1,4 @@
-# Skyway Pools & Spas Landscape Contractor | Pool Contractor in Modesto, CA | License #774617
+# Skyway Pools & Spas Landscape Contractor | Modesto, CA Pool License #774617
 
 > CSLB license record for Skyway Pools & Spas Landscape Contractor, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Samwon Construction | Pool Contractor in Los Angeles, CA | License #862299
+# Samwon Construction | Los Angeles, CA Pool License #862299
 
 > CSLB license record for Samwon Construction, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

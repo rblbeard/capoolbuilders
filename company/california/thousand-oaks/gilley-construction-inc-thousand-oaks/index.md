@@ -1,4 +1,4 @@
-# Gilley Construction Inc | Pool Contractor in Thousand Oaks, CA | License #977332
+# Gilley Construction Inc | Thousand Oaks, CA Pool License #977332
 
 > CSLB license record for Gilley Construction Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

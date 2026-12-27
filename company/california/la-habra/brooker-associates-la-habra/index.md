@@ -1,4 +1,4 @@
-# Brooker Associates | Pool Contractor in La Habra, CA | License #277699
+# Brooker Associates | La Habra, CA Pool License #277699
 
 > CSLB license record for Brooker Associates, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

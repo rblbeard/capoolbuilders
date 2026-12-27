@@ -1,4 +1,4 @@
-# New Image Pool Interiors Inc | Pool Contractor in Clovis, CA | License #906501
+# New Image Pool Interiors Inc | Clovis, CA Pool License #906501
 
 > CSLB license record for New Image Pool Interiors Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

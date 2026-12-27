@@ -1,4 +1,4 @@
-# Pacific West Outdoors Pool & Spa | Pool Contractor in La Quinta, CA | License #1135413
+# Pacific West Outdoors Pool & Spa | La Quinta, CA Pool License #1135413
 
 > CSLB license record for Pacific West Outdoors Pool & Spa, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

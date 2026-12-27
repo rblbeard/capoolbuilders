@@ -1,4 +1,4 @@
-# JP Pool & Spa Remodeling Inc | Pool Contractor in San Diego, CA | License #1052574
+# JP Pool & Spa Remodeling Inc | San Diego, CA Pool License #1052574
 
 > CSLB license record for JP Pool & Spa Remodeling Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

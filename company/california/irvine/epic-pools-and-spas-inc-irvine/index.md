@@ -1,4 +1,4 @@
-# Epic Pools and Spas Inc | Pool Contractor in Irvine, CA | License #1112071
+# Epic Pools and Spas Inc | Irvine, CA Pool License #1112071
 
 > CSLB license record for Epic Pools and Spas Inc, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

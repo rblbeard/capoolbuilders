@@ -1,4 +1,4 @@
-# Ultimate Xscapes Pool & Spa | Pool Contractor in Solana Beach, CA | License #886752
+# Ultimate Xscapes Pool & Spa | Solana Beach, CA Pool License #886752
 
 > CSLB license record for Ultimate Xscapes Pool & Spa, Solana Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

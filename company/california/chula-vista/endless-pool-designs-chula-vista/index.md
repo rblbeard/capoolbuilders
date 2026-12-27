@@ -1,4 +1,4 @@
-# Endless Pool Designs | Pool Contractor in Chula Vista, CA | License #1149592
+# Endless Pool Designs | Chula Vista, CA Pool License #1149592
 
 > CSLB license record for Endless Pool Designs, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

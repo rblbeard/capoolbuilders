@@ -1,4 +1,4 @@
-# Klein Construction Inc | Pool Contractor in Valley Village, CA | License #1042456
+# Klein Construction Inc | Valley Village, CA Pool License #1042456
 
 > CSLB license record for Klein Construction Inc, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

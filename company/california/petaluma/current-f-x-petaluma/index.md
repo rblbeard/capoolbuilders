@@ -1,4 +1,4 @@
-# Current F X | Pool Contractor in Petaluma, CA | License #847794
+# Current F X | Petaluma, CA Pool License #847794
 
 > CSLB license record for Current F X, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

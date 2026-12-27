@@ -1,4 +1,4 @@
-# Just Pools and Spas Service & Repair | Pool Contractor in San Dimas, CA | License #1006165
+# Just Pools and Spas Service & Repair | San Dimas, CA Pool License #1006165
 
 > CSLB license record for Just Pools and Spas Service & Repair, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

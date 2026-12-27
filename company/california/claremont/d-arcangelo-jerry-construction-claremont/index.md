@@ -1,4 +1,4 @@
-# D'arcangelo Jerry Construction | Pool Contractor in Claremont, CA | License #994292
+# D'arcangelo Jerry Construction | Claremont, CA Pool License #994292
 
 > CSLB license record for D'arcangelo Jerry Construction, Claremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Walters Eric John Contracting | Pool Contractor in Oakdale, CA | License #777964
+# Walters Eric John Contracting | Oakdale, CA Pool License #777964
 
 > CSLB license record for Walters Eric John Contracting, Oakdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# S & S Pools Inc | Pool Contractor in Sylmar, CA | License #1073138
+# S & S Pools Inc | Sylmar, CA Pool License #1073138
 
 > CSLB license record for S & S Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

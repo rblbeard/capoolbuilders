@@ -1,4 +1,4 @@
-# Babunica Pools & Spas Inc | Pool Contractor in Thermal, CA | License #960036
+# Babunica Pools & Spas Inc | Thermal, CA Pool License #960036
 
 > CSLB license record for Babunica Pools & Spas Inc, Thermal: status, classifications, bond and workers' comp, as of December 8, 2026.
 

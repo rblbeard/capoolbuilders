@@ -1,4 +1,4 @@
-# Kindel Eric Pools | Pool Contractor in Cathedral City, CA | License #1045374
+# Kindel Eric Pools | Cathedral City, CA Pool License #1045374
 
 > CSLB license record for Kindel Eric Pools, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

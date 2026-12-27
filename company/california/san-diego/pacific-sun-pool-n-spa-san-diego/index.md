@@ -1,4 +1,4 @@
-# Pacific Sun Pool 'N Spa | Pool Contractor in San Diego, CA | License #258572
+# Pacific Sun Pool 'N Spa | San Diego, CA Pool License #258572
 
 > CSLB license record for Pacific Sun Pool 'N Spa, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Catalina Pools Inc | Pool Contractor in National City, CA | License #1023407
+# Catalina Pools Inc | National City, CA Pool License #1023407
 
 > CSLB license record for Catalina Pools Inc, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

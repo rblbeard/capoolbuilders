@@ -1,4 +1,4 @@
-# Paradise Environments | Pool Contractor in Arroyo Grande, CA | License #480956
+# Paradise Environments | Arroyo Grande, CA Pool License #480956
 
 > CSLB license record for Paradise Environments, Arroyo Grande: status, classifications, bond and workers' comp, as of December 8, 2026.
 

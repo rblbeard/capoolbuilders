@@ -1,4 +1,4 @@
-# Peter's Pools Inc | Pool Contractor in Alhambra, CA | License #1131449
+# Peter's Pools Inc | Alhambra, CA Pool License #1131449
 
 > CSLB license record for Peter's Pools Inc, Alhambra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

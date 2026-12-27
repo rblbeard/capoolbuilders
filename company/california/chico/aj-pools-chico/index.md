@@ -1,4 +1,4 @@
-# Aj Pools | Pool Contractor in Chico, CA | License #950638
+# Aj Pools | Chico, CA Pool License #950638
 
 > CSLB license record for Aj Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J J Pool Inc | Pool Contractor in Pomona, CA | License #1106374
+# J J Pool Inc | Pomona, CA Pool License #1106374
 
 > CSLB license record for J J Pool Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

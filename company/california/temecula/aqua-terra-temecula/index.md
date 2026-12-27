@@ -1,4 +1,4 @@
-# Aqua Terra | Pool Contractor in Temecula, CA | License #874568
+# Aqua Terra | Temecula, CA Pool License #874568
 
 > CSLB license record for Aqua Terra, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

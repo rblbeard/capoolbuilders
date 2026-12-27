@@ -1,4 +1,4 @@
-# Rhino Pools Inc | Pool Contractor in Huntington Beach, CA | License #1141629
+# Rhino Pools Inc | Huntington Beach, CA Pool License #1141629
 
 > CSLB license record for Rhino Pools Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

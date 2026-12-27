@@ -1,4 +1,4 @@
-# Rod C Development | Pool Contractor in Buena Park, CA | License #842017
+# Rod C Development | Buena Park, CA Pool License #842017
 
 > CSLB license record for Rod C Development, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# King G W Pools | Pool Contractor in Oakdale, CA | License #781029
+# King G W Pools | Oakdale, CA Pool License #781029
 
 > CSLB license record for King G W Pools, Oakdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

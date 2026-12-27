@@ -1,4 +1,4 @@
-# R R Pools | Pool Contractor in North Hollywood, CA | License #970493
+# R R Pools | North Hollywood, CA Pool License #970493
 
 > CSLB license record for R R Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Lost West Pools | Pool Contractor in Monterey Park, CA | License #854278
+# Lost West Pools | Monterey Park, CA Pool License #854278
 
 > CSLB license record for Lost West Pools, Monterey Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Creative Yards Inc | Pool Contractor in Danville, CA | License #812376
+# Creative Yards Inc | Danville, CA Pool License #812376
 
 > CSLB license record for Creative Yards Inc, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

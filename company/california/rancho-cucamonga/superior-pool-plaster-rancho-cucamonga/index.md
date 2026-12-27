@@ -1,4 +1,4 @@
-# Superior Pool Plaster | Pool Contractor in Rancho Cucamonga, CA | License #1117283
+# Superior Pool Plaster | Rancho Cucamonga, CA Pool License #1117283
 
 > CSLB license record for Superior Pool Plaster, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

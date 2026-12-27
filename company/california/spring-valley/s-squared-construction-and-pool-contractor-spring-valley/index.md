@@ -1,4 +1,4 @@
-# S Squared Construction and Pool Contractor | Pool Contractor in Spring Valley, CA | License #890633
+# S Squared Construction and Pool Contractor | Spring Valley, CA Pool License #890633
 
 > CSLB license record for S Squared Construction and Pool Contractor, Spring Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

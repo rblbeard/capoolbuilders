@@ -1,4 +1,4 @@
-# Tlcmyyard LLC | Pool Contractor in Roseville, CA | License #1104202
+# Tlcmyyard LLC | Roseville, CA Pool License #1104202
 
 > CSLB license record for Tlcmyyard LLC, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

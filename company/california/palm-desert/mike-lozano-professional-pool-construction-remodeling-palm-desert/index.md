@@ -1,4 +1,4 @@
-# Mike Lozano Professional Pool Construction & Remodeling | Pool Contractor in Palm Desert, CA | License #840397
+# Mike Lozano Professional Pool Construction & Remodeling | Palm Desert, CA Pool License #840397
 
 > CSLB license record for Mike Lozano Professional Pool Construction & Remodeling, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

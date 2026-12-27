@@ -1,4 +1,4 @@
-# Aqua Brite Pools | Pool Contractor in Clovis, CA | License #882383
+# Aqua Brite Pools | Clovis, CA Pool License #882383
 
 > CSLB license record for Aqua Brite Pools, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Barger Construction | Pool Contractor in Pasadena, CA | License #409512
+# Barger Construction | Pasadena, CA Pool License #409512
 
 > CSLB license record for Barger Construction, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

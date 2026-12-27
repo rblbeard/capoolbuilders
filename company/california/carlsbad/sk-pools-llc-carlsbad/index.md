@@ -1,4 +1,4 @@
-# SK Pools LLC | Pool Contractor in Carlsbad, CA | License #1162272
+# SK Pools LLC | Carlsbad, CA Pool License #1162272
 
 > CSLB license record for SK Pools LLC, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

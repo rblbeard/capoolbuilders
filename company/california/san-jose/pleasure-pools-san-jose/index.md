@@ -1,4 +1,4 @@
-# Pleasure Pools | Pool Contractor in San Jose, CA | License #725969
+# Pleasure Pools | San Jose, CA Pool License #725969
 
 > CSLB license record for Pleasure Pools, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

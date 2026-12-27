@@ -1,4 +1,4 @@
-# Custom Pools By J&J Inc | Pool Contractor in Pacoima, CA | License #1096772
+# Custom Pools By J&J Inc | Pacoima, CA Pool License #1096772
 
 > CSLB license record for Custom Pools By J&J Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

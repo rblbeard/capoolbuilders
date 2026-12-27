@@ -1,4 +1,4 @@
-# Ihp Enterprises Inc | Pool Contractor in Mission Viejo, CA | License #1032378
+# Ihp Enterprises Inc | Mission Viejo, CA Pool License #1032378
 
 > CSLB license record for Ihp Enterprises Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

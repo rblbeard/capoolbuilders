@@ -1,4 +1,4 @@
-# Mata's Masonry | Pool Contractor in Santa Ana, CA | License #861880
+# Mata's Masonry | Santa Ana, CA Pool License #861880
 
 > CSLB license record for Mata's Masonry, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# G J M Pools | Pool Contractor in Bermuda Dunes, CA | License #1045787
+# G J M Pools | Bermuda Dunes, CA Pool License #1045787
 
 > CSLB license record for G J M Pools, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

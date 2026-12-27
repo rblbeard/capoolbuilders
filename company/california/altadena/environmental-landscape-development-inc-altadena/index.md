@@ -1,4 +1,4 @@
-# Environmental Landscape Development Inc | Pool Contractor in Altadena, CA | License #902300
+# Environmental Landscape Development Inc | Altadena, CA Pool License #902300
 
 > CSLB license record for Environmental Landscape Development Inc, Altadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

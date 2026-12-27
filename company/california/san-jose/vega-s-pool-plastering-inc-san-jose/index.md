@@ -1,4 +1,4 @@
-# Vega's Pool Plastering Inc | Pool Contractor in San Jose, CA | License #1158466
+# Vega's Pool Plastering Inc | San Jose, CA Pool License #1158466
 
 > CSLB license record for Vega's Pool Plastering Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

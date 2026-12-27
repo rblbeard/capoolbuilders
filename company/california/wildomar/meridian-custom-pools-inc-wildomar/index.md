@@ -1,4 +1,4 @@
-# Meridian Custom Pools Inc | Pool Contractor in Wildomar, CA | License #775011
+# Meridian Custom Pools Inc | Wildomar, CA Pool License #775011
 
 > CSLB license record for Meridian Custom Pools Inc, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

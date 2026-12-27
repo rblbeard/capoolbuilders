@@ -1,4 +1,4 @@
-# La Quinta | Pool Contractor in Perris, CA | License #756033
+# La Quinta | Perris, CA Pool License #756033
 
 > CSLB license record for La Quinta, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

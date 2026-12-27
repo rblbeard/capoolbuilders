@@ -1,4 +1,4 @@
-# Alpha Pools Inc | Pool Contractor in Hemet, CA | License #1039968
+# Alpha Pools Inc | Hemet, CA Pool License #1039968
 
 > CSLB license record for Alpha Pools Inc, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

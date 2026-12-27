@@ -1,4 +1,4 @@
-# Pool Systems Plus | Pool Contractor in La Verne, CA | License #836351
+# Pool Systems Plus | La Verne, CA Pool License #836351
 
 > CSLB license record for Pool Systems Plus, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

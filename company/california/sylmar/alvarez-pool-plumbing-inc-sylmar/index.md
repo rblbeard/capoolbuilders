@@ -1,4 +1,4 @@
-# Alvarez Pool Plumbing Inc | Pool Contractor in Sylmar, CA | License #602360
+# Alvarez Pool Plumbing Inc | Sylmar, CA Pool License #602360
 
 > CSLB license record for Alvarez Pool Plumbing Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

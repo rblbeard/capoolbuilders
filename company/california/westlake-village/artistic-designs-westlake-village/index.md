@@ -1,4 +1,4 @@
-# Artistic Designs | Pool Contractor in Westlake Village, CA | License #615263
+# Artistic Designs | Westlake Village, CA Pool License #615263
 
 > CSLB license record for Artistic Designs, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

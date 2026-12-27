@@ -1,4 +1,4 @@
-# Alrick's Pool & Spa Care Inc | Pool Contractor in Newhall, CA | License #1086093
+# Alrick's Pool & Spa Care Inc | Newhall, CA Pool License #1086093
 
 > CSLB license record for Alrick's Pool & Spa Care Inc, Newhall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

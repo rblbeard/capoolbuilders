@@ -1,4 +1,4 @@
-# Filca Pools Inc | Pool Contractor in San Jose, CA | License #1148120
+# Filca Pools Inc | San Jose, CA Pool License #1148120
 
 > CSLB license record for Filca Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

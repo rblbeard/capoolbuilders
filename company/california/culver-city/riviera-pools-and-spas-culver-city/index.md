@@ -1,4 +1,4 @@
-# Riviera Pools and Spas | Pool Contractor in Culver City, CA | License #845535
+# Riviera Pools and Spas | Culver City, CA Pool License #845535
 
 > CSLB license record for Riviera Pools and Spas, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

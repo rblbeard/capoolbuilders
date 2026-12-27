@@ -1,4 +1,4 @@
-# Swim-rite Pools | Pool Contractor in Torrance, CA | License #777296
+# Swim-rite Pools | Torrance, CA Pool License #777296
 
 > CSLB license record for Swim-rite Pools, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rizo's Pool Inc | Pool Contractor in Tracy, CA | License #1151388
+# Rizo's Pool Inc | Tracy, CA Pool License #1151388
 
 > CSLB license record for Rizo's Pool Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

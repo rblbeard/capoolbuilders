@@ -1,4 +1,4 @@
-# Preciado Steve Pools | Pool Contractor in Moorpark, CA | License #743078
+# Preciado Steve Pools | Moorpark, CA Pool License #743078
 
 > CSLB license record for Preciado Steve Pools, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

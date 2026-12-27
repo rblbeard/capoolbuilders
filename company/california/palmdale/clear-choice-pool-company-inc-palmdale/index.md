@@ -1,4 +1,4 @@
-# Clear Choice Pool Company Inc | Pool Contractor in Palmdale, CA | License #1086270
+# Clear Choice Pool Company Inc | Palmdale, CA Pool License #1086270
 
 > CSLB license record for Clear Choice Pool Company Inc, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

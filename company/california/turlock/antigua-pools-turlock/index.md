@@ -1,4 +1,4 @@
-# Antigua Pools | Pool Contractor in Turlock, CA | License #766824
+# Antigua Pools | Turlock, CA Pool License #766824
 
 > CSLB license record for Antigua Pools, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Palms Pools | Pool Contractor in Lakewood, CA | License #1079150
+# Palms Pools | Lakewood, CA Pool License #1079150
 
 > CSLB license record for Palms Pools, Lakewood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

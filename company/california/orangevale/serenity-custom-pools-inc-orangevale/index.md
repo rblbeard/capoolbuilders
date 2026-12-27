@@ -1,4 +1,4 @@
-# Serenity Custom Pools Inc | Pool Contractor in Orangevale, CA | License #1102566
+# Serenity Custom Pools Inc | Orangevale, CA Pool License #1102566
 
 > CSLB license record for Serenity Custom Pools Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

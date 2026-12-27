@@ -1,4 +1,4 @@
-# All Family Construction Inc | Pool Contractor in Wildomar, CA | License #899938
+# All Family Construction Inc | Wildomar, CA Pool License #899938
 
 > CSLB license record for All Family Construction Inc, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

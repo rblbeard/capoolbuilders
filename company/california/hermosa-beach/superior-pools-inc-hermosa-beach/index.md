@@ -1,4 +1,4 @@
-# Superior Pools Inc | Pool Contractor in Hermosa Beach, CA | License #315709
+# Superior Pools Inc | Hermosa Beach, CA Pool License #315709
 
 > CSLB license record for Superior Pools Inc, Hermosa Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

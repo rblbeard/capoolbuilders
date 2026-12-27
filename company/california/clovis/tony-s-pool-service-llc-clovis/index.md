@@ -1,4 +1,4 @@
-# Tony's Pool Service LLC | Pool Contractor in Clovis, CA | License #1122592
+# Tony's Pool Service LLC | Clovis, CA Pool License #1122592
 
 > CSLB license record for Tony's Pool Service LLC, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

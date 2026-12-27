@@ -1,4 +1,4 @@
-# Modern Pool Scapes Corp | Pool Contractor in Sylmar, CA | License #1159320
+# Modern Pool Scapes Corp | Sylmar, CA Pool License #1159320
 
 > CSLB license record for Modern Pool Scapes Corp, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

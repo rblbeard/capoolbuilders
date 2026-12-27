@@ -1,4 +1,4 @@
-# Reinert Pools | Pool Contractor in Oroville, CA | License #1092816
+# Reinert Pools | Oroville, CA Pool License #1092816
 
 > CSLB license record for Reinert Pools, Oroville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

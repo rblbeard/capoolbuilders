@@ -1,4 +1,4 @@
-# Aquatic Pools South Bay | Pool Contractor in Morgan Hill, CA | License #1050937
+# Aquatic Pools South Bay | Morgan Hill, CA Pool License #1050937
 
 > CSLB license record for Aquatic Pools South Bay, Morgan Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

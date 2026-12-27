@@ -1,4 +1,4 @@
-# CDL Landscape Inc | Pool Contractor in Riverside, CA | License #698227
+# CDL Landscape Inc | Riverside, CA Pool License #698227
 
 > CSLB license record for CDL Landscape Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

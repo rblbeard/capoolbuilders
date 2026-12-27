@@ -1,4 +1,4 @@
-# Sublimis Pool Visions | Pool Contractor in Moreno Valley, CA | License #1153848
+# Sublimis Pool Visions | Moreno Valley, CA Pool License #1153848
 
 > CSLB license record for Sublimis Pool Visions, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

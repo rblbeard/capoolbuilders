@@ -1,4 +1,4 @@
-# California Pools | Pool Contractor in Ventura, CA | License #1097674
+# California Pools | Ventura, CA Pool License #1097674
 
 > CSLB license record for California Pools, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

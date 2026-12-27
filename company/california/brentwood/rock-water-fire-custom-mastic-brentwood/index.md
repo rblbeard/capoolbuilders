@@ -1,4 +1,4 @@
-# Rock Water Fire/custom Mastic | Pool Contractor in Brentwood, CA | License #847720
+# Rock Water Fire/custom Mastic | Brentwood, CA Pool License #847720
 
 > CSLB license record for Rock Water Fire/custom Mastic, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

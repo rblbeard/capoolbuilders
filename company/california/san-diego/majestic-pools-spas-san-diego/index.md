@@ -1,4 +1,4 @@
-# Majestic Pools & Spas | Pool Contractor in San Diego, CA | License #973388
+# Majestic Pools & Spas | San Diego, CA Pool License #973388
 
 > CSLB license record for Majestic Pools & Spas, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

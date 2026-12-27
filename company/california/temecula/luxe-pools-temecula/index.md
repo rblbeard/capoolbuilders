@@ -1,4 +1,4 @@
-# Luxe Pools | Pool Contractor in Temecula, CA | License #1039273
+# Luxe Pools | Temecula, CA Pool License #1039273
 
 > CSLB license record for Luxe Pools, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

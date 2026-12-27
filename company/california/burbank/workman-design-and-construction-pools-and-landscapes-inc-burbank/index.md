@@ -1,4 +1,4 @@
-# Workman Design and Construction Pools and Landscapes Inc | Pool Contractor in Burbank, CA | License #771403
+# Workman Design and Construction Pools and Landscapes Inc | Burbank, CA Pool License #771403
 
 > CSLB license record for Workman Design and Construction Pools and Landscapes Inc, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

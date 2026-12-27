@@ -1,4 +1,4 @@
-# Palazzo Pools | Pool Contractor in Corona, CA | License #990170
+# Palazzo Pools | Corona, CA Pool License #990170
 
 > CSLB license record for Palazzo Pools, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

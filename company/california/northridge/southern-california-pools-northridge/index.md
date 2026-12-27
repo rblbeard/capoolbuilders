@@ -1,4 +1,4 @@
-# Southern California Pools | Pool Contractor in Northridge, CA | License #618217
+# Southern California Pools | Northridge, CA Pool License #618217
 
 > CSLB license record for Southern California Pools, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

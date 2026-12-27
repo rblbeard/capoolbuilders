@@ -1,4 +1,4 @@
-# Pool & Spa New Generation Inc | Pool Contractor in Sylmar, CA | License #1128855
+# Pool & Spa New Generation Inc | Sylmar, CA Pool License #1128855
 
 > CSLB license record for Pool & Spa New Generation Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

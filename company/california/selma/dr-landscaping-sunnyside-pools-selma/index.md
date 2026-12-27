@@ -1,4 +1,4 @@
-# DR Landscaping & Sunnyside Pools | Pool Contractor in Selma, CA | License #771161
+# DR Landscaping & Sunnyside Pools | Selma, CA Pool License #771161
 
 > CSLB license record for DR Landscaping & Sunnyside Pools, Selma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

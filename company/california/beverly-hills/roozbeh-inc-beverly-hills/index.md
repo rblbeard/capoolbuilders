@@ -1,4 +1,4 @@
-# Roozbeh Inc | Pool Contractor in Beverly Hills, CA | License #1041899
+# Roozbeh Inc | Beverly Hills, CA Pool License #1041899
 
 > CSLB license record for Roozbeh Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

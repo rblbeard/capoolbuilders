@@ -1,4 +1,4 @@
-# Xyz Pools Inc | Pool Contractor in Jurupa Valley, CA | License #1141204
+# Xyz Pools Inc | Jurupa Valley, CA Pool License #1141204
 
 > CSLB license record for Xyz Pools Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

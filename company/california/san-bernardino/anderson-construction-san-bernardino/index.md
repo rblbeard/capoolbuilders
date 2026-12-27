@@ -1,4 +1,4 @@
-# Anderson Construction | Pool Contractor in San Bernardino, CA | License #672660
+# Anderson Construction | San Bernardino, CA Pool License #672660
 
 > CSLB license record for Anderson Construction, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

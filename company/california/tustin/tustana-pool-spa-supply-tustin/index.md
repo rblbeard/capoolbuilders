@@ -1,4 +1,4 @@
-# Tustana Pool & Spa Supply | Pool Contractor in Tustin, CA | License #543395
+# Tustana Pool & Spa Supply | Tustin, CA Pool License #543395
 
 > CSLB license record for Tustana Pool & Spa Supply, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

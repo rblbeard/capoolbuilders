@@ -1,4 +1,4 @@
-# Executive Pools Inc | Pool Contractor in Manhattan Beach, CA | License #1047519
+# Executive Pools Inc | Manhattan Beach, CA Pool License #1047519
 
 > CSLB license record for Executive Pools Inc, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

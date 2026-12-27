@@ -1,4 +1,4 @@
-# Mission Valley Pools & Spas of Orange County | Pool Contractor in Lake Elsinore, CA | License #971047
+# Mission Valley Pools & Spas of Orange County | Lake Elsinore, CA Pool License #971047
 
 > CSLB license record for Mission Valley Pools & Spas of Orange County, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

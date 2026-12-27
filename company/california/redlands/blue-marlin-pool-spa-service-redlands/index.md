@@ -1,4 +1,4 @@
-# Blue Marlin Pool & Spa Service | Pool Contractor in Redlands, CA | License #704746
+# Blue Marlin Pool & Spa Service | Redlands, CA Pool License #704746
 
 > CSLB license record for Blue Marlin Pool & Spa Service, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

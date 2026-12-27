@@ -1,4 +1,4 @@
-# Elite Pool Builders | Pool Contractor in Newbury Park, CA | License #639939
+# Elite Pool Builders | Newbury Park, CA Pool License #639939
 
 > CSLB license record for Elite Pool Builders, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

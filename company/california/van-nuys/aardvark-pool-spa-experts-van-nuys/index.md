@@ -1,4 +1,4 @@
-# Aardvark Pool & Spa Experts | Pool Contractor in Van Nuys, CA | License #384376
+# Aardvark Pool & Spa Experts | Van Nuys, CA Pool License #384376
 
 > CSLB license record for Aardvark Pool & Spa Experts, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

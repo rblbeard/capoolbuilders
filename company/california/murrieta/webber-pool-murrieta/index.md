@@ -1,4 +1,4 @@
-# Webber Pool | Pool Contractor in Murrieta, CA | License #1148524
+# Webber Pool | Murrieta, CA Pool License #1148524
 
 > CSLB license record for Webber Pool, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

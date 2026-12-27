@@ -1,4 +1,4 @@
-# Legendary Pools Inc | Pool Contractor in San Martin, CA | License #1098880
+# Legendary Pools Inc | San Martin, CA Pool License #1098880
 
 > CSLB license record for Legendary Pools Inc, San Martin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

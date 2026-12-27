@@ -1,4 +1,4 @@
-# Art's Pools & Spas | Pool Contractor in Fresno, CA | License #950877
+# Art's Pools & Spas | Fresno, CA Pool License #950877
 
 > CSLB license record for Art's Pools & Spas, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# S C Pool Plastering | Pool Contractor in Pacoima, CA | License #1056854
+# S C Pool Plastering | Pacoima, CA Pool License #1056854
 
 > CSLB license record for S C Pool Plastering, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# MB Pool Plaster Empire Inc | Pool Contractor in Chino, CA | License #1121820
+# MB Pool Plaster Empire Inc | Chino, CA Pool License #1121820
 
 > CSLB license record for MB Pool Plaster Empire Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

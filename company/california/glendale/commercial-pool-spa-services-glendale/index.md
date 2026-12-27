@@ -1,4 +1,4 @@
-# Commercial Pool & Spa Services | Pool Contractor in Glendale, CA | License #1039690
+# Commercial Pool & Spa Services | Glendale, CA Pool License #1039690
 
 > CSLB license record for Commercial Pool & Spa Services, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

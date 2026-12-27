@@ -1,4 +1,4 @@
-# Blue Ocean Pool Construction | Pool Contractor in Santa Clarita, CA | License #1081285
+# Blue Ocean Pool Construction | Santa Clarita, CA Pool License #1081285
 
 > CSLB license record for Blue Ocean Pool Construction, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

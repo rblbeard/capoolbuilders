@@ -1,4 +1,4 @@
-# Kirk's Pool Company | Pool Contractor in Redlands, CA | License #754429
+# Kirk's Pool Company | Redlands, CA Pool License #754429
 
 > CSLB license record for Kirk's Pool Company, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

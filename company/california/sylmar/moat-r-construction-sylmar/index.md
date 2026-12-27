@@ -1,4 +1,4 @@
-# Moat R Construction | Pool Contractor in Sylmar, CA | License #790780
+# Moat R Construction | Sylmar, CA Pool License #790780
 
 > CSLB license record for Moat R Construction, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

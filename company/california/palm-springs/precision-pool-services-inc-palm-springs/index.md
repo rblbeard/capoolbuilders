@@ -1,4 +1,4 @@
-# Precision Pool Services Inc | Pool Contractor in Palm Springs, CA | License #869069
+# Precision Pool Services Inc | Palm Springs, CA Pool License #869069
 
 > CSLB license record for Precision Pool Services Inc, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

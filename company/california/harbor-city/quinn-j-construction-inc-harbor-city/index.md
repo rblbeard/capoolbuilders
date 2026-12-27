@@ -1,4 +1,4 @@
-# Quinn J Construction Inc | Pool Contractor in Harbor City, CA | License #775677
+# Quinn J Construction Inc | Harbor City, CA Pool License #775677
 
 > CSLB license record for Quinn J Construction Inc, Harbor City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Deluxe Pool Designs | Pool Contractor in Temecula, CA | License #1116893
+# Deluxe Pool Designs | Temecula, CA Pool License #1116893
 
 > CSLB license record for Deluxe Pool Designs, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

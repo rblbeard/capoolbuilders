@@ -1,4 +1,4 @@
-# Ballinger Developments | Pool Contractor in Yucca Valley, CA | License #832890
+# Ballinger Developments | Yucca Valley, CA Pool License #832890
 
 > CSLB license record for Ballinger Developments, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

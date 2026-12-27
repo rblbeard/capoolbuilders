@@ -1,4 +1,4 @@
-# Purrfect Pools & Construction Inc | Pool Contractor in Bermuda Dunes, CA | License #483498
+# Purrfect Pools & Construction Inc | Bermuda Dunes, CA Pool License #483498
 
 > CSLB license record for Purrfect Pools & Construction Inc, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

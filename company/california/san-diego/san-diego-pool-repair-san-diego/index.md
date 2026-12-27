@@ -1,4 +1,4 @@
-# San Diego Pool Repair | Pool Contractor in San Diego, CA | License #1153745
+# San Diego Pool Repair | San Diego, CA Pool License #1153745
 
 > CSLB license record for San Diego Pool Repair, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

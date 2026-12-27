@@ -1,4 +1,4 @@
-# Bravo Building Co Inc | Pool Contractor in Clayton, CA | License #716268
+# Bravo Building Co Inc | Clayton, CA Pool License #716268
 
 > CSLB license record for Bravo Building Co Inc, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

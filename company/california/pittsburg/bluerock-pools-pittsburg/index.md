@@ -1,4 +1,4 @@
-# Bluerock Pools | Pool Contractor in Pittsburg, CA | License #1013752
+# Bluerock Pools | Pittsburg, CA Pool License #1013752
 
 > CSLB license record for Bluerock Pools, Pittsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

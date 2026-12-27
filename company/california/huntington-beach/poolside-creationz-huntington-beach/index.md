@@ -1,4 +1,4 @@
-# Poolside Creationz | Pool Contractor in Huntington Beach, CA | License #1054757
+# Poolside Creationz | Huntington Beach, CA Pool License #1054757
 
 > CSLB license record for Poolside Creationz, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

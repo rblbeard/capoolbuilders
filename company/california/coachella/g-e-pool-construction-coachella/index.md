@@ -1,4 +1,4 @@
-# G&E Pool Construction | Pool Contractor in Coachella, CA | License #1083009
+# G&E Pool Construction | Coachella, CA Pool License #1083009
 
 > CSLB license record for G&E Pool Construction, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

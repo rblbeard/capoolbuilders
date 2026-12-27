@@ -1,4 +1,4 @@
-# Santiago Alejandro G | Pool Contractor in Orange, CA | License #1015842
+# Santiago Alejandro G | Orange, CA Pool License #1015842
 
 > CSLB license record for Santiago Alejandro G, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

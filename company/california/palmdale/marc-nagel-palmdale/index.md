@@ -1,4 +1,4 @@
-# Marc Nagel | Pool Contractor in Palmdale, CA | License #1153136
+# Marc Nagel | Palmdale, CA Pool License #1153136
 
 > CSLB license record for Marc Nagel, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

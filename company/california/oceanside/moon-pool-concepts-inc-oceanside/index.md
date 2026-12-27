@@ -1,4 +1,4 @@
-# Moon Pool Concepts Inc | Pool Contractor in Oceanside, CA | License #1144289
+# Moon Pool Concepts Inc | Oceanside, CA Pool License #1144289
 
 > CSLB license record for Moon Pool Concepts Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

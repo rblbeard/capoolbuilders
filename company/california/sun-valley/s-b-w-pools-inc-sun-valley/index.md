@@ -1,4 +1,4 @@
-# S B W Pools Inc | Pool Contractor in Sun Valley, CA | License #960525
+# S B W Pools Inc | Sun Valley, CA Pool License #960525
 
 > CSLB license record for S B W Pools Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Dream Pool Design | Pool Contractor in Valley Village, CA | License #1149510
+# Dream Pool Design | Valley Village, CA Pool License #1149510
 
 > CSLB license record for Dream Pool Design, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

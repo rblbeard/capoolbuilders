@@ -1,4 +1,4 @@
-# 805 Custom Pools and Spas | Pool Contractor in Ventura, CA | License #1128900
+# 805 Custom Pools and Spas | Ventura, CA Pool License #1128900
 
 > CSLB license record for 805 Custom Pools and Spas, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

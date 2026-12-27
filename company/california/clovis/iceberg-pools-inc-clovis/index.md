@@ -1,4 +1,4 @@
-# Iceberg Pools Inc | Pool Contractor in Clovis, CA | License #1076372
+# Iceberg Pools Inc | Clovis, CA Pool License #1076372
 
 > CSLB license record for Iceberg Pools Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

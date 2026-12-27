@@ -1,4 +1,4 @@
-# Elephant Pools LLC | Pool Contractor in Riverside, CA | License #1118645
+# Elephant Pools LLC | Riverside, CA Pool License #1118645
 
 > CSLB license record for Elephant Pools LLC, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

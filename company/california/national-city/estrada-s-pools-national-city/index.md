@@ -1,4 +1,4 @@
-# Estrada's Pools | Pool Contractor in National City, CA | License #1026427
+# Estrada's Pools | National City, CA Pool License #1026427
 
 > CSLB license record for Estrada's Pools, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

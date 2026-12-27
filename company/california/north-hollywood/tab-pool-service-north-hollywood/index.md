@@ -1,4 +1,4 @@
-# Tab Pool Service | Pool Contractor in North Hollywood, CA | License #979678
+# Tab Pool Service | North Hollywood, CA Pool License #979678
 
 > CSLB license record for Tab Pool Service, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

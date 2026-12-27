@@ -1,4 +1,4 @@
-# G S C Water Designs | Pool Contractor in Canyon Lake, CA | License #797554
+# G S C Water Designs | Canyon Lake, CA Pool License #797554
 
 > CSLB license record for G S C Water Designs, Canyon Lake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

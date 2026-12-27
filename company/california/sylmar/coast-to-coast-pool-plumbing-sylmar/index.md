@@ -1,4 +1,4 @@
-# Coast To Coast Pool Plumbing | Pool Contractor in Sylmar, CA | License #857166
+# Coast To Coast Pool Plumbing | Sylmar, CA Pool License #857166
 
 > CSLB license record for Coast To Coast Pool Plumbing, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

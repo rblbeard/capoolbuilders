@@ -1,4 +1,4 @@
-# GWP Services | Pool Contractor in Van Nuys, CA | License #974163
+# GWP Services | Van Nuys, CA Pool License #974163
 
 > CSLB license record for GWP Services, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

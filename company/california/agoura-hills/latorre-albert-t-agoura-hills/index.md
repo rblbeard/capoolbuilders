@@ -1,4 +1,4 @@
-# Latorre Albert T | Pool Contractor in Agoura Hills, CA | License #283078
+# Latorre Albert T | Agoura Hills, CA Pool License #283078
 
 > CSLB license record for Latorre Albert T, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

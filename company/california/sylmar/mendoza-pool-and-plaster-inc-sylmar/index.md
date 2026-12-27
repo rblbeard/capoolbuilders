@@ -1,4 +1,4 @@
-# Mendoza Pool and Plaster Inc | Pool Contractor in Sylmar, CA | License #856957
+# Mendoza Pool and Plaster Inc | Sylmar, CA Pool License #856957
 
 > CSLB license record for Mendoza Pool and Plaster Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

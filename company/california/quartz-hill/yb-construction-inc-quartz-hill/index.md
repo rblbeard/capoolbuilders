@@ -1,4 +1,4 @@
-# Yb Construction Inc | Pool Contractor in Quartz Hill, CA | License #1115964
+# Yb Construction Inc | Quartz Hill, CA Pool License #1115964
 
 > CSLB license record for Yb Construction Inc, Quartz Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

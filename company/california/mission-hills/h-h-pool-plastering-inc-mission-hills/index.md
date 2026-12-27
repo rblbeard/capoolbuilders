@@ -1,4 +1,4 @@
-# H & H Pool Plastering Inc | Pool Contractor in Mission Hills, CA | License #1081424
+# H & H Pool Plastering Inc | Mission Hills, CA Pool License #1081424
 
 > CSLB license record for H & H Pool Plastering Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

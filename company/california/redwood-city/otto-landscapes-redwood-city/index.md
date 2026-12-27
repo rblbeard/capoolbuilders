@@ -1,4 +1,4 @@
-# Otto Landscapes | Pool Contractor in Redwood City, CA | License #869849
+# Otto Landscapes | Redwood City, CA Pool License #869849
 
 > CSLB license record for Otto Landscapes, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

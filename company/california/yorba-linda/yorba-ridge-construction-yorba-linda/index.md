@@ -1,4 +1,4 @@
-# Yorba Ridge Construction | Pool Contractor in Yorba Linda, CA | License #642515
+# Yorba Ridge Construction | Yorba Linda, CA Pool License #642515
 
 > CSLB license record for Yorba Ridge Construction, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

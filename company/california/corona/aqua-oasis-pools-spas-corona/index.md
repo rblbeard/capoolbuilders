@@ -1,4 +1,4 @@
-# Aqua Oasis Pools & Spas | Pool Contractor in Corona, CA | License #1134421
+# Aqua Oasis Pools & Spas | Corona, CA Pool License #1134421
 
 > CSLB license record for Aqua Oasis Pools & Spas, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

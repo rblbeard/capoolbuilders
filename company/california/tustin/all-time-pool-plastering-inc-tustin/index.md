@@ -1,4 +1,4 @@
-# All Time Pool Plastering Inc | Pool Contractor in Tustin, CA | License #519783
+# All Time Pool Plastering Inc | Tustin, CA Pool License #519783
 
 > CSLB license record for All Time Pool Plastering Inc, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

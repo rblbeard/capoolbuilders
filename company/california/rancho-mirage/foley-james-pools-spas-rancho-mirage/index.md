@@ -1,4 +1,4 @@
-# Foley James Pools & Spas | Pool Contractor in Rancho Mirage, CA | License #1106695
+# Foley James Pools & Spas | Rancho Mirage, CA Pool License #1106695
 
 > CSLB license record for Foley James Pools & Spas, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 

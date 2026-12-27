@@ -1,4 +1,4 @@
-# Fernandez Pool and Spa Inc | Pool Contractor in Salinas, CA | License #1047210
+# Fernandez Pool and Spa Inc | Salinas, CA Pool License #1047210
 
 > CSLB license record for Fernandez Pool and Spa Inc, Salinas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

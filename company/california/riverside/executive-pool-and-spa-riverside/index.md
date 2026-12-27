@@ -1,4 +1,4 @@
-# Executive Pool and Spa | Pool Contractor in Riverside, CA | License #1018440
+# Executive Pool and Spa | Riverside, CA Pool License #1018440
 
 > CSLB license record for Executive Pool and Spa, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

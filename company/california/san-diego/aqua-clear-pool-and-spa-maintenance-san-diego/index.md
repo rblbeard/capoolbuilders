@@ -1,4 +1,4 @@
-# Aqua Clear Pool and Spa Maintenance | Pool Contractor in San Diego, CA | License #1082464
+# Aqua Clear Pool and Spa Maintenance | San Diego, CA Pool License #1082464
 
 > CSLB license record for Aqua Clear Pool and Spa Maintenance, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

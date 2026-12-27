@@ -1,4 +1,4 @@
-# Yasmin Pools Inc | Pool Contractor in Vista, CA | License #1091609
+# Yasmin Pools Inc | Vista, CA Pool License #1091609
 
 > CSLB license record for Yasmin Pools Inc, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

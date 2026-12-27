@@ -1,4 +1,4 @@
-# Miguel's Pool & Spa Inc | Pool Contractor in Cathedral City, CA | License #953930
+# Miguel's Pool & Spa Inc | Cathedral City, CA Pool License #953930
 
 > CSLB license record for Miguel's Pool & Spa Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

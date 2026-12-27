@@ -1,4 +1,4 @@
-# Budget Pools | Pool Contractor in Mission Viejo, CA | License #661552
+# Budget Pools | Mission Viejo, CA Pool License #661552
 
 > CSLB license record for Budget Pools, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

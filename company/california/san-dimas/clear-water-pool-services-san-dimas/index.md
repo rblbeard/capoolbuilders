@@ -1,4 +1,4 @@
-# Clear Water Pool Services | Pool Contractor in San Dimas, CA | License #900189
+# Clear Water Pool Services | San Dimas, CA Pool License #900189
 
 > CSLB license record for Clear Water Pool Services, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

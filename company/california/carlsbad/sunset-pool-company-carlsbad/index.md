@@ -1,4 +1,4 @@
-# Sunset Pool Company | Pool Contractor in Carlsbad, CA | License #998001
+# Sunset Pool Company | Carlsbad, CA Pool License #998001
 
 > CSLB license record for Sunset Pool Company, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Potter Brian Construction | Pool Contractor in Coto De Caza, CA | License #377907
+# Potter Brian Construction | Coto De Caza, CA Pool License #377907
 
 > CSLB license record for Potter Brian Construction, Coto De Caza: status, classifications, bond and workers' comp, as of December 8, 2026.
 

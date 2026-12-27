@@ -1,4 +1,4 @@
-# New Generation - Pool Construction & Pool Remodeling | Pool Contractor in Sacramento, CA | License #814159
+# New Generation - Pool Construction & Pool Remodeling | Sacramento, CA Pool License #814159
 
 > CSLB license record for New Generation - Pool Construction & Pool Remodeling, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

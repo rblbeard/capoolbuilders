@@ -1,4 +1,4 @@
-# Harper Pools Inc | Pool Contractor in Bakersfield, CA | License #412845
+# Harper Pools Inc | Bakersfield, CA Pool License #412845
 
 > CSLB license record for Harper Pools Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

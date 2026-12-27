@@ -1,4 +1,4 @@
-# Aquabella Pools | Pool Contractor in San Carlos, CA | License #723465
+# Aquabella Pools | San Carlos, CA Pool License #723465
 
 > CSLB license record for Aquabella Pools, San Carlos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# MP Pools Inc | Pool Contractor in Lancaster, CA | License #1091298
+# MP Pools Inc | Lancaster, CA Pool License #1091298
 
 > CSLB license record for MP Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

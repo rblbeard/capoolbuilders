@@ -1,4 +1,4 @@
-# L & C Pool and Spa Services Inc | Pool Contractor in Woodland Hills, CA | License #1102128
+# L & C Pool and Spa Services Inc | Woodland Hills, CA Pool License #1102128
 
 > CSLB license record for L & C Pool and Spa Services Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

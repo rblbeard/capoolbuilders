@@ -1,4 +1,4 @@
-# Stream Building Maintenance | Pool Contractor in Benicia, CA | License #922506
+# Stream Building Maintenance | Benicia, CA Pool License #922506
 
 > CSLB license record for Stream Building Maintenance, Benicia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

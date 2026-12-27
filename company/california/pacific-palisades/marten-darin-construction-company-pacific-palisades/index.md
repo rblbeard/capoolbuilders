@@ -1,4 +1,4 @@
-# Marten Darin Construction Company | Pool Contractor in Pacific Palisades, CA | License #525472
+# Marten Darin Construction Company | Pacific Palisades, CA Pool License #525472
 
 > CSLB license record for Marten Darin Construction Company, Pacific Palisades: status, classifications, bond and workers' comp, as of December 8, 2026.
 

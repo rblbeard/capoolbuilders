@@ -1,4 +1,4 @@
-# A B C Pools | Pool Contractor in Redding, CA | License #1048854
+# A B C Pools | Redding, CA Pool License #1048854
 
 > CSLB license record for A B C Pools, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

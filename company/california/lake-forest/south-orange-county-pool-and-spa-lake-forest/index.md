@@ -1,4 +1,4 @@
-# South Orange County Pool and Spa | Pool Contractor in Lake Forest, CA | License #990474
+# South Orange County Pool and Spa | Lake Forest, CA Pool License #990474
 
 > CSLB license record for South Orange County Pool and Spa, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

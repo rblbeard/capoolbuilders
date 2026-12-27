@@ -1,4 +1,4 @@
-# Royal Landscape Inc | Pool Contractor in Calabasas, CA | License #589561
+# Royal Landscape Inc | Calabasas, CA Pool License #589561
 
 > CSLB license record for Royal Landscape Inc, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Fernandez Raul | Pool Contractor in Burbank, CA | License #935182
+# Fernandez Raul | Burbank, CA Pool License #935182
 
 > CSLB license record for Fernandez Raul, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

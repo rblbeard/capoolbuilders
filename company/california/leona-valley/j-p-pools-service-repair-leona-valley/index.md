@@ -1,4 +1,4 @@
-# J P Pools Service & Repair | Pool Contractor in Leona Valley, CA | License #780766
+# J P Pools Service & Repair | Leona Valley, CA Pool License #780766
 
 > CSLB license record for J P Pools Service & Repair, Leona Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

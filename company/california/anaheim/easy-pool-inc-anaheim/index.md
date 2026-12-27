@@ -1,4 +1,4 @@
-# Easy Pool Inc | Pool Contractor in Anaheim, CA | License #845412
+# Easy Pool Inc | Anaheim, CA Pool License #845412
 
 > CSLB license record for Easy Pool Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

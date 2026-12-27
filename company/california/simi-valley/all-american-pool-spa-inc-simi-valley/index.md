@@ -1,4 +1,4 @@
-# All American Pool & Spa Inc | Pool Contractor in Simi Valley, CA | License #1001751
+# All American Pool & Spa Inc | Simi Valley, CA Pool License #1001751
 
 > CSLB license record for All American Pool & Spa Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

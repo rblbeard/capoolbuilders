@@ -1,4 +1,4 @@
-# Nohl Ranch Pool & Spa Construction | Pool Contractor in Orange, CA | License #696463
+# Nohl Ranch Pool & Spa Construction | Orange, CA Pool License #696463
 
 > CSLB license record for Nohl Ranch Pool & Spa Construction, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

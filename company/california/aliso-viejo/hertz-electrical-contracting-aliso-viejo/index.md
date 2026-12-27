@@ -1,4 +1,4 @@
-# Hertz Electrical Contracting | Pool Contractor in Aliso Viejo, CA | License #600926
+# Hertz Electrical Contracting | Aliso Viejo, CA Pool License #600926
 
 > CSLB license record for Hertz Electrical Contracting, Aliso Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# M W B Pools & Spas | Pool Contractor in Monte Sereno, CA | License #906393
+# M W B Pools & Spas | Monte Sereno, CA Pool License #906393
 
 > CSLB license record for M W B Pools & Spas, Monte Sereno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

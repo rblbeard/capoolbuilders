@@ -1,4 +1,4 @@
-# Kern County Pool Plastering Inc | Pool Contractor in Bakersfield, CA | License #1141894
+# Kern County Pool Plastering Inc | Bakersfield, CA Pool License #1141894
 
 > CSLB license record for Kern County Pool Plastering Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

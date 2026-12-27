@@ -1,4 +1,4 @@
-# I M P of Sacramento | Pool Contractor in Roseville, CA | License #455629
+# I M P of Sacramento | Roseville, CA Pool License #455629
 
 > CSLB license record for I M P of Sacramento, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

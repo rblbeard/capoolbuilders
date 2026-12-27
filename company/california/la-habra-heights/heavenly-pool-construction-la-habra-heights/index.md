@@ -1,4 +1,4 @@
-# Heavenly Pool Construction | Pool Contractor in La Habra Heights, CA | License #915039
+# Heavenly Pool Construction | La Habra Heights, CA Pool License #915039
 
 > CSLB license record for Heavenly Pool Construction, La Habra Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

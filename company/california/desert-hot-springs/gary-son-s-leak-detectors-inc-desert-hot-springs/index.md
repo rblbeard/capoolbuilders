@@ -1,4 +1,4 @@
-# Gary & Son's Leak Detectors Inc | Pool Contractor in Desert Hot Springs, CA | License #866518
+# Gary & Son's Leak Detectors Inc | Desert Hot Springs, CA Pool License #866518
 
 > CSLB license record for Gary & Son's Leak Detectors Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

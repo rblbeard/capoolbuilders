@@ -1,4 +1,4 @@
-# Rainbow Landscape | Pool Contractor in Camarillo, CA | License #496695
+# Rainbow Landscape | Camarillo, CA Pool License #496695
 
 > CSLB license record for Rainbow Landscape, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

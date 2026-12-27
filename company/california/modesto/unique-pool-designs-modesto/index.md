@@ -1,4 +1,4 @@
-# Unique Pool Designs | Pool Contractor in Modesto, CA | License #985717
+# Unique Pool Designs | Modesto, CA Pool License #985717
 
 > CSLB license record for Unique Pool Designs, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

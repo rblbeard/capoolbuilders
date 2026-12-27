@@ -1,4 +1,4 @@
-# Islas Pools Inc | Pool Contractor in Cathedral City, CA | License #1114078
+# Islas Pools Inc | Cathedral City, CA Pool License #1114078
 
 > CSLB license record for Islas Pools Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

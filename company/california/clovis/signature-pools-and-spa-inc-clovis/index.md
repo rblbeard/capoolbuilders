@@ -1,4 +1,4 @@
-# Signature Pools and Spa Inc | Pool Contractor in Clovis, CA | License #986598
+# Signature Pools and Spa Inc | Clovis, CA Pool License #986598
 
 > CSLB license record for Signature Pools and Spa Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

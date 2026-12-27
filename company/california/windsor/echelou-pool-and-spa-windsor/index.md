@@ -1,4 +1,4 @@
-# Echelou Pool and Spa | Pool Contractor in Windsor, CA | License #1124690
+# Echelou Pool and Spa | Windsor, CA Pool License #1124690
 
 > CSLB license record for Echelou Pool and Spa, Windsor: status, classifications, bond and workers' comp, as of December 8, 2026.
 

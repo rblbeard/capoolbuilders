@@ -1,4 +1,4 @@
-# Oliver Marc Pools | Pool Contractor in Romoland, CA | License #1068223
+# Oliver Marc Pools | Romoland, CA Pool License #1068223
 
 > CSLB license record for Oliver Marc Pools, Romoland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

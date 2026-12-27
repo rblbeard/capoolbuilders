@@ -1,4 +1,4 @@
-# Cabot T Construction | Pool Contractor in Manhattan Beach, CA | License #851018
+# Cabot T Construction | Manhattan Beach, CA Pool License #851018
 
 > CSLB license record for Cabot T Construction, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

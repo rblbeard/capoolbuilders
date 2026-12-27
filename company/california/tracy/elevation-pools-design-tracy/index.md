@@ -1,4 +1,4 @@
-# Elevation Pools & Design | Pool Contractor in Tracy, CA | License #1148675
+# Elevation Pools & Design | Tracy, CA Pool License #1148675
 
 > CSLB license record for Elevation Pools & Design, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

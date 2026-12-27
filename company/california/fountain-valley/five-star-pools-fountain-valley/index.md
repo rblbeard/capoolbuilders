@@ -1,4 +1,4 @@
-# Five Star Pools | Pool Contractor in Fountain Valley, CA | License #608969
+# Five Star Pools | Fountain Valley, CA Pool License #608969
 
 > CSLB license record for Five Star Pools, Fountain Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

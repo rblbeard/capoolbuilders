@@ -1,4 +1,4 @@
-# Tinoco Custom Pools & Spas | Pool Contractor in Bakersfield, CA | License #1082217
+# Tinoco Custom Pools & Spas | Bakersfield, CA Pool License #1082217
 
 > CSLB license record for Tinoco Custom Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

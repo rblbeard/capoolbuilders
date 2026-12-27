@@ -1,4 +1,4 @@
-# Bettencourt J A Construction | Pool Contractor in Encinitas, CA | License #726041
+# Bettencourt J A Construction | Encinitas, CA Pool License #726041
 
 > CSLB license record for Bettencourt J A Construction, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

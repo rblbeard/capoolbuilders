@@ -1,4 +1,4 @@
-# Pro Bright Construction Inc | Pool Contractor in Murrieta, CA | License #976676
+# Pro Bright Construction Inc | Murrieta, CA Pool License #976676
 
 > CSLB license record for Pro Bright Construction Inc, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

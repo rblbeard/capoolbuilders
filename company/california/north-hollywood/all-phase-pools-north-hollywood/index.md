@@ -1,4 +1,4 @@
-# All Phase Pools | Pool Contractor in North Hollywood, CA | License #1122329
+# All Phase Pools | North Hollywood, CA Pool License #1122329
 
 > CSLB license record for All Phase Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

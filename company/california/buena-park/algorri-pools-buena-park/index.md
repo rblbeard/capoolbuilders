@@ -1,4 +1,4 @@
-# Algorri Pools | Pool Contractor in Buena Park, CA | License #882395
+# Algorri Pools | Buena Park, CA Pool License #882395
 
 > CSLB license record for Algorri Pools, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

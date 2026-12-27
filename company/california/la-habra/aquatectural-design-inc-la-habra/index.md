@@ -1,4 +1,4 @@
-# Aquatectural Design Inc | Pool Contractor in La Habra, CA | License #709172
+# Aquatectural Design Inc | La Habra, CA Pool License #709172
 
 > CSLB license record for Aquatectural Design Inc, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

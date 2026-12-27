@@ -1,4 +1,4 @@
-# Advanced Pool Specialists | Pool Contractor in Orange, CA | License #918532
+# Advanced Pool Specialists | Orange, CA Pool License #918532
 
 > CSLB license record for Advanced Pool Specialists, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

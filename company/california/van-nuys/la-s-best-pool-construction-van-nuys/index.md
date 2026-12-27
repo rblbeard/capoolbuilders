@@ -1,4 +1,4 @@
-# La's Best Pool Construction | Pool Contractor in Van Nuys, CA | License #1147383
+# La's Best Pool Construction | Van Nuys, CA Pool License #1147383
 
 > CSLB license record for La's Best Pool Construction, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

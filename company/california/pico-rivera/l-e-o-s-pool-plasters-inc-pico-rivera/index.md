@@ -1,4 +1,4 @@
-# L E O S Pool Plasters Inc | Pool Contractor in Pico Rivera, CA | License #1161199
+# L E O S Pool Plasters Inc | Pico Rivera, CA Pool License #1161199
 
 > CSLB license record for L E O S Pool Plasters Inc, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

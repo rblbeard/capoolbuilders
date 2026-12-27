@@ -1,4 +1,4 @@
-# Bluepoint Pools | Pool Contractor in Rancho Cucamonga, CA | License #999014
+# Bluepoint Pools | Rancho Cucamonga, CA Pool License #999014
 
 > CSLB license record for Bluepoint Pools, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

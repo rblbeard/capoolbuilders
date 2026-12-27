@@ -1,4 +1,4 @@
-# Pivot Pools & General Contracting Inc | Pool Contractor in Culver City, CA | License #1016248
+# Pivot Pools & General Contracting Inc | Culver City, CA Pool License #1016248
 
 > CSLB license record for Pivot Pools & General Contracting Inc, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

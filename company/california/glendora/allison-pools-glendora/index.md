@@ -1,4 +1,4 @@
-# Allison Pools | Pool Contractor in Glendora, CA | License #1085175
+# Allison Pools | Glendora, CA Pool License #1085175
 
 > CSLB license record for Allison Pools, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

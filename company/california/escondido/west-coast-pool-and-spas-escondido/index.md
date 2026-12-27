@@ -1,4 +1,4 @@
-# West Coast Pool and Spas | Pool Contractor in Escondido, CA | License #1121747
+# West Coast Pool and Spas | Escondido, CA Pool License #1121747
 
 > CSLB license record for West Coast Pool and Spas, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

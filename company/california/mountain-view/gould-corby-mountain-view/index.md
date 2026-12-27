@@ -1,4 +1,4 @@
-# Gould Corby | Pool Contractor in Mountain View, CA | License #507899
+# Gould Corby | Mountain View, CA Pool License #507899
 
 > CSLB license record for Gould Corby, Mountain View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

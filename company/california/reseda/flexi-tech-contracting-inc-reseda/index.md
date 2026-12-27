@@ -1,4 +1,4 @@
-# Flexi - Tech Contracting Inc | Pool Contractor in Reseda, CA | License #767683
+# Flexi - Tech Contracting Inc | Reseda, CA Pool License #767683
 
 > CSLB license record for Flexi - Tech Contracting Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

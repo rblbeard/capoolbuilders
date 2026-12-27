@@ -1,4 +1,4 @@
-# Birchard Construction Inc | Pool Contractor in Durham, CA | License #901047
+# Birchard Construction Inc | Durham, CA Pool License #901047
 
 > CSLB license record for Birchard Construction Inc, Durham: status, classifications, bond and workers' comp, as of December 8, 2026.
 

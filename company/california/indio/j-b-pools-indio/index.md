@@ -1,4 +1,4 @@
-# J B Pools | Pool Contractor in Indio, CA | License #1021763
+# J B Pools | Indio, CA Pool License #1021763
 
 > CSLB license record for J B Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

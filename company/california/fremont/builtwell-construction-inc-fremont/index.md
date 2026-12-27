@@ -1,4 +1,4 @@
-# Builtwell Construction Inc | Pool Contractor in Fremont, CA | License #1159719
+# Builtwell Construction Inc | Fremont, CA Pool License #1159719
 
 > CSLB license record for Builtwell Construction Inc, Fremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Dynamic Pool Plumbing Incorporated | Pool Contractor in Rancho Cucamonga, CA | License #1040310
+# Dynamic Pool Plumbing Incorporated | Rancho Cucamonga, CA Pool License #1040310
 
 > CSLB license record for Dynamic Pool Plumbing Incorporated, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

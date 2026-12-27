@@ -1,4 +1,4 @@
-# M D & D Pools | Pool Contractor in Newbury Park, CA | License #1009289
+# M D & D Pools | Newbury Park, CA Pool License #1009289
 
 > CSLB license record for M D & D Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

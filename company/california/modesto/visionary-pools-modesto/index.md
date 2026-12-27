@@ -1,4 +1,4 @@
-# Visionary Pools | Pool Contractor in Modesto, CA | License #1163276
+# Visionary Pools | Modesto, CA Pool License #1163276
 
 > CSLB license record for Visionary Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

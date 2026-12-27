@@ -1,4 +1,4 @@
-# Paradym Pools | Pool Contractor in Indio, CA | License #1165008
+# Paradym Pools | Indio, CA Pool License #1165008
 
 > CSLB license record for Paradym Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# CCW Inc | Pool Contractor in Bonsall, CA | License #1066828
+# CCW Inc | Bonsall, CA Pool License #1066828
 
 > CSLB license record for CCW Inc, Bonsall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

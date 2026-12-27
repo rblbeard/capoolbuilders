@@ -1,4 +1,4 @@
-# Town & Country Pools and Spas | Pool Contractor in Citrus Heights, CA | License #456078
+# Town & Country Pools and Spas | Citrus Heights, CA Pool License #456078
 
 > CSLB license record for Town & Country Pools and Spas, Citrus Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

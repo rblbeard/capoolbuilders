@@ -1,4 +1,4 @@
-# Spear Pools and Hardscapes Inc | Pool Contractor in Winnetka, CA | License #1143895
+# Spear Pools and Hardscapes Inc | Winnetka, CA Pool License #1143895
 
 > CSLB license record for Spear Pools and Hardscapes Inc, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

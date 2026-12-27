@@ -1,4 +1,4 @@
-# Mac's Pool and Spa Supply Inc | Pool Contractor in Valencia, CA | License #645977
+# Mac's Pool and Spa Supply Inc | Valencia, CA Pool License #645977
 
 > CSLB license record for Mac's Pool and Spa Supply Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

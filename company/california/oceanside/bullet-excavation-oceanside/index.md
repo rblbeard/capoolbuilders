@@ -1,4 +1,4 @@
-# Bullet Excavation | Pool Contractor in Oceanside, CA | License #842103
+# Bullet Excavation | Oceanside, CA Pool License #842103
 
 > CSLB license record for Bullet Excavation, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

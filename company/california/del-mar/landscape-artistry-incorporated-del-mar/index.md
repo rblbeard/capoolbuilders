@@ -1,4 +1,4 @@
-# Landscape Artistry Incorporated | Pool Contractor in Del Mar, CA | License #669156
+# Landscape Artistry Incorporated | Del Mar, CA Pool License #669156
 
 > CSLB license record for Landscape Artistry Incorporated, Del Mar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

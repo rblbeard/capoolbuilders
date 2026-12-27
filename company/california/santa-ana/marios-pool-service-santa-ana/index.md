@@ -1,4 +1,4 @@
-# Marios Pool Service | Pool Contractor in Santa Ana, CA | License #958105
+# Marios Pool Service | Santa Ana, CA Pool License #958105
 
 > CSLB license record for Marios Pool Service, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

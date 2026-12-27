@@ -1,4 +1,4 @@
-# Dream Pool Works | Pool Contractor in Sacramento, CA | License #1005395
+# Dream Pool Works | Sacramento, CA Pool License #1005395
 
 > CSLB license record for Dream Pool Works, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

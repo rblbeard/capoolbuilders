@@ -1,4 +1,4 @@
-# Nakamaru Henry K | Pool Contractor in Torrance, CA | License #299632
+# Nakamaru Henry K | Torrance, CA Pool License #299632
 
 > CSLB license record for Nakamaru Henry K, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

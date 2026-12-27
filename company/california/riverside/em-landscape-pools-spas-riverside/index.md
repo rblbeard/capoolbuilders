@@ -1,4 +1,4 @@
-# Em Landscape Pools & Spas | Pool Contractor in Riverside, CA | License #848437
+# Em Landscape Pools & Spas | Riverside, CA Pool License #848437
 
 > CSLB license record for Em Landscape Pools & Spas, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

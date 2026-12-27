@@ -1,4 +1,4 @@
-# Dad's Pool and Landscaping Inc | Pool Contractor in Stockton, CA | License #1139980
+# Dad's Pool and Landscaping Inc | Stockton, CA Pool License #1139980
 
 > CSLB license record for Dad's Pool and Landscaping Inc, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

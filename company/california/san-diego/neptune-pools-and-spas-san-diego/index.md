@@ -1,4 +1,4 @@
-# Neptune Pools and Spas | Pool Contractor in San Diego, CA | License #1050008
+# Neptune Pools and Spas | San Diego, CA Pool License #1050008
 
 > CSLB license record for Neptune Pools and Spas, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Jackson Alan Pools Inc | Pool Contractor in Lancaster, CA | License #787229
+# Jackson Alan Pools Inc | Lancaster, CA Pool License #787229
 
 > CSLB license record for Jackson Alan Pools Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

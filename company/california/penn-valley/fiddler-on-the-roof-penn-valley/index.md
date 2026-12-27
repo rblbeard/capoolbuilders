@@ -1,4 +1,4 @@
-# Fiddler On the Roof | Pool Contractor in Penn Valley, CA | License #665262
+# Fiddler On the Roof | Penn Valley, CA Pool License #665262
 
 > CSLB license record for Fiddler On the Roof, Penn Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

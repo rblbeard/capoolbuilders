@@ -1,4 +1,4 @@
-# Blue Pacific Pools | Pool Contractor in Mission Viejo, CA | License #923454
+# Blue Pacific Pools | Mission Viejo, CA Pool License #923454
 
 > CSLB license record for Blue Pacific Pools, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

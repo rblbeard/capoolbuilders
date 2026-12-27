@@ -1,4 +1,4 @@
-# MH Pool Construction | Pool Contractor in Riverside, CA | License #1011457
+# MH Pool Construction | Riverside, CA Pool License #1011457
 
 > CSLB license record for MH Pool Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

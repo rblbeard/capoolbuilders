@@ -1,4 +1,4 @@
-# Blackstone Remodeling & Construction | Pool Contractor in Long Beach, CA | License #1083455
+# Blackstone Remodeling & Construction | Long Beach, CA Pool License #1083455
 
 > CSLB license record for Blackstone Remodeling & Construction, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

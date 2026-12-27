@@ -1,4 +1,4 @@
-# Monji Landscape Companies | Pool Contractor in Bakersfield, CA | License #525512
+# Monji Landscape Companies | Bakersfield, CA Pool License #525512
 
 > CSLB license record for Monji Landscape Companies, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

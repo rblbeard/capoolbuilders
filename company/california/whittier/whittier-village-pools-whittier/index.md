@@ -1,4 +1,4 @@
-# Whittier Village Pools | Pool Contractor in Whittier, CA | License #1099606
+# Whittier Village Pools | Whittier, CA Pool License #1099606
 
 > CSLB license record for Whittier Village Pools, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

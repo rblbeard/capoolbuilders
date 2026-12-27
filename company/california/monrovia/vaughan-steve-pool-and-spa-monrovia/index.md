@@ -1,4 +1,4 @@
-# Vaughan Steve Pool and Spa | Pool Contractor in Monrovia, CA | License #1007156
+# Vaughan Steve Pool and Spa | Monrovia, CA Pool License #1007156
 
 > CSLB license record for Vaughan Steve Pool and Spa, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

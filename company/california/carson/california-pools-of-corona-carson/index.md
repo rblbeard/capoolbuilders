@@ -1,4 +1,4 @@
-# California Pools of Corona | Pool Contractor in Carson, CA | License #1111250
+# California Pools of Corona | Carson, CA Pool License #1111250
 
 > CSLB license record for California Pools of Corona, Carson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

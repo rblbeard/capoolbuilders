@@ -1,4 +1,4 @@
-# Clarity Pool and Solar Service | Pool Contractor in Santa Clara, CA | License #900603
+# Clarity Pool and Solar Service | Santa Clara, CA Pool License #900603
 
 > CSLB license record for Clarity Pool and Solar Service, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

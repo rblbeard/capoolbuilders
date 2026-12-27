@@ -1,4 +1,4 @@
-# Fredy's Pool and Spa Inc | Pool Contractor in San Rafael, CA | License #1134501
+# Fredy's Pool and Spa Inc | San Rafael, CA Pool License #1134501
 
 > CSLB license record for Fredy's Pool and Spa Inc, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

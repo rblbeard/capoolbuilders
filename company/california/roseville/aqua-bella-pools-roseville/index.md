@@ -1,4 +1,4 @@
-# Aqua Bella Pools | Pool Contractor in Roseville, CA | License #1051649
+# Aqua Bella Pools | Roseville, CA Pool License #1051649
 
 > CSLB license record for Aqua Bella Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

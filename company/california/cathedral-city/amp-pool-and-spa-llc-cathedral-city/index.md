@@ -1,4 +1,4 @@
-# Amp Pool and Spa LLC | Pool Contractor in Cathedral City, CA | License #1121232
+# Amp Pool and Spa LLC | Cathedral City, CA Pool License #1121232
 
 > CSLB license record for Amp Pool and Spa LLC, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Gentili Custom Pools | Pool Contractor in Huntington Beach, CA | License #509462
+# Gentili Custom Pools | Huntington Beach, CA Pool License #509462
 
 > CSLB license record for Gentili Custom Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

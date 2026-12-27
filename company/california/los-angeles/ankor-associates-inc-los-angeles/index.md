@@ -1,4 +1,4 @@
-# Ankor Associates Inc | Pool Contractor in Los Angeles, CA | License #990937
+# Ankor Associates Inc | Los Angeles, CA Pool License #990937
 
 > CSLB license record for Ankor Associates Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

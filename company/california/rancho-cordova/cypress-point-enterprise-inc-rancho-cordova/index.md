@@ -1,4 +1,4 @@
-# Cypress Point Enterprise Inc | Pool Contractor in Rancho Cordova, CA | License #880260
+# Cypress Point Enterprise Inc | Rancho Cordova, CA Pool License #880260
 
 > CSLB license record for Cypress Point Enterprise Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

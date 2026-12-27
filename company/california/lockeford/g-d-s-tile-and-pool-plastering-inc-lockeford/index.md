@@ -1,4 +1,4 @@
-# G D'S Tile and Pool Plastering Inc | Pool Contractor in Lockeford, CA | License #907458
+# G D'S Tile and Pool Plastering Inc | Lockeford, CA Pool License #907458
 
 > CSLB license record for G D'S Tile and Pool Plastering Inc, Lockeford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

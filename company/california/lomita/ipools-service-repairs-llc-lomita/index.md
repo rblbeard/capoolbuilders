@@ -1,4 +1,4 @@
-# Ipools Service & Repairs LLC | Pool Contractor in Lomita, CA | License #989150
+# Ipools Service & Repairs LLC | Lomita, CA Pool License #989150
 
 > CSLB license record for Ipools Service & Repairs LLC, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

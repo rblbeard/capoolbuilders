@@ -1,4 +1,4 @@
-# Arch Blue | Pool Contractor in Palm Springs, CA | License #879184
+# Arch Blue | Palm Springs, CA Pool License #879184
 
 > CSLB license record for Arch Blue, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

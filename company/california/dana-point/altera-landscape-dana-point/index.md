@@ -1,4 +1,4 @@
-# Altera Landscape | Pool Contractor in Dana Point, CA | License #893827
+# Altera Landscape | Dana Point, CA Pool License #893827
 
 > CSLB license record for Altera Landscape, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

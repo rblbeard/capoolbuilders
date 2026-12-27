@@ -1,4 +1,4 @@
-# G & R Landscaping Construction | Pool Contractor in San Rafael, CA | License #928354
+# G & R Landscaping Construction | San Rafael, CA Pool License #928354
 
 > CSLB license record for G & R Landscaping Construction, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blue Revolution Inc | Pool Contractor in Petaluma, CA | License #952176
+# Blue Revolution Inc | Petaluma, CA Pool License #952176
 
 > CSLB license record for Blue Revolution Inc, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

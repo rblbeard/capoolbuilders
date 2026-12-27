@@ -1,4 +1,4 @@
-# Malibu Pool Design Inc | Pool Contractor in Malibu, CA | License #1133606
+# Malibu Pool Design Inc | Malibu, CA Pool License #1133606
 
 > CSLB license record for Malibu Pool Design Inc, Malibu: status, classifications, bond and workers' comp, as of December 8, 2026.
 

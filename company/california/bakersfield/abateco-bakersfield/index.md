@@ -1,4 +1,4 @@
-# Abateco | Pool Contractor in Bakersfield, CA | License #570061
+# Abateco | Bakersfield, CA Pool License #570061
 
 > CSLB license record for Abateco, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

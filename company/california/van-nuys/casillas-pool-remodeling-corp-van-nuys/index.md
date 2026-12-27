@@ -1,4 +1,4 @@
-# Casillas Pool Remodeling Corp | Pool Contractor in Van Nuys, CA | License #1157581
+# Casillas Pool Remodeling Corp | Van Nuys, CA Pool License #1157581
 
 > CSLB license record for Casillas Pool Remodeling Corp, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

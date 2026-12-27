@@ -1,4 +1,4 @@
-# California Arborist Complete Tree Care Inc | Pool Contractor in Whittier, CA | License #748668
+# California Arborist Complete Tree Care Inc | Whittier, CA Pool License #748668
 
 > CSLB license record for California Arborist Complete Tree Care Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

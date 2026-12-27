@@ -1,4 +1,4 @@
-# Pool & Landscape Development Inc | Pool Contractor in Brentwood, CA | License #1045497
+# Pool & Landscape Development Inc | Brentwood, CA Pool License #1045497
 
 > CSLB license record for Pool & Landscape Development Inc, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

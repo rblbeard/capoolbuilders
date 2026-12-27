@@ -1,4 +1,4 @@
-# Outdoor Hardscapes | Pool Contractor in Lakewood, CA | License #825185
+# Outdoor Hardscapes | Lakewood, CA Pool License #825185
 
 > CSLB license record for Outdoor Hardscapes, Lakewood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Exquisite Construction and Pools | Pool Contractor in El Centro, CA | License #883067
+# Exquisite Construction and Pools | El Centro, CA Pool License #883067
 
 > CSLB license record for Exquisite Construction and Pools, El Centro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

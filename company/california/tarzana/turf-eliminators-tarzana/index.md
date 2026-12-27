@@ -1,4 +1,4 @@
-# Turf Eliminators | Pool Contractor in Tarzana, CA | License #419698
+# Turf Eliminators | Tarzana, CA Pool License #419698
 
 > CSLB license record for Turf Eliminators, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Royal Pools & Spas | Pool Contractor in Escondido, CA | License #1093305
+# Royal Pools & Spas | Escondido, CA Pool License #1093305
 
 > CSLB license record for Royal Pools & Spas, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

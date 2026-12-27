@@ -1,4 +1,4 @@
-# Timeless Pools Inc | Pool Contractor in Brea, CA | License #1019202
+# Timeless Pools Inc | Brea, CA Pool License #1019202
 
 > CSLB license record for Timeless Pools Inc, Brea: status, classifications, bond and workers' comp, as of December 8, 2026.
 

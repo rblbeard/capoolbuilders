@@ -1,4 +1,4 @@
-# Ce Commercial Pool Service | Pool Contractor in San Marcos, CA | License #1122790
+# Ce Commercial Pool Service | San Marcos, CA Pool License #1122790
 
 > CSLB license record for Ce Commercial Pool Service, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

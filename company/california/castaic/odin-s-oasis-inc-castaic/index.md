@@ -1,4 +1,4 @@
-# Odin's Oasis Inc | Pool Contractor in Castaic, CA | License #1083694
+# Odin's Oasis Inc | Castaic, CA Pool License #1083694
 
 > CSLB license record for Odin's Oasis Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

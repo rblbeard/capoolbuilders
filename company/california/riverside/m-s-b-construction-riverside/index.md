@@ -1,4 +1,4 @@
-# M S B Construction | Pool Contractor in Riverside, CA | License #746882
+# M S B Construction | Riverside, CA Pool License #746882
 
 > CSLB license record for M S B Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

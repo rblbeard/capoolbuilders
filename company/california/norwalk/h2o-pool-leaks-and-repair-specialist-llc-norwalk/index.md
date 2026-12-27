@@ -1,4 +1,4 @@
-# H2o Pool Leaks and Repair Specialist LLC | Pool Contractor in Norwalk, CA | License #1022120
+# H2o Pool Leaks and Repair Specialist LLC | Norwalk, CA Pool License #1022120
 
 > CSLB license record for H2o Pool Leaks and Repair Specialist LLC, Norwalk: status, classifications, bond and workers' comp, as of December 8, 2026.
 

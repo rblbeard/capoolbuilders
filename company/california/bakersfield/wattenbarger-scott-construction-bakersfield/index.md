@@ -1,4 +1,4 @@
-# Wattenbarger Scott Construction | Pool Contractor in Bakersfield, CA | License #663886
+# Wattenbarger Scott Construction | Bakersfield, CA Pool License #663886
 
 > CSLB license record for Wattenbarger Scott Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

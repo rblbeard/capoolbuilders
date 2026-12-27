@@ -1,4 +1,4 @@
-# Legacy Pool and Spa | Pool Contractor in Camarillo, CA | License #839284
+# Legacy Pool and Spa | Camarillo, CA Pool License #839284
 
 > CSLB license record for Legacy Pool and Spa, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

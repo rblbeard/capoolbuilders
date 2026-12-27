@@ -1,4 +1,4 @@
-# Curdes Pools | Pool Contractor in Indio, CA | License #970995
+# Curdes Pools | Indio, CA Pool License #970995
 
 > CSLB license record for Curdes Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

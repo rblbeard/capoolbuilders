@@ -1,4 +1,4 @@
-# Josafat Pools | Pool Contractor in Santa Ana, CA | License #1026428
+# Josafat Pools | Santa Ana, CA Pool License #1026428
 
 > CSLB license record for Josafat Pools, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

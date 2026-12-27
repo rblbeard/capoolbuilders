@@ -1,4 +1,4 @@
-# Guiton's Pool Center Inc | Pool Contractor in Redding, CA | License #231577
+# Guiton's Pool Center Inc | Redding, CA Pool License #231577
 
 > CSLB license record for Guiton's Pool Center Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

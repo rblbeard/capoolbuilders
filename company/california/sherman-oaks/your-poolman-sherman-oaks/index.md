@@ -1,4 +1,4 @@
-# Your Poolman | Pool Contractor in Sherman Oaks, CA | License #1068077
+# Your Poolman | Sherman Oaks, CA Pool License #1068077
 
 > CSLB license record for Your Poolman, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

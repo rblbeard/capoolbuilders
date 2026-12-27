@@ -1,4 +1,4 @@
-# LM Aqua Works Inc | Pool Contractor in San Diego, CA | License #1162207
+# LM Aqua Works Inc | San Diego, CA Pool License #1162207
 
 > CSLB license record for LM Aqua Works Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

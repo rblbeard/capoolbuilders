@@ -1,4 +1,4 @@
-# Outback Builders Inc | Pool Contractor in Clovis, CA | License #1030095
+# Outback Builders Inc | Clovis, CA Pool License #1030095
 
 > CSLB license record for Outback Builders Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

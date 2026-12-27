@@ -1,4 +1,4 @@
-# Savate Harley R | Pool Contractor in San Rafael, CA | License #828293
+# Savate Harley R | San Rafael, CA Pool License #828293
 
 > CSLB license record for Savate Harley R, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

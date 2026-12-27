@@ -1,4 +1,4 @@
-# Sacred Waters Pool & Spa Maintenance | Pool Contractor in Lompoc, CA | License #1133676
+# Sacred Waters Pool & Spa Maintenance | Lompoc, CA Pool License #1133676
 
 > CSLB license record for Sacred Waters Pool & Spa Maintenance, Lompoc: status, classifications, bond and workers' comp, as of December 8, 2026.
 

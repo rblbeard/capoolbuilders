@@ -1,4 +1,4 @@
-# Casa Building Corp | Pool Contractor in Costa Mesa, CA | License #1132534
+# Casa Building Corp | Costa Mesa, CA Pool License #1132534
 
 > CSLB license record for Casa Building Corp, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

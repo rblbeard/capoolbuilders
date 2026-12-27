@@ -1,4 +1,4 @@
-# Pacific Crest Pools Inc | Pool Contractor in Acton, CA | License #862307
+# Pacific Crest Pools Inc | Acton, CA Pool License #862307
 
 > CSLB license record for Pacific Crest Pools Inc, Acton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Murphy Pools & Spas | Pool Contractor in Palmdale, CA | License #732007
+# Murphy Pools & Spas | Palmdale, CA Pool License #732007
 
 > CSLB license record for Murphy Pools & Spas, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Jensens Pool and Spa Service | Pool Contractor in Stockton, CA | License #900767
+# Jensens Pool and Spa Service | Stockton, CA Pool License #900767
 
 > CSLB license record for Jensens Pool and Spa Service, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

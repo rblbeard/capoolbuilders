@@ -1,4 +1,4 @@
-# Richard Pool & Spa | Pool Contractor in Tustin, CA | License #1096489
+# Richard Pool & Spa | Tustin, CA Pool License #1096489
 
 > CSLB license record for Richard Pool & Spa, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

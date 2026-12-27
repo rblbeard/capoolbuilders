@@ -1,4 +1,4 @@
-# Western Pools Inc | Pool Contractor in Marysville, CA | License #1010363
+# Western Pools Inc | Marysville, CA Pool License #1010363
 
 > CSLB license record for Western Pools Inc, Marysville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

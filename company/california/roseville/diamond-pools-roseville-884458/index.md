@@ -1,4 +1,4 @@
-# Diamond Pools | Pool Contractor in Roseville, CA | License #884458
+# Diamond Pools | Roseville, CA Pool License #884458
 
 > CSLB license record for Diamond Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

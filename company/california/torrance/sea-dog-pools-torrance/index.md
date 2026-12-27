@@ -1,4 +1,4 @@
-# Sea Dog Pools | Pool Contractor in Torrance, CA | License #1076709
+# Sea Dog Pools | Torrance, CA Pool License #1076709
 
 > CSLB license record for Sea Dog Pools, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

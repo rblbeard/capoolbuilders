@@ -1,4 +1,4 @@
-# Johnny's Pool Service | Pool Contractor in West Covina, CA | License #448650
+# Johnny's Pool Service | West Covina, CA Pool License #448650
 
 > CSLB license record for Johnny's Pool Service, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

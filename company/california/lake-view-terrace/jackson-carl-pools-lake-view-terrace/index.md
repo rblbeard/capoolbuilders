@@ -1,4 +1,4 @@
-# Jackson Carl Pools | Pool Contractor in Lake View Terrace, CA | License #1041840
+# Jackson Carl Pools | Lake View Terrace, CA Pool License #1041840
 
 > CSLB license record for Jackson Carl Pools, Lake View Terrace: status, classifications, bond and workers' comp, as of December 8, 2026.
 

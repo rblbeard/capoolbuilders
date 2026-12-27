@@ -1,4 +1,4 @@
-# Tropical Pool and Spa Solutions | Pool Contractor in Delhi, CA | License #950514
+# Tropical Pool and Spa Solutions | Delhi, CA Pool License #950514
 
 > CSLB license record for Tropical Pool and Spa Solutions, Delhi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

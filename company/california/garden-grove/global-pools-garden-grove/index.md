@@ -1,4 +1,4 @@
-# Global Pools | Pool Contractor in Garden Grove, CA | License #838871
+# Global Pools | Garden Grove, CA Pool License #838871
 
 > CSLB license record for Global Pools, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

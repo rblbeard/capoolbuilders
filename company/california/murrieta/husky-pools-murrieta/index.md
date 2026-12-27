@@ -1,4 +1,4 @@
-# Husky Pools | Pool Contractor in Murrieta, CA | License #1067431
+# Husky Pools | Murrieta, CA Pool License #1067431
 
 > CSLB license record for Husky Pools, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

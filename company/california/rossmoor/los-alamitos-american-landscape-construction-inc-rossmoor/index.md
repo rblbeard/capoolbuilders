@@ -1,4 +1,4 @@
-# Los Alamitos American Landscape Construction Inc | Pool Contractor in Rossmoor, CA | License #518429
+# Los Alamitos American Landscape Construction Inc | Rossmoor, CA Pool License #518429
 
 > CSLB license record for Los Alamitos American Landscape Construction Inc, Rossmoor: status, classifications, bond and workers' comp, as of December 8, 2026.
 

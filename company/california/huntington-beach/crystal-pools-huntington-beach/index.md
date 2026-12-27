@@ -1,4 +1,4 @@
-# Crystal Pools | Pool Contractor in Huntington Beach, CA | License #867770
+# Crystal Pools | Huntington Beach, CA Pool License #867770
 
 > CSLB license record for Crystal Pools, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

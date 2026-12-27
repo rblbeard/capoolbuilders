@@ -1,4 +1,4 @@
-# Floriano | Pool Contractor in Bakersfield, CA | License #791426
+# Floriano | Bakersfield, CA Pool License #791426
 
 > CSLB license record for Floriano, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

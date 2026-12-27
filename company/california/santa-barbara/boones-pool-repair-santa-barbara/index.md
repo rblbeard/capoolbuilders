@@ -1,4 +1,4 @@
-# Boones Pool Repair | Pool Contractor in Santa Barbara, CA | License #805245
+# Boones Pool Repair | Santa Barbara, CA Pool License #805245
 
 > CSLB license record for Boones Pool Repair, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

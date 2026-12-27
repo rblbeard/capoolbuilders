@@ -1,4 +1,4 @@
-# Granite Pools | Pool Contractor in Loomis, CA | License #654656
+# Granite Pools | Loomis, CA Pool License #654656
 
 > CSLB license record for Granite Pools, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

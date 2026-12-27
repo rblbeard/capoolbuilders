@@ -1,4 +1,4 @@
-# Efficient Pools and Spas Inc | Pool Contractor in Rio Linda, CA | License #873367
+# Efficient Pools and Spas Inc | Rio Linda, CA Pool License #873367
 
 > CSLB license record for Efficient Pools and Spas Inc, Rio Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

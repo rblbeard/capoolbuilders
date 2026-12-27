@@ -1,4 +1,4 @@
-# Best Pool and Spa Supplies Croat | Pool Contractor in San Pedro, CA | License #902257
+# Best Pool and Spa Supplies Croat | San Pedro, CA Pool License #902257
 
 > CSLB license record for Best Pool and Spa Supplies Croat, San Pedro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

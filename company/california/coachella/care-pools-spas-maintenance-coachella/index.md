@@ -1,4 +1,4 @@
-# Care Pools & Spas Maintenance | Pool Contractor in Coachella, CA | License #1042021
+# Care Pools & Spas Maintenance | Coachella, CA Pool License #1042021
 
 > CSLB license record for Care Pools & Spas Maintenance, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

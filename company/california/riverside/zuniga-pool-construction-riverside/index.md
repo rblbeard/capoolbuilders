@@ -1,4 +1,4 @@
-# Zuniga Pool Construction | Pool Contractor in Riverside, CA | License #1033099
+# Zuniga Pool Construction | Riverside, CA Pool License #1033099
 
 > CSLB license record for Zuniga Pool Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

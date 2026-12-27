@@ -1,4 +1,4 @@
-# Wristen Construction Services Inc | Pool Contractor in Madera, CA | License #1063849
+# Wristen Construction Services Inc | Madera, CA Pool License #1063849
 
 > CSLB license record for Wristen Construction Services Inc, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

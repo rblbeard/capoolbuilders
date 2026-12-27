@@ -1,4 +1,4 @@
-# Premium Pool Plaster Inc | Pool Contractor in Indio, CA | License #925614
+# Premium Pool Plaster Inc | Indio, CA Pool License #925614
 
 > CSLB license record for Premium Pool Plaster Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

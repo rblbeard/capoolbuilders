@@ -1,4 +1,4 @@
-# Dakari Pools Inc | Pool Contractor in Los Alamos, CA | License #840618
+# Dakari Pools Inc | Los Alamos, CA Pool License #840618
 
 > CSLB license record for Dakari Pools Inc, Los Alamos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

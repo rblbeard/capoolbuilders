@@ -1,4 +1,4 @@
-# Logan Allen W | Pool Contractor in Malibu, CA | License #1125501
+# Logan Allen W | Malibu, CA Pool License #1125501
 
 > CSLB license record for Logan Allen W, Malibu: status, classifications, bond and workers' comp, as of December 8, 2026.
 

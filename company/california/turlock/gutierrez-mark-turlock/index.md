@@ -1,4 +1,4 @@
-# Gutierrez Mark | Pool Contractor in Turlock, CA | License #865646
+# Gutierrez Mark | Turlock, CA Pool License #865646
 
 > CSLB license record for Gutierrez Mark, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

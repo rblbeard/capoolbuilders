@@ -1,4 +1,4 @@
-# Whitesel John V | Pool Contractor in Burbank, CA | License #697540
+# Whitesel John V | Burbank, CA Pool License #697540
 
 > CSLB license record for Whitesel John V, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

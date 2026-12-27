@@ -1,4 +1,4 @@
-# Submerged Solutions Pools | Pool Contractor in San Diego, CA | License #1093962
+# Submerged Solutions Pools | San Diego, CA Pool License #1093962
 
 > CSLB license record for Submerged Solutions Pools, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

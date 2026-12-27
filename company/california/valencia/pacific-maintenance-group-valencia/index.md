@@ -1,4 +1,4 @@
-# Pacific Maintenance Group | Pool Contractor in Valencia, CA | License #947195
+# Pacific Maintenance Group | Valencia, CA Pool License #947195
 
 > CSLB license record for Pacific Maintenance Group, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

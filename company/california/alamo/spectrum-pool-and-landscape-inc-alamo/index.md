@@ -1,4 +1,4 @@
-# Spectrum Pool and Landscape Inc | Pool Contractor in Alamo, CA | License #511872
+# Spectrum Pool and Landscape Inc | Alamo, CA Pool License #511872
 
 > CSLB license record for Spectrum Pool and Landscape Inc, Alamo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

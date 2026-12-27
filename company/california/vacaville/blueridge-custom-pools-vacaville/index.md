@@ -1,4 +1,4 @@
-# Blueridge Custom Pools | Pool Contractor in Vacaville, CA | License #582330
+# Blueridge Custom Pools | Vacaville, CA Pool License #582330
 
 > CSLB license record for Blueridge Custom Pools, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

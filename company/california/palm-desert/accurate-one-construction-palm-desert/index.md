@@ -1,4 +1,4 @@
-# Accurate One Construction | Pool Contractor in Palm Desert, CA | License #770913
+# Accurate One Construction | Palm Desert, CA Pool License #770913
 
 > CSLB license record for Accurate One Construction, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

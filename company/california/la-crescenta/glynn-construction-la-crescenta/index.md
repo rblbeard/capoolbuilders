@@ -1,4 +1,4 @@
-# Glynn Construction | Pool Contractor in La Crescenta, CA | License #555866
+# Glynn Construction | La Crescenta, CA Pool License #555866
 
 > CSLB license record for Glynn Construction, La Crescenta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

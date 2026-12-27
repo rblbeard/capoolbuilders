@@ -1,4 +1,4 @@
-# D J'S Clearwater Pools | Pool Contractor in Riverside, CA | License #908183
+# D J'S Clearwater Pools | Riverside, CA Pool License #908183
 
 > CSLB license record for D J'S Clearwater Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aqua Dulce Pools | Pool Contractor in Palmdale, CA | License #1161196
+# Aqua Dulce Pools | Palmdale, CA Pool License #1161196
 
 > CSLB license record for Aqua Dulce Pools, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

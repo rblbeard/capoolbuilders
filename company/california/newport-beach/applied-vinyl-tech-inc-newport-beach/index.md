@@ -1,4 +1,4 @@
-# Applied Vinyl Tech Inc | Pool Contractor in Newport Beach, CA | License #712361
+# Applied Vinyl Tech Inc | Newport Beach, CA Pool License #712361
 
 > CSLB license record for Applied Vinyl Tech Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

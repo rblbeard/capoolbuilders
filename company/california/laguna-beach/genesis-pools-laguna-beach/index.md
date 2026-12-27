@@ -1,4 +1,4 @@
-# Genesis Pools | Pool Contractor in Laguna Beach, CA | License #1007494
+# Genesis Pools | Laguna Beach, CA Pool License #1007494
 
 > CSLB license record for Genesis Pools, Laguna Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

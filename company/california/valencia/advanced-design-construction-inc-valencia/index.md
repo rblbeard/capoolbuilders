@@ -1,4 +1,4 @@
-# Advanced Design Construction Inc | Pool Contractor in Valencia, CA | License #651082
+# Advanced Design Construction Inc | Valencia, CA Pool License #651082
 
 > CSLB license record for Advanced Design Construction Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

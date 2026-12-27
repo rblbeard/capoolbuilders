@@ -1,4 +1,4 @@
-# R D Pools Spas and Fountains LLC | Pool Contractor in Culver City, CA | License #1125019
+# R D Pools Spas and Fountains LLC | Culver City, CA Pool License #1125019
 
 > CSLB license record for R D Pools Spas and Fountains LLC, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

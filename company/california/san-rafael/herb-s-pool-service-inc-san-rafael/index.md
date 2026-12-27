@@ -1,4 +1,4 @@
-# Herb's Pool Service Inc | Pool Contractor in San Rafael, CA | License #791298
+# Herb's Pool Service Inc | San Rafael, CA Pool License #791298
 
 > CSLB license record for Herb's Pool Service Inc, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

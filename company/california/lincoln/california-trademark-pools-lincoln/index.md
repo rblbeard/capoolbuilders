@@ -1,4 +1,4 @@
-# California Trademark Pools | Pool Contractor in Lincoln, CA | License #636145
+# California Trademark Pools | Lincoln, CA Pool License #636145
 
 > CSLB license record for California Trademark Pools, Lincoln: status, classifications, bond and workers' comp, as of December 8, 2026.
 

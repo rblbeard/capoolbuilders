@@ -1,4 +1,4 @@
-# South Coast Pool Construction | Pool Contractor in Whittier, CA | License #970835
+# South Coast Pool Construction | Whittier, CA Pool License #970835
 
 > CSLB license record for South Coast Pool Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

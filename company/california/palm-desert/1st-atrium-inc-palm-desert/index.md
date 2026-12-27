@@ -1,4 +1,4 @@
-# 1ST Atrium Inc | Pool Contractor in Palm Desert, CA | License #836088
+# 1ST Atrium Inc | Palm Desert, CA Pool License #836088
 
 > CSLB license record for 1ST Atrium Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

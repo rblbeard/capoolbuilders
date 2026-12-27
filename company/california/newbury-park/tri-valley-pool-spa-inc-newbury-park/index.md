@@ -1,4 +1,4 @@
-# Tri-valley Pool & Spa Inc | Pool Contractor in Newbury Park, CA | License #867796
+# Tri-valley Pool & Spa Inc | Newbury Park, CA Pool License #867796
 
 > CSLB license record for Tri-valley Pool & Spa Inc, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

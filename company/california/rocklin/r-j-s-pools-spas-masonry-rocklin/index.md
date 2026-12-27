@@ -1,4 +1,4 @@
-# R J S Pools - Spas & Masonry | Pool Contractor in Rocklin, CA | License #875004
+# R J S Pools - Spas & Masonry | Rocklin, CA Pool License #875004
 
 > CSLB license record for R J S Pools - Spas & Masonry, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

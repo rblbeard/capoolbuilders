@@ -1,4 +1,4 @@
-# M C Construction | Pool Contractor in Mira Loma, CA | License #771353
+# M C Construction | Mira Loma, CA Pool License #771353
 
 > CSLB license record for M C Construction, Mira Loma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

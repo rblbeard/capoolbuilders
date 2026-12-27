@@ -1,4 +1,4 @@
-# RB Pools | Pool Contractor in Palm Desert, CA | License #1101573
+# RB Pools | Palm Desert, CA Pool License #1101573
 
 > CSLB license record for RB Pools, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

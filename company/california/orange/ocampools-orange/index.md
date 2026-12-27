@@ -1,4 +1,4 @@
-# Ocampools | Pool Contractor in Orange, CA | License #1150272
+# Ocampools | Orange, CA Pool License #1150272
 
 > CSLB license record for Ocampools, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

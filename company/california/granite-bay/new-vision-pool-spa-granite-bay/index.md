@@ -1,4 +1,4 @@
-# New Vision Pool & Spa | Pool Contractor in Granite Bay, CA | License #748974
+# New Vision Pool & Spa | Granite Bay, CA Pool License #748974
 
 > CSLB license record for New Vision Pool & Spa, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

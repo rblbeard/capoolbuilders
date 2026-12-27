@@ -1,4 +1,4 @@
-# Imperium Construction & Engineering | Pool Contractor in Burbank, CA | License #1059110
+# Imperium Construction & Engineering | Burbank, CA Pool License #1059110
 
 > CSLB license record for Imperium Construction & Engineering, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

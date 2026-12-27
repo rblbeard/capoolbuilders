@@ -1,4 +1,4 @@
-# Balt Services Inc | Pool Contractor in Poway, CA | License #1085103
+# Balt Services Inc | Poway, CA Pool License #1085103
 
 > CSLB license record for Balt Services Inc, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 

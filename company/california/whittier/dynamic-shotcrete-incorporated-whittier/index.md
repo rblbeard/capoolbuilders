@@ -1,4 +1,4 @@
-# Dynamic Shotcrete Incorporated | Pool Contractor in Whittier, CA | License #921276
+# Dynamic Shotcrete Incorporated | Whittier, CA Pool License #921276
 
 > CSLB license record for Dynamic Shotcrete Incorporated, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

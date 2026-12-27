@@ -1,4 +1,4 @@
-# Modern Pool Builders Inc | Pool Contractor in Morgan Hill, CA | License #1162810
+# Modern Pool Builders Inc | Morgan Hill, CA Pool License #1162810
 
 > CSLB license record for Modern Pool Builders Inc, Morgan Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pyrenees Pool and Spa | Pool Contractor in Bakersfield, CA | License #943908
+# Pyrenees Pool and Spa | Bakersfield, CA Pool License #943908
 
 > CSLB license record for Pyrenees Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

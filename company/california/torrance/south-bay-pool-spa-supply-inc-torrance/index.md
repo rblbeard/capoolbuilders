@@ -1,4 +1,4 @@
-# South Bay Pool & Spa Supply Inc | Pool Contractor in Torrance, CA | License #1141829
+# South Bay Pool & Spa Supply Inc | Torrance, CA Pool License #1141829
 
 > CSLB license record for South Bay Pool & Spa Supply Inc, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

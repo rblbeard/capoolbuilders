@@ -1,4 +1,4 @@
-# New Era Pools | Pool Contractor in Vista, CA | License #979347
+# New Era Pools | Vista, CA Pool License #979347
 
 > CSLB license record for New Era Pools, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

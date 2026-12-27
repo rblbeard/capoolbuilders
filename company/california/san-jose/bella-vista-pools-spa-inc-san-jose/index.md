@@ -1,4 +1,4 @@
-# Bella Vista Pools & Spa Inc | Pool Contractor in San Jose, CA | License #1131643
+# Bella Vista Pools & Spa Inc | San Jose, CA Pool License #1131643
 
 > CSLB license record for Bella Vista Pools & Spa Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# MBS Swimming Pools Inc | Pool Contractor in Canoga Park, CA | License #1128860
+# MBS Swimming Pools Inc | Canoga Park, CA Pool License #1128860
 
 > CSLB license record for MBS Swimming Pools Inc, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

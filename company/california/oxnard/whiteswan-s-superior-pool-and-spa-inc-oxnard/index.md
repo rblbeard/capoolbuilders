@@ -1,4 +1,4 @@
-# Whiteswan's Superior Pool and Spa Inc | Pool Contractor in Oxnard, CA | License #1045170
+# Whiteswan's Superior Pool and Spa Inc | Oxnard, CA Pool License #1045170
 
 > CSLB license record for Whiteswan's Superior Pool and Spa Inc, Oxnard: status, classifications, bond and workers' comp, as of December 8, 2026.
 

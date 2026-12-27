@@ -1,4 +1,4 @@
-# GNV Plastering Pools | Pool Contractor in Napa, CA | License #1126498
+# GNV Plastering Pools | Napa, CA Pool License #1126498
 
 > CSLB license record for GNV Plastering Pools, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

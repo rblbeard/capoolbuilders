@@ -1,4 +1,4 @@
-# Cascade Pool's & Spa's | Pool Contractor in San Diego, CA | License #774207
+# Cascade Pool's & Spa's | San Diego, CA Pool License #774207
 
 > CSLB license record for Cascade Pool's & Spa's, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

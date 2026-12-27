@@ -1,4 +1,4 @@
-# Breeze Pool Services Inc | Pool Contractor in Murrieta, CA | License #758136
+# Breeze Pool Services Inc | Murrieta, CA Pool License #758136
 
 > CSLB license record for Breeze Pool Services Inc, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

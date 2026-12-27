@@ -1,4 +1,4 @@
-# Gradys Pools | Pool Contractor in Cayucos, CA | License #1148561
+# Gradys Pools | Cayucos, CA Pool License #1148561
 
 > CSLB license record for Gradys Pools, Cayucos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

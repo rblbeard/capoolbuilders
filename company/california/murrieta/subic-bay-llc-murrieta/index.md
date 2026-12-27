@@ -1,4 +1,4 @@
-# Subic Bay LLC | Pool Contractor in Murrieta, CA | License #1106539
+# Subic Bay LLC | Murrieta, CA Pool License #1106539
 
 > CSLB license record for Subic Bay LLC, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

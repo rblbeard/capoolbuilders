@@ -1,4 +1,4 @@
-# Kali Custom Pools | Pool Contractor in Bakersfield, CA | License #1077641
+# Kali Custom Pools | Bakersfield, CA Pool License #1077641
 
 > CSLB license record for Kali Custom Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Capripools Services Inc | Pool Contractor in Novato, CA | License #1151191
+# Capripools Services Inc | Novato, CA Pool License #1151191
 
 > CSLB license record for Capripools Services Inc, Novato: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Arneson & Son's Construction | Pool Contractor in Temecula, CA | License #529482
+# Arneson & Son's Construction | Temecula, CA Pool License #529482
 
 > CSLB license record for Arneson & Son's Construction, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

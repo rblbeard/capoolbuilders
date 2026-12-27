@@ -1,4 +1,4 @@
-# Tri - Cities Pool & Repair | Pool Contractor in Brea, CA | License #779121
+# Tri - Cities Pool & Repair | Brea, CA Pool License #779121
 
 > CSLB license record for Tri - Cities Pool & Repair, Brea: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Streamscapes Inc | Pool Contractor in Truckee, CA | License #1124549
+# Streamscapes Inc | Truckee, CA Pool License #1124549
 
 > CSLB license record for Streamscapes Inc, Truckee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

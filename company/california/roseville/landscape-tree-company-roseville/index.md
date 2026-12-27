@@ -1,4 +1,4 @@
-# Landscape & Tree Company | Pool Contractor in Roseville, CA | License #1006199
+# Landscape & Tree Company | Roseville, CA Pool License #1006199
 
 > CSLB license record for Landscape & Tree Company, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

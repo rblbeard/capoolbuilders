@@ -1,4 +1,4 @@
-# Dominguez Masonry & Landscaping Inc | Pool Contractor in Rancho Cucamonga, CA | License #797849
+# Dominguez Masonry & Landscaping Inc | Rancho Cucamonga, CA Pool License #797849
 
 > CSLB license record for Dominguez Masonry & Landscaping Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

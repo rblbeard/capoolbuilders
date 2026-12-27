@@ -1,4 +1,4 @@
-# Colin's Pool's | Pool Contractor in Simi Valley, CA | License #840807
+# Colin's Pool's | Simi Valley, CA Pool License #840807
 
 > CSLB license record for Colin's Pool's, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

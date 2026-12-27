@@ -1,4 +1,4 @@
-# Bakersfield Custom Pools and Spas | Pool Contractor in Bakersfield, CA | License #785858
+# Bakersfield Custom Pools and Spas | Bakersfield, CA Pool License #785858
 
 > CSLB license record for Bakersfield Custom Pools and Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

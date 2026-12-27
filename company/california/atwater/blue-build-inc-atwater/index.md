@@ -1,4 +1,4 @@
-# Blue Build Inc | Pool Contractor in Atwater, CA | License #871411
+# Blue Build Inc | Atwater, CA Pool License #871411
 
 > CSLB license record for Blue Build Inc, Atwater: status, classifications, bond and workers' comp, as of December 8, 2026.
 

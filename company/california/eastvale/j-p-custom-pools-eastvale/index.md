@@ -1,4 +1,4 @@
-# J P Custom Pools | Pool Contractor in Eastvale, CA | License #933947
+# J P Custom Pools | Eastvale, CA Pool License #933947
 
 > CSLB license record for J P Custom Pools, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

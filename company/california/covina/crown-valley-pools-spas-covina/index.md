@@ -1,4 +1,4 @@
-# Crown Valley Pools & Spas | Pool Contractor in Covina, CA | License #697136
+# Crown Valley Pools & Spas | Covina, CA Pool License #697136
 
 > CSLB license record for Crown Valley Pools & Spas, Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

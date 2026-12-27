@@ -1,4 +1,4 @@
-# Quinn Landscape Pool Construction | Pool Contractor in Tulare, CA | License #833997
+# Quinn Landscape Pool Construction | Tulare, CA Pool License #833997
 
 > CSLB license record for Quinn Landscape Pool Construction, Tulare: status, classifications, bond and workers' comp, as of December 8, 2026.
 

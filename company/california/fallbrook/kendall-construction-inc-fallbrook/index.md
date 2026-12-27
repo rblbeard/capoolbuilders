@@ -1,4 +1,4 @@
-# Kendall Construction Inc | Pool Contractor in Fallbrook, CA | License #466740
+# Kendall Construction Inc | Fallbrook, CA Pool License #466740
 
 > CSLB license record for Kendall Construction Inc, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 

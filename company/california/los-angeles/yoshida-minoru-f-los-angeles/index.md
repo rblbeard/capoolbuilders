@@ -1,4 +1,4 @@
-# Yoshida Minoru F | Pool Contractor in Los Angeles, CA | License #347808
+# Yoshida Minoru F | Los Angeles, CA Pool License #347808
 
 > CSLB license record for Yoshida Minoru F, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Westcoast Pool Covers Inc | Pool Contractor in Anaheim, CA | License #1066159
+# Westcoast Pool Covers Inc | Anaheim, CA Pool License #1066159
 
 > CSLB license record for Westcoast Pool Covers Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

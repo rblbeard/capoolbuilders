@@ -1,4 +1,4 @@
-# Sunrise Home Improvements | Pool Contractor in Dana Point, CA | License #540789
+# Sunrise Home Improvements | Dana Point, CA Pool License #540789
 
 > CSLB license record for Sunrise Home Improvements, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

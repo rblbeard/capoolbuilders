@@ -1,4 +1,4 @@
-# Minadeo Pool Construction | Pool Contractor in Valley Ford, CA | License #876611
+# Minadeo Pool Construction | Valley Ford, CA Pool License #876611
 
 > CSLB license record for Minadeo Pool Construction, Valley Ford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

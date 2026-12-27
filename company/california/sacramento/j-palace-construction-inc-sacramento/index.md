@@ -1,4 +1,4 @@
-# J Palace Construction Inc | Pool Contractor in Sacramento, CA | License #980004
+# J Palace Construction Inc | Sacramento, CA Pool License #980004
 
 > CSLB license record for J Palace Construction Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

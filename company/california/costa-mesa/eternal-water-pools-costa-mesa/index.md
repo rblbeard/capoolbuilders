@@ -1,4 +1,4 @@
-# Eternal Water Pools | Pool Contractor in Costa Mesa, CA | License #1097736
+# Eternal Water Pools | Costa Mesa, CA Pool License #1097736
 
 > CSLB license record for Eternal Water Pools, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

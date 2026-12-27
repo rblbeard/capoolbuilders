@@ -1,4 +1,4 @@
-# Mountain Pool and Spa Inc | Pool Contractor in Tracy, CA | License #1041196
+# Mountain Pool and Spa Inc | Tracy, CA Pool License #1041196
 
 > CSLB license record for Mountain Pool and Spa Inc, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

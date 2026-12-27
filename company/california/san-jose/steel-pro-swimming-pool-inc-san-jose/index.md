@@ -1,4 +1,4 @@
-# Steel Pro Swimming Pool Inc | Pool Contractor in San Jose, CA | License #1117171
+# Steel Pro Swimming Pool Inc | San Jose, CA Pool License #1117171
 
 > CSLB license record for Steel Pro Swimming Pool Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

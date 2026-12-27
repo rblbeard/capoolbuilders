@@ -1,4 +1,4 @@
-# A K S Pools | Pool Contractor in Vista, CA | License #665959
+# A K S Pools | Vista, CA Pool License #665959
 
 > CSLB license record for A K S Pools, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

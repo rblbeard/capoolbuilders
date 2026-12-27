@@ -1,4 +1,4 @@
-# Art's Pool Plastering & Remodeling Inc | Pool Contractor in Pico Rivera, CA | License #906751
+# Art's Pool Plastering & Remodeling Inc | Pico Rivera, CA Pool License #906751
 
 > CSLB license record for Art's Pool Plastering & Remodeling Inc, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

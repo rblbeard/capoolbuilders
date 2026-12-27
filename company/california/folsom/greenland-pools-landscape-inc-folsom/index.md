@@ -1,4 +1,4 @@
-# Greenland Pools & Landscape Inc | Pool Contractor in Folsom, CA | License #1014992
+# Greenland Pools & Landscape Inc | Folsom, CA Pool License #1014992
 
 > CSLB license record for Greenland Pools & Landscape Inc, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

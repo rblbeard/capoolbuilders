@@ -1,4 +1,4 @@
-# Aks Construction Inc | Pool Contractor in Anderson, CA | License #582021
+# Aks Construction Inc | Anderson, CA Pool License #582021
 
 > CSLB license record for Aks Construction Inc, Anderson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

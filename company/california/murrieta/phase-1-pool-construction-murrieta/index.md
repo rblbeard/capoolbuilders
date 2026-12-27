@@ -1,4 +1,4 @@
-# Phase 1 Pool Construction | Pool Contractor in Murrieta, CA | License #1090802
+# Phase 1 Pool Construction | Murrieta, CA Pool License #1090802
 
 > CSLB license record for Phase 1 Pool Construction, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

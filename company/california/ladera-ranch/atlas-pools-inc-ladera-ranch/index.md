@@ -1,4 +1,4 @@
-# Atlas Pools Inc | Pool Contractor in Ladera Ranch, CA | License #791620
+# Atlas Pools Inc | Ladera Ranch, CA Pool License #791620
 
 > CSLB license record for Atlas Pools Inc, Ladera Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# L C I Pools and Construxion | Pool Contractor in Chatsworth, CA | License #990349
+# L C I Pools and Construxion | Chatsworth, CA Pool License #990349
 
 > CSLB license record for L C I Pools and Construxion, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

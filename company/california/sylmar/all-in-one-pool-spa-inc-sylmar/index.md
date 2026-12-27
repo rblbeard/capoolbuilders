@@ -1,4 +1,4 @@
-# All In One Pool & Spa Inc | Pool Contractor in Sylmar, CA | License #1163769
+# All In One Pool & Spa Inc | Sylmar, CA Pool License #1163769
 
 > CSLB license record for All In One Pool & Spa Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

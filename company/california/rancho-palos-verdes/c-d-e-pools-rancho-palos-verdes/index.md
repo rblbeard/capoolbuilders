@@ -1,4 +1,4 @@
-# C D E Pools | Pool Contractor in Rancho Palos Verdes, CA | License #1093397
+# C D E Pools | Rancho Palos Verdes, CA Pool License #1093397
 
 > CSLB license record for C D E Pools, Rancho Palos Verdes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

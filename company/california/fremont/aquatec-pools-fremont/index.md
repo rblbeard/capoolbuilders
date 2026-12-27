@@ -1,4 +1,4 @@
-# Aquatec Pools | Pool Contractor in Fremont, CA | License #933359
+# Aquatec Pools | Fremont, CA Pool License #933359
 
 > CSLB license record for Aquatec Pools, Fremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

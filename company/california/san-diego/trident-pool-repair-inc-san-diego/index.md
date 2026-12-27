@@ -1,4 +1,4 @@
-# Trident Pool Repair Inc | Pool Contractor in San Diego, CA | License #1014268
+# Trident Pool Repair Inc | San Diego, CA Pool License #1014268
 
 > CSLB license record for Trident Pool Repair Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

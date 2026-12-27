@@ -1,4 +1,4 @@
-# Gonzalez Uriel | Pool Contractor in Pacoima, CA | License #908419
+# Gonzalez Uriel | Pacoima, CA Pool License #908419
 
 > CSLB license record for Gonzalez Uriel, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

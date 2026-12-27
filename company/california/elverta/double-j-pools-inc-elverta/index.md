@@ -1,4 +1,4 @@
-# Double J Pools Inc | Pool Contractor in Elverta, CA | License #1083890
+# Double J Pools Inc | Elverta, CA Pool License #1083890
 
 > CSLB license record for Double J Pools Inc, Elverta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

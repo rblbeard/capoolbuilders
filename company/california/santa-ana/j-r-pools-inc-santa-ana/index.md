@@ -1,4 +1,4 @@
-# J R Pools Inc | Pool Contractor in Santa Ana, CA | License #1092123
+# J R Pools Inc | Santa Ana, CA Pool License #1092123
 
 > CSLB license record for J R Pools Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

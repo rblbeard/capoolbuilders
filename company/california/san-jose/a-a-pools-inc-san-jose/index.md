@@ -1,4 +1,4 @@
-# A&A Pools Inc | Pool Contractor in San Jose, CA | License #1086335
+# A&A Pools Inc | San Jose, CA Pool License #1086335
 
 > CSLB license record for A&A Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

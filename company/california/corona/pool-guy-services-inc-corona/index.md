@@ -1,4 +1,4 @@
-# Pool Guy Services Inc | Pool Contractor in Corona, CA | License #733737
+# Pool Guy Services Inc | Corona, CA Pool License #733737
 
 > CSLB license record for Pool Guy Services Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

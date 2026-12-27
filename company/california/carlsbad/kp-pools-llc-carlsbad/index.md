@@ -1,4 +1,4 @@
-# KP Pools LLC | Pool Contractor in Carlsbad, CA | License #1063945
+# KP Pools LLC | Carlsbad, CA Pool License #1063945
 
 > CSLB license record for KP Pools LLC, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

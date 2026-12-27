@@ -1,4 +1,4 @@
-# Jimenez Javier | Pool Contractor in Pacoima, CA | License #1072425
+# Jimenez Javier | Pacoima, CA Pool License #1072425
 
 > CSLB license record for Jimenez Javier, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

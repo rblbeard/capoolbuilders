@@ -1,4 +1,4 @@
-# Agnew Jeff Pool and Spa | Pool Contractor in Torrance, CA | License #787118
+# Agnew Jeff Pool and Spa | Torrance, CA Pool License #787118
 
 > CSLB license record for Agnew Jeff Pool and Spa, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

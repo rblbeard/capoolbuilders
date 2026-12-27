@@ -1,4 +1,4 @@
-# Spec Pools Inc | Pool Contractor in Rescue, CA | License #1039065
+# Spec Pools Inc | Rescue, CA Pool License #1039065
 
 > CSLB license record for Spec Pools Inc, Rescue: status, classifications, bond and workers' comp, as of December 8, 2026.
 

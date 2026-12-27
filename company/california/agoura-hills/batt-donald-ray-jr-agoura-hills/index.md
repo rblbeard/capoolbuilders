@@ -1,4 +1,4 @@
-# Batt Donald Ray JR | Pool Contractor in Agoura Hills, CA | License #823569
+# Batt Donald Ray JR | Agoura Hills, CA Pool License #823569
 
 > CSLB license record for Batt Donald Ray JR, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Doctor Inc the | Pool Contractor in Alpine, CA | License #746990
+# Pool Doctor Inc the | Alpine, CA Pool License #746990
 
 > CSLB license record for Pool Doctor Inc the, Alpine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

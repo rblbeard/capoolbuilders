@@ -1,4 +1,4 @@
-# Rivera Construction Co Inc | Pool Contractor in Chico, CA | License #1154793
+# Rivera Construction Co Inc | Chico, CA Pool License #1154793
 
 > CSLB license record for Rivera Construction Co Inc, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

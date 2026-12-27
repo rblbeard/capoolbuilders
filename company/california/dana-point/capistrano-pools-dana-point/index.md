@@ -1,4 +1,4 @@
-# Capistrano Pools | Pool Contractor in Dana Point, CA | License #712408
+# Capistrano Pools | Dana Point, CA Pool License #712408
 
 > CSLB license record for Capistrano Pools, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

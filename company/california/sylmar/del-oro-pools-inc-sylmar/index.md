@@ -1,4 +1,4 @@
-# Del Oro Pools Inc | Pool Contractor in Sylmar, CA | License #1114697
+# Del Oro Pools Inc | Sylmar, CA Pool License #1114697
 
 > CSLB license record for Del Oro Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

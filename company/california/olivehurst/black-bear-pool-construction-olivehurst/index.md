@@ -1,4 +1,4 @@
-# Black Bear Pool Construction | Pool Contractor in Olivehurst, CA | License #1115310
+# Black Bear Pool Construction | Olivehurst, CA Pool License #1115310
 
 > CSLB license record for Black Bear Pool Construction, Olivehurst: status, classifications, bond and workers' comp, as of December 8, 2026.
 

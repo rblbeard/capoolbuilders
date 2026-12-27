@@ -1,4 +1,4 @@
-# Wavecrest Pools Inc | Pool Contractor in Oak Park, CA | License #881346
+# Wavecrest Pools Inc | Oak Park, CA Pool License #881346
 
 > CSLB license record for Wavecrest Pools Inc, Oak Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

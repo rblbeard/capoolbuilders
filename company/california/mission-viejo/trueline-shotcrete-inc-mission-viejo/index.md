@@ -1,4 +1,4 @@
-# Trueline Shotcrete Inc | Pool Contractor in Mission Viejo, CA | License #1164338
+# Trueline Shotcrete Inc | Mission Viejo, CA Pool License #1164338
 
 > CSLB license record for Trueline Shotcrete Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Nature Designs | Pool Contractor in Vista, CA | License #597755
+# Nature Designs | Vista, CA Pool License #597755
 
 > CSLB license record for Nature Designs, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

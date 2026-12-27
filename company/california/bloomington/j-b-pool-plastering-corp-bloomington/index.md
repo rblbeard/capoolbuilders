@@ -1,4 +1,4 @@
-# J B Pool Plastering Corp | Pool Contractor in Bloomington, CA | License #1062298
+# J B Pool Plastering Corp | Bloomington, CA Pool License #1062298
 
 > CSLB license record for J B Pool Plastering Corp, Bloomington: status, classifications, bond and workers' comp, as of December 8, 2026.
 

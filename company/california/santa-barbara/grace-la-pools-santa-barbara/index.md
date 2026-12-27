@@ -1,4 +1,4 @@
-# Grace La Pools | Pool Contractor in Santa Barbara, CA | License #1110651
+# Grace La Pools | Santa Barbara, CA Pool License #1110651
 
 > CSLB license record for Grace La Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Chasewhitney Pools | Pool Contractor in Wasco, CA | License #1052170
+# Chasewhitney Pools | Wasco, CA Pool License #1052170
 
 > CSLB license record for Chasewhitney Pools, Wasco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

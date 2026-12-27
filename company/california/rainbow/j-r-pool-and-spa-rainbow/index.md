@@ -1,4 +1,4 @@
-# J R Pool and Spa | Pool Contractor in Rainbow, CA | License #794394
+# J R Pool and Spa | Rainbow, CA Pool License #794394
 
 > CSLB license record for J R Pool and Spa, Rainbow: status, classifications, bond and workers' comp, as of December 8, 2026.
 

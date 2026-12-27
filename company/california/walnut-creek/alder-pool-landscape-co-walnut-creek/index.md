@@ -1,4 +1,4 @@
-# Alder Pool & Landscape Co | Pool Contractor in Walnut Creek, CA | License #492439
+# Alder Pool & Landscape Co | Walnut Creek, CA Pool License #492439
 
 > CSLB license record for Alder Pool & Landscape Co, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

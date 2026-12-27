@@ -1,4 +1,4 @@
-# Asahi Fancy Koi Inc | Pool Contractor in Torrance, CA | License #315642
+# Asahi Fancy Koi Inc | Torrance, CA Pool License #315642
 
 > CSLB license record for Asahi Fancy Koi Inc, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

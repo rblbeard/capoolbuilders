@@ -1,4 +1,4 @@
-# Landcraft Pools | Pool Contractor in Tustin, CA | License #1073016
+# Landcraft Pools | Tustin, CA Pool License #1073016
 
 > CSLB license record for Landcraft Pools, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

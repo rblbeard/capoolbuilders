@@ -1,4 +1,4 @@
-# California Pools and Spas Inc | Pool Contractor in Clovis, CA | License #1121718
+# California Pools and Spas Inc | Clovis, CA Pool License #1121718
 
 > CSLB license record for California Pools and Spas Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

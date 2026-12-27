@@ -1,4 +1,4 @@
-# Garden View Inc | Pool Contractor in Monrovia, CA | License #413300
+# Garden View Inc | Monrovia, CA Pool License #413300
 
 > CSLB license record for Garden View Inc, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

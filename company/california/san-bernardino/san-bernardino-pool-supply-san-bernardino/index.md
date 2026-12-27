@@ -1,4 +1,4 @@
-# San Bernardino Pool Supply | Pool Contractor in San Bernardino, CA | License #759903
+# San Bernardino Pool Supply | San Bernardino, CA Pool License #759903
 
 > CSLB license record for San Bernardino Pool Supply, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

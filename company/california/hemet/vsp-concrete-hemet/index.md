@@ -1,4 +1,4 @@
-# VSP Concrete | Pool Contractor in Hemet, CA | License #956378
+# VSP Concrete | Hemet, CA Pool License #956378
 
 > CSLB license record for VSP Concrete, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

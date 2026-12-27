@@ -1,4 +1,4 @@
-# All Cities Pool & Spa Inc | Pool Contractor in Granite Bay, CA | License #915102
+# All Cities Pool & Spa Inc | Granite Bay, CA Pool License #915102
 
 > CSLB license record for All Cities Pool & Spa Inc, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

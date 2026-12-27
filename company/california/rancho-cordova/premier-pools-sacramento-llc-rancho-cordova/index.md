@@ -1,4 +1,4 @@
-# Premier Pools Sacramento LLC | Pool Contractor in Rancho Cordova, CA | License #589234
+# Premier Pools Sacramento LLC | Rancho Cordova, CA Pool License #589234
 
 > CSLB license record for Premier Pools Sacramento LLC, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

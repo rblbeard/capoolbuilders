@@ -1,4 +1,4 @@
-# Blue Lagoon Pools Inc | Pool Contractor in Huntington Beach, CA | License #1002878
+# Blue Lagoon Pools Inc | Huntington Beach, CA Pool License #1002878
 
 > CSLB license record for Blue Lagoon Pools Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

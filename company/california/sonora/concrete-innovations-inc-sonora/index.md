@@ -1,4 +1,4 @@
-# Concrete Innovations Inc | Pool Contractor in Sonora, CA | License #606674
+# Concrete Innovations Inc | Sonora, CA Pool License #606674
 
 > CSLB license record for Concrete Innovations Inc, Sonora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

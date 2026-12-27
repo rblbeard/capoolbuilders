@@ -1,4 +1,4 @@
-# Thomas Pools Inc A California Corporation | Pool Contractor in Castaic, CA | License #945615
+# Thomas Pools Inc A California Corporation | Castaic, CA Pool License #945615
 
 > CSLB license record for Thomas Pools Inc A California Corporation, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Holiday Pools & Spa Construction Inc | Pool Contractor in Clovis, CA | License #995901
+# Holiday Pools & Spa Construction Inc | Clovis, CA Pool License #995901
 
 > CSLB license record for Holiday Pools & Spa Construction Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

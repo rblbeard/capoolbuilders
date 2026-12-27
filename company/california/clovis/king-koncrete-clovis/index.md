@@ -1,4 +1,4 @@
-# King Koncrete | Pool Contractor in Clovis, CA | License #897026
+# King Koncrete | Clovis, CA Pool License #897026
 
 > CSLB license record for King Koncrete, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Elite Remodeling & Development Inc | Pool Contractor in Northridge, CA | License #975264
+# Elite Remodeling & Development Inc | Northridge, CA Pool License #975264
 
 > CSLB license record for Elite Remodeling & Development Inc, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

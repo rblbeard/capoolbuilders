@@ -1,4 +1,4 @@
-# J D R Construction | Pool Contractor in Chino, CA | License #686913
+# J D R Construction | Chino, CA Pool License #686913
 
 > CSLB license record for J D R Construction, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

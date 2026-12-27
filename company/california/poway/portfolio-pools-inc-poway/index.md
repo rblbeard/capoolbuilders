@@ -1,4 +1,4 @@
-# Portfolio Pools Inc | Pool Contractor in Poway, CA | License #1130773
+# Portfolio Pools Inc | Poway, CA Pool License #1130773
 
 > CSLB license record for Portfolio Pools Inc, Poway: status, classifications, bond and workers' comp, as of December 8, 2026.
 

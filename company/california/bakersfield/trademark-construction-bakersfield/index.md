@@ -1,4 +1,4 @@
-# Trademark Construction | Pool Contractor in Bakersfield, CA | License #826778
+# Trademark Construction | Bakersfield, CA Pool License #826778
 
 > CSLB license record for Trademark Construction, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

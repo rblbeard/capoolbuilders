@@ -1,4 +1,4 @@
-# Wine Country Pools & Concrete | Pool Contractor in Santa Rosa, CA | License #450726
+# Wine Country Pools & Concrete | Santa Rosa, CA Pool License #450726
 
 > CSLB license record for Wine Country Pools & Concrete, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

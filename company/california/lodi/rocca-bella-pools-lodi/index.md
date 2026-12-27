@@ -1,4 +1,4 @@
-# Rocca Bella Pools | Pool Contractor in Lodi, CA | License #1092637
+# Rocca Bella Pools | Lodi, CA Pool License #1092637
 
 > CSLB license record for Rocca Bella Pools, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Encore Pools and Waterscapes | Pool Contractor in Palmdale, CA | License #963087
+# Encore Pools and Waterscapes | Palmdale, CA Pool License #963087
 
 > CSLB license record for Encore Pools and Waterscapes, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

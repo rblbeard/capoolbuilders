@@ -1,4 +1,4 @@
-# Neighbor Envy | Pool Contractor in Newbury Park, CA | License #1126639
+# Neighbor Envy | Newbury Park, CA Pool License #1126639
 
 > CSLB license record for Neighbor Envy, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Est Pools | Pool Contractor in Tracy, CA | License #1154984
+# Est Pools | Tracy, CA Pool License #1154984
 
 > CSLB license record for Est Pools, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

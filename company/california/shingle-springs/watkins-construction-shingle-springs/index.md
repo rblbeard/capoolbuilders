@@ -1,4 +1,4 @@
-# Watkins Construction | Pool Contractor in Shingle Springs, CA | License #495603
+# Watkins Construction | Shingle Springs, CA Pool License #495603
 
 > CSLB license record for Watkins Construction, Shingle Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

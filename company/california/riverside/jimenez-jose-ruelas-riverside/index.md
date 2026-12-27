@@ -1,4 +1,4 @@
-# Jimenez Jose Ruelas | Pool Contractor in Riverside, CA | License #955657
+# Jimenez Jose Ruelas | Riverside, CA Pool License #955657
 
 > CSLB license record for Jimenez Jose Ruelas, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Paradine LLC | Pool Contractor in Temecula, CA | License #1154060
+# Paradine LLC | Temecula, CA Pool License #1154060
 
 > CSLB license record for Paradine LLC, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

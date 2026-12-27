@@ -1,4 +1,4 @@
-# Barajas Pool and Spa Plumbing Concrete and Repair Inc | Pool Contractor in Lancaster, CA | License #1007202
+# Barajas Pool and Spa Plumbing Concrete and Repair Inc | Lancaster, CA Pool License #1007202
 
 > CSLB license record for Barajas Pool and Spa Plumbing Concrete and Repair Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Cross Pool Pond Spa Restoration | Pool Contractor in Redondo Beach, CA | License #693782
+# Cross Pool Pond Spa Restoration | Redondo Beach, CA Pool License #693782
 
 > CSLB license record for Cross Pool Pond Spa Restoration, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

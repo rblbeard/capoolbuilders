@@ -1,4 +1,4 @@
-# Torres Landscape | Pool Contractor in Coachella, CA | License #1065618
+# Torres Landscape | Coachella, CA Pool License #1065618
 
 > CSLB license record for Torres Landscape, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

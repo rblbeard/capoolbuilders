@@ -1,4 +1,4 @@
-# Bonjardim Aquatics International | Pool Contractor in Soquel, CA | License #1113282
+# Bonjardim Aquatics International | Soquel, CA Pool License #1113282
 
 > CSLB license record for Bonjardim Aquatics International, Soquel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

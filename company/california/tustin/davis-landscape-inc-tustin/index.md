@@ -1,4 +1,4 @@
-# Davis Landscape Inc | Pool Contractor in Tustin, CA | License #756230
+# Davis Landscape Inc | Tustin, CA Pool License #756230
 
 > CSLB license record for Davis Landscape Inc, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

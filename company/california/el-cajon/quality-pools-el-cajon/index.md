@@ -1,4 +1,4 @@
-# Quality Pools | Pool Contractor in El Cajon, CA | License #1098164
+# Quality Pools | El Cajon, CA Pool License #1098164
 
 > CSLB license record for Quality Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Smart Swim Pool Construction Inc | Pool Contractor in Northridge, CA | License #1089412
+# Smart Swim Pool Construction Inc | Northridge, CA Pool License #1089412
 
 > CSLB license record for Smart Swim Pool Construction Inc, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

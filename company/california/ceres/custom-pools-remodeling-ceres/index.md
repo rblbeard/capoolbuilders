@@ -1,4 +1,4 @@
-# Custom Pools & Remodeling | Pool Contractor in Ceres, CA | License #810897
+# Custom Pools & Remodeling | Ceres, CA Pool License #810897
 
 > CSLB license record for Custom Pools & Remodeling, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

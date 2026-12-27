@@ -1,4 +1,4 @@
-# Waterline Technologies Inc | Pool Contractor in Santa Ana, CA | License #263844
+# Waterline Technologies Inc | Santa Ana, CA Pool License #263844
 
 > CSLB license record for Waterline Technologies Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

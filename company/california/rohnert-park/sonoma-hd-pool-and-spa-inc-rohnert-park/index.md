@@ -1,4 +1,4 @@
-# Sonoma HD Pool and Spa Inc | Pool Contractor in Rohnert Park, CA | License #1158713
+# Sonoma HD Pool and Spa Inc | Rohnert Park, CA Pool License #1158713
 
 > CSLB license record for Sonoma HD Pool and Spa Inc, Rohnert Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# V M Pool Services & Repair | Pool Contractor in Indio, CA | License #957537
+# V M Pool Services & Repair | Indio, CA Pool License #957537
 
 > CSLB license record for V M Pool Services & Repair, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Smart Pool Service Group Inc | Pool Contractor in Livermore, CA | License #991590
+# Smart Pool Service Group Inc | Livermore, CA Pool License #991590
 
 > CSLB license record for Smart Pool Service Group Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

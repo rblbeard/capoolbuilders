@@ -1,4 +1,4 @@
-# Sunland Pool & Spa Inc | Pool Contractor in Sunland, CA | License #1128852
+# Sunland Pool & Spa Inc | Sunland, CA Pool License #1128852
 
 > CSLB license record for Sunland Pool & Spa Inc, Sunland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

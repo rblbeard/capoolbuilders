@@ -1,4 +1,4 @@
-# Eastlake Pools & Associates Inc | Pool Contractor in Agoura Hills, CA | License #1047675
+# Eastlake Pools & Associates Inc | Agoura Hills, CA Pool License #1047675
 
 > CSLB license record for Eastlake Pools & Associates Inc, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Synergy Pools Inc | Pool Contractor in Granite Bay, CA | License #1131871
+# Synergy Pools Inc | Granite Bay, CA Pool License #1131871
 
 > CSLB license record for Synergy Pools Inc, Granite Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

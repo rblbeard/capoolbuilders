@@ -1,4 +1,4 @@
-# Doug Schmidt Pool Repair | Pool Contractor in Yucca Valley, CA | License #845884
+# Doug Schmidt Pool Repair | Yucca Valley, CA Pool License #845884
 
 > CSLB license record for Doug Schmidt Pool Repair, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

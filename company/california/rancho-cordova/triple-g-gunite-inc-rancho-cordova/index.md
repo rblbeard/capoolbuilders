@@ -1,4 +1,4 @@
-# Triple-g-gunite Inc | Pool Contractor in Rancho Cordova, CA | License #1004055
+# Triple-g-gunite Inc | Rancho Cordova, CA Pool License #1004055
 
 > CSLB license record for Triple-g-gunite Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

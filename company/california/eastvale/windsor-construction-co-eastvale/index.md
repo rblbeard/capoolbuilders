@@ -1,4 +1,4 @@
-# Windsor Construction Co | Pool Contractor in Eastvale, CA | License #522298
+# Windsor Construction Co | Eastvale, CA Pool License #522298
 
 > CSLB license record for Windsor Construction Co, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

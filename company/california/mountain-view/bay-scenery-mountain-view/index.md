@@ -1,4 +1,4 @@
-# Bay Scenery | Pool Contractor in Mountain View, CA | License #1046571
+# Bay Scenery | Mountain View, CA Pool License #1046571
 
 > CSLB license record for Bay Scenery, Mountain View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

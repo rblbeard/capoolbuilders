@@ -1,4 +1,4 @@
-# Cali Artistic Pools & Spa Inc | Pool Contractor in San Diego, CA | License #1146904
+# Cali Artistic Pools & Spa Inc | San Diego, CA Pool License #1146904
 
 > CSLB license record for Cali Artistic Pools & Spa Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

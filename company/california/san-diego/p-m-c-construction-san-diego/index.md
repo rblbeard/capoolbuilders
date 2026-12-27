@@ -1,4 +1,4 @@
-# P M C Construction | Pool Contractor in San Diego, CA | License #890293
+# P M C Construction | San Diego, CA Pool License #890293
 
 > CSLB license record for P M C Construction, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Long Swimming Pool Steel Inc | Pool Contractor in Anaheim, CA | License #375923
+# Long Swimming Pool Steel Inc | Anaheim, CA Pool License #375923
 
 > CSLB license record for Long Swimming Pool Steel Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

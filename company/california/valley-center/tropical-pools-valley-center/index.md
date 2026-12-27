@@ -1,4 +1,4 @@
-# Tropical Pools | Pool Contractor in Valley Center, CA | License #689730
+# Tropical Pools | Valley Center, CA Pool License #689730
 
 > CSLB license record for Tropical Pools, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 

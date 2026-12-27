@@ -1,4 +1,4 @@
-# United Water Pool & Spa | Pool Contractor in Winnetka, CA | License #1023464
+# United Water Pool & Spa | Winnetka, CA Pool License #1023464
 
 > CSLB license record for United Water Pool & Spa, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Custom Landscape Enterprise Inc | Pool Contractor in Riverside, CA | License #899509
+# Custom Landscape Enterprise Inc | Riverside, CA Pool License #899509
 
 > CSLB license record for Custom Landscape Enterprise Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Desert Sunrise Pools Inc | Pool Contractor in Desert Hot Springs, CA | License #1089719
+# Desert Sunrise Pools Inc | Desert Hot Springs, CA Pool License #1089719
 
 > CSLB license record for Desert Sunrise Pools Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

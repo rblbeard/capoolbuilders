@@ -1,4 +1,4 @@
-# Stout Design - Build Inc | Pool Contractor in Huntington Beach, CA | License #980007
+# Stout Design - Build Inc | Huntington Beach, CA Pool License #980007
 
 > CSLB license record for Stout Design - Build Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

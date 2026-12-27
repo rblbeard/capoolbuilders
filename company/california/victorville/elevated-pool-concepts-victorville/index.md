@@ -1,4 +1,4 @@
-# Elevated Pool Concepts | Pool Contractor in Victorville, CA | License #1094567
+# Elevated Pool Concepts | Victorville, CA Pool License #1094567
 
 > CSLB license record for Elevated Pool Concepts, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

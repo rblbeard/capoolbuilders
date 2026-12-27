@@ -1,4 +1,4 @@
-# On Golden Pond Inc | Pool Contractor in Santa Monica, CA | License #986600
+# On Golden Pond Inc | Santa Monica, CA Pool License #986600
 
 > CSLB license record for On Golden Pond Inc, Santa Monica: status, classifications, bond and workers' comp, as of December 8, 2026.
 

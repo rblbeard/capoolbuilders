@@ -1,4 +1,4 @@
-# Woodrum Construction Inc | Pool Contractor in Paso Robles, CA | License #1114466
+# Woodrum Construction Inc | Paso Robles, CA Pool License #1114466
 
 > CSLB license record for Woodrum Construction Inc, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Next World Pools & Landscapes | Pool Contractor in National City, CA | License #828519
+# Next World Pools & Landscapes | National City, CA Pool License #828519
 
 > CSLB license record for Next World Pools & Landscapes, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

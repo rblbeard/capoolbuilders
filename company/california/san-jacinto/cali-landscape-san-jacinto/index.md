@@ -1,4 +1,4 @@
-# Cali Landscape | Pool Contractor in San Jacinto, CA | License #917722
+# Cali Landscape | San Jacinto, CA Pool License #917722
 
 > CSLB license record for Cali Landscape, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pinnacle Pools & Spas | Pool Contractor in Vacaville, CA | License #1150408
+# Pinnacle Pools & Spas | Vacaville, CA Pool License #1150408
 
 > CSLB license record for Pinnacle Pools & Spas, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

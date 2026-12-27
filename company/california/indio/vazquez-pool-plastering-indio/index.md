@@ -1,4 +1,4 @@
-# Vazquez Pool Plastering | Pool Contractor in Indio, CA | License #1001554
+# Vazquez Pool Plastering | Indio, CA Pool License #1001554
 
 > CSLB license record for Vazquez Pool Plastering, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

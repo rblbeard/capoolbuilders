@@ -1,4 +1,4 @@
-# 365 Pros Pools Inc | Pool Contractor in Paramount, CA | License #1134718
+# 365 Pros Pools Inc | Paramount, CA Pool License #1134718
 
 > CSLB license record for 365 Pros Pools Inc, Paramount: status, classifications, bond and workers' comp, as of December 8, 2026.
 

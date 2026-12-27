@@ -1,4 +1,4 @@
-# Tidal Pools | Pool Contractor in Sherman Oaks, CA | License #1046519
+# Tidal Pools | Sherman Oaks, CA Pool License #1046519
 
 > CSLB license record for Tidal Pools, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

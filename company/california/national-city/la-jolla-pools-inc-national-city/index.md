@@ -1,4 +1,4 @@
-# La Jolla Pools Inc | Pool Contractor in National City, CA | License #1118545
+# La Jolla Pools Inc | National City, CA Pool License #1118545
 
 > CSLB license record for La Jolla Pools Inc, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

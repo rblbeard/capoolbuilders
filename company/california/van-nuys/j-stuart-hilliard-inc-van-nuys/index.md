@@ -1,4 +1,4 @@
-# J Stuart Hilliard Inc | Pool Contractor in Van Nuys, CA | License #182031
+# J Stuart Hilliard Inc | Van Nuys, CA Pool License #182031
 
 > CSLB license record for J Stuart Hilliard Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

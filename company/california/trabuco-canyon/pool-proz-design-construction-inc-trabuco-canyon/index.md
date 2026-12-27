@@ -1,4 +1,4 @@
-# Pool Proz Design & Construction Inc | Pool Contractor in Trabuco Canyon, CA | License #1081048
+# Pool Proz Design & Construction Inc | Trabuco Canyon, CA Pool License #1081048
 
 > CSLB license record for Pool Proz Design & Construction Inc, Trabuco Canyon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Jerry Sanchez | Pool Contractor in Santa Clarita, CA | License #648508
+# Jerry Sanchez | Santa Clarita, CA Pool License #648508
 
 > CSLB license record for Jerry Sanchez, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

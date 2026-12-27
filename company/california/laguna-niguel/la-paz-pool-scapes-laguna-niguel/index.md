@@ -1,4 +1,4 @@
-# La Paz Pool Scapes | Pool Contractor in Laguna Niguel, CA | License #937052
+# La Paz Pool Scapes | Laguna Niguel, CA Pool License #937052
 
 > CSLB license record for La Paz Pool Scapes, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

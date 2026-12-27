@@ -1,4 +1,4 @@
-# Elkins Allen | Pool Contractor in Indio, CA | License #348768
+# Elkins Allen | Indio, CA Pool License #348768
 
 > CSLB license record for Elkins Allen, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

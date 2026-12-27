@@ -1,4 +1,4 @@
-# Golden Valley Builder | Pool Contractor in Bakersfield, CA | License #441809
+# Golden Valley Builder | Bakersfield, CA Pool License #441809
 
 > CSLB license record for Golden Valley Builder, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

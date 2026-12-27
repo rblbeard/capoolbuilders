@@ -1,4 +1,4 @@
-# Serenity Designs | Pool Contractor in Sacramento, CA | License #994275
+# Serenity Designs | Sacramento, CA Pool License #994275
 
 > CSLB license record for Serenity Designs, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Emj Pool & Spa Inc | Pool Contractor in Indio, CA | License #995993
+# Emj Pool & Spa Inc | Indio, CA Pool License #995993
 
 > CSLB license record for Emj Pool & Spa Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

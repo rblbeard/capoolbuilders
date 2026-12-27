@@ -1,4 +1,4 @@
-# Alex B Pool Service | Pool Contractor in Santa Clarita, CA | License #1043643
+# Alex B Pool Service | Santa Clarita, CA Pool License #1043643
 
 > CSLB license record for Alex B Pool Service, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

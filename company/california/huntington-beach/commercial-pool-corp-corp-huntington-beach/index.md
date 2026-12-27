@@ -1,4 +1,4 @@
-# Commercial Pool Corp Corp | Pool Contractor in Huntington Beach, CA | License #1126780
+# Commercial Pool Corp Corp | Huntington Beach, CA Pool License #1126780
 
 > CSLB license record for Commercial Pool Corp Corp, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

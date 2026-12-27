@@ -1,4 +1,4 @@
-# Albanese Construction | Pool Contractor in Camarillo, CA | License #1031786
+# Albanese Construction | Camarillo, CA Pool License #1031786
 
 > CSLB license record for Albanese Construction, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

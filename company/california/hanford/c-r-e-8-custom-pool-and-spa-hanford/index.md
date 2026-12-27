@@ -1,4 +1,4 @@
-# C R E 8 Custom Pool and Spa | Pool Contractor in Hanford, CA | License #1095721
+# C R E 8 Custom Pool and Spa | Hanford, CA Pool License #1095721
 
 > CSLB license record for C R E 8 Custom Pool and Spa, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

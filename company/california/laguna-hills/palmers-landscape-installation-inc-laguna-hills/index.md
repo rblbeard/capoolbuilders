@@ -1,4 +1,4 @@
-# Palmers Landscape Installation Inc | Pool Contractor in Laguna Hills, CA | License #740852
+# Palmers Landscape Installation Inc | Laguna Hills, CA Pool License #740852
 
 > CSLB license record for Palmers Landscape Installation Inc, Laguna Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

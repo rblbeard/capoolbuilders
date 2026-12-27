@@ -1,4 +1,4 @@
-# Valley Pool Pros Excavation Inc | Pool Contractor in Coachella, CA | License #1046827
+# Valley Pool Pros Excavation Inc | Coachella, CA Pool License #1046827
 
 > CSLB license record for Valley Pool Pros Excavation Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

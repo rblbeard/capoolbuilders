@@ -1,4 +1,4 @@
-# Holdenwater | Pool Contractor in Fullerton, CA | License #738728
+# Holdenwater | Fullerton, CA Pool License #738728
 
 > CSLB license record for Holdenwater, Fullerton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

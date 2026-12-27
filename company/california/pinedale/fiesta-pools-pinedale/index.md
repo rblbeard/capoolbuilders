@@ -1,4 +1,4 @@
-# Fiesta Pools | Pool Contractor in Pinedale, CA | License #1058386
+# Fiesta Pools | Pinedale, CA Pool License #1058386
 
 > CSLB license record for Fiesta Pools, Pinedale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

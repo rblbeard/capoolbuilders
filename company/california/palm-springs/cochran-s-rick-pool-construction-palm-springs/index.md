@@ -1,4 +1,4 @@
-# Cochran's Rick Pool Construction | Pool Contractor in Palm Springs, CA | License #312674
+# Cochran's Rick Pool Construction | Palm Springs, CA Pool License #312674
 
 > CSLB license record for Cochran's Rick Pool Construction, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

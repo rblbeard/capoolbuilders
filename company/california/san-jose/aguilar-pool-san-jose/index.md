@@ -1,4 +1,4 @@
-# Aguilar Pool | Pool Contractor in San Jose, CA | License #1108867
+# Aguilar Pool | San Jose, CA Pool License #1108867
 
 > CSLB license record for Aguilar Pool, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

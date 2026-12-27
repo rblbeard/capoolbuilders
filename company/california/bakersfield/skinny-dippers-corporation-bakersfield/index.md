@@ -1,4 +1,4 @@
-# Skinny Dippers Corporation | Pool Contractor in Bakersfield, CA | License #1126122
+# Skinny Dippers Corporation | Bakersfield, CA Pool License #1126122
 
 > CSLB license record for Skinny Dippers Corporation, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

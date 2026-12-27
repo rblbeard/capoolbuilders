@@ -1,4 +1,4 @@
-# Eg Construction | Pool Contractor in Lomita, CA | License #611186
+# Eg Construction | Lomita, CA Pool License #611186
 
 > CSLB license record for Eg Construction, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

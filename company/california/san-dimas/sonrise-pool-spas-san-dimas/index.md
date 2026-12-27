@@ -1,4 +1,4 @@
-# Sonrise Pool & Spas | Pool Contractor in San Dimas, CA | License #579514
+# Sonrise Pool & Spas | San Dimas, CA Pool License #579514
 
 > CSLB license record for Sonrise Pool & Spas, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# V I Pool Construction | Pool Contractor in Los Angeles, CA | License #999337
+# V I Pool Construction | Los Angeles, CA Pool License #999337
 
 > CSLB license record for V I Pool Construction, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

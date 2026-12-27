@@ -1,4 +1,4 @@
-# Cannonball Pools Family Co | Pool Contractor in Sylmar, CA | License #1040592
+# Cannonball Pools Family Co | Sylmar, CA Pool License #1040592
 
 > CSLB license record for Cannonball Pools Family Co, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

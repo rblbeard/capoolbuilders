@@ -1,4 +1,4 @@
-# Eco Landworks | Pool Contractor in Simi Valley, CA | License #1013925
+# Eco Landworks | Simi Valley, CA Pool License #1013925
 
 > CSLB license record for Eco Landworks, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Serendipity Pools LLC | Pool Contractor in Livermore, CA | License #1138264
+# Serendipity Pools LLC | Livermore, CA Pool License #1138264
 
 > CSLB license record for Serendipity Pools LLC, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

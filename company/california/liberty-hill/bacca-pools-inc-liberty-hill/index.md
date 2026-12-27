@@ -1,4 +1,4 @@
-# Bacca Pools Inc | Pool Contractor in Liberty Hill, TX | License #1095593
+# Bacca Pools Inc | Liberty Hill, TX Pool License #1095593
 
 > CSLB license record for Bacca Pools Inc, Liberty Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

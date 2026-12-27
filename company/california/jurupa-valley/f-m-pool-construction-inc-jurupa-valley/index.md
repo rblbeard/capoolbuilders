@@ -1,4 +1,4 @@
-# F M Pool Construction Inc | Pool Contractor in Jurupa Valley, CA | License #873721
+# F M Pool Construction Inc | Jurupa Valley, CA Pool License #873721
 
 > CSLB license record for F M Pool Construction Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

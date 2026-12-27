@@ -1,4 +1,4 @@
-# Y&M Brothers Design and Build | Pool Contractor in Woodland Hills, CA | License #1147656
+# Y&M Brothers Design and Build | Woodland Hills, CA Pool License #1147656
 
 > CSLB license record for Y&M Brothers Design and Build, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

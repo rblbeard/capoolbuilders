@@ -1,4 +1,4 @@
-# Hamilton Pools | Pool Contractor in Winchester, CA | License #655728
+# Hamilton Pools | Winchester, CA Pool License #655728
 
 > CSLB license record for Hamilton Pools, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

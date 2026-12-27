@@ -1,4 +1,4 @@
-# California Commercial Pools Inc | Pool Contractor in Glendora, CA | License #415172
+# California Commercial Pools Inc | Glendora, CA Pool License #415172
 
 > CSLB license record for California Commercial Pools Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Beverly West Pool Co Inc | Pool Contractor in Culver City, CA | License #518782
+# Beverly West Pool Co Inc | Culver City, CA Pool License #518782
 
 > CSLB license record for Beverly West Pool Co Inc, Culver City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

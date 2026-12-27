@@ -1,4 +1,4 @@
-# Prosper Pool Plastering | Pool Contractor in Fontana, CA | License #1151599
+# Prosper Pool Plastering | Fontana, CA Pool License #1151599
 
 > CSLB license record for Prosper Pool Plastering, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

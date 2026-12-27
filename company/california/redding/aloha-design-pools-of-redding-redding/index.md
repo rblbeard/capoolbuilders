@@ -1,4 +1,4 @@
-# Aloha Design Pools of Redding | Pool Contractor in Redding, CA | License #1092822
+# Aloha Design Pools of Redding | Redding, CA Pool License #1092822
 
 > CSLB license record for Aloha Design Pools of Redding, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blue Sky Pool Services Inc | Pool Contractor in Redwood City, CA | License #1071483
+# Blue Sky Pool Services Inc | Redwood City, CA Pool License #1071483
 
 > CSLB license record for Blue Sky Pool Services Inc, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

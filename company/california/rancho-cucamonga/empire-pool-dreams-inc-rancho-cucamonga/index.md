@@ -1,4 +1,4 @@
-# Empire Pool Dreams Inc | Pool Contractor in Rancho Cucamonga, CA | License #1047693
+# Empire Pool Dreams Inc | Rancho Cucamonga, CA Pool License #1047693
 
 > CSLB license record for Empire Pool Dreams Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

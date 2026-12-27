@@ -1,4 +1,4 @@
-# Bahama Pools Inc | Pool Contractor in San Dimas, CA | License #1114970
+# Bahama Pools Inc | San Dimas, CA Pool License #1114970
 
 > CSLB license record for Bahama Pools Inc, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

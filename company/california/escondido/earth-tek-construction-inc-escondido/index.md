@@ -1,4 +1,4 @@
-# Earth Tek Construction Inc | Pool Contractor in Escondido, CA | License #1001306
+# Earth Tek Construction Inc | Escondido, CA Pool License #1001306
 
 > CSLB license record for Earth Tek Construction Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

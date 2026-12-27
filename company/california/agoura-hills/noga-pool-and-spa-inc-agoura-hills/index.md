@@ -1,4 +1,4 @@
-# Noga Pool and Spa Inc | Pool Contractor in Agoura Hills, CA | License #946647
+# Noga Pool and Spa Inc | Agoura Hills, CA Pool License #946647
 
 > CSLB license record for Noga Pool and Spa Inc, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

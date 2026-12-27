@@ -1,4 +1,4 @@
-# Volcon | Pool Contractor in Burbank, CA | License #1080346
+# Volcon | Burbank, CA Pool License #1080346
 
 > CSLB license record for Volcon, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# DLS Pools Inc | Pool Contractor in San Fernando, CA | License #1122016
+# DLS Pools Inc | San Fernando, CA Pool License #1122016
 
 > CSLB license record for DLS Pools Inc, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

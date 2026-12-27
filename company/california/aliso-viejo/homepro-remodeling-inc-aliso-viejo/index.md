@@ -1,4 +1,4 @@
-# Homepro Remodeling Inc | Pool Contractor in Aliso Viejo, CA | License #888407
+# Homepro Remodeling Inc | Aliso Viejo, CA Pool License #888407
 
 > CSLB license record for Homepro Remodeling Inc, Aliso Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

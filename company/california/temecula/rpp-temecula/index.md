@@ -1,4 +1,4 @@
-# RPP | Pool Contractor in Temecula, CA | License #1050728
+# RPP | Temecula, CA Pool License #1050728
 
 > CSLB license record for RPP, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

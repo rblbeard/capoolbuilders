@@ -1,4 +1,4 @@
-# Best Pools | Pool Contractor in West Hills, CA | License #1028374
+# Best Pools | West Hills, CA Pool License #1028374
 
 > CSLB license record for Best Pools, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

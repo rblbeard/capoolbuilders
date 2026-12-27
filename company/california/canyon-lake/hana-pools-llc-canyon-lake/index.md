@@ -1,4 +1,4 @@
-# Hana Pools LLC | Pool Contractor in Canyon Lake, CA | License #1131513
+# Hana Pools LLC | Canyon Lake, CA Pool License #1131513
 
 > CSLB license record for Hana Pools LLC, Canyon Lake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

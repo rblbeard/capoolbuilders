@@ -1,4 +1,4 @@
-# Gammon Pools Inc | Pool Contractor in Lakeside, CA | License #698310
+# Gammon Pools Inc | Lakeside, CA Pool License #698310
 
 > CSLB license record for Gammon Pools Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

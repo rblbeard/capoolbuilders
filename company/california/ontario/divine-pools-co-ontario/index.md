@@ -1,4 +1,4 @@
-# Divine Pools Co | Pool Contractor in Ontario, CA | License #1124656
+# Divine Pools Co | Ontario, CA Pool License #1124656
 
 > CSLB license record for Divine Pools Co, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

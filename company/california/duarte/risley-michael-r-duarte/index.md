@@ -1,4 +1,4 @@
-# Risley Michael R | Pool Contractor in Duarte, CA | License #697878
+# Risley Michael R | Duarte, CA Pool License #697878
 
 > CSLB license record for Risley Michael R, Duarte: status, classifications, bond and workers' comp, as of December 8, 2026.
 

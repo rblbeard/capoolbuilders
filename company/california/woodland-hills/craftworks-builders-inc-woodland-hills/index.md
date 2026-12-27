@@ -1,4 +1,4 @@
-# Craftworks Builders Inc | Pool Contractor in Woodland Hills, CA | License #1128391
+# Craftworks Builders Inc | Woodland Hills, CA Pool License #1128391
 
 > CSLB license record for Craftworks Builders Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

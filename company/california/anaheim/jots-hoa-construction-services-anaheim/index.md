@@ -1,4 +1,4 @@
-# Jots Hoa Construction Services | Pool Contractor in Anaheim, CA | License #986716
+# Jots Hoa Construction Services | Anaheim, CA Pool License #986716
 
 > CSLB license record for Jots Hoa Construction Services, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

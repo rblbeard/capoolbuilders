@@ -1,4 +1,4 @@
-# Stoker Construction Inc | Pool Contractor in Yucca Valley, CA | License #435033
+# Stoker Construction Inc | Yucca Valley, CA Pool License #435033
 
 > CSLB license record for Stoker Construction Inc, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

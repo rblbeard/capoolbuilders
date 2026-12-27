@@ -1,4 +1,4 @@
-# Socal Pools | Pool Contractor in Corona, CA | License #1122053
+# Socal Pools | Corona, CA Pool License #1122053
 
 > CSLB license record for Socal Pools, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

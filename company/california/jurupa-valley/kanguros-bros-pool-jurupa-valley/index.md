@@ -1,4 +1,4 @@
-# Kanguros Bros Pool | Pool Contractor in Jurupa Valley, CA | License #1148557
+# Kanguros Bros Pool | Jurupa Valley, CA Pool License #1148557
 
 > CSLB license record for Kanguros Bros Pool, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

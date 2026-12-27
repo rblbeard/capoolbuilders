@@ -1,4 +1,4 @@
-# Prestige Builders | Pool Contractor in Mission Hills, CA | License #849683
+# Prestige Builders | Mission Hills, CA Pool License #849683
 
 > CSLB license record for Prestige Builders, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

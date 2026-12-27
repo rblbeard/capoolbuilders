@@ -1,4 +1,4 @@
-# Chase David Construction Inc | Pool Contractor in Santa Barbara, CA | License #797029
+# Chase David Construction Inc | Santa Barbara, CA Pool License #797029
 
 > CSLB license record for Chase David Construction Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

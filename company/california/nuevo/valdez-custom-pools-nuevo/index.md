@@ -1,4 +1,4 @@
-# Valdez Custom Pools | Pool Contractor in Nuevo, CA | License #1144562
+# Valdez Custom Pools | Nuevo, CA Pool License #1144562
 
 > CSLB license record for Valdez Custom Pools, Nuevo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

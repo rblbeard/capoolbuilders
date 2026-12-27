@@ -1,4 +1,4 @@
-# Walters Larry Pool Service Inc | Pool Contractor in Loma Linda, CA | License #928517
+# Walters Larry Pool Service Inc | Loma Linda, CA Pool License #928517
 
 > CSLB license record for Walters Larry Pool Service Inc, Loma Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

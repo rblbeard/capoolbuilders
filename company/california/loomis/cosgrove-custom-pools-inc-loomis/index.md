@@ -1,4 +1,4 @@
-# Cosgrove Custom Pools Inc | Pool Contractor in Loomis, CA | License #1005123
+# Cosgrove Custom Pools Inc | Loomis, CA Pool License #1005123
 
 > CSLB license record for Cosgrove Custom Pools Inc, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

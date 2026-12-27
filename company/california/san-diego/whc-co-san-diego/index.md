@@ -1,4 +1,4 @@
-# WHC & Co | Pool Contractor in San Diego, CA | License #926673
+# WHC & Co | San Diego, CA Pool License #926673
 
 > CSLB license record for WHC & Co, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

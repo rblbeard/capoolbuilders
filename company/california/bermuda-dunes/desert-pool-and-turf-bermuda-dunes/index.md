@@ -1,4 +1,4 @@
-# Desert Pool and Turf | Pool Contractor in Bermuda Dunes, CA | License #1045465
+# Desert Pool and Turf | Bermuda Dunes, CA Pool License #1045465
 
 > CSLB license record for Desert Pool and Turf, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

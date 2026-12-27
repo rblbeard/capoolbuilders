@@ -1,4 +1,4 @@
-# Construction Service West | Pool Contractor in Santa Ana, CA | License #849439
+# Construction Service West | Santa Ana, CA Pool License #849439
 
 > CSLB license record for Construction Service West, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

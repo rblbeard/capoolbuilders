@@ -1,4 +1,4 @@
-# World of Water Technology Inc | Pool Contractor in Orangevale, CA | License #973950
+# World of Water Technology Inc | Orangevale, CA Pool License #973950
 
 > CSLB license record for World of Water Technology Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

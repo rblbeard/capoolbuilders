@@ -1,4 +1,4 @@
-# Buena Vista Pool and Landscape | Pool Contractor in Cathedral City, CA | License #818537
+# Buena Vista Pool and Landscape | Cathedral City, CA Pool License #818537
 
 > CSLB license record for Buena Vista Pool and Landscape, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

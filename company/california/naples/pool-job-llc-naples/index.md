@@ -1,4 +1,4 @@
-# Pool Job LLC | Pool Contractor in Naples, FL | License #1161605
+# Pool Job LLC | Naples, FL Pool License #1161605
 
 > CSLB license record for Pool Job LLC, Naples: status, classifications, bond and workers' comp, as of December 8, 2026.
 

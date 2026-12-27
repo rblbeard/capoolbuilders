@@ -1,6 +1,6 @@
 # About Randy Beard | CA Pool Builders
 
-> Who publishes this directory and how it is built.
+> Randy Beard, licensed California pool contractor since 1979 and former CSLB investigator, publishes this directory. How it is built and where the facts come from.
 
 Source: https://capoolbuilders.com/about/
 

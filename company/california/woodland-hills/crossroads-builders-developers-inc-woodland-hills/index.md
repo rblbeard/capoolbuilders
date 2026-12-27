@@ -1,4 +1,4 @@
-# Crossroads Builders & Developers Inc | Pool Contractor in Woodland Hills, CA | License #1125888
+# Crossroads Builders & Developers Inc | Woodland Hills, CA Pool License #1125888
 
 > CSLB license record for Crossroads Builders & Developers Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

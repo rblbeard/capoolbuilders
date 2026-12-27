@@ -1,4 +1,4 @@
-# Majestic Blue Pools Co | Pool Contractor in Pacoima, CA | License #1129858
+# Majestic Blue Pools Co | Pacoima, CA Pool License #1129858
 
 > CSLB license record for Majestic Blue Pools Co, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

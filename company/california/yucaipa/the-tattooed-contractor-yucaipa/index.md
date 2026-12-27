@@ -1,4 +1,4 @@
-# The Tattooed Contractor | Pool Contractor in Yucaipa, CA | License #804025
+# The Tattooed Contractor | Yucaipa, CA Pool License #804025
 
 > CSLB license record for The Tattooed Contractor, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

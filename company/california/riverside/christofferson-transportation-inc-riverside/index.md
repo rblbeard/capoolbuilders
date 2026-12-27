@@ -1,4 +1,4 @@
-# Christofferson Transportation Inc | Pool Contractor in Riverside, CA | License #743770
+# Christofferson Transportation Inc | Riverside, CA Pool License #743770
 
 > CSLB license record for Christofferson Transportation Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

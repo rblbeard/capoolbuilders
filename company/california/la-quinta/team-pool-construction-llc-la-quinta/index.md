@@ -1,4 +1,4 @@
-# Team Pool Construction LLC | Pool Contractor in La Quinta, CA | License #1017786
+# Team Pool Construction LLC | La Quinta, CA Pool License #1017786
 
 > CSLB license record for Team Pool Construction LLC, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

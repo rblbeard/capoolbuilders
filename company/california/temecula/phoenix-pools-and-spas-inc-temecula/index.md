@@ -1,4 +1,4 @@
-# Phoenix Pools and Spas Inc | Pool Contractor in Temecula, CA | License #559593
+# Phoenix Pools and Spas Inc | Temecula, CA Pool License #559593
 
 > CSLB license record for Phoenix Pools and Spas Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

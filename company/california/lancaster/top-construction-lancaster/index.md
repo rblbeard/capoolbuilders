@@ -1,4 +1,4 @@
-# Top Construction | Pool Contractor in Lancaster, CA | License #703546
+# Top Construction | Lancaster, CA Pool License #703546
 
 > CSLB license record for Top Construction, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

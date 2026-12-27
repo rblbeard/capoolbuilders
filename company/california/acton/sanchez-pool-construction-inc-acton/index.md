@@ -1,4 +1,4 @@
-# Sanchez Pool Construction Inc | Pool Contractor in Acton, CA | License #1058674
+# Sanchez Pool Construction Inc | Acton, CA Pool License #1058674
 
 > CSLB license record for Sanchez Pool Construction Inc, Acton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

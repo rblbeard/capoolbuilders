@@ -1,4 +1,4 @@
-# Liquid Force Pools | Pool Contractor in Newbury Park, CA | License #1083167
+# Liquid Force Pools | Newbury Park, CA Pool License #1083167
 
 > CSLB license record for Liquid Force Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

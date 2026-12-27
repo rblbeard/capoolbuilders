@@ -1,4 +1,4 @@
-# Aqua Construction Inc | Pool Contractor in Glendora, CA | License #992227
+# Aqua Construction Inc | Glendora, CA Pool License #992227
 
 > CSLB license record for Aqua Construction Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

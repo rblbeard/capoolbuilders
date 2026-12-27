@@ -1,4 +1,4 @@
-# Hire Standards Pool Construction | Pool Contractor in Palm Desert, CA | License #818538
+# Hire Standards Pool Construction | Palm Desert, CA Pool License #818538
 
 > CSLB license record for Hire Standards Pool Construction, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Dawg Construction LLC | Pool Contractor in Modesto, CA | License #1134161
+# Pool Dawg Construction LLC | Modesto, CA Pool License #1134161
 
 > CSLB license record for Pool Dawg Construction LLC, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

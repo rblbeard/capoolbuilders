@@ -1,4 +1,4 @@
-# San Juan Pools of Monterey Inc | Pool Contractor in Carmel, CA | License #324433
+# San Juan Pools of Monterey Inc | Carmel, CA Pool License #324433
 
 > CSLB license record for San Juan Pools of Monterey Inc, Carmel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ipool | Pool Contractor in Citrus Heights, CA | License #712811
+# Ipool | Citrus Heights, CA Pool License #712811
 
 > CSLB license record for Ipool, Citrus Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

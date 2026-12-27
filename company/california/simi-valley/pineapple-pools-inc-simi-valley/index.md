@@ -1,4 +1,4 @@
-# Pineapple Pools Inc | Pool Contractor in Simi Valley, CA | License #707186
+# Pineapple Pools Inc | Simi Valley, CA Pool License #707186
 
 > CSLB license record for Pineapple Pools Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

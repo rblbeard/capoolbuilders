@@ -1,4 +1,4 @@
-# Poolworks Design Inc | Pool Contractor in Valley Center, CA | License #597631
+# Poolworks Design Inc | Valley Center, CA Pool License #597631
 
 > CSLB license record for Poolworks Design Inc, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 

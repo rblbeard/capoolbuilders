@@ -1,4 +1,4 @@
-# Horusicky Construction Inc | Pool Contractor in Palos Verdes, CA | License #309844
+# Horusicky Construction Inc | Palos Verdes, CA Pool License #309844
 
 > CSLB license record for Horusicky Construction Inc, Palos Verdes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

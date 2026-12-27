@@ -1,4 +1,4 @@
-# United Pool Service Inc | Pool Contractor in Claremont, CA | License #1158946
+# United Pool Service Inc | Claremont, CA Pool License #1158946
 
 > CSLB license record for United Pool Service Inc, Claremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Skim N Dip LLC | Pool Contractor in Concord, CA | License #1072978
+# Skim N Dip LLC | Concord, CA Pool License #1072978
 
 > CSLB license record for Skim N Dip LLC, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# The Poolmonkeys | Pool Contractor in Corona Del Mar, CA | License #590874
+# The Poolmonkeys | Corona Del Mar, CA Pool License #590874
 
 > CSLB license record for The Poolmonkeys, Corona Del Mar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

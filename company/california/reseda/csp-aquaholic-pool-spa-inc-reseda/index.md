@@ -1,4 +1,4 @@
-# CSP Aquaholic Pool & Spa Inc | Pool Contractor in Reseda, CA | License #1070161
+# CSP Aquaholic Pool & Spa Inc | Reseda, CA Pool License #1070161
 
 > CSLB license record for CSP Aquaholic Pool & Spa Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

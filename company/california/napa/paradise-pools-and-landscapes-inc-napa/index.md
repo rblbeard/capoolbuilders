@@ -1,4 +1,4 @@
-# Paradise Pools and Landscapes Inc | Pool Contractor in Napa, CA | License #467427
+# Paradise Pools and Landscapes Inc | Napa, CA Pool License #467427
 
 > CSLB license record for Paradise Pools and Landscapes Inc, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

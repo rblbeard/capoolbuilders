@@ -1,4 +1,4 @@
-# General Pool and Concrete Works | Pool Contractor in Porterville, CA | License #906886
+# General Pool and Concrete Works | Porterville, CA Pool License #906886
 
 > CSLB license record for General Pool and Concrete Works, Porterville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

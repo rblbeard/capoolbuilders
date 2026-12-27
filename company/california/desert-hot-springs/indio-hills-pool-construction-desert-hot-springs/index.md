@@ -1,4 +1,4 @@
-# Indio Hills Pool Construction | Pool Contractor in Desert Hot Springs, CA | License #816170
+# Indio Hills Pool Construction | Desert Hot Springs, CA Pool License #816170
 
 > CSLB license record for Indio Hills Pool Construction, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

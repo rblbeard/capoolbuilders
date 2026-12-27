@@ -1,4 +1,4 @@
-# Watershape Development Inc | Pool Contractor in North Hollywood, CA | License #1080556
+# Watershape Development Inc | North Hollywood, CA Pool License #1080556
 
 > CSLB license record for Watershape Development Inc, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

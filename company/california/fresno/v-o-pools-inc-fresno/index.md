@@ -1,4 +1,4 @@
-# V O Pools Inc | Pool Contractor in Fresno, CA | License #995576
+# V O Pools Inc | Fresno, CA Pool License #995576
 
 > CSLB license record for V O Pools Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

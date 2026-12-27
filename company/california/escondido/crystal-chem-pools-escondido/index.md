@@ -1,4 +1,4 @@
-# Crystal Chem Pools | Pool Contractor in Escondido, CA | License #692825
+# Crystal Chem Pools | Escondido, CA Pool License #692825
 
 > CSLB license record for Crystal Chem Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

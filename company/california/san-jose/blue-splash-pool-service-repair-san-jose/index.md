@@ -1,4 +1,4 @@
-# Blue Splash Pool Service & Repair | Pool Contractor in San Jose, CA | License #964131
+# Blue Splash Pool Service & Repair | San Jose, CA Pool License #964131
 
 > CSLB license record for Blue Splash Pool Service & Repair, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

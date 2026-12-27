@@ -1,4 +1,4 @@
-# Competitive West Pool Construction | Pool Contractor in La Quinta, CA | License #916827
+# Competitive West Pool Construction | La Quinta, CA Pool License #916827
 
 > CSLB license record for Competitive West Pool Construction, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Balderas Brother's Pool Builders | Pool Contractor in Orange, CA | License #1130776
+# Balderas Brother's Pool Builders | Orange, CA Pool License #1130776
 
 > CSLB license record for Balderas Brother's Pool Builders, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

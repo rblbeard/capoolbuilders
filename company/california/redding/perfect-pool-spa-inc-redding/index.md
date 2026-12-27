@@ -1,4 +1,4 @@
-# Perfect Pool & Spa Inc | Pool Contractor in Redding, CA | License #863117
+# Perfect Pool & Spa Inc | Redding, CA Pool License #863117
 
 > CSLB license record for Perfect Pool & Spa Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Cali Pool Tech Inc | Pool Contractor in El Cajon, CA | License #1075078
+# Cali Pool Tech Inc | El Cajon, CA Pool License #1075078
 
 > CSLB license record for Cali Pool Tech Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

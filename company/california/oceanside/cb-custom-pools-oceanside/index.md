@@ -1,4 +1,4 @@
-# CB Custom Pools | Pool Contractor in Oceanside, CA | License #1017744
+# CB Custom Pools | Oceanside, CA Pool License #1017744
 
 > CSLB license record for CB Custom Pools, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

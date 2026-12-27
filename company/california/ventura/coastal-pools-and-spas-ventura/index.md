@@ -1,4 +1,4 @@
-# Coastal Pools and Spas | Pool Contractor in Ventura, CA | License #544542
+# Coastal Pools and Spas | Ventura, CA Pool License #544542
 
 > CSLB license record for Coastal Pools and Spas, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

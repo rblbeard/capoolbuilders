@@ -1,4 +1,4 @@
-# Nevergreen Pools and Construction Services | Pool Contractor in Bakersfield, CA | License #738063
+# Nevergreen Pools and Construction Services | Bakersfield, CA Pool License #738063
 
 > CSLB license record for Nevergreen Pools and Construction Services, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

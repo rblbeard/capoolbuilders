@@ -1,4 +1,4 @@
-# Legacy Pool & Spa Repair | Pool Contractor in Sacramento, CA | License #1087743
+# Legacy Pool & Spa Repair | Sacramento, CA Pool License #1087743
 
 > CSLB license record for Legacy Pool & Spa Repair, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

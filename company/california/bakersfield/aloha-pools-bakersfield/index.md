@@ -1,4 +1,4 @@
-# Aloha Pools | Pool Contractor in Bakersfield, CA | License #491122
+# Aloha Pools | Bakersfield, CA Pool License #491122
 
 > CSLB license record for Aloha Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

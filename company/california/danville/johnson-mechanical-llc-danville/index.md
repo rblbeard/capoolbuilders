@@ -1,4 +1,4 @@
-# Johnson Mechanical LLC | Pool Contractor in Danville, CA | License #357683
+# Johnson Mechanical LLC | Danville, CA Pool License #357683
 
 > CSLB license record for Johnson Mechanical LLC, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

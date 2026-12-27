@@ -1,4 +1,4 @@
-# Solo Pools and Spas | Pool Contractor in Delhi, CA | License #1134268
+# Solo Pools and Spas | Delhi, CA Pool License #1134268
 
 > CSLB license record for Solo Pools and Spas, Delhi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

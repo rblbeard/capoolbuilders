@@ -1,4 +1,4 @@
-# Derk's Landscaping | Pool Contractor in Cerritos, CA | License #618710
+# Derk's Landscaping | Cerritos, CA Pool License #618710
 
 > CSLB license record for Derk's Landscaping, Cerritos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Creative Concepts Build | Pool Contractor in Thousand Oaks, CA | License #1059271
+# Creative Concepts Build | Thousand Oaks, CA Pool License #1059271
 
 > CSLB license record for Creative Concepts Build, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

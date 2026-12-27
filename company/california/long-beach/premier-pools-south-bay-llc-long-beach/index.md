@@ -1,4 +1,4 @@
-# Premier Pools South Bay LLC | Pool Contractor in Long Beach, CA | License #1130814
+# Premier Pools South Bay LLC | Long Beach, CA Pool License #1130814
 
 > CSLB license record for Premier Pools South Bay LLC, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

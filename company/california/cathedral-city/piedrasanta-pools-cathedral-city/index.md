@@ -1,4 +1,4 @@
-# Piedrasanta Pools | Pool Contractor in Cathedral City, CA | License #1074996
+# Piedrasanta Pools | Cathedral City, CA Pool License #1074996
 
 > CSLB license record for Piedrasanta Pools, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

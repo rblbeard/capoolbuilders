@@ -1,4 +1,4 @@
-# Gdi Pools & Spa | Pool Contractor in Thousand Palms, CA | License #1069483
+# Gdi Pools & Spa | Thousand Palms, CA Pool License #1069483
 
 > CSLB license record for Gdi Pools & Spa, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

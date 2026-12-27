@@ -1,4 +1,4 @@
-# Jess Pool Construction Incorporated | Pool Contractor in Byron, CA | License #763222
+# Jess Pool Construction Incorporated | Byron, CA Pool License #763222
 
 > CSLB license record for Jess Pool Construction Incorporated, Byron: status, classifications, bond and workers' comp, as of December 8, 2026.
 

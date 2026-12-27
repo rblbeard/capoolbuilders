@@ -1,4 +1,4 @@
-# Master Pools & Spas | Pool Contractor in Indio, CA | License #238947
+# Master Pools & Spas | Indio, CA Pool License #238947
 
 > CSLB license record for Master Pools & Spas, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Richard Charles Hilliard | Pool Contractor in Indian Wells, CA | License #493470
+# Richard Charles Hilliard | Indian Wells, CA Pool License #493470
 
 > CSLB license record for Richard Charles Hilliard, Indian Wells: status, classifications, bond and workers' comp, as of December 8, 2026.
 

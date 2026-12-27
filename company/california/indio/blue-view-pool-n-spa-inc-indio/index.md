@@ -1,4 +1,4 @@
-# Blue View Pool N Spa Inc | Pool Contractor in Indio, CA | License #1069911
+# Blue View Pool N Spa Inc | Indio, CA Pool License #1069911
 
 > CSLB license record for Blue View Pool N Spa Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

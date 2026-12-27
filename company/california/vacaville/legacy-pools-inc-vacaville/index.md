@@ -1,4 +1,4 @@
-# Legacy Pools Inc | Pool Contractor in Vacaville, CA | License #1113664
+# Legacy Pools Inc | Vacaville, CA Pool License #1113664
 
 > CSLB license record for Legacy Pools Inc, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

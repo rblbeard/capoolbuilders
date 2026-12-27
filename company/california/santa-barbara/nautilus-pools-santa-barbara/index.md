@@ -1,4 +1,4 @@
-# Nautilus Pools | Pool Contractor in Santa Barbara, CA | License #656959
+# Nautilus Pools | Santa Barbara, CA Pool License #656959
 
 > CSLB license record for Nautilus Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

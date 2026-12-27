@@ -1,4 +1,4 @@
-# Poolserv | Pool Contractor in Chicago, IL | License #1163483
+# Poolserv | Chicago, IL Pool License #1163483
 
 > CSLB license record for Poolserv, Chicago: status, classifications, bond and workers' comp, as of December 8, 2026.
 

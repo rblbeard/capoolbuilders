@@ -1,4 +1,4 @@
-# Merlin Pools | Pool Contractor in Arleta, CA | License #1162524
+# Merlin Pools | Arleta, CA Pool License #1162524
 
 > CSLB license record for Merlin Pools, Arleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

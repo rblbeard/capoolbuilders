@@ -1,4 +1,4 @@
-# Pro Pool Care | Pool Contractor in Los Altos, CA | License #817256
+# Pro Pool Care | Los Altos, CA Pool License #817256
 
 > CSLB license record for Pro Pool Care, Los Altos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

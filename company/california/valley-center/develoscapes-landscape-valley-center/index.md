@@ -1,4 +1,4 @@
-# Develoscapes Landscape | Pool Contractor in Valley Center, CA | License #1028468
+# Develoscapes Landscape | Valley Center, CA Pool License #1028468
 
 > CSLB license record for Develoscapes Landscape, Valley Center: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Style Swimming Pools | Pool Contractor in Santa Rosa, CA | License #1130146
+# Style Swimming Pools | Santa Rosa, CA Pool License #1130146
 
 > CSLB license record for Style Swimming Pools, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

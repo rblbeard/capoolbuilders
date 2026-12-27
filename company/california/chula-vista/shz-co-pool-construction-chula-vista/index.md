@@ -1,4 +1,4 @@
-# SHZ Co Pool Construction | Pool Contractor in Chula Vista, CA | License #1072599
+# SHZ Co Pool Construction | Chula Vista, CA Pool License #1072599
 
 > CSLB license record for SHZ Co Pool Construction, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

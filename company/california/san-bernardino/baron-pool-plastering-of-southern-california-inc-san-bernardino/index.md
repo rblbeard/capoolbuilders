@@ -1,4 +1,4 @@
-# Baron Pool Plastering of Southern California Inc | Pool Contractor in San Bernardino, CA | License #658461
+# Baron Pool Plastering of Southern California Inc | San Bernardino, CA Pool License #658461
 
 > CSLB license record for Baron Pool Plastering of Southern California Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

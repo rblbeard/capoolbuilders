@@ -1,4 +1,4 @@
-# Swimming Pool Perfections | Pool Contractor in Burlingame, CA | License #588006
+# Swimming Pool Perfections | Burlingame, CA Pool License #588006
 
 > CSLB license record for Swimming Pool Perfections, Burlingame: status, classifications, bond and workers' comp, as of December 8, 2026.
 

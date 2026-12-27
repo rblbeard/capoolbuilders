@@ -1,4 +1,4 @@
-# North Bay Aquatics | Pool Contractor in Geyserville, CA | License #738347
+# North Bay Aquatics | Geyserville, CA Pool License #738347
 
 > CSLB license record for North Bay Aquatics, Geyserville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

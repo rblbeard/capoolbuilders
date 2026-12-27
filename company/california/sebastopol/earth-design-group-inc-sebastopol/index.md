@@ -1,4 +1,4 @@
-# Earth Design Group Inc | Pool Contractor in Sebastopol, CA | License #804901
+# Earth Design Group Inc | Sebastopol, CA Pool License #804901
 
 > CSLB license record for Earth Design Group Inc, Sebastopol: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Hef Pool Corp | Pool Contractor in Sherman Oaks, CA | License #1115746
+# Hef Pool Corp | Sherman Oaks, CA Pool License #1115746
 
 > CSLB license record for Hef Pool Corp, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

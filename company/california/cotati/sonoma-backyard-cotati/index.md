@@ -1,4 +1,4 @@
-# Sonoma Backyard | Pool Contractor in Cotati, CA | License #616827
+# Sonoma Backyard | Cotati, CA Pool License #616827
 
 > CSLB license record for Sonoma Backyard, Cotati: status, classifications, bond and workers' comp, as of December 8, 2026.
 

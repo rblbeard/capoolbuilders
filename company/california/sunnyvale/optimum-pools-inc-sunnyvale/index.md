@@ -1,4 +1,4 @@
-# Optimum Pools Inc | Pool Contractor in Sunnyvale, CA | License #1164881
+# Optimum Pools Inc | Sunnyvale, CA Pool License #1164881
 
 > CSLB license record for Optimum Pools Inc, Sunnyvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

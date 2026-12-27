@@ -1,4 +1,4 @@
-# JSC Masonry Construction Inc | Pool Contractor in San Pedro, CA | License #1009324
+# JSC Masonry Construction Inc | San Pedro, CA Pool License #1009324
 
 > CSLB license record for JSC Masonry Construction Inc, San Pedro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

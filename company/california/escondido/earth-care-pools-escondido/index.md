@@ -1,4 +1,4 @@
-# Earth Care Pools | Pool Contractor in Escondido, CA | License #1027497
+# Earth Care Pools | Escondido, CA Pool License #1027497
 
 > CSLB license record for Earth Care Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

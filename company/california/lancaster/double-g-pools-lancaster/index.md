@@ -1,4 +1,4 @@
-# Double G Pools | Pool Contractor in Lancaster, CA | License #1140721
+# Double G Pools | Lancaster, CA Pool License #1140721
 
 > CSLB license record for Double G Pools, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

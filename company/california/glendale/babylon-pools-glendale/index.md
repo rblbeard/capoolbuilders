@@ -1,4 +1,4 @@
-# Babylon Pools | Pool Contractor in Glendale, CA | License #855670
+# Babylon Pools | Glendale, CA Pool License #855670
 
 > CSLB license record for Babylon Pools, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

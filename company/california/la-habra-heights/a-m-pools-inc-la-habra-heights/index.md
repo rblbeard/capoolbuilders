@@ -1,4 +1,4 @@
-# A & M Pools Inc | Pool Contractor in La Habra Heights, CA | License #795011
+# A & M Pools Inc | La Habra Heights, CA Pool License #795011
 
 > CSLB license record for A & M Pools Inc, La Habra Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

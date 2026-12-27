@@ -1,4 +1,4 @@
-# Pool Effects Inc | Pool Contractor in Anaheim, CA | License #1058518
+# Pool Effects Inc | Anaheim, CA Pool License #1058518
 
 > CSLB license record for Pool Effects Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

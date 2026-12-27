@@ -1,4 +1,4 @@
-# Cal Fig Era Inc | Pool Contractor in Yuba City, CA | License #1042885
+# Cal Fig Era Inc | Yuba City, CA Pool License #1042885
 
 > CSLB license record for Cal Fig Era Inc, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

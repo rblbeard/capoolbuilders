@@ -1,4 +1,4 @@
-# MC Entp | Pool Contractor in Newbury Park, CA | License #902794
+# MC Entp | Newbury Park, CA Pool License #902794
 
 > CSLB license record for MC Entp, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

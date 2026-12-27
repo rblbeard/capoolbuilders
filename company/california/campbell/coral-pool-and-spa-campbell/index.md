@@ -1,4 +1,4 @@
-# Coral Pool and Spa | Pool Contractor in Campbell, CA | License #878617
+# Coral Pool and Spa | Campbell, CA Pool License #878617
 
 > CSLB license record for Coral Pool and Spa, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

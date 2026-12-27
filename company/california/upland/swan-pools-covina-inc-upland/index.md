@@ -1,4 +1,4 @@
-# Swan Pools Covina Inc | Pool Contractor in Upland, CA | License #477968
+# Swan Pools Covina Inc | Upland, CA Pool License #477968
 
 > CSLB license record for Swan Pools Covina Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

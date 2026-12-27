@@ -1,4 +1,4 @@
-# Michael's Pools | Pool Contractor in La Quinta, CA | License #1029465
+# Michael's Pools | La Quinta, CA Pool License #1029465
 
 > CSLB license record for Michael's Pools, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

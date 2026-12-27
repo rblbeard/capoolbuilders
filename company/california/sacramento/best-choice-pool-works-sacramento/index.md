@@ -1,4 +1,4 @@
-# Best Choice Pool Works | Pool Contractor in Sacramento, CA | License #861308
+# Best Choice Pool Works | Sacramento, CA Pool License #861308
 
 > CSLB license record for Best Choice Pool Works, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

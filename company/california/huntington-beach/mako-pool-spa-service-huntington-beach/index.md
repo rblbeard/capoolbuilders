@@ -1,4 +1,4 @@
-# Mako Pool & Spa Service | Pool Contractor in Huntington Beach, CA | License #864876
+# Mako Pool & Spa Service | Huntington Beach, CA Pool License #864876
 
 > CSLB license record for Mako Pool & Spa Service, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

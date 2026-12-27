@@ -1,4 +1,4 @@
-# Sunset Pools Custom Designs | Pool Contractor in Santa Clarita, CA | License #937410
+# Sunset Pools Custom Designs | Santa Clarita, CA Pool License #937410
 
 > CSLB license record for Sunset Pools Custom Designs, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

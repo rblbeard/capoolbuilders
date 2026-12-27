@@ -1,4 +1,4 @@
-# Pinnacle Pool Scapes | Pool Contractor in Cathedral City, CA | License #1133477
+# Pinnacle Pool Scapes | Cathedral City, CA Pool License #1133477
 
 > CSLB license record for Pinnacle Pool Scapes, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

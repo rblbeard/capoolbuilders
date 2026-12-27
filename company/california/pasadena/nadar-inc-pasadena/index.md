@@ -1,4 +1,4 @@
-# Nadar Inc | Pool Contractor in Pasadena, CA | License #214554
+# Nadar Inc | Pasadena, CA Pool License #214554
 
 > CSLB license record for Nadar Inc, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

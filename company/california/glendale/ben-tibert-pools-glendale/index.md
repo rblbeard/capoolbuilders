@@ -1,4 +1,4 @@
-# Ben Tibert Pools | Pool Contractor in Glendale, CA | License #1033441
+# Ben Tibert Pools | Glendale, CA Pool License #1033441
 
 > CSLB license record for Ben Tibert Pools, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

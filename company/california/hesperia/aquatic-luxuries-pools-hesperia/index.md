@@ -1,4 +1,4 @@
-# Aquatic Luxuries Pools | Pool Contractor in Hesperia, CA | License #1111025
+# Aquatic Luxuries Pools | Hesperia, CA Pool License #1111025
 
 > CSLB license record for Aquatic Luxuries Pools, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

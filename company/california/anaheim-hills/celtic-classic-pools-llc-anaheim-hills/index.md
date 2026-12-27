@@ -1,4 +1,4 @@
-# Celtic Classic Pools LLC | Pool Contractor in Anaheim Hills, CA | License #1153554
+# Celtic Classic Pools LLC | Anaheim Hills, CA Pool License #1153554
 
 > CSLB license record for Celtic Classic Pools LLC, Anaheim Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

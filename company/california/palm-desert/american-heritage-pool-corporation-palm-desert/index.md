@@ -1,4 +1,4 @@
-# American Heritage Pool Corporation | Pool Contractor in Palm Desert, CA | License #945084
+# American Heritage Pool Corporation | Palm Desert, CA Pool License #945084
 
 > CSLB license record for American Heritage Pool Corporation, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

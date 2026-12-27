@@ -1,4 +1,4 @@
-# Palisades Poolscapes | Pool Contractor in Los Angeles, CA | License #1082255
+# Palisades Poolscapes | Los Angeles, CA Pool License #1082255
 
 > CSLB license record for Palisades Poolscapes, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

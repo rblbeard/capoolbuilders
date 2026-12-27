@@ -1,4 +1,4 @@
-# G 6 Designs Pools | Pool Contractor in Eastvale, CA | License #1045583
+# G 6 Designs Pools | Eastvale, CA Pool License #1045583
 
 > CSLB license record for G 6 Designs Pools, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

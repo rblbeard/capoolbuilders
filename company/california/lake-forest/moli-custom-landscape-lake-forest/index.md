@@ -1,4 +1,4 @@
-# Moli Custom Landscape | Pool Contractor in Lake Forest, CA | License #1098651
+# Moli Custom Landscape | Lake Forest, CA Pool License #1098651
 
 > CSLB license record for Moli Custom Landscape, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

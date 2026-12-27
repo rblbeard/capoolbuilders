@@ -1,4 +1,4 @@
-# Correll Custom Pools | Pool Contractor in Mission Viejo, CA | License #906940
+# Correll Custom Pools | Mission Viejo, CA Pool License #906940
 
 > CSLB license record for Correll Custom Pools, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

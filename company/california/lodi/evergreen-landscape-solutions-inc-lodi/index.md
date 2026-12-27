@@ -1,4 +1,4 @@
-# Evergreen Landscape Solutions Inc | Pool Contractor in Lodi, CA | License #1021111
+# Evergreen Landscape Solutions Inc | Lodi, CA Pool License #1021111
 
 > CSLB license record for Evergreen Landscape Solutions Inc, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

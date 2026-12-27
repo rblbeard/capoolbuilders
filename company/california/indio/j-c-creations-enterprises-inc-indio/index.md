@@ -1,4 +1,4 @@
-# J C Creations Enterprises Inc | Pool Contractor in Indio, CA | License #987454
+# J C Creations Enterprises Inc | Indio, CA Pool License #987454
 
 > CSLB license record for J C Creations Enterprises Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

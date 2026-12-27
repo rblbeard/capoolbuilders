@@ -1,4 +1,4 @@
-# Picture Perfect Pool Plastering Inc | Pool Contractor in Fresno, CA | License #1115898
+# Picture Perfect Pool Plastering Inc | Fresno, CA Pool License #1115898
 
 > CSLB license record for Picture Perfect Pool Plastering Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

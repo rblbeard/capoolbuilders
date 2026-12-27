@@ -1,4 +1,4 @@
-# Liquid Design Pools | Pool Contractor in Tracy, CA | License #1036785
+# Liquid Design Pools | Tracy, CA Pool License #1036785
 
 > CSLB license record for Liquid Design Pools, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

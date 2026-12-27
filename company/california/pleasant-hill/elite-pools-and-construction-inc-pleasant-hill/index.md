@@ -1,4 +1,4 @@
-# Elite Pools and Construction Inc | Pool Contractor in Pleasant Hill, CA | License #1096971
+# Elite Pools and Construction Inc | Pleasant Hill, CA Pool License #1096971
 
 > CSLB license record for Elite Pools and Construction Inc, Pleasant Hill: status, classifications, bond and workers' comp, as of December 8, 2026.
 

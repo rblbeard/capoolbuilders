@@ -1,4 +1,4 @@
-# Santa Barbara Ponds | Pool Contractor in Santa Barbara, CA | License #574976
+# Santa Barbara Ponds | Santa Barbara, CA Pool License #574976
 
 > CSLB license record for Santa Barbara Ponds, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

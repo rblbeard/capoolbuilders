@@ -1,4 +1,4 @@
-# California Oasis Pool & Spa | Pool Contractor in Rocklin, CA | License #1097644
+# California Oasis Pool & Spa | Rocklin, CA Pool License #1097644
 
 > CSLB license record for California Oasis Pool & Spa, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

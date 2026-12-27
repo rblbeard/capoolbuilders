@@ -1,4 +1,4 @@
-# Clear Expectations Inc | Pool Contractor in San Marcos, CA | License #952021
+# Clear Expectations Inc | San Marcos, CA Pool License #952021
 
 > CSLB license record for Clear Expectations Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

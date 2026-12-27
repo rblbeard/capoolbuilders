@@ -1,4 +1,4 @@
-# Pool Plaster Masters | Pool Contractor in Temecula, CA | License #766220
+# Pool Plaster Masters | Temecula, CA Pool License #766220
 
 > CSLB license record for Pool Plaster Masters, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Continental Precision Pools Inc | Pool Contractor in Moreno Valley, CA | License #813565
+# Continental Precision Pools Inc | Moreno Valley, CA Pool License #813565
 
 > CSLB license record for Continental Precision Pools Inc, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

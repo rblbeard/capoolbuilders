@@ -1,4 +1,4 @@
-# Romo Pools | Pool Contractor in Ripon, CA | License #565676
+# Romo Pools | Ripon, CA Pool License #565676
 
 > CSLB license record for Romo Pools, Ripon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# M H N Cement Co | Pool Contractor in Chico, CA | License #1026140
+# M H N Cement Co | Chico, CA Pool License #1026140
 
 > CSLB license record for M H N Cement Co, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

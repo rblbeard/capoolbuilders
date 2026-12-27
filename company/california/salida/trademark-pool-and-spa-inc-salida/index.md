@@ -1,4 +1,4 @@
-# Trademark Pool and Spa Inc | Pool Contractor in Salida, CA | License #952093
+# Trademark Pool and Spa Inc | Salida, CA Pool License #952093
 
 > CSLB license record for Trademark Pool and Spa Inc, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Hernandez Pool & Spa Maintenance | Pool Contractor in Norwalk, CA | License #854829
+# Hernandez Pool & Spa Maintenance | Norwalk, CA Pool License #854829
 
 > CSLB license record for Hernandez Pool & Spa Maintenance, Norwalk: status, classifications, bond and workers' comp, as of December 8, 2026.
 

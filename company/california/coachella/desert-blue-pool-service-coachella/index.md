@@ -1,4 +1,4 @@
-# Desert Blue Pool Service | Pool Contractor in Coachella, CA | License #1103964
+# Desert Blue Pool Service | Coachella, CA Pool License #1103964
 
 > CSLB license record for Desert Blue Pool Service, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

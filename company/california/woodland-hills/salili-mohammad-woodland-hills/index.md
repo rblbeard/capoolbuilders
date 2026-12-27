@@ -1,4 +1,4 @@
-# Salili Mohammad | Pool Contractor in Woodland Hills, CA | License #997705
+# Salili Mohammad | Woodland Hills, CA Pool License #997705
 
 > CSLB license record for Salili Mohammad, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

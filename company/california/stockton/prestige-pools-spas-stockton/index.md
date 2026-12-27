@@ -1,4 +1,4 @@
-# Prestige Pools & Spas | Pool Contractor in Stockton, CA | License #1157669
+# Prestige Pools & Spas | Stockton, CA Pool License #1157669
 
 > CSLB license record for Prestige Pools & Spas, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

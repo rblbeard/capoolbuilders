@@ -1,4 +1,4 @@
-# Conrad Pool & Spa | Pool Contractor in Los Angeles, CA | License #589488
+# Conrad Pool & Spa | Los Angeles, CA Pool License #589488
 
 > CSLB license record for Conrad Pool & Spa, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

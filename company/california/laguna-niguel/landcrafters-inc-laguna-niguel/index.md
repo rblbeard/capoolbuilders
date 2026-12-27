@@ -1,4 +1,4 @@
-# Landcrafters Inc | Pool Contractor in Laguna Niguel, CA | License #754071
+# Landcrafters Inc | Laguna Niguel, CA Pool License #754071
 
 > CSLB license record for Landcrafters Inc, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

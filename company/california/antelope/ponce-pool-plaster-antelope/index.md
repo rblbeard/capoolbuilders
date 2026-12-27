@@ -1,4 +1,4 @@
-# Ponce Pool Plaster | Pool Contractor in Antelope, CA | License #1158135
+# Ponce Pool Plaster | Antelope, CA Pool License #1158135
 
 > CSLB license record for Ponce Pool Plaster, Antelope: status, classifications, bond and workers' comp, as of December 8, 2026.
 

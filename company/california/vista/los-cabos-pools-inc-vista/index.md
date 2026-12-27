@@ -1,4 +1,4 @@
-# Los Cabos Pools Inc | Pool Contractor in Vista, CA | License #883865
+# Los Cabos Pools Inc | Vista, CA Pool License #883865
 
 > CSLB license record for Los Cabos Pools Inc, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

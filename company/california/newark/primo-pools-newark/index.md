@@ -1,4 +1,4 @@
-# Primo Pools | Pool Contractor in Newark, CA | License #871696
+# Primo Pools | Newark, CA Pool License #871696
 
 > CSLB license record for Primo Pools, Newark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sun Up Pools | Pool Contractor in Oceanside, CA | License #1155252
+# Sun Up Pools | Oceanside, CA Pool License #1155252
 
 > CSLB license record for Sun Up Pools, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

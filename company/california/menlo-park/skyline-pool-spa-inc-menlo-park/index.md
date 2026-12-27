@@ -1,4 +1,4 @@
-# Skyline Pool & Spa Inc | Pool Contractor in Menlo Park, CA | License #745698
+# Skyline Pool & Spa Inc | Menlo Park, CA Pool License #745698
 
 > CSLB license record for Skyline Pool & Spa Inc, Menlo Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

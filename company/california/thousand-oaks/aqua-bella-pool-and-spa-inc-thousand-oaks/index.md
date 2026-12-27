@@ -1,4 +1,4 @@
-# Aqua Bella Pool and Spa Inc | Pool Contractor in Thousand Oaks, CA | License #1161641
+# Aqua Bella Pool and Spa Inc | Thousand Oaks, CA Pool License #1161641
 
 > CSLB license record for Aqua Bella Pool and Spa Inc, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

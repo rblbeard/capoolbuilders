@@ -1,4 +1,4 @@
-# Aquaterra Pool Construction | Pool Contractor in Palm Desert, CA | License #1037668
+# Aquaterra Pool Construction | Palm Desert, CA Pool License #1037668
 
 > CSLB license record for Aquaterra Pool Construction, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

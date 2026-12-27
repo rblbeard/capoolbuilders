@@ -1,4 +1,4 @@
-# Elite Custom Pools & Spas | Pool Contractor in Lake Forest, CA | License #529870
+# Elite Custom Pools & Spas | Lake Forest, CA Pool License #529870
 
 > CSLB license record for Elite Custom Pools & Spas, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

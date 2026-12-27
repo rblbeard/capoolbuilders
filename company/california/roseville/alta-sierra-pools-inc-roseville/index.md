@@ -1,4 +1,4 @@
-# Alta Sierra Pools Inc | Pool Contractor in Roseville, CA | License #864370
+# Alta Sierra Pools Inc | Roseville, CA Pool License #864370
 
 > CSLB license record for Alta Sierra Pools Inc, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

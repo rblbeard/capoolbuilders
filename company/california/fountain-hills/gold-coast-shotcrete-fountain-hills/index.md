@@ -1,4 +1,4 @@
-# Gold Coast Shotcrete | Pool Contractor in Fountain Hills, AZ | License #551511
+# Gold Coast Shotcrete | Fountain Hills, AZ Pool License #551511
 
 > CSLB license record for Gold Coast Shotcrete, Fountain Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

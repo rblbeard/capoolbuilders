@@ -1,4 +1,4 @@
-# Blue Diamond Pools Inc | Pool Contractor in Redding, CA | License #493869
+# Blue Diamond Pools Inc | Redding, CA Pool License #493869
 
 > CSLB license record for Blue Diamond Pools Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

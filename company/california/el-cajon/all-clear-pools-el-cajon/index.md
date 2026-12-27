@@ -1,4 +1,4 @@
-# All Clear Pools | Pool Contractor in El Cajon, CA | License #987192
+# All Clear Pools | El Cajon, CA Pool License #987192
 
 > CSLB license record for All Clear Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

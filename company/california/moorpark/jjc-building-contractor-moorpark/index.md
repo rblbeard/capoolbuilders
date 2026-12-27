@@ -1,4 +1,4 @@
-# JJC Building Contractor | Pool Contractor in Moorpark, CA | License #1085619
+# JJC Building Contractor | Moorpark, CA Pool License #1085619
 
 > CSLB license record for JJC Building Contractor, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

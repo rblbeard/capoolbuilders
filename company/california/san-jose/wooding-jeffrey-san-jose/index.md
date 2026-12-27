@@ -1,4 +1,4 @@
-# Wooding Jeffrey | Pool Contractor in San Jose, CA | License #761783
+# Wooding Jeffrey | San Jose, CA Pool License #761783
 
 > CSLB license record for Wooding Jeffrey, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

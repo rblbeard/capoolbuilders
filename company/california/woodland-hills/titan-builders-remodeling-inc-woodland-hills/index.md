@@ -1,4 +1,4 @@
-# Titan Builders & Remodeling Inc | Pool Contractor in Woodland Hills, CA | License #1002561
+# Titan Builders & Remodeling Inc | Woodland Hills, CA Pool License #1002561
 
 > CSLB license record for Titan Builders & Remodeling Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

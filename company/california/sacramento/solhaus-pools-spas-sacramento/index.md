@@ -1,4 +1,4 @@
-# Solhaus Pools + Spas | Pool Contractor in Sacramento, CA | License #1151404
+# Solhaus Pools + Spas | Sacramento, CA Pool License #1151404
 
 > CSLB license record for Solhaus Pools + Spas, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

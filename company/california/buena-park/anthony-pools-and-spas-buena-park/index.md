@@ -1,4 +1,4 @@
-# Anthony Pools and Spas | Pool Contractor in Buena Park, CA | License #1056938
+# Anthony Pools and Spas | Buena Park, CA Pool License #1056938
 
 > CSLB license record for Anthony Pools and Spas, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

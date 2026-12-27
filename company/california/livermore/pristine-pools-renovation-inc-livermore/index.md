@@ -1,4 +1,4 @@
-# Pristine Pools Renovation Inc | Pool Contractor in Livermore, CA | License #1133825
+# Pristine Pools Renovation Inc | Livermore, CA Pool License #1133825
 
 > CSLB license record for Pristine Pools Renovation Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

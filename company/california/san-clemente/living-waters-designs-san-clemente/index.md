@@ -1,4 +1,4 @@
-# Living Waters Designs | Pool Contractor in San Clemente, CA | License #809789
+# Living Waters Designs | San Clemente, CA Pool License #809789
 
 > CSLB license record for Living Waters Designs, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

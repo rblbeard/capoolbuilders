@@ -1,4 +1,4 @@
-# Blue Coral Pool Service | Pool Contractor in Long Beach, CA | License #918344
+# Blue Coral Pool Service | Long Beach, CA Pool License #918344
 
 > CSLB license record for Blue Coral Pool Service, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

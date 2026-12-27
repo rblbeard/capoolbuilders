@@ -1,4 +1,4 @@
-# Jonny Appleseed Landscaping Inc | Pool Contractor in Beverly Hills, CA | License #721274
+# Jonny Appleseed Landscaping Inc | Beverly Hills, CA Pool License #721274
 
 > CSLB license record for Jonny Appleseed Landscaping Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

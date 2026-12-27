@@ -1,4 +1,4 @@
-# T B Construction Inc | Pool Contractor in Perris, CA | License #1036157
+# T B Construction Inc | Perris, CA Pool License #1036157
 
 > CSLB license record for T B Construction Inc, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

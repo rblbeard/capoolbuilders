@@ -1,4 +1,4 @@
-# Mermaid Pools | Pool Contractor in La Verne, CA | License #949517
+# Mermaid Pools | La Verne, CA Pool License #949517
 
 > CSLB license record for Mermaid Pools, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Manta Ray Pool Service | Pool Contractor in Petaluma, CA | License #1070876
+# Manta Ray Pool Service | Petaluma, CA Pool License #1070876
 
 > CSLB license record for Manta Ray Pool Service, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

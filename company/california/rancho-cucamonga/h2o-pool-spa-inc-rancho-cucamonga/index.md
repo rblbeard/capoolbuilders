@@ -1,4 +1,4 @@
-# H2o Pool & Spa Inc | Pool Contractor in Rancho Cucamonga, CA | License #1145615
+# H2o Pool & Spa Inc | Rancho Cucamonga, CA Pool License #1145615
 
 > CSLB license record for H2o Pool & Spa Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

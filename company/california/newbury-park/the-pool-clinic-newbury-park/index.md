@@ -1,4 +1,4 @@
-# The Pool Clinic | Pool Contractor in Newbury Park, CA | License #1071633
+# The Pool Clinic | Newbury Park, CA Pool License #1071633
 
 > CSLB license record for The Pool Clinic, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

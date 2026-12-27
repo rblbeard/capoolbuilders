@@ -1,4 +1,4 @@
-# J B I | Pool Contractor in Encinitas, CA | License #753571
+# J B I | Encinitas, CA Pool License #753571
 
 > CSLB license record for J B I, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

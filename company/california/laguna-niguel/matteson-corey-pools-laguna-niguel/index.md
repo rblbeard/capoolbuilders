@@ -1,4 +1,4 @@
-# Matteson Corey Pools | Pool Contractor in Laguna Niguel, CA | License #1038124
+# Matteson Corey Pools | Laguna Niguel, CA Pool License #1038124
 
 > CSLB license record for Matteson Corey Pools, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

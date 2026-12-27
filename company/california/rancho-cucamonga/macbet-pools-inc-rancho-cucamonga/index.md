@@ -1,4 +1,4 @@
-# Macbet Pools Inc | Pool Contractor in Rancho Cucamonga, CA | License #997004
+# Macbet Pools Inc | Rancho Cucamonga, CA Pool License #997004
 
 > CSLB license record for Macbet Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

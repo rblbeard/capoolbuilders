@@ -1,4 +1,4 @@
-# Crawford Richard | Pool Contractor in Oakdale, CA | License #761815
+# Crawford Richard | Oakdale, CA Pool License #761815
 
 > CSLB license record for Crawford Richard, Oakdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

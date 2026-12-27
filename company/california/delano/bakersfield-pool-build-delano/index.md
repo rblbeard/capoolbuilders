@@ -1,4 +1,4 @@
-# Bakersfield Pool Build | Pool Contractor in Delano, CA | License #1130447
+# Bakersfield Pool Build | Delano, CA Pool License #1130447
 
 > CSLB license record for Bakersfield Pool Build, Delano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

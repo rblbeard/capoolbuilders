@@ -1,4 +1,4 @@
-# Laguna Falls Custom Pools and Spas Inc | Pool Contractor in Indio, CA | License #818149
+# Laguna Falls Custom Pools and Spas Inc | Indio, CA Pool License #818149
 
 > CSLB license record for Laguna Falls Custom Pools and Spas Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

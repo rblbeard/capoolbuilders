@@ -1,4 +1,4 @@
-# Parks Mitchell | Pool Contractor in Anaheim, CA | License #838091
+# Parks Mitchell | Anaheim, CA Pool License #838091
 
 > CSLB license record for Parks Mitchell, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

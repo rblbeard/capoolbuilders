@@ -1,4 +1,4 @@
-# R M P Pools & Spas | Pool Contractor in Ridgecrest, CA | License #999405
+# R M P Pools & Spas | Ridgecrest, CA Pool License #999405
 
 > CSLB license record for R M P Pools & Spas, Ridgecrest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

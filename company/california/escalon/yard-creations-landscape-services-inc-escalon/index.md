@@ -1,4 +1,4 @@
-# Yard Creations Landscape Services Inc | Pool Contractor in Escalon, CA | License #1026616
+# Yard Creations Landscape Services Inc | Escalon, CA Pool License #1026616
 
 > CSLB license record for Yard Creations Landscape Services Inc, Escalon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

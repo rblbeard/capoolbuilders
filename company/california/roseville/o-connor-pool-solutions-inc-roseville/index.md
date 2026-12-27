@@ -1,4 +1,4 @@
-# O'connor Pool Solutions Inc | Pool Contractor in Roseville, CA | License #1071914
+# O'connor Pool Solutions Inc | Roseville, CA Pool License #1071914
 
 > CSLB license record for O'connor Pool Solutions Inc, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

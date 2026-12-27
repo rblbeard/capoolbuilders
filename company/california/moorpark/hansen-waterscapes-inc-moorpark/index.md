@@ -1,4 +1,4 @@
-# Hansen Waterscapes Inc | Pool Contractor in Moorpark, CA | License #958067
+# Hansen Waterscapes Inc | Moorpark, CA Pool License #958067
 
 > CSLB license record for Hansen Waterscapes Inc, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Verdugo's & Sons Custom Pools and Spas | Pool Contractor in Bakersfield, CA | License #1098035
+# Verdugo's & Sons Custom Pools and Spas | Bakersfield, CA Pool License #1098035
 
 > CSLB license record for Verdugo's & Sons Custom Pools and Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

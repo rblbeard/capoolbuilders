@@ -1,4 +1,4 @@
-# Greecian Pools | Pool Contractor in Bakersfield, CA | License #871523
+# Greecian Pools | Bakersfield, CA Pool License #871523
 
 > CSLB license record for Greecian Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

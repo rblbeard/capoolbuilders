@@ -1,4 +1,4 @@
-# RG Pools Spa & General Construction Inc | Pool Contractor in Sylmar, CA | License #752775
+# RG Pools Spa & General Construction Inc | Sylmar, CA Pool License #752775
 
 > CSLB license record for RG Pools Spa & General Construction Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

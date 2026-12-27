@@ -1,4 +1,4 @@
-# Paradise Pool Pros Inc | Pool Contractor in Sylmar, CA | License #1137195
+# Paradise Pool Pros Inc | Sylmar, CA Pool License #1137195
 
 > CSLB license record for Paradise Pool Pros Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

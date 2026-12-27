@@ -1,4 +1,4 @@
-# Riverview Pools | Pool Contractor in Riverside, CA | License #1124917
+# Riverview Pools | Riverside, CA Pool License #1124917
 
 > CSLB license record for Riverview Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

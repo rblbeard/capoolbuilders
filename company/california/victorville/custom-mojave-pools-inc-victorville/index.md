@@ -1,4 +1,4 @@
-# Custom Mojave Pools Inc | Pool Contractor in Victorville, CA | License #741360
+# Custom Mojave Pools Inc | Victorville, CA Pool License #741360
 
 > CSLB license record for Custom Mojave Pools Inc, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

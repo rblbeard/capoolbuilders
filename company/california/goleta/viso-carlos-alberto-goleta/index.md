@@ -1,4 +1,4 @@
-# Viso Carlos Alberto | Pool Contractor in Goleta, CA | License #1121419
+# Viso Carlos Alberto | Goleta, CA Pool License #1121419
 
 > CSLB license record for Viso Carlos Alberto, Goleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

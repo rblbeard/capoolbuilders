@@ -1,4 +1,4 @@
-# Recreational Design & Construction Inc | Pool Contractor in Oakland Park, FL | License #1052539
+# Recreational Design & Construction Inc | Oakland Park, FL Pool License #1052539
 
 > CSLB license record for Recreational Design & Construction Inc, Oakland Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

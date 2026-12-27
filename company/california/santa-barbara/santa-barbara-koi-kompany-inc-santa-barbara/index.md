@@ -1,4 +1,4 @@
-# Santa Barbara Koi Kompany Inc | Pool Contractor in Santa Barbara, CA | License #1047701
+# Santa Barbara Koi Kompany Inc | Santa Barbara, CA Pool License #1047701
 
 > CSLB license record for Santa Barbara Koi Kompany Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

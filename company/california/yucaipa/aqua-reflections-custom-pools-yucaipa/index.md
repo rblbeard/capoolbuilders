@@ -1,4 +1,4 @@
-# Aqua Reflections Custom Pools | Pool Contractor in Yucaipa, CA | License #989809
+# Aqua Reflections Custom Pools | Yucaipa, CA Pool License #989809
 
 > CSLB license record for Aqua Reflections Custom Pools, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

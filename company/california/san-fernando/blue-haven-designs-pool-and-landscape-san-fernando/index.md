@@ -1,4 +1,4 @@
-# Blue Haven Designs Pool and Landscape | Pool Contractor in San Fernando, CA | License #1036991
+# Blue Haven Designs Pool and Landscape | San Fernando, CA Pool License #1036991
 
 > CSLB license record for Blue Haven Designs Pool and Landscape, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

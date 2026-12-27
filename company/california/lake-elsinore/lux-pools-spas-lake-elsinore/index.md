@@ -1,4 +1,4 @@
-# Lux Pools & Spas | Pool Contractor in Lake Elsinore, CA | License #1105876
+# Lux Pools & Spas | Lake Elsinore, CA Pool License #1105876
 
 > CSLB license record for Lux Pools & Spas, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

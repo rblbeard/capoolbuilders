@@ -1,4 +1,4 @@
-# California Pool Construction Inc | Pool Contractor in Livermore, CA | License #831556
+# California Pool Construction Inc | Livermore, CA Pool License #831556
 
 > CSLB license record for California Pool Construction Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

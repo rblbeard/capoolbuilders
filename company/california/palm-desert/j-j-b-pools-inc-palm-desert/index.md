@@ -1,4 +1,4 @@
-# J J B Pools Inc | Pool Contractor in Palm Desert, CA | License #920450
+# J J B Pools Inc | Palm Desert, CA Pool License #920450
 
 > CSLB license record for J J B Pools Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

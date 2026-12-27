@@ -1,4 +1,4 @@
-# Gomez Pools & Spas Corp | Pool Contractor in Santa Rosa, CA | License #1099204
+# Gomez Pools & Spas Corp | Santa Rosa, CA Pool License #1099204
 
 > CSLB license record for Gomez Pools & Spas Corp, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

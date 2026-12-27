@@ -1,4 +1,4 @@
-# United Pools & Spas Inc | Pool Contractor in Moreno Valley, CA | License #1082465
+# United Pools & Spas Inc | Moreno Valley, CA Pool License #1082465
 
 > CSLB license record for United Pools & Spas Inc, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

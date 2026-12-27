@@ -1,4 +1,4 @@
-# Pools and Spas Unlimited | Pool Contractor in San Fernando, CA | License #1104544
+# Pools and Spas Unlimited | San Fernando, CA Pool License #1104544
 
 > CSLB license record for Pools and Spas Unlimited, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

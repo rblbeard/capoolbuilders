@@ -1,4 +1,4 @@
-# San Diego Pools | Pool Contractor in San Diego, CA | License #410251
+# San Diego Pools | San Diego, CA Pool License #410251
 
 > CSLB license record for San Diego Pools, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

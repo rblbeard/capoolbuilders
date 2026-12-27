@@ -1,4 +1,4 @@
-# Prime North Construction LLC | Pool Contractor in Roseville, CA | License #1161495
+# Prime North Construction LLC | Roseville, CA Pool License #1161495
 
 > CSLB license record for Prime North Construction LLC, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

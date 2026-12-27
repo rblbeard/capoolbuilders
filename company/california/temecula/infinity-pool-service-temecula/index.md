@@ -1,4 +1,4 @@
-# Infinity Pool Service | Pool Contractor in Temecula, CA | License #891370
+# Infinity Pool Service | Temecula, CA Pool License #891370
 
 > CSLB license record for Infinity Pool Service, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

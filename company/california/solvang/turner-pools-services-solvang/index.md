@@ -1,4 +1,4 @@
-# Turner Pools Services | Pool Contractor in Solvang, CA | License #1053788
+# Turner Pools Services | Solvang, CA Pool License #1053788
 
 > CSLB license record for Turner Pools Services, Solvang: status, classifications, bond and workers' comp, as of December 8, 2026.
 

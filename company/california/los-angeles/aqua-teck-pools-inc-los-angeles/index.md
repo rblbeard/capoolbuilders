@@ -1,4 +1,4 @@
-# Aqua Teck Pools Inc | Pool Contractor in Los Angeles, CA | License #941958
+# Aqua Teck Pools Inc | Los Angeles, CA Pool License #941958
 
 > CSLB license record for Aqua Teck Pools Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

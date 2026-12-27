@@ -1,4 +1,4 @@
-# Tricon Aquatics | Pool Contractor in Rancho Cordova, CA | License #754506
+# Tricon Aquatics | Rancho Cordova, CA Pool License #754506
 
 > CSLB license record for Tricon Aquatics, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

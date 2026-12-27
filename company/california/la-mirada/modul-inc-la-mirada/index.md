@@ -1,4 +1,4 @@
-# Modul Inc | Pool Contractor in La Mirada, CA | License #1149959
+# Modul Inc | La Mirada, CA Pool License #1149959
 
 > CSLB license record for Modul Inc, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sparkle Pool & Spa Service | Pool Contractor in Walnut Creek, CA | License #926085
+# Sparkle Pool & Spa Service | Walnut Creek, CA Pool License #926085
 
 > CSLB license record for Sparkle Pool & Spa Service, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

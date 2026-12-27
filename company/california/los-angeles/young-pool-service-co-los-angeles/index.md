@@ -1,4 +1,4 @@
-# Young Pool Service Co | Pool Contractor in Los Angeles, CA | License #944640
+# Young Pool Service Co | Los Angeles, CA Pool License #944640
 
 > CSLB license record for Young Pool Service Co, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

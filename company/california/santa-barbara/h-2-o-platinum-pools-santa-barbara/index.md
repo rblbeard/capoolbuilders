@@ -1,4 +1,4 @@
-# H 2 O Platinum Pools | Pool Contractor in Santa Barbara, CA | License #1001851
+# H 2 O Platinum Pools | Santa Barbara, CA Pool License #1001851
 
 > CSLB license record for H 2 O Platinum Pools, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

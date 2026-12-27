@@ -1,4 +1,4 @@
-# J A B S Pools and Spas | Pool Contractor in Panorama City, CA | License #936142
+# J A B S Pools and Spas | Panorama City, CA Pool License #936142
 
 > CSLB license record for J A B S Pools and Spas, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

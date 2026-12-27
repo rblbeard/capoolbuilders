@@ -1,4 +1,4 @@
-# Brothers Contractors Inc | Pool Contractor in Silverado, CA | License #1139204
+# Brothers Contractors Inc | Silverado, CA Pool License #1139204
 
 > CSLB license record for Brothers Contractors Inc, Silverado: status, classifications, bond and workers' comp, as of December 8, 2026.
 

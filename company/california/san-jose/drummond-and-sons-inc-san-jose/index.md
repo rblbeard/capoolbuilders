@@ -1,4 +1,4 @@
-# Drummond and Sons Inc | Pool Contractor in San Jose, CA | License #643512
+# Drummond and Sons Inc | San Jose, CA Pool License #643512
 
 > CSLB license record for Drummond and Sons Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

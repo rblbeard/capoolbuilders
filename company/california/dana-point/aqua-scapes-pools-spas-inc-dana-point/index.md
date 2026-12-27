@@ -1,4 +1,4 @@
-# Aqua Scapes Pools & Spas Inc | Pool Contractor in Dana Point, CA | License #754729
+# Aqua Scapes Pools & Spas Inc | Dana Point, CA Pool License #754729
 
 > CSLB license record for Aqua Scapes Pools & Spas Inc, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

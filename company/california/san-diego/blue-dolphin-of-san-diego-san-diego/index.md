@@ -1,4 +1,4 @@
-# Blue Dolphin of San Diego | Pool Contractor in San Diego, CA | License #727969
+# Blue Dolphin of San Diego | San Diego, CA Pool License #727969
 
 > CSLB license record for Blue Dolphin of San Diego, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

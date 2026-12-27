@@ -1,4 +1,4 @@
-# Desert Paradise Pools | Pool Contractor in California City, CA | License #1119424
+# Desert Paradise Pools | California City, CA Pool License #1119424
 
 > CSLB license record for Desert Paradise Pools, California City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

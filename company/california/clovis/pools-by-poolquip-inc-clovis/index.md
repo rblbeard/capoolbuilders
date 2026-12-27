@@ -1,4 +1,4 @@
-# Pools By Poolquip Inc | Pool Contractor in Clovis, CA | License #928957
+# Pools By Poolquip Inc | Clovis, CA Pool License #928957
 
 > CSLB license record for Pools By Poolquip Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

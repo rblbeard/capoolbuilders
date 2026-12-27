@@ -1,4 +1,4 @@
-# Demaria Pool Plastering Inc | Pool Contractor in Carlsbad, CA | License #1065777
+# Demaria Pool Plastering Inc | Carlsbad, CA Pool License #1065777
 
 > CSLB license record for Demaria Pool Plastering Inc, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

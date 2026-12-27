@@ -1,4 +1,4 @@
-# South Bay Pool Restoration | Pool Contractor in Torrance, CA | License #1024288
+# South Bay Pool Restoration | Torrance, CA Pool License #1024288
 
 > CSLB license record for South Bay Pool Restoration, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

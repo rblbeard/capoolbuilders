@@ -1,4 +1,4 @@
-# Dal Pino Quality Pools Inc | Pool Contractor in Auburn, CA | License #453993
+# Dal Pino Quality Pools Inc | Auburn, CA Pool License #453993
 
 > CSLB license record for Dal Pino Quality Pools Inc, Auburn: status, classifications, bond and workers' comp, as of December 8, 2026.
 

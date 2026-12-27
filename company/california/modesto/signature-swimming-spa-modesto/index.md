@@ -1,4 +1,4 @@
-# Signature Swimming & Spa | Pool Contractor in Modesto, CA | License #1164206
+# Signature Swimming & Spa | Modesto, CA Pool License #1164206
 
 > CSLB license record for Signature Swimming & Spa, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

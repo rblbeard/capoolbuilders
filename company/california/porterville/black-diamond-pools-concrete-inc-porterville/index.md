@@ -1,4 +1,4 @@
-# Black Diamond Pools & Concrete Inc | Pool Contractor in Porterville, CA | License #887148
+# Black Diamond Pools & Concrete Inc | Porterville, CA Pool License #887148
 
 > CSLB license record for Black Diamond Pools & Concrete Inc, Porterville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

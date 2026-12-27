@@ -1,4 +1,4 @@
-# Peterson Pools | Pool Contractor in Temecula, CA | License #842241
+# Peterson Pools | Temecula, CA Pool License #842241
 
 > CSLB license record for Peterson Pools, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

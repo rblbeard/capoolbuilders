@@ -1,4 +1,4 @@
-# Modern Pools | Pool Contractor in Herald, CA | License #1101004
+# Modern Pools | Herald, CA Pool License #1101004
 
 > CSLB license record for Modern Pools, Herald: status, classifications, bond and workers' comp, as of December 8, 2026.
 

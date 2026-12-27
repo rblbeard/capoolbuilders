@@ -1,4 +1,4 @@
-# Bravo Construction | Pool Contractor in Paso Robles, CA | License #809043
+# Bravo Construction | Paso Robles, CA Pool License #809043
 
 > CSLB license record for Bravo Construction, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

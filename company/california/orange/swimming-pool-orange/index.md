@@ -1,4 +1,4 @@
-# Swimming Pool | Pool Contractor in Orange, CA | License #1013495
+# Swimming Pool | Orange, CA Pool License #1013495
 
 > CSLB license record for Swimming Pool, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

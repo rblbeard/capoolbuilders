@@ -1,4 +1,4 @@
-# Allen Pools | Pool Contractor in Carmichael, CA | License #1099173
+# Allen Pools | Carmichael, CA Pool License #1099173
 
 > CSLB license record for Allen Pools, Carmichael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

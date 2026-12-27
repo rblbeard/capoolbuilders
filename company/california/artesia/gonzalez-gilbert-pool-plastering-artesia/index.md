@@ -1,4 +1,4 @@
-# Gonzalez Gilbert Pool Plastering | Pool Contractor in Artesia, CA | License #1023499
+# Gonzalez Gilbert Pool Plastering | Artesia, CA Pool License #1023499
 
 > CSLB license record for Gonzalez Gilbert Pool Plastering, Artesia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Steindorf Limited Very Nice Pools | Pool Contractor in Lafayette, CA | License #963017
+# Steindorf Limited Very Nice Pools | Lafayette, CA Pool License #963017
 
 > CSLB license record for Steindorf Limited Very Nice Pools, Lafayette: status, classifications, bond and workers' comp, as of December 8, 2026.
 

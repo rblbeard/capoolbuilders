@@ -1,4 +1,4 @@
-# Prism Pools | Pool Contractor in Bakersfield, CA | License #658185
+# Prism Pools | Bakersfield, CA Pool License #658185
 
 > CSLB license record for Prism Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

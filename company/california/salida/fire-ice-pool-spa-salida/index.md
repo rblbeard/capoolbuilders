@@ -1,4 +1,4 @@
-# Fire & Ice Pool & Spa | Pool Contractor in Salida, CA | License #1022567
+# Fire & Ice Pool & Spa | Salida, CA Pool License #1022567
 
 > CSLB license record for Fire & Ice Pool & Spa, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 

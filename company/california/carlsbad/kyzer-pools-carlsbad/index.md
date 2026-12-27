@@ -1,4 +1,4 @@
-# Kyzer Pools | Pool Contractor in Carlsbad, CA | License #1165563
+# Kyzer Pools | Carlsbad, CA Pool License #1165563
 
 > CSLB license record for Kyzer Pools, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Riptide Construction Incorporated | Pool Contractor in Santa Rosa, CA | License #727616
+# Riptide Construction Incorporated | Santa Rosa, CA Pool License #727616
 
 > CSLB license record for Riptide Construction Incorporated, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

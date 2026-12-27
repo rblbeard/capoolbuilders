@@ -1,4 +1,4 @@
-# JG Bay Area Pools Inc | Pool Contractor in San Jose, CA | License #1089667
+# JG Bay Area Pools Inc | San Jose, CA Pool License #1089667
 
 > CSLB license record for JG Bay Area Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

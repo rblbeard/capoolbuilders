@@ -1,4 +1,4 @@
-# S N T Construction | Pool Contractor in Ventura, CA | License #728606
+# S N T Construction | Ventura, CA Pool License #728606
 
 > CSLB license record for S N T Construction, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

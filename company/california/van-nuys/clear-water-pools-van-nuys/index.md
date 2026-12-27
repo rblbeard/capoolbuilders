@@ -1,4 +1,4 @@
-# Clear Water Pools | Pool Contractor in Van Nuys, CA | License #1124896
+# Clear Water Pools | Van Nuys, CA Pool License #1124896
 
 > CSLB license record for Clear Water Pools, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Tahoe Pool Service | Pool Contractor in South Lake Tahoe, CA | License #1001408
+# Tahoe Pool Service | South Lake Tahoe, CA Pool License #1001408
 
 > CSLB license record for Tahoe Pool Service, South Lake Tahoe: status, classifications, bond and workers' comp, as of December 8, 2026.
 

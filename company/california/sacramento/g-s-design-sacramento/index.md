@@ -1,4 +1,4 @@
-# G S Design | Pool Contractor in Sacramento, CA | License #423441
+# G S Design | Sacramento, CA Pool License #423441
 
 > CSLB license record for G S Design, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Hysell Pool Company | Pool Contractor in Cathedral City, CA | License #841120
+# Hysell Pool Company | Cathedral City, CA Pool License #841120
 
 > CSLB license record for Hysell Pool Company, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

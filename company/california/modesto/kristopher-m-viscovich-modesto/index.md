@@ -1,4 +1,4 @@
-# Kristopher M Viscovich | Pool Contractor in Modesto, CA | License #910746
+# Kristopher M Viscovich | Modesto, CA Pool License #910746
 
 > CSLB license record for Kristopher M Viscovich, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

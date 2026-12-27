@@ -1,4 +1,4 @@
-# B D I Services Inc | Pool Contractor in Claremont, CA | License #943927
+# B D I Services Inc | Claremont, CA Pool License #943927
 
 > CSLB license record for B D I Services Inc, Claremont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Todd Starks Construction | Pool Contractor in Agoura Hills, CA | License #716191
+# Todd Starks Construction | Agoura Hills, CA Pool License #716191
 
 > CSLB license record for Todd Starks Construction, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

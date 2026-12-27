@@ -1,4 +1,4 @@
-# Cal Blue Pool and Spa Inc | Pool Contractor in West Hills, CA | License #1129090
+# Cal Blue Pool and Spa Inc | West Hills, CA Pool License #1129090
 
 > CSLB license record for Cal Blue Pool and Spa Inc, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

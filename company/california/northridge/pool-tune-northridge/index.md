@@ -1,4 +1,4 @@
-# Pool Tune | Pool Contractor in Northridge, CA | License #585992
+# Pool Tune | Northridge, CA Pool License #585992
 
 > CSLB license record for Pool Tune, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

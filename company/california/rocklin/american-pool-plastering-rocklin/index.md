@@ -1,4 +1,4 @@
-# American Pool Plastering | Pool Contractor in Rocklin, CA | License #1143629
+# American Pool Plastering | Rocklin, CA Pool License #1143629
 
 > CSLB license record for American Pool Plastering, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

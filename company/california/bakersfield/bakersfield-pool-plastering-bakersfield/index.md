@@ -1,4 +1,4 @@
-# Bakersfield Pool Plastering | Pool Contractor in Bakersfield, CA | License #350767
+# Bakersfield Pool Plastering | Bakersfield, CA Pool License #350767
 
 > CSLB license record for Bakersfield Pool Plastering, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

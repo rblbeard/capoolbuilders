@@ -1,4 +1,4 @@
-# Dream Pool Specialists Inc | Pool Contractor in Huntington Park, CA | License #1052851
+# Dream Pool Specialists Inc | Huntington Park, CA Pool License #1052851
 
 > CSLB license record for Dream Pool Specialists Inc, Huntington Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

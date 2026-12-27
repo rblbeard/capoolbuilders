@@ -1,4 +1,4 @@
-# Salt and Sea LLC | Pool Contractor in Laguna Niguel, CA | License #1044957
+# Salt and Sea LLC | Laguna Niguel, CA Pool License #1044957
 
 > CSLB license record for Salt and Sea LLC, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

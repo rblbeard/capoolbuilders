@@ -1,4 +1,4 @@
-# Mpi Contracting Services | Pool Contractor in Costa Mesa, CA | License #464841
+# Mpi Contracting Services | Costa Mesa, CA Pool License #464841
 
 > CSLB license record for Mpi Contracting Services, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Athlon Pool Company Inc | Pool Contractor in Burbank, CA | License #970093
+# Athlon Pool Company Inc | Burbank, CA Pool License #970093
 
 > CSLB license record for Athlon Pool Company Inc, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

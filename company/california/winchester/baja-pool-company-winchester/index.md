@@ -1,4 +1,4 @@
-# Baja Pool Company | Pool Contractor in Winchester, CA | License #1132501
+# Baja Pool Company | Winchester, CA Pool License #1132501
 
 > CSLB license record for Baja Pool Company, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

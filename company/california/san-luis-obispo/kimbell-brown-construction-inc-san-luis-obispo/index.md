@@ -1,4 +1,4 @@
-# Kimbell & Brown Construction Inc | Pool Contractor in San Luis Obispo, CA | License #938267
+# Kimbell & Brown Construction Inc | San Luis Obispo, CA Pool License #938267
 
 > CSLB license record for Kimbell & Brown Construction Inc, San Luis Obispo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

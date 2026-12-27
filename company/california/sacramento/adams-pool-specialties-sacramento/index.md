@@ -1,4 +1,4 @@
-# Adams Pool Specialties | Pool Contractor in Sacramento, CA | License #767721
+# Adams Pool Specialties | Sacramento, CA Pool License #767721
 
 > CSLB license record for Adams Pool Specialties, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

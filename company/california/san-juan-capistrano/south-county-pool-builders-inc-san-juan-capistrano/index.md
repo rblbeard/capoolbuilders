@@ -1,4 +1,4 @@
-# South County Pool Builders Inc | Pool Contractor in San Juan Capistrano, CA | License #1023064
+# South County Pool Builders Inc | San Juan Capistrano, CA Pool License #1023064
 
 > CSLB license record for South County Pool Builders Inc, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

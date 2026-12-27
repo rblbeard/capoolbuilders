@@ -1,4 +1,4 @@
-# Eduardo Roberto Alvarado | Pool Contractor in Hawthorne, CA | License #1164138
+# Eduardo Roberto Alvarado | Hawthorne, CA Pool License #1164138
 
 > CSLB license record for Eduardo Roberto Alvarado, Hawthorne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

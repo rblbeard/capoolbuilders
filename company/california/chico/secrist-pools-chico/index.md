@@ -1,4 +1,4 @@
-# Secrist Pools | Pool Contractor in Chico, CA | License #384876
+# Secrist Pools | Chico, CA Pool License #384876
 
 > CSLB license record for Secrist Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

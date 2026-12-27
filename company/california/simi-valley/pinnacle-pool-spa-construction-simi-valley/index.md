@@ -1,4 +1,4 @@
-# Pinnacle Pool & Spa Construction | Pool Contractor in Simi Valley, CA | License #793046
+# Pinnacle Pool & Spa Construction | Simi Valley, CA Pool License #793046
 
 > CSLB license record for Pinnacle Pool & Spa Construction, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Alcaraz Custom Concrete | Pool Contractor in Anaheim, CA | License #1089548
+# Alcaraz Custom Concrete | Anaheim, CA Pool License #1089548
 
 > CSLB license record for Alcaraz Custom Concrete, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

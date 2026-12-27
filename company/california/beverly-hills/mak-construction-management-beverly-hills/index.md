@@ -1,4 +1,4 @@
-# Mak Construction & Management | Pool Contractor in Beverly Hills, CA | License #1051463
+# Mak Construction & Management | Beverly Hills, CA Pool License #1051463
 
 > CSLB license record for Mak Construction & Management, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

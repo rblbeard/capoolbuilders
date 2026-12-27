@@ -1,4 +1,4 @@
-# Laborde Adolfo E | Pool Contractor in Palmdale, CA | License #1074523
+# Laborde Adolfo E | Palmdale, CA Pool License #1074523
 
 > CSLB license record for Laborde Adolfo E, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

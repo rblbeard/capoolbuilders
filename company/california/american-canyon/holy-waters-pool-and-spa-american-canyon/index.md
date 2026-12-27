@@ -1,4 +1,4 @@
-# Holy Waters Pool and Spa | Pool Contractor in American Canyon, CA | License #953888
+# Holy Waters Pool and Spa | American Canyon, CA Pool License #953888
 
 > CSLB license record for Holy Waters Pool and Spa, American Canyon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

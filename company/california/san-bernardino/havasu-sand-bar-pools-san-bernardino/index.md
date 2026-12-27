@@ -1,4 +1,4 @@
-# Havasu Sand Bar Pools | Pool Contractor in San Bernardino, CA | License #1091657
+# Havasu Sand Bar Pools | San Bernardino, CA Pool License #1091657
 
 > CSLB license record for Havasu Sand Bar Pools, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Fivestars Landscaping | Pool Contractor in Woodland Hills, CA | License #1103138
+# Fivestars Landscaping | Woodland Hills, CA Pool License #1103138
 
 > CSLB license record for Fivestars Landscaping, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

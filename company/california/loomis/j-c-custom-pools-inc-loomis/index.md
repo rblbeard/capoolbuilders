@@ -1,4 +1,4 @@
-# J C Custom Pools Inc | Pool Contractor in Loomis, CA | License #1105230
+# J C Custom Pools Inc | Loomis, CA Pool License #1105230
 
 > CSLB license record for J C Custom Pools Inc, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Tuscany Construction Co | Pool Contractor in Costa Mesa, CA | License #494601
+# Tuscany Construction Co | Costa Mesa, CA Pool License #494601
 
 > CSLB license record for Tuscany Construction Co, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

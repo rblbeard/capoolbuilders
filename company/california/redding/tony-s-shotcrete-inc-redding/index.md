@@ -1,4 +1,4 @@
-# Tony's Shotcrete Inc | Pool Contractor in Redding, CA | License #1040693
+# Tony's Shotcrete Inc | Redding, CA Pool License #1040693
 
 > CSLB license record for Tony's Shotcrete Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Structural Builders Inc | Pool Contractor in Simi Valley, CA | License #1117547
+# Structural Builders Inc | Simi Valley, CA Pool License #1117547
 
 > CSLB license record for Structural Builders Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

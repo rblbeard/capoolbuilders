@@ -1,4 +1,4 @@
-# Yardscape Construction Inc | Pool Contractor in Stockton, CA | License #988557
+# Yardscape Construction Inc | Stockton, CA Pool License #988557
 
 > CSLB license record for Yardscape Construction Inc, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

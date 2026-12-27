@@ -1,4 +1,4 @@
-# Venco Pool Design | Pool Contractor in Simi Valley, CA | License #1082226
+# Venco Pool Design | Simi Valley, CA Pool License #1082226
 
 > CSLB license record for Venco Pool Design, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

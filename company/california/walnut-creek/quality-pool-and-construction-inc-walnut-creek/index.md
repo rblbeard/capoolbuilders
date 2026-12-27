@@ -1,4 +1,4 @@
-# Quality Pool and Construction Inc | Pool Contractor in Walnut Creek, CA | License #991318
+# Quality Pool and Construction Inc | Walnut Creek, CA Pool License #991318
 
 > CSLB license record for Quality Pool and Construction Inc, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Handels Pool Service | Pool Contractor in Bermuda Dunes, CA | License #1039675
+# Handels Pool Service | Bermuda Dunes, CA Pool License #1039675
 
 > CSLB license record for Handels Pool Service, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

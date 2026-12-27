@@ -1,4 +1,4 @@
-# Sapphire Pool & Spa Construction | Pool Contractor in San Clemente, CA | License #907319
+# Sapphire Pool & Spa Construction | San Clemente, CA Pool License #907319
 
 > CSLB license record for Sapphire Pool & Spa Construction, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

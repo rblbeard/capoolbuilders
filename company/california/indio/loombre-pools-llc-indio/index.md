@@ -1,4 +1,4 @@
-# Loombre Pools LLC | Pool Contractor in Indio, CA | License #1160178
+# Loombre Pools LLC | Indio, CA Pool License #1160178
 
 > CSLB license record for Loombre Pools LLC, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

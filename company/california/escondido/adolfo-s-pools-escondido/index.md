@@ -1,4 +1,4 @@
-# Adolfo's Pools | Pool Contractor in Escondido, CA | License #835436
+# Adolfo's Pools | Escondido, CA Pool License #835436
 
 > CSLB license record for Adolfo's Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

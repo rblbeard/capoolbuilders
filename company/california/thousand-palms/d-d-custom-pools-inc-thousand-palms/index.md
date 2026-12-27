@@ -1,4 +1,4 @@
-# D & D Custom Pools Inc | Pool Contractor in Thousand Palms, CA | License #1036464
+# D & D Custom Pools Inc | Thousand Palms, CA Pool License #1036464
 
 > CSLB license record for D & D Custom Pools Inc, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

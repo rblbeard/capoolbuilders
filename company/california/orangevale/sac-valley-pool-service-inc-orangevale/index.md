@@ -1,4 +1,4 @@
-# Sac Valley Pool Service Inc | Pool Contractor in Orangevale, CA | License #936623
+# Sac Valley Pool Service Inc | Orangevale, CA Pool License #936623
 
 > CSLB license record for Sac Valley Pool Service Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

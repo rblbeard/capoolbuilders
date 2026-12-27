@@ -1,4 +1,4 @@
-# S B C Pool | Pool Contractor in Victorville, CA | License #933027
+# S B C Pool | Victorville, CA Pool License #933027
 
 > CSLB license record for S B C Pool, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

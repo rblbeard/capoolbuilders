@@ -1,4 +1,4 @@
-# Aaa Landscape and Pools | Pool Contractor in Visalia, CA | License #1034412
+# Aaa Landscape and Pools | Visalia, CA Pool License #1034412
 
 > CSLB license record for Aaa Landscape and Pools, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

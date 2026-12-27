@@ -1,4 +1,4 @@
-# Blue Paradise Custom Pools Inc | Pool Contractor in Oak Hills, CA | License #1031699
+# Blue Paradise Custom Pools Inc | Oak Hills, CA Pool License #1031699
 
 > CSLB license record for Blue Paradise Custom Pools Inc, Oak Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

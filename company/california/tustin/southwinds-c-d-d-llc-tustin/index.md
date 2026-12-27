@@ -1,4 +1,4 @@
-# Southwinds C D D LLC | Pool Contractor in Tustin, CA | License #999467
+# Southwinds C D D LLC | Tustin, CA Pool License #999467
 
 > CSLB license record for Southwinds C D D LLC, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

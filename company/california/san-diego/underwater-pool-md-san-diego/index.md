@@ -1,4 +1,4 @@
-# Underwater Pool MD | Pool Contractor in San Diego, CA | License #989128
+# Underwater Pool MD | San Diego, CA Pool License #989128
 
 > CSLB license record for Underwater Pool MD, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

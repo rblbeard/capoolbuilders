@@ -1,4 +1,4 @@
-# Endless Summer Pools and Spas | Pool Contractor in Huntington Beach, CA | License #818411
+# Endless Summer Pools and Spas | Huntington Beach, CA Pool License #818411
 
 > CSLB license record for Endless Summer Pools and Spas, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

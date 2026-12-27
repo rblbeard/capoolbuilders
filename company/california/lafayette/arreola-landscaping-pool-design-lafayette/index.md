@@ -1,4 +1,4 @@
-# Arreola Landscaping & Pool Design | Pool Contractor in Lafayette, CA | License #973022
+# Arreola Landscaping & Pool Design | Lafayette, CA Pool License #973022
 
 > CSLB license record for Arreola Landscaping & Pool Design, Lafayette: status, classifications, bond and workers' comp, as of December 8, 2026.
 

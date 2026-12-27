@@ -1,4 +1,4 @@
-# Endless Summer Pools | Pool Contractor in Los Alamitos, CA | License #864036
+# Endless Summer Pools | Los Alamitos, CA Pool License #864036
 
 > CSLB license record for Endless Summer Pools, Los Alamitos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

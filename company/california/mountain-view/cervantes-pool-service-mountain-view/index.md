@@ -1,4 +1,4 @@
-# Cervantes Pool Service | Pool Contractor in Mountain View, CA | License #806797
+# Cervantes Pool Service | Mountain View, CA Pool License #806797
 
 > CSLB license record for Cervantes Pool Service, Mountain View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

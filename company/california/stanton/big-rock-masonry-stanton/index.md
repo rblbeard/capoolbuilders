@@ -1,4 +1,4 @@
-# Big Rock Masonry | Pool Contractor in Stanton, CA | License #1105957
+# Big Rock Masonry | Stanton, CA Pool License #1105957
 
 > CSLB license record for Big Rock Masonry, Stanton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

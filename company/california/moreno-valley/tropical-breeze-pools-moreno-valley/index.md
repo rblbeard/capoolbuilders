@@ -1,4 +1,4 @@
-# Tropical Breeze Pools | Pool Contractor in Moreno Valley, CA | License #830303
+# Tropical Breeze Pools | Moreno Valley, CA Pool License #830303
 
 > CSLB license record for Tropical Breeze Pools, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

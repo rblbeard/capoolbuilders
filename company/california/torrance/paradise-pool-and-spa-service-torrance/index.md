@@ -1,4 +1,4 @@
-# Paradise Pool and Spa Service | Pool Contractor in Torrance, CA | License #926847
+# Paradise Pool and Spa Service | Torrance, CA Pool License #926847
 
 > CSLB license record for Paradise Pool and Spa Service, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

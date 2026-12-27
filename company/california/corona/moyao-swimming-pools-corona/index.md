@@ -1,4 +1,4 @@
-# Moyao Swimming Pools | Pool Contractor in Corona, CA | License #1116049
+# Moyao Swimming Pools | Corona, CA Pool License #1116049
 
 > CSLB license record for Moyao Swimming Pools, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

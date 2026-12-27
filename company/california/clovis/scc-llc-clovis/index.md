@@ -1,4 +1,4 @@
-# SCC LLC | Pool Contractor in Clovis, CA | License #1138633
+# SCC LLC | Clovis, CA Pool License #1138633
 
 > CSLB license record for SCC LLC, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

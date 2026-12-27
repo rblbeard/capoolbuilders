@@ -1,4 +1,4 @@
-# Pepe's Pools Inc | Pool Contractor in Montrose, CA | License #1028041
+# Pepe's Pools Inc | Montrose, CA Pool License #1028041
 
 > CSLB license record for Pepe's Pools Inc, Montrose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

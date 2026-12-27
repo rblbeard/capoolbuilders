@@ -1,4 +1,4 @@
-# Truclear Pools LLC | Pool Contractor in Roseville, CA | License #1153337
+# Truclear Pools LLC | Roseville, CA Pool License #1153337
 
 > CSLB license record for Truclear Pools LLC, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

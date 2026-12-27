@@ -1,4 +1,4 @@
-# Mike Gardner's Oasis Pools | Pool Contractor in Grass Valley, CA | License #798595
+# Mike Gardner's Oasis Pools | Grass Valley, CA Pool License #798595
 
 > CSLB license record for Mike Gardner's Oasis Pools, Grass Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

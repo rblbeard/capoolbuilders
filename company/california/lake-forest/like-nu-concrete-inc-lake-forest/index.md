@@ -1,4 +1,4 @@
-# Like - Nu Concrete Inc | Pool Contractor in Lake Forest, CA | License #1021565
+# Like - Nu Concrete Inc | Lake Forest, CA Pool License #1021565
 
 > CSLB license record for Like - Nu Concrete Inc, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

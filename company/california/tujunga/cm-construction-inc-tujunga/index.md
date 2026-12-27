@@ -1,4 +1,4 @@
-# CM Construction Inc | Pool Contractor in Tujunga, CA | License #1030804
+# CM Construction Inc | Tujunga, CA Pool License #1030804
 
 > CSLB license record for CM Construction Inc, Tujunga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

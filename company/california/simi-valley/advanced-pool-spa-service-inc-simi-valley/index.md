@@ -1,4 +1,4 @@
-# Advanced Pool & Spa Service Inc | Pool Contractor in Simi Valley, CA | License #870973
+# Advanced Pool & Spa Service Inc | Simi Valley, CA Pool License #870973
 
 > CSLB license record for Advanced Pool & Spa Service Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

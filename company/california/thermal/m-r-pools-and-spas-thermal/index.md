@@ -1,4 +1,4 @@
-# M R Pools and Spas | Pool Contractor in Thermal, CA | License #1128682
+# M R Pools and Spas | Thermal, CA Pool License #1128682
 
 > CSLB license record for M R Pools and Spas, Thermal: status, classifications, bond and workers' comp, as of December 8, 2026.
 

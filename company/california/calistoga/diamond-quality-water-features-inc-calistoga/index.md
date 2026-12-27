@@ -1,4 +1,4 @@
-# Diamond Quality Water Features Inc | Pool Contractor in Calistoga, CA | License #699946
+# Diamond Quality Water Features Inc | Calistoga, CA Pool License #699946
 
 > CSLB license record for Diamond Quality Water Features Inc, Calistoga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

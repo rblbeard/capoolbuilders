@@ -1,4 +1,4 @@
-# Piscina Construction Company | Pool Contractor in North Hills, CA | License #1119681
+# Piscina Construction Company | North Hills, CA Pool License #1119681
 
 > CSLB license record for Piscina Construction Company, North Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Dancoast Pools LLC | Pool Contractor in Irvine, CA | License #1110376
+# Dancoast Pools LLC | Irvine, CA Pool License #1110376
 
 > CSLB license record for Dancoast Pools LLC, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

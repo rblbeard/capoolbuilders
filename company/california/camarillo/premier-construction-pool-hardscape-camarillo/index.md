@@ -1,4 +1,4 @@
-# Premier Construction & Pool Hardscape | Pool Contractor in Camarillo, CA | License #1073414
+# Premier Construction & Pool Hardscape | Camarillo, CA Pool License #1073414
 
 > CSLB license record for Premier Construction & Pool Hardscape, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

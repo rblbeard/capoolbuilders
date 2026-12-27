@@ -1,4 +1,4 @@
-# Splash Lagoons Swimming Pools & Hardscaping | Pool Contractor in Chula Vista, CA | License #1074001
+# Splash Lagoons Swimming Pools & Hardscaping | Chula Vista, CA Pool License #1074001
 
 > CSLB license record for Splash Lagoons Swimming Pools & Hardscaping, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Dynasty Pools Inc | Pool Contractor in Quail Valley, CA | License #492871
+# Dynasty Pools Inc | Quail Valley, CA Pool License #492871
 
 > CSLB license record for Dynasty Pools Inc, Quail Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

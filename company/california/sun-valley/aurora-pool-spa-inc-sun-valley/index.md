@@ -1,4 +1,4 @@
-# Aurora Pool & Spa Inc | Pool Contractor in Sun Valley, CA | License #1147340
+# Aurora Pool & Spa Inc | Sun Valley, CA Pool License #1147340
 
 > CSLB license record for Aurora Pool & Spa Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

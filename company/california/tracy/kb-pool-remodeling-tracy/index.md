@@ -1,4 +1,4 @@
-# KB Pool Remodeling | Pool Contractor in Tracy, CA | License #1079704
+# KB Pool Remodeling | Tracy, CA Pool License #1079704
 
 > CSLB license record for KB Pool Remodeling, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

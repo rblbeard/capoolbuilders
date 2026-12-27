@@ -1,4 +1,4 @@
-# Triton Pools Inc | Pool Contractor in Chula Vista, CA | License #1086012
+# Triton Pools Inc | Chula Vista, CA Pool License #1086012
 
 > CSLB license record for Triton Pools Inc, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

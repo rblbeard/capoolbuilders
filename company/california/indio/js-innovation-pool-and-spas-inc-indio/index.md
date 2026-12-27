@@ -1,4 +1,4 @@
-# JS Innovation Pool and Spas Inc | Pool Contractor in Indio, CA | License #1075986
+# JS Innovation Pool and Spas Inc | Indio, CA Pool License #1075986
 
 > CSLB license record for JS Innovation Pool and Spas Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

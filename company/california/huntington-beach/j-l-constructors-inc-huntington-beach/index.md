@@ -1,4 +1,4 @@
-# J & L Constructors Inc | Pool Contractor in Huntington Beach, CA | License #974212
+# J & L Constructors Inc | Huntington Beach, CA Pool License #974212
 
 > CSLB license record for J & L Constructors Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

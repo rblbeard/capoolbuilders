@@ -1,4 +1,4 @@
-# Borrelli Steve | Pool Contractor in Oakdale, CA | License #542566
+# Borrelli Steve | Oakdale, CA Pool License #542566
 
 > CSLB license record for Borrelli Steve, Oakdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

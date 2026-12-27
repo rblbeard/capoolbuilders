@@ -1,4 +1,4 @@
-# Proscape_landscape and Pools | Pool Contractor in Yucaipa, CA | License #768711
+# Proscape_landscape and Pools | Yucaipa, CA Pool License #768711
 
 > CSLB license record for Proscape_landscape and Pools, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

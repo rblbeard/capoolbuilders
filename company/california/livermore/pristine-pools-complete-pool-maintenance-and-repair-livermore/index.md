@@ -1,4 +1,4 @@
-# Pristine Pools Complete Pool Maintenance and Repair | Pool Contractor in Livermore, CA | License #949967
+# Pristine Pools Complete Pool Maintenance and Repair | Livermore, CA Pool License #949967
 
 > CSLB license record for Pristine Pools Complete Pool Maintenance and Repair, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

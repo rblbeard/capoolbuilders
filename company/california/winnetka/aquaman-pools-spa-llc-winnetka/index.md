@@ -1,4 +1,4 @@
-# Aquaman Pools + Spa LLC | Pool Contractor in Winnetka, CA | License #392827
+# Aquaman Pools + Spa LLC | Winnetka, CA Pool License #392827
 
 > CSLB license record for Aquaman Pools + Spa LLC, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

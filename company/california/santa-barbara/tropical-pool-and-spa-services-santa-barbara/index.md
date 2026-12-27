@@ -1,4 +1,4 @@
-# Tropical Pool and Spa Services | Pool Contractor in Santa Barbara, CA | License #849745
+# Tropical Pool and Spa Services | Santa Barbara, CA Pool License #849745
 
 > CSLB license record for Tropical Pool and Spa Services, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

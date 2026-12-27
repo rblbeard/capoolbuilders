@@ -1,4 +1,4 @@
-# Blue Moon Pools Inc | Pool Contractor in Santee, CA | License #794537
+# Blue Moon Pools Inc | Santee, CA Pool License #794537
 
 > CSLB license record for Blue Moon Pools Inc, Santee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

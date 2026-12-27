@@ -1,4 +1,4 @@
-# Lux Pools | Pool Contractor in Rocklin, CA | License #1035511
+# Lux Pools | Rocklin, CA Pool License #1035511
 
 > CSLB license record for Lux Pools, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

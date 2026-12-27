@@ -1,4 +1,4 @@
-# Infinium Pools | Pool Contractor in Murrieta, CA | License #1069803
+# Infinium Pools | Murrieta, CA Pool License #1069803
 
 > CSLB license record for Infinium Pools, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

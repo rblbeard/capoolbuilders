@@ -1,4 +1,4 @@
-# Cascade Infinity Pool Plastering Inc | Pool Contractor in Sun Valley, CA | License #1148817
+# Cascade Infinity Pool Plastering Inc | Sun Valley, CA Pool License #1148817
 
 > CSLB license record for Cascade Infinity Pool Plastering Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Venable's Tree Service | Pool Contractor in Bakersfield, CA | License #786687
+# Venable's Tree Service | Bakersfield, CA Pool License #786687
 
 > CSLB license record for Venable's Tree Service, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

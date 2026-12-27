@@ -1,4 +1,4 @@
-# J D C Custom Pools | Pool Contractor in Upland, CA | License #919056
+# J D C Custom Pools | Upland, CA Pool License #919056
 
 > CSLB license record for J D C Custom Pools, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

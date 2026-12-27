@@ -1,4 +1,4 @@
-# Sean Mills Construction | Pool Contractor in Clovis, CA | License #1126829
+# Sean Mills Construction | Clovis, CA Pool License #1126829
 
 > CSLB license record for Sean Mills Construction, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

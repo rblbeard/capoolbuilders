@@ -1,4 +1,4 @@
-# Lane Todd Pool & Spa Inc | Pool Contractor in Santa Cruz, CA | License #672841
+# Lane Todd Pool & Spa Inc | Santa Cruz, CA Pool License #672841
 
 > CSLB license record for Lane Todd Pool & Spa Inc, Santa Cruz: status, classifications, bond and workers' comp, as of December 8, 2026.
 

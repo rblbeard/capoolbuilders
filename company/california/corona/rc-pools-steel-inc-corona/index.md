@@ -1,4 +1,4 @@
-# RC Pools Steel Inc | Pool Contractor in Corona, CA | License #995849
+# RC Pools Steel Inc | Corona, CA Pool License #995849
 
 > CSLB license record for RC Pools Steel Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

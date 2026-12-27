@@ -1,4 +1,4 @@
-# Everlasting Pools & Landscape | Pool Contractor in San Diego, CA | License #1118419
+# Everlasting Pools & Landscape | San Diego, CA Pool License #1118419
 
 > CSLB license record for Everlasting Pools & Landscape, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

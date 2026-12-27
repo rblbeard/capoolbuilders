@@ -1,4 +1,4 @@
-# Atlantis Pools Inc | Pool Contractor in Danville, CA | License #1132113
+# Atlantis Pools Inc | Danville, CA Pool License #1132113
 
 > CSLB license record for Atlantis Pools Inc, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

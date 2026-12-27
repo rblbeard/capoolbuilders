@@ -1,4 +1,4 @@
-# Water Formations LLC | Pool Contractor in Henderson, NV | License #1146189
+# Water Formations LLC | Henderson, NV Pool License #1146189
 
 > CSLB license record for Water Formations LLC, Henderson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

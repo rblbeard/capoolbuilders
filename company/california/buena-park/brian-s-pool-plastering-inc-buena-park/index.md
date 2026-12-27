@@ -1,4 +1,4 @@
-# Brian's Pool Plastering Inc | Pool Contractor in Buena Park, CA | License #821323
+# Brian's Pool Plastering Inc | Buena Park, CA Pool License #821323
 
 > CSLB license record for Brian's Pool Plastering Inc, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

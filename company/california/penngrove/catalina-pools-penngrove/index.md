@@ -1,4 +1,4 @@
-# Catalina Pools | Pool Contractor in Penngrove, CA | License #612102
+# Catalina Pools | Penngrove, CA Pool License #612102
 
 > CSLB license record for Catalina Pools, Penngrove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

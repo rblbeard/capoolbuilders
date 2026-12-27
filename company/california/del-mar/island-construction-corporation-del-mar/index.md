@@ -1,4 +1,4 @@
-# Island Construction Corporation | Pool Contractor in Del Mar, CA | License #446405
+# Island Construction Corporation | Del Mar, CA Pool License #446405
 
 > CSLB license record for Island Construction Corporation, Del Mar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

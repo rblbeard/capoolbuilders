@@ -1,4 +1,4 @@
-# Dig Landscape Construction Inc | Pool Contractor in Newport Beach, CA | License #932954
+# Dig Landscape Construction Inc | Newport Beach, CA Pool License #932954
 
 > CSLB license record for Dig Landscape Construction Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Burkett's Pool Tile & Masonry Inc | Pool Contractor in Salida, CA | License #890167
+# Burkett's Pool Tile & Masonry Inc | Salida, CA Pool License #890167
 
 > CSLB license record for Burkett's Pool Tile & Masonry Inc, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 

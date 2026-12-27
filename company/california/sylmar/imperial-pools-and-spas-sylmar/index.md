@@ -1,4 +1,4 @@
-# Imperial Pools and Spas | Pool Contractor in Sylmar, CA | License #931388
+# Imperial Pools and Spas | Sylmar, CA Pool License #931388
 
 > CSLB license record for Imperial Pools and Spas, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

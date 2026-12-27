@@ -1,4 +1,4 @@
-# Lemus Pools | Pool Contractor in Fillmore, CA | License #1075029
+# Lemus Pools | Fillmore, CA Pool License #1075029
 
 > CSLB license record for Lemus Pools, Fillmore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

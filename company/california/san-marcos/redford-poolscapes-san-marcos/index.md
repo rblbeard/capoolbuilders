@@ -1,4 +1,4 @@
-# Redford Poolscapes | Pool Contractor in San Marcos, CA | License #1100373
+# Redford Poolscapes | San Marcos, CA Pool License #1100373
 
 > CSLB license record for Redford Poolscapes, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

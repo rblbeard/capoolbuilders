@@ -1,4 +1,4 @@
-# Walker Pools Incorporated | Pool Contractor in Moorpark, CA | License #300051
+# Walker Pools Incorporated | Moorpark, CA Pool License #300051
 
 > CSLB license record for Walker Pools Incorporated, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

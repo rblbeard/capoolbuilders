@@ -1,4 +1,4 @@
-# Giant Pool Service | Pool Contractor in Wilton, CA | License #528107
+# Giant Pool Service | Wilton, CA Pool License #528107
 
 > CSLB license record for Giant Pool Service, Wilton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

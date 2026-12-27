@@ -1,4 +1,4 @@
-# Butterworth Dale Pools | Pool Contractor in Copperopolis, CA | License #677672
+# Butterworth Dale Pools | Copperopolis, CA Pool License #677672
 
 > CSLB license record for Butterworth Dale Pools, Copperopolis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

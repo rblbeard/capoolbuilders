@@ -1,4 +1,4 @@
-# Pro Pools & Spa Inc | Pool Contractor in Canyon Country, CA | License #1162746
+# Pro Pools & Spa Inc | Canyon Country, CA Pool License #1162746
 
 > CSLB license record for Pro Pools & Spa Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

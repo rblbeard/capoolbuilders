@@ -1,4 +1,4 @@
-# Fred Rock Pools Inc | Pool Contractor in Cathedral City, CA | License #924163
+# Fred Rock Pools Inc | Cathedral City, CA Pool License #924163
 
 > CSLB license record for Fred Rock Pools Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

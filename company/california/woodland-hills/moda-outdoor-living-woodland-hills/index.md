@@ -1,4 +1,4 @@
-# Moda Outdoor Living | Pool Contractor in Woodland Hills, CA | License #1102152
+# Moda Outdoor Living | Woodland Hills, CA Pool License #1102152
 
 > CSLB license record for Moda Outdoor Living, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

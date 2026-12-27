@@ -1,4 +1,4 @@
-# K L Enterprises | Pool Contractor in Modesto, CA | License #972153
+# K L Enterprises | Modesto, CA Pool License #972153
 
 > CSLB license record for K L Enterprises, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

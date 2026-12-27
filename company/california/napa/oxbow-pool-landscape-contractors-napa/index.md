@@ -1,4 +1,4 @@
-# Oxbow Pool & Landscape Contractors | Pool Contractor in Napa, CA | License #962588
+# Oxbow Pool & Landscape Contractors | Napa, CA Pool License #962588
 
 > CSLB license record for Oxbow Pool & Landscape Contractors, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

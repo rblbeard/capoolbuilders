@@ -1,4 +1,4 @@
-# Addison Construction | Pool Contractor in San Diego, CA | License #999574
+# Addison Construction | San Diego, CA Pool License #999574
 
 > CSLB license record for Addison Construction, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

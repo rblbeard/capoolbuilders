@@ -1,4 +1,4 @@
-# Euphoric Pools | Pool Contractor in Chico, CA | License #1007915
+# Euphoric Pools | Chico, CA Pool License #1007915
 
 > CSLB license record for Euphoric Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

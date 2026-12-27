@@ -1,4 +1,4 @@
-# Boles Crystal Pools & Spas | Pool Contractor in Burbank, CA | License #552324
+# Boles Crystal Pools & Spas | Burbank, CA Pool License #552324
 
 > CSLB license record for Boles Crystal Pools & Spas, Burbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

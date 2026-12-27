@@ -1,4 +1,4 @@
-# Lifestyle Fiberglass Pools | Pool Contractor in Brentwood, CA | License #1007138
+# Lifestyle Fiberglass Pools | Brentwood, CA Pool License #1007138
 
 > CSLB license record for Lifestyle Fiberglass Pools, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

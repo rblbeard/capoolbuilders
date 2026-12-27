@@ -1,4 +1,4 @@
-# Ernies Pool & Spa Supply Inc | Pool Contractor in San Jose, CA | License #1055531
+# Ernies Pool & Spa Supply Inc | San Jose, CA Pool License #1055531
 
 > CSLB license record for Ernies Pool & Spa Supply Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

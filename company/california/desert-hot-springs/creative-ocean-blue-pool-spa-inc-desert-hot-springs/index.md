@@ -1,4 +1,4 @@
-# Creative Ocean Blue Pool & Spa Inc | Pool Contractor in Desert Hot Springs, CA | License #1053509
+# Creative Ocean Blue Pool & Spa Inc | Desert Hot Springs, CA Pool License #1053509
 
 > CSLB license record for Creative Ocean Blue Pool & Spa Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

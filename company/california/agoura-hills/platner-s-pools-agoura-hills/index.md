@@ -1,4 +1,4 @@
-# Platner's Pools | Pool Contractor in Agoura Hills, CA | License #713747
+# Platner's Pools | Agoura Hills, CA Pool License #713747
 
 > CSLB license record for Platner's Pools, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Craft | Pool Contractor in Fair Oaks, CA | License #1061544
+# Pool Craft | Fair Oaks, CA Pool License #1061544
 
 > CSLB license record for Pool Craft, Fair Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

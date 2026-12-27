@@ -1,4 +1,4 @@
-# Rivera J D Concrete | Pool Contractor in Chico, CA | License #1102609
+# Rivera J D Concrete | Chico, CA Pool License #1102609
 
 > CSLB license record for Rivera J D Concrete, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

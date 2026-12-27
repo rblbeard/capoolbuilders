@@ -1,4 +1,4 @@
-# Kern Gunite | Pool Contractor in Bakersfield, CA | License #599148
+# Kern Gunite | Bakersfield, CA Pool License #599148
 
 > CSLB license record for Kern Gunite, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# A - 1 Pools Inc | Pool Contractor in Upland, CA | License #871037
+# A - 1 Pools Inc | Upland, CA Pool License #871037
 
 > CSLB license record for A - 1 Pools Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

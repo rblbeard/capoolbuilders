@@ -1,4 +1,4 @@
-# Ecopools Inc | Pool Contractor in Los Angeles, CA | License #971962
+# Ecopools Inc | Los Angeles, CA Pool License #971962
 
 > CSLB license record for Ecopools Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

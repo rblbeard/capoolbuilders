@@ -1,4 +1,4 @@
-# JC&J Pools LLC | Pool Contractor in Sacramento, CA | License #1125964
+# JC&J Pools LLC | Sacramento, CA Pool License #1125964
 
 > CSLB license record for JC&J Pools LLC, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aguirre Adam | Pool Contractor in Long Beach, CA | License #1077901
+# Aguirre Adam | Long Beach, CA Pool License #1077901
 
 > CSLB license record for Aguirre Adam, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

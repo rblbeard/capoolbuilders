@@ -1,4 +1,4 @@
-# La Pool & Spa | Pool Contractor in Perris, CA | License #1109541
+# La Pool & Spa | Perris, CA Pool License #1109541
 
 > CSLB license record for La Pool & Spa, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

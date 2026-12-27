@@ -1,4 +1,4 @@
-# Carter William E Company | Pool Contractor in Sacramento, CA | License #849080
+# Carter William E Company | Sacramento, CA Pool License #849080
 
 > CSLB license record for Carter William E Company, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

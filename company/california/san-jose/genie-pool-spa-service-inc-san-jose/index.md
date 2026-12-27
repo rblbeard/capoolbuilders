@@ -1,4 +1,4 @@
-# Genie Pool & Spa Service Inc | Pool Contractor in San Jose, CA | License #437642
+# Genie Pool & Spa Service Inc | San Jose, CA Pool License #437642
 
 > CSLB license record for Genie Pool & Spa Service Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

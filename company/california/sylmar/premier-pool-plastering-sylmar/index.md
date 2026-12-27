@@ -1,4 +1,4 @@
-# Premier Pool Plastering | Pool Contractor in Sylmar, CA | License #625132
+# Premier Pool Plastering | Sylmar, CA Pool License #625132
 
 > CSLB license record for Premier Pool Plastering, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

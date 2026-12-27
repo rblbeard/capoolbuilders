@@ -1,4 +1,4 @@
-# Ray's Concrete Systems | Pool Contractor in Orange, CA | License #899286
+# Ray's Concrete Systems | Orange, CA Pool License #899286
 
 > CSLB license record for Ray's Concrete Systems, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

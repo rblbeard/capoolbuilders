@@ -1,4 +1,4 @@
-# DL Pools and Spa | Pool Contractor in Escalon, CA | License #1081187
+# DL Pools and Spa | Escalon, CA Pool License #1081187
 
 > CSLB license record for DL Pools and Spa, Escalon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

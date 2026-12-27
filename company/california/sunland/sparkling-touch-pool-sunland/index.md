@@ -1,4 +1,4 @@
-# Sparkling Touch Pool | Pool Contractor in Sunland, CA | License #1021177
+# Sparkling Touch Pool | Sunland, CA Pool License #1021177
 
 > CSLB license record for Sparkling Touch Pool, Sunland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

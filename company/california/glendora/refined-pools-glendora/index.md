@@ -1,4 +1,4 @@
-# Refined Pools | Pool Contractor in Glendora, CA | License #1098208
+# Refined Pools | Glendora, CA Pool License #1098208
 
 > CSLB license record for Refined Pools, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

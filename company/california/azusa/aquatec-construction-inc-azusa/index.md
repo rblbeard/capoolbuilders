@@ -1,4 +1,4 @@
-# Aquatec Construction Inc | Pool Contractor in Azusa, CA | License #1097358
+# Aquatec Construction Inc | Azusa, CA Pool License #1097358
 
 > CSLB license record for Aquatec Construction Inc, Azusa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

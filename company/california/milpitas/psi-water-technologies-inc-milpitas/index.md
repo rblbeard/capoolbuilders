@@ -1,4 +1,4 @@
-# Psi Water Technologies Inc | Pool Contractor in Milpitas, CA | License #877235
+# Psi Water Technologies Inc | Milpitas, CA Pool License #877235
 
 > CSLB license record for Psi Water Technologies Inc, Milpitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

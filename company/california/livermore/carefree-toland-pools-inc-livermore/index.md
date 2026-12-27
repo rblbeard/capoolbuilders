@@ -1,4 +1,4 @@
-# Carefree Toland Pools Inc | Pool Contractor in Livermore, CA | License #334958
+# Carefree Toland Pools Inc | Livermore, CA Pool License #334958
 
 > CSLB license record for Carefree Toland Pools Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

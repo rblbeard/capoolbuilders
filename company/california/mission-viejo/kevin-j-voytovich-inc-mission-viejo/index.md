@@ -1,4 +1,4 @@
-# Kevin J Voytovich Inc | Pool Contractor in Mission Viejo, CA | License #1042112
+# Kevin J Voytovich Inc | Mission Viejo, CA Pool License #1042112
 
 > CSLB license record for Kevin J Voytovich Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

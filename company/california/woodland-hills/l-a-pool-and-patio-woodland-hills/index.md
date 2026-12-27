@@ -1,4 +1,4 @@
-# L A Pool and Patio | Pool Contractor in Woodland Hills, CA | License #731159
+# L A Pool and Patio | Woodland Hills, CA Pool License #731159
 
 > CSLB license record for L A Pool and Patio, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

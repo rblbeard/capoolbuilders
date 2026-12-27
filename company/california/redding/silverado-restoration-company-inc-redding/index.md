@@ -1,4 +1,4 @@
-# Silverado Restoration Company Inc | Pool Contractor in Redding, CA | License #629279
+# Silverado Restoration Company Inc | Redding, CA Pool License #629279
 
 > CSLB license record for Silverado Restoration Company Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

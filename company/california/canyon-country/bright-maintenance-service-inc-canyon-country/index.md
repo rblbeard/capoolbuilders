@@ -1,4 +1,4 @@
-# Bright Maintenance Service Inc | Pool Contractor in Canyon Country, CA | License #430202
+# Bright Maintenance Service Inc | Canyon Country, CA Pool License #430202
 
 > CSLB license record for Bright Maintenance Service Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J & K Pool Construction Inc | Pool Contractor in Santa Ynez, CA | License #830794
+# J & K Pool Construction Inc | Santa Ynez, CA Pool License #830794
 
 > CSLB license record for J & K Pool Construction Inc, Santa Ynez: status, classifications, bond and workers' comp, as of December 8, 2026.
 

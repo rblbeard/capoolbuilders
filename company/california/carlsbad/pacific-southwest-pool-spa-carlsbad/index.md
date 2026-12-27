@@ -1,4 +1,4 @@
-# Pacific Southwest Pool & Spa | Pool Contractor in Carlsbad, CA | License #719474
+# Pacific Southwest Pool & Spa | Carlsbad, CA Pool License #719474
 
 > CSLB license record for Pacific Southwest Pool & Spa, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

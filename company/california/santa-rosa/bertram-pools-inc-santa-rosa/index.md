@@ -1,4 +1,4 @@
-# Bertram Pools Inc | Pool Contractor in Santa Rosa, CA | License #657715
+# Bertram Pools Inc | Santa Rosa, CA Pool License #657715
 
 > CSLB license record for Bertram Pools Inc, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

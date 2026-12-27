@@ -1,4 +1,4 @@
-# Rapidpro Pools | Pool Contractor in Fallbrook, CA | License #1082643
+# Rapidpro Pools | Fallbrook, CA Pool License #1082643
 
 > CSLB license record for Rapidpro Pools, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 

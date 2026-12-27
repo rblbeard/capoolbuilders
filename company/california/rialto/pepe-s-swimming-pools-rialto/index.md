@@ -1,4 +1,4 @@
-# Pepe's Swimming Pools | Pool Contractor in Rialto, CA | License #846335
+# Pepe's Swimming Pools | Rialto, CA Pool License #846335
 
 > CSLB license record for Pepe's Swimming Pools, Rialto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

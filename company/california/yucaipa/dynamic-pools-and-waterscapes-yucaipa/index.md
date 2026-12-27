@@ -1,4 +1,4 @@
-# Dynamic Pools and Waterscapes | Pool Contractor in Yucaipa, CA | License #1023199
+# Dynamic Pools and Waterscapes | Yucaipa, CA Pool License #1023199
 
 > CSLB license record for Dynamic Pools and Waterscapes, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

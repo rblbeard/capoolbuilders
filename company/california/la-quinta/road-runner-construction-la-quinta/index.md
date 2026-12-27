@@ -1,4 +1,4 @@
-# Road Runner Construction | Pool Contractor in La Quinta, CA | License #620456
+# Road Runner Construction | La Quinta, CA Pool License #620456
 
 > CSLB license record for Road Runner Construction, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

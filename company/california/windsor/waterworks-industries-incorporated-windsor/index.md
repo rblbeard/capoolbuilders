@@ -1,4 +1,4 @@
-# Waterworks Industries Incorporated | Pool Contractor in Windsor, CA | License #678182
+# Waterworks Industries Incorporated | Windsor, CA Pool License #678182
 
 > CSLB license record for Waterworks Industries Incorporated, Windsor: status, classifications, bond and workers' comp, as of December 8, 2026.
 

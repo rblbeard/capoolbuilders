@@ -1,4 +1,4 @@
-# Lusk Richard Landscape and Design Inc | Pool Contractor in Irvine, CA | License #950714
+# Lusk Richard Landscape and Design Inc | Irvine, CA Pool License #950714
 
 > CSLB license record for Lusk Richard Landscape and Design Inc, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

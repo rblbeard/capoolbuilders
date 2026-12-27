@@ -1,4 +1,4 @@
-# New Paradise Construction Inc | Pool Contractor in Hesperia, CA | License #941184
+# New Paradise Construction Inc | Hesperia, CA Pool License #941184
 
 > CSLB license record for New Paradise Construction Inc, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

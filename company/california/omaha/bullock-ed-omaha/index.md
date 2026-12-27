@@ -1,4 +1,4 @@
-# Bullock Ed | Pool Contractor in Omaha, NE | License #834500
+# Bullock Ed | Omaha, NE Pool License #834500
 
 > CSLB license record for Bullock Ed, Omaha: status, classifications, bond and workers' comp, as of December 8, 2026.
 

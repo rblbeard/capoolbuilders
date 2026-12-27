@@ -1,4 +1,4 @@
-# Garys Pool Supplies LLC | Pool Contractor in Carlsbad, CA | License #1150639
+# Garys Pool Supplies LLC | Carlsbad, CA Pool License #1150639
 
 > CSLB license record for Garys Pool Supplies LLC, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

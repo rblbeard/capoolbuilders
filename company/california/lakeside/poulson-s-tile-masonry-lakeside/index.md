@@ -1,4 +1,4 @@
-# Poulson's Tile & Masonry | Pool Contractor in Lakeside, CA | License #760593
+# Poulson's Tile & Masonry | Lakeside, CA Pool License #760593
 
 > CSLB license record for Poulson's Tile & Masonry, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

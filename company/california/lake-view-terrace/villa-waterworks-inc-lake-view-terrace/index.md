@@ -1,4 +1,4 @@
-# Villa Waterworks Inc | Pool Contractor in Lake View Terrace, CA | License #760160
+# Villa Waterworks Inc | Lake View Terrace, CA Pool License #760160
 
 > CSLB license record for Villa Waterworks Inc, Lake View Terrace: status, classifications, bond and workers' comp, as of December 8, 2026.
 

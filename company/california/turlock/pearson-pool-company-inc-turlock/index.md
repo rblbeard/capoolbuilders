@@ -1,4 +1,4 @@
-# Pearson Pool Company Inc | Pool Contractor in Turlock, CA | License #851706
+# Pearson Pool Company Inc | Turlock, CA Pool License #851706
 
 > CSLB license record for Pearson Pool Company Inc, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Blu Dolphin Pool Service & Repair | Pool Contractor in Novato, CA | License #341704
+# Blu Dolphin Pool Service & Repair | Novato, CA Pool License #341704
 
 > CSLB license record for Blu Dolphin Pool Service & Repair, Novato: status, classifications, bond and workers' comp, as of December 8, 2026.
 

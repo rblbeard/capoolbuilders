@@ -1,4 +1,4 @@
-# Vera's Pool & Spa | Pool Contractor in Yucca Valley, CA | License #1041514
+# Vera's Pool & Spa | Yucca Valley, CA Pool License #1041514
 
 > CSLB license record for Vera's Pool & Spa, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

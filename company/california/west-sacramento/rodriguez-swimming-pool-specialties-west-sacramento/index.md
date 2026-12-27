@@ -1,4 +1,4 @@
-# Rodriguez Swimming Pool Specialties | Pool Contractor in West Sacramento, CA | License #1121371
+# Rodriguez Swimming Pool Specialties | West Sacramento, CA Pool License #1121371
 
 > CSLB license record for Rodriguez Swimming Pool Specialties, West Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

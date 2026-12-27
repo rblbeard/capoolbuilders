@@ -1,4 +1,4 @@
-# H & H Pools and Spa Inc | Pool Contractor in Mission Hills, CA | License #1056975
+# H & H Pools and Spa Inc | Mission Hills, CA Pool License #1056975
 
 > CSLB license record for H & H Pools and Spa Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pools By Somaya | Pool Contractor in Los Angeles, CA | License #1149987
+# Pools By Somaya | Los Angeles, CA Pool License #1149987
 
 > CSLB license record for Pools By Somaya, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

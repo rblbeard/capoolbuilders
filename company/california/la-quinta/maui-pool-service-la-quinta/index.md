@@ -1,4 +1,4 @@
-# Maui Pool Service | Pool Contractor in La Quinta, CA | License #1030478
+# Maui Pool Service | La Quinta, CA Pool License #1030478
 
 > CSLB license record for Maui Pool Service, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

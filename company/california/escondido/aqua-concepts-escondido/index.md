@@ -1,4 +1,4 @@
-# Aqua Concepts | Pool Contractor in Escondido, CA | License #698242
+# Aqua Concepts | Escondido, CA Pool License #698242
 
 > CSLB license record for Aqua Concepts, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

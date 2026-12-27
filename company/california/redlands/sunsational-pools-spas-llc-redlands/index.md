@@ -1,4 +1,4 @@
-# Sunsational Pools & Spas LLC | Pool Contractor in Redlands, CA | License #1018768
+# Sunsational Pools & Spas LLC | Redlands, CA Pool License #1018768
 
 > CSLB license record for Sunsational Pools & Spas LLC, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

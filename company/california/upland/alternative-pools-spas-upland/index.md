@@ -1,4 +1,4 @@
-# Alternative Pools & Spas | Pool Contractor in Upland, CA | License #723817
+# Alternative Pools & Spas | Upland, CA Pool License #723817
 
 > CSLB license record for Alternative Pools & Spas, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

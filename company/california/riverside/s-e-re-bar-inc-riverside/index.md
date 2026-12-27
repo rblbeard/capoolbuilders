@@ -1,4 +1,4 @@
-# S & E Re-bar Inc | Pool Contractor in Riverside, CA | License #1002337
+# S & E Re-bar Inc | Riverside, CA Pool License #1002337
 
 > CSLB license record for S & E Re-bar Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

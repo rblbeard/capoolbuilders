@@ -1,4 +1,4 @@
-# California Contractors Group | Pool Contractor in Riverside, CA | License #1097621
+# California Contractors Group | Riverside, CA Pool License #1097621
 
 > CSLB license record for California Contractors Group, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

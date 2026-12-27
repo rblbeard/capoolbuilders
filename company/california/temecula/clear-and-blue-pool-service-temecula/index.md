@@ -1,4 +1,4 @@
-# Clear and Blue Pool Service | Pool Contractor in Temecula, CA | License #1110431
+# Clear and Blue Pool Service | Temecula, CA Pool License #1110431
 
 > CSLB license record for Clear and Blue Pool Service, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

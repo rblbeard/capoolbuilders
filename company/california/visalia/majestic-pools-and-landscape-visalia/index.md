@@ -1,4 +1,4 @@
-# Majestic Pools and Landscape | Pool Contractor in Visalia, CA | License #966002
+# Majestic Pools and Landscape | Visalia, CA Pool License #966002
 
 > CSLB license record for Majestic Pools and Landscape, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

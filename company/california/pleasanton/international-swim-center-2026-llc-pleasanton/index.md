@@ -1,4 +1,4 @@
-# International Swim Center-2026 LLC | Pool Contractor in Pleasanton, CA | License #1146215
+# International Swim Center-2026 LLC | Pleasanton, CA Pool License #1146215
 
 > CSLB license record for International Swim Center-2026 LLC, Pleasanton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

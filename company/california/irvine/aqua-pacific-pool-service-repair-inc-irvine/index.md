@@ -1,4 +1,4 @@
-# Aqua Pacific Pool Service & Repair Inc | Pool Contractor in Irvine, CA | License #1078756
+# Aqua Pacific Pool Service & Repair Inc | Irvine, CA Pool License #1078756
 
 > CSLB license record for Aqua Pacific Pool Service & Repair Inc, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

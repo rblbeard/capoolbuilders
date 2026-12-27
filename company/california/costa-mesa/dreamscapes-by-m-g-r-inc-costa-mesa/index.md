@@ -1,4 +1,4 @@
-# Dreamscapes By M G R Inc | Pool Contractor in Costa Mesa, CA | License #694588
+# Dreamscapes By M G R Inc | Costa Mesa, CA Pool License #694588
 
 > CSLB license record for Dreamscapes By M G R Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

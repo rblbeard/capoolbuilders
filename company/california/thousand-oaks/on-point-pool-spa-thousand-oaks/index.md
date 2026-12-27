@@ -1,4 +1,4 @@
-# On Point Pool & Spa | Pool Contractor in Thousand Oaks, CA | License #972348
+# On Point Pool & Spa | Thousand Oaks, CA Pool License #972348
 
 > CSLB license record for On Point Pool & Spa, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Afshar Assl Mehdi Pool Construction | Pool Contractor in Irvine, CA | License #1090228
+# Afshar Assl Mehdi Pool Construction | Irvine, CA Pool License #1090228
 
 > CSLB license record for Afshar Assl Mehdi Pool Construction, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

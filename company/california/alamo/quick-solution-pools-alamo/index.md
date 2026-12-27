@@ -1,4 +1,4 @@
-# Quick Solution Pools | Pool Contractor in Alamo, CA | License #1130951
+# Quick Solution Pools | Alamo, CA Pool License #1130951
 
 > CSLB license record for Quick Solution Pools, Alamo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

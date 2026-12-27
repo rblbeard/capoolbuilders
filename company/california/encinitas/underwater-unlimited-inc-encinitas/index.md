@@ -1,4 +1,4 @@
-# Underwater Unlimited Inc | Pool Contractor in Encinitas, CA | License #734521
+# Underwater Unlimited Inc | Encinitas, CA Pool License #734521
 
 > CSLB license record for Underwater Unlimited Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

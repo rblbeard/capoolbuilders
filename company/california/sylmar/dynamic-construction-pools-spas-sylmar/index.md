@@ -1,4 +1,4 @@
-# Dynamic Construction Pools & Spas | Pool Contractor in Sylmar, CA | License #652598
+# Dynamic Construction Pools & Spas | Sylmar, CA Pool License #652598
 
 > CSLB license record for Dynamic Construction Pools & Spas, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

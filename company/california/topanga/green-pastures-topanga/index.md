@@ -1,4 +1,4 @@
-# Green Pastures | Pool Contractor in Topanga, CA | License #1136364
+# Green Pastures | Topanga, CA Pool License #1136364
 
 > CSLB license record for Green Pastures, Topanga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

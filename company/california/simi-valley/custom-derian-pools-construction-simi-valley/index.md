@@ -1,4 +1,4 @@
-# Custom Derian Pools & Construction | Pool Contractor in Simi Valley, CA | License #977981
+# Custom Derian Pools & Construction | Simi Valley, CA Pool License #977981
 
 > CSLB license record for Custom Derian Pools & Construction, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Baja Paradise Pool Remodeling Inc | Pool Contractor in Cathedral City, CA | License #1121176
+# Baja Paradise Pool Remodeling Inc | Cathedral City, CA Pool License #1121176
 
 > CSLB license record for Baja Paradise Pool Remodeling Inc, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

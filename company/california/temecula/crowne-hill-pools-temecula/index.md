@@ -1,4 +1,4 @@
-# Crowne Hill Pools | Pool Contractor in Temecula, CA | License #1134586
+# Crowne Hill Pools | Temecula, CA Pool License #1134586
 
 > CSLB license record for Crowne Hill Pools, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

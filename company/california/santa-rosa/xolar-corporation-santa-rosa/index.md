@@ -1,4 +1,4 @@
-# Xolar Corporation | Pool Contractor in Santa Rosa, CA | License #385373
+# Xolar Corporation | Santa Rosa, CA Pool License #385373
 
 > CSLB license record for Xolar Corporation, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

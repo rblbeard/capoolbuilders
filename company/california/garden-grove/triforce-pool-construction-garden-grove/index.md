@@ -1,4 +1,4 @@
-# Triforce Pool Construction | Pool Contractor in Garden Grove, CA | License #613735
+# Triforce Pool Construction | Garden Grove, CA Pool License #613735
 
 > CSLB license record for Triforce Pool Construction, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

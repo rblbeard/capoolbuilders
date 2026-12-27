@@ -1,4 +1,4 @@
-# Intensity Pools & Spas Inc | Pool Contractor in Sacramento, CA | License #1111438
+# Intensity Pools & Spas Inc | Sacramento, CA Pool License #1111438
 
 > CSLB license record for Intensity Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Outdoor Services Inc | Pool Contractor in Loomis, CA | License #956414
+# Outdoor Services Inc | Loomis, CA Pool License #956414
 
 > CSLB license record for Outdoor Services Inc, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

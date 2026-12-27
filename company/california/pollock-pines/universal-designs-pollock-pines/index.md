@@ -1,4 +1,4 @@
-# Universal Designs | Pool Contractor in Pollock Pines, CA | License #792595
+# Universal Designs | Pollock Pines, CA Pool License #792595
 
 > CSLB license record for Universal Designs, Pollock Pines: status, classifications, bond and workers' comp, as of December 8, 2026.
 

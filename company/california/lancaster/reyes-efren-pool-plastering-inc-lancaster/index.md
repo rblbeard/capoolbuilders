@@ -1,4 +1,4 @@
-# Reyes Efren Pool & Plastering Inc | Pool Contractor in Lancaster, CA | License #667184
+# Reyes Efren Pool & Plastering Inc | Lancaster, CA Pool License #667184
 
 > CSLB license record for Reyes Efren Pool & Plastering Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

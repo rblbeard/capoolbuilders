@@ -1,4 +1,4 @@
-# Bouton Concrete | Pool Contractor in Campbell, CA | License #844051
+# Bouton Concrete | Campbell, CA Pool License #844051
 
 > CSLB license record for Bouton Concrete, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

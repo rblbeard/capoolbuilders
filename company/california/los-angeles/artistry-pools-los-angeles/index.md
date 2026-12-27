@@ -1,4 +1,4 @@
-# Artistry Pools | Pool Contractor in Los Angeles, CA | License #1097346
+# Artistry Pools | Los Angeles, CA Pool License #1097346
 
 > CSLB license record for Artistry Pools, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

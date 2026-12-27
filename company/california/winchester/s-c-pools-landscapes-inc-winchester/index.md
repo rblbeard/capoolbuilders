@@ -1,4 +1,4 @@
-# S C Pools & Landscapes Inc | Pool Contractor in Winchester, CA | License #758701
+# S C Pools & Landscapes Inc | Winchester, CA Pool License #758701
 
 > CSLB license record for S C Pools & Landscapes Inc, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

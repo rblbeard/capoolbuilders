@@ -1,4 +1,4 @@
-# Family Time Pools Inc | Pool Contractor in Elk Grove, CA | License #1056109
+# Family Time Pools Inc | Elk Grove, CA Pool License #1056109
 
 > CSLB license record for Family Time Pools Inc, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# All American Pools | Pool Contractor in Reseda, CA | License #967149
+# All American Pools | Reseda, CA Pool License #967149
 
 > CSLB license record for All American Pools, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

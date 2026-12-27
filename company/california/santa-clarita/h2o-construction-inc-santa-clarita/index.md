@@ -1,4 +1,4 @@
-# H2o Construction Inc | Pool Contractor in Santa Clarita, CA | License #839228
+# H2o Construction Inc | Santa Clarita, CA Pool License #839228
 
 > CSLB license record for H2o Construction Inc, Santa Clarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

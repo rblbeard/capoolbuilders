@@ -1,4 +1,4 @@
-# Sancho's Landscape Construction | Pool Contractor in Indio, CA | License #921709
+# Sancho's Landscape Construction | Indio, CA Pool License #921709
 
 > CSLB license record for Sancho's Landscape Construction, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ouellet Pool and Spa | Pool Contractor in Vista, CA | License #994715
+# Ouellet Pool and Spa | Vista, CA Pool License #994715
 
 > CSLB license record for Ouellet Pool and Spa, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

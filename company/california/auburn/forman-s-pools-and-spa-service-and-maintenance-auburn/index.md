@@ -1,4 +1,4 @@
-# Forman's Pools and Spa Service and Maintenance | Pool Contractor in Auburn, CA | License #769955
+# Forman's Pools and Spa Service and Maintenance | Auburn, CA Pool License #769955
 
 > CSLB license record for Forman's Pools and Spa Service and Maintenance, Auburn: status, classifications, bond and workers' comp, as of December 8, 2026.
 

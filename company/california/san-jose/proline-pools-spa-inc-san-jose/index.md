@@ -1,4 +1,4 @@
-# Proline Pools & Spa Inc | Pool Contractor in San Jose, CA | License #1161207
+# Proline Pools & Spa Inc | San Jose, CA Pool License #1161207
 
 > CSLB license record for Proline Pools & Spa Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Paradise Pools & Spas | Pool Contractor in Bakersfield, CA | License #767549
+# Paradise Pools & Spas | Bakersfield, CA Pool License #767549
 
 > CSLB license record for Paradise Pools & Spas, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

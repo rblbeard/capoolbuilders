@@ -1,4 +1,4 @@
-# Blue Line Water Designs Inc | Pool Contractor in Woodland Hills, CA | License #946348
+# Blue Line Water Designs Inc | Woodland Hills, CA Pool License #946348
 
 > CSLB license record for Blue Line Water Designs Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

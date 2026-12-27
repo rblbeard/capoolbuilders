@@ -1,4 +1,4 @@
-# Malibu Pools | Pool Contractor in Hemet, CA | License #955482
+# Malibu Pools | Hemet, CA Pool License #955482
 
 > CSLB license record for Malibu Pools, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

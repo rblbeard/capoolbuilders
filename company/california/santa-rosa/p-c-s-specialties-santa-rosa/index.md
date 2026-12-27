@@ -1,4 +1,4 @@
-# P C S Specialties | Pool Contractor in Santa Rosa, CA | License #930472
+# P C S Specialties | Santa Rosa, CA Pool License #930472
 
 > CSLB license record for P C S Specialties, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

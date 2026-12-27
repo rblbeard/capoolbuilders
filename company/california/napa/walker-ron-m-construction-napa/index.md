@@ -1,4 +1,4 @@
-# Walker Ron M Construction | Pool Contractor in Napa, CA | License #294861
+# Walker Ron M Construction | Napa, CA Pool License #294861
 
 > CSLB license record for Walker Ron M Construction, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

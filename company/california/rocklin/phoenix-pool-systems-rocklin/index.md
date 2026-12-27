@@ -1,4 +1,4 @@
-# Phoenix Pool Systems | Pool Contractor in Rocklin, CA | License #875625
+# Phoenix Pool Systems | Rocklin, CA Pool License #875625
 
 > CSLB license record for Phoenix Pool Systems, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

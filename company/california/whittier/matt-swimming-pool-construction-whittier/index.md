@@ -1,4 +1,4 @@
-# Matt Swimming Pool Construction | Pool Contractor in Whittier, CA | License #1083520
+# Matt Swimming Pool Construction | Whittier, CA Pool License #1083520
 
 > CSLB license record for Matt Swimming Pool Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

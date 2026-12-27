@@ -1,4 +1,4 @@
-# Cyndi Pools | Pool Contractor in Fresno, CA | License #390151
+# Cyndi Pools | Fresno, CA Pool License #390151
 
 > CSLB license record for Cyndi Pools, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

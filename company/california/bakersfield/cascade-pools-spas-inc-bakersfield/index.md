@@ -1,4 +1,4 @@
-# Cascade Pools & Spas Inc | Pool Contractor in Bakersfield, CA | License #1042572
+# Cascade Pools & Spas Inc | Bakersfield, CA Pool License #1042572
 
 > CSLB license record for Cascade Pools & Spas Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

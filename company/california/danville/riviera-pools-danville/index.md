@@ -1,4 +1,4 @@
-# Riviera Pools | Pool Contractor in Danville, CA | License #449582
+# Riviera Pools | Danville, CA Pool License #449582
 
 > CSLB license record for Riviera Pools, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

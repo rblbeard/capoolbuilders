@@ -1,4 +1,4 @@
-# Reliablue Pool Concepts Inc | Pool Contractor in Indio, CA | License #1085448
+# Reliablue Pool Concepts Inc | Indio, CA Pool License #1085448
 
 > CSLB license record for Reliablue Pool Concepts Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

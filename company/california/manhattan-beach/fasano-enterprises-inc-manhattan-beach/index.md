@@ -1,4 +1,4 @@
-# Fasano Enterprises Inc | Pool Contractor in Manhattan Beach, CA | License #708499
+# Fasano Enterprises Inc | Manhattan Beach, CA Pool License #708499
 
 > CSLB license record for Fasano Enterprises Inc, Manhattan Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# The Everyday Pool Group LLC | Pool Contractor in Newbury Park, CA | License #1155937
+# The Everyday Pool Group LLC | Newbury Park, CA Pool License #1155937
 
 > CSLB license record for The Everyday Pool Group LLC, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

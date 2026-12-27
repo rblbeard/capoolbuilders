@@ -1,4 +1,4 @@
-# Always Clear Pools | Pool Contractor in El Centro, CA | License #1055432
+# Always Clear Pools | El Centro, CA Pool License #1055432
 
 > CSLB license record for Always Clear Pools, El Centro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Satter Nick Inc | Pool Contractor in Costa Mesa, CA | License #736155
+# Satter Nick Inc | Costa Mesa, CA Pool License #736155
 
 > CSLB license record for Satter Nick Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

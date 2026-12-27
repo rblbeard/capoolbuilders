@@ -1,4 +1,4 @@
-# Bay Water Pool & Spa's | Pool Contractor in Perris, CA | License #674213
+# Bay Water Pool & Spa's | Perris, CA Pool License #674213
 
 > CSLB license record for Bay Water Pool & Spa's, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

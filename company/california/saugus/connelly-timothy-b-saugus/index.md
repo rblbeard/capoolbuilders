@@ -1,4 +1,4 @@
-# Connelly Timothy B | Pool Contractor in Saugus, CA | License #345193
+# Connelly Timothy B | Saugus, CA Pool License #345193
 
 > CSLB license record for Connelly Timothy B, Saugus: status, classifications, bond and workers' comp, as of December 8, 2026.
 

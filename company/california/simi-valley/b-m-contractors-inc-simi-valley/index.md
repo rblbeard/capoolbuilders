@@ -1,4 +1,4 @@
-# B & M Contractors Inc | Pool Contractor in Simi Valley, CA | License #803703
+# B & M Contractors Inc | Simi Valley, CA Pool License #803703
 
 > CSLB license record for B & M Contractors Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

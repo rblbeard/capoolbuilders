@@ -1,4 +1,4 @@
-# JD Pools | Pool Contractor in Encinitas, CA | License #1109474
+# JD Pools | Encinitas, CA Pool License #1109474
 
 > CSLB license record for JD Pools, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

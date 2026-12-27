@@ -1,4 +1,4 @@
-# Waterstone Landscapes | Pool Contractor in Santa Ana, CA | License #336269
+# Waterstone Landscapes | Santa Ana, CA Pool License #336269
 
 > CSLB license record for Waterstone Landscapes, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

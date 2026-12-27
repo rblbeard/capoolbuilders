@@ -1,4 +1,4 @@
-# California Aqua Pros Inc | Pool Contractor in Discovery Bay, CA | License #692180
+# California Aqua Pros Inc | Discovery Bay, CA Pool License #692180
 
 > CSLB license record for California Aqua Pros Inc, Discovery Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

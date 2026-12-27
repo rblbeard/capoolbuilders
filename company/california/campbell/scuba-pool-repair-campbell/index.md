@@ -1,4 +1,4 @@
-# Scuba Pool Repair | Pool Contractor in Campbell, CA | License #982318
+# Scuba Pool Repair | Campbell, CA Pool License #982318
 
 > CSLB license record for Scuba Pool Repair, Campbell: status, classifications, bond and workers' comp, as of December 8, 2026.
 

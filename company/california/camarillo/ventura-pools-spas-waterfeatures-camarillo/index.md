@@ -1,4 +1,4 @@
-# Ventura Pools Spas & Waterfeatures | Pool Contractor in Camarillo, CA | License #950675
+# Ventura Pools Spas & Waterfeatures | Camarillo, CA Pool License #950675
 
 > CSLB license record for Ventura Pools Spas & Waterfeatures, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

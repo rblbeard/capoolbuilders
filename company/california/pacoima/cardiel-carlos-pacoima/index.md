@@ -1,4 +1,4 @@
-# Cardiel Carlos | Pool Contractor in Pacoima, CA | License #1053050
+# Cardiel Carlos | Pacoima, CA Pool License #1053050
 
 > CSLB license record for Cardiel Carlos, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

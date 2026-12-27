@@ -1,4 +1,4 @@
-# Habitar Inc | Pool Contractor in San Diego, CA | License #1030766
+# Habitar Inc | San Diego, CA Pool License #1030766
 
 > CSLB license record for Habitar Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Summer Splash Pools | Pool Contractor in San Jose, CA | License #1088778
+# Summer Splash Pools | San Jose, CA Pool License #1088778
 
 > CSLB license record for Summer Splash Pools, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

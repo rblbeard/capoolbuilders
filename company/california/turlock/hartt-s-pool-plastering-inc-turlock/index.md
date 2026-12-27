@@ -1,4 +1,4 @@
-# Hartt's Pool Plastering Inc | Pool Contractor in Turlock, CA | License #1091118
+# Hartt's Pool Plastering Inc | Turlock, CA Pool License #1091118
 
 > CSLB license record for Hartt's Pool Plastering Inc, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

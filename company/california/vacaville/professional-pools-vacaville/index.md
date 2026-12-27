@@ -1,4 +1,4 @@
-# Professional Pools | Pool Contractor in Vacaville, CA | License #961222
+# Professional Pools | Vacaville, CA Pool License #961222
 
 > CSLB license record for Professional Pools, Vacaville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

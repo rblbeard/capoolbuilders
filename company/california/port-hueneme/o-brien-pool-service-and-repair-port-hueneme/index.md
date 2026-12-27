@@ -1,4 +1,4 @@
-# O'brien Pool Service and Repair | Pool Contractor in Port Hueneme, CA | License #948952
+# O'brien Pool Service and Repair | Port Hueneme, CA Pool License #948952
 
 > CSLB license record for O'brien Pool Service and Repair, Port Hueneme: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# G W C Construction | Pool Contractor in Palm Desert, CA | License #816693
+# G W C Construction | Palm Desert, CA Pool License #816693
 
 > CSLB license record for G W C Construction, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

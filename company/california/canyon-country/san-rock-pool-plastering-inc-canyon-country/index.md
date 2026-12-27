@@ -1,4 +1,4 @@
-# San Rock Pool Plastering Inc | Pool Contractor in Canyon Country, CA | License #300252
+# San Rock Pool Plastering Inc | Canyon Country, CA Pool License #300252
 
 > CSLB license record for San Rock Pool Plastering Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

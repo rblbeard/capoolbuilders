@@ -1,4 +1,4 @@
-# Santa Barbara Tri - County Pools Inc | Pool Contractor in Carpinteria, CA | License #536677
+# Santa Barbara Tri - County Pools Inc | Carpinteria, CA Pool License #536677
 
 > CSLB license record for Santa Barbara Tri - County Pools Inc, Carpinteria: status, classifications, bond and workers' comp, as of December 8, 2026.
 

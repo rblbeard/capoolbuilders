@@ -1,4 +1,4 @@
-# GRG Pool & Spa Inc | Pool Contractor in Chino Hills, CA | License #893096
+# GRG Pool & Spa Inc | Chino Hills, CA Pool License #893096
 
 > CSLB license record for GRG Pool & Spa Inc, Chino Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

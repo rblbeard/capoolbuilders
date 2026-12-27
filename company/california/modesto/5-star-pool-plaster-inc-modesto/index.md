@@ -1,4 +1,4 @@
-# 5 Star Pool Plaster Inc | Pool Contractor in Modesto, CA | License #913300
+# 5 Star Pool Plaster Inc | Modesto, CA Pool License #913300
 
 > CSLB license record for 5 Star Pool Plaster Inc, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

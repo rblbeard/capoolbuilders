@@ -1,4 +1,4 @@
-# Everything Swimming Pools | Pool Contractor in Vista, CA | License #974402
+# Everything Swimming Pools | Vista, CA Pool License #974402
 
 > CSLB license record for Everything Swimming Pools, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

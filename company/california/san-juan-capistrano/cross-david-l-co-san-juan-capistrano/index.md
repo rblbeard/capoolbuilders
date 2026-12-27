@@ -1,4 +1,4 @@
-# Cross David L Co | Pool Contractor in San Juan Capistrano, CA | License #1030023
+# Cross David L Co | San Juan Capistrano, CA Pool License #1030023
 
 > CSLB license record for Cross David L Co, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

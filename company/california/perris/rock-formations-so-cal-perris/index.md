@@ -1,4 +1,4 @@
-# Rock Formations So Cal | Pool Contractor in Perris, CA | License #1041119
+# Rock Formations So Cal | Perris, CA Pool License #1041119
 
 > CSLB license record for Rock Formations So Cal, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

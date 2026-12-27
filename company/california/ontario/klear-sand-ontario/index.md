@@ -1,4 +1,4 @@
-# Klear Sand | Pool Contractor in Ontario, CA | License #1040426
+# Klear Sand | Ontario, CA Pool License #1040426
 
 > CSLB license record for Klear Sand, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

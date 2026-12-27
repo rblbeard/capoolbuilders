@@ -1,4 +1,4 @@
-# Countryside Creations Inc | Pool Contractor in Comptche, CA | License #855122
+# Countryside Creations Inc | Comptche, CA Pool License #855122
 
 > CSLB license record for Countryside Creations Inc, Comptche: status, classifications, bond and workers' comp, as of December 8, 2026.
 

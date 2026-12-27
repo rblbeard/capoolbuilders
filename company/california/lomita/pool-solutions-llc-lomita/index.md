@@ -1,4 +1,4 @@
-# Pool Solutions LLC | Pool Contractor in Lomita, CA | License #1030660
+# Pool Solutions LLC | Lomita, CA Pool License #1030660
 
 > CSLB license record for Pool Solutions LLC, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

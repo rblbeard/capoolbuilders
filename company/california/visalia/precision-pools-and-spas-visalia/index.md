@@ -1,4 +1,4 @@
-# Precision Pools and Spas | Pool Contractor in Visalia, CA | License #1032342
+# Precision Pools and Spas | Visalia, CA Pool License #1032342
 
 > CSLB license record for Precision Pools and Spas, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

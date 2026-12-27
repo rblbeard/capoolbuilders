@@ -1,4 +1,4 @@
-# C & R Pool Plastering Inc | Pool Contractor in Roseville, CA | License #828320
+# C & R Pool Plastering Inc | Roseville, CA Pool License #828320
 
 > CSLB license record for C & R Pool Plastering Inc, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

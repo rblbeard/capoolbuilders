@@ -1,4 +1,4 @@
-# Infinity Pools Inc | Pool Contractor in Coachella, CA | License #1032301
+# Infinity Pools Inc | Coachella, CA Pool License #1032301
 
 > CSLB license record for Infinity Pools Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

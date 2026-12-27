@@ -1,4 +1,4 @@
-# Orange County Custom Pools | Pool Contractor in Santa Ana, CA | License #997802
+# Orange County Custom Pools | Santa Ana, CA Pool License #997802
 
 > CSLB license record for Orange County Custom Pools, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

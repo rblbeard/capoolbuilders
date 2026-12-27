@@ -1,4 +1,4 @@
-# Water Savers Company | Pool Contractor in Irvine, CA | License #561852
+# Water Savers Company | Irvine, CA Pool License #561852
 
 > CSLB license record for Water Savers Company, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

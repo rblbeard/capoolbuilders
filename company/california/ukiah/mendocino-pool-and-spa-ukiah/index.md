@@ -1,4 +1,4 @@
-# Mendocino Pool and Spa | Pool Contractor in Ukiah, CA | License #1070923
+# Mendocino Pool and Spa | Ukiah, CA Pool License #1070923
 
 > CSLB license record for Mendocino Pool and Spa, Ukiah: status, classifications, bond and workers' comp, as of December 8, 2026.
 

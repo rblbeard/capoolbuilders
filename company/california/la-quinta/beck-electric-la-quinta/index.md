@@ -1,4 +1,4 @@
-# Beck Electric | Pool Contractor in La Quinta, CA | License #813600
+# Beck Electric | La Quinta, CA Pool License #813600
 
 > CSLB license record for Beck Electric, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

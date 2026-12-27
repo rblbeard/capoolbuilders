@@ -1,4 +1,4 @@
-# Hales Kendall Joseph | Pool Contractor in La Crescenta, CA | License #625928
+# Hales Kendall Joseph | La Crescenta, CA Pool License #625928
 
 > CSLB license record for Hales Kendall Joseph, La Crescenta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

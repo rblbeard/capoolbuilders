@@ -1,4 +1,4 @@
-# Hydra Pools & Spas | Pool Contractor in Cathedral City, CA | License #1123122
+# Hydra Pools & Spas | Cathedral City, CA Pool License #1123122
 
 > CSLB license record for Hydra Pools & Spas, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

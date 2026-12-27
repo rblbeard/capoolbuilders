@@ -1,4 +1,4 @@
-# Marcelo's Pros Pools | Pool Contractor in Orange, CA | License #1129334
+# Marcelo's Pros Pools | Orange, CA Pool License #1129334
 
 > CSLB license record for Marcelo's Pros Pools, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Andrews Pools | Pool Contractor in Redding, CA | License #1013418
+# Andrews Pools | Redding, CA Pool License #1013418
 
 > CSLB license record for Andrews Pools, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

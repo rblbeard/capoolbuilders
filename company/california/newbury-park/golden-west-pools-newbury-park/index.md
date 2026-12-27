@@ -1,4 +1,4 @@
-# Golden West Pools | Pool Contractor in Newbury Park, CA | License #459734
+# Golden West Pools | Newbury Park, CA Pool License #459734
 
 > CSLB license record for Golden West Pools, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

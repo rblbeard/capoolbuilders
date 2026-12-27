@@ -1,4 +1,4 @@
-# Torres Nick | Pool Contractor in Shafter, CA | License #721504
+# Torres Nick | Shafter, CA Pool License #721504
 
 > CSLB license record for Torres Nick, Shafter: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pacific Aquascape International Inc | Pool Contractor in Fountain Valley, CA | License #972335
+# Pacific Aquascape International Inc | Fountain Valley, CA Pool License #972335
 
 > CSLB license record for Pacific Aquascape International Inc, Fountain Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

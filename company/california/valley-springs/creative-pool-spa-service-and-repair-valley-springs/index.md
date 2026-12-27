@@ -1,4 +1,4 @@
-# Creative Pool/spa Service and Repair | Pool Contractor in Valley Springs, CA | License #782907
+# Creative Pool/spa Service and Repair | Valley Springs, CA Pool License #782907
 
 > CSLB license record for Creative Pool/spa Service and Repair, Valley Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

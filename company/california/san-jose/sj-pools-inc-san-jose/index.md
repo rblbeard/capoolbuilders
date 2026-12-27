@@ -1,4 +1,4 @@
-# SJ Pools Inc | Pool Contractor in San Jose, CA | License #873003
+# SJ Pools Inc | San Jose, CA Pool License #873003
 
 > CSLB license record for SJ Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Quality Custom Pools Inc | Pool Contractor in Menifee, CA | License #795820
+# Quality Custom Pools Inc | Menifee, CA Pool License #795820
 
 > CSLB license record for Quality Custom Pools Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

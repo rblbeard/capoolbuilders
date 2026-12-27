@@ -1,4 +1,4 @@
-# Pool and Spa Builder | Pool Contractor in Simi Valley, CA | License #1140914
+# Pool and Spa Builder | Simi Valley, CA Pool License #1140914
 
 > CSLB license record for Pool and Spa Builder, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

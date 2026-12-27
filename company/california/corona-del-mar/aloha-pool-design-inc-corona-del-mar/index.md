@@ -1,4 +1,4 @@
-# Aloha Pool & Design Inc | Pool Contractor in Corona Del Mar, CA | License #965927
+# Aloha Pool & Design Inc | Corona Del Mar, CA Pool License #965927
 
 > CSLB license record for Aloha Pool & Design Inc, Corona Del Mar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

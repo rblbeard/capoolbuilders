@@ -1,4 +1,4 @@
-# Garza Concepts | Pool Contractor in La Quinta, CA | License #1050039
+# Garza Concepts | La Quinta, CA Pool License #1050039
 
 > CSLB license record for Garza Concepts, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

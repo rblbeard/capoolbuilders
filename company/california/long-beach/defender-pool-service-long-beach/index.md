@@ -1,4 +1,4 @@
-# Defender Pool Service | Pool Contractor in Long Beach, CA | License #775982
+# Defender Pool Service | Long Beach, CA Pool License #775982
 
 > CSLB license record for Defender Pool Service, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

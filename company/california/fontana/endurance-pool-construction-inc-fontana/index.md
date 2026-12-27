@@ -1,4 +1,4 @@
-# Endurance Pool Construction Inc | Pool Contractor in Fontana, CA | License #1014256
+# Endurance Pool Construction Inc | Fontana, CA Pool License #1014256
 
 > CSLB license record for Endurance Pool Construction Inc, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

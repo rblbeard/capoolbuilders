@@ -1,4 +1,4 @@
-# Trinity Pool & Spa Care | Pool Contractor in Glendora, CA | License #1028469
+# Trinity Pool & Spa Care | Glendora, CA Pool License #1028469
 
 > CSLB license record for Trinity Pool & Spa Care, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

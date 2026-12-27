@@ -1,4 +1,4 @@
-# On Schedule Pools & Spas | Pool Contractor in Riverside, CA | License #820865
+# On Schedule Pools & Spas | Riverside, CA Pool License #820865
 
 > CSLB license record for On Schedule Pools & Spas, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Shimizu Curtis | Pool Contractor in Hawthorne, CA | License #901908
+# Shimizu Curtis | Hawthorne, CA Pool License #901908
 
 > CSLB license record for Shimizu Curtis, Hawthorne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

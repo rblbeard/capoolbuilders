@@ -1,4 +1,4 @@
-# Cricket Pools | Pool Contractor in Woodland, CA | License #391363
+# Cricket Pools | Woodland, CA Pool License #391363
 
 > CSLB license record for Cricket Pools, Woodland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

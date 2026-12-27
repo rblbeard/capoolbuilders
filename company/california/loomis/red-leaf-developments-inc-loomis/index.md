@@ -1,4 +1,4 @@
-# Red Leaf Developments Inc | Pool Contractor in Loomis, CA | License #900817
+# Red Leaf Developments Inc | Loomis, CA Pool License #900817
 
 > CSLB license record for Red Leaf Developments Inc, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

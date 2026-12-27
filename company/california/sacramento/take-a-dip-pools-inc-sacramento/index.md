@@ -1,4 +1,4 @@
-# Take-a-dip Pools Inc | Pool Contractor in Sacramento, CA | License #1095728
+# Take-a-dip Pools Inc | Sacramento, CA Pool License #1095728
 
 > CSLB license record for Take-a-dip Pools Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

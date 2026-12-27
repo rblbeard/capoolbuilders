@@ -1,4 +1,4 @@
-# Terra-con Inc | Pool Contractor in Livermore, CA | License #692499
+# Terra-con Inc | Livermore, CA Pool License #692499
 
 > CSLB license record for Terra-con Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

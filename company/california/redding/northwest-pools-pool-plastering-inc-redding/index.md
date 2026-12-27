@@ -1,4 +1,4 @@
-# Northwest Pools & Pool Plastering Inc | Pool Contractor in Redding, CA | License #929683
+# Northwest Pools & Pool Plastering Inc | Redding, CA Pool License #929683
 
 > CSLB license record for Northwest Pools & Pool Plastering Inc, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

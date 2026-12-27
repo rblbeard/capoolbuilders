@@ -1,4 +1,4 @@
-# Rendition Landscape Inc | Pool Contractor in Whittier, CA | License #1029381
+# Rendition Landscape Inc | Whittier, CA Pool License #1029381
 
 > CSLB license record for Rendition Landscape Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

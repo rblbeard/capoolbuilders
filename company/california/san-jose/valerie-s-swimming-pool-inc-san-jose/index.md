@@ -1,4 +1,4 @@
-# Valerie's Swimming Pool Inc | Pool Contractor in San Jose, CA | License #1046088
+# Valerie's Swimming Pool Inc | San Jose, CA Pool License #1046088
 
 > CSLB license record for Valerie's Swimming Pool Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

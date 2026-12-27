@@ -1,4 +1,4 @@
-# W P C Construction | Pool Contractor in San Carlos, CA | License #858549
+# W P C Construction | San Carlos, CA Pool License #858549
 
 > CSLB license record for W P C Construction, San Carlos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

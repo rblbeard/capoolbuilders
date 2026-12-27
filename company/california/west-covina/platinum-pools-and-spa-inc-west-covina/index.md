@@ -1,4 +1,4 @@
-# Platinum Pools and Spa Inc | Pool Contractor in West Covina, CA | License #1147460
+# Platinum Pools and Spa Inc | West Covina, CA Pool License #1147460
 
 > CSLB license record for Platinum Pools and Spa Inc, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

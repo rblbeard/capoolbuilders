@@ -1,4 +1,4 @@
-# Lastovka Richard | Pool Contractor in Downers Grove, IL | License #938908
+# Lastovka Richard | Downers Grove, IL Pool License #938908
 
 > CSLB license record for Lastovka Richard, Downers Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

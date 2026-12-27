@@ -1,4 +1,4 @@
-# Pool Bros Inc | Pool Contractor in San Bernardino, CA | License #1150749
+# Pool Bros Inc | San Bernardino, CA Pool License #1150749
 
 > CSLB license record for Pool Bros Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

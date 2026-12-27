@@ -1,4 +1,4 @@
-# Traycons Inc | Pool Contractor in San Diego, CA | License #1014488
+# Traycons Inc | San Diego, CA Pool License #1014488
 
 > CSLB license record for Traycons Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Outdoor Pool & Spa Repairs | Pool Contractor in Indio, CA | License #1050546
+# Outdoor Pool & Spa Repairs | Indio, CA Pool License #1050546
 
 > CSLB license record for Outdoor Pool & Spa Repairs, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

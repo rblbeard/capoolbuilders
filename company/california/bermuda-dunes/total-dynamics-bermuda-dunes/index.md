@@ -1,4 +1,4 @@
-# Total Dynamics | Pool Contractor in Bermuda Dunes, CA | License #1059534
+# Total Dynamics | Bermuda Dunes, CA Pool License #1059534
 
 > CSLB license record for Total Dynamics, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

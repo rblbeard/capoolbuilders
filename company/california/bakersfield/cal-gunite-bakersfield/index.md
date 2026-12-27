@@ -1,4 +1,4 @@
-# Cal Gunite | Pool Contractor in Bakersfield, CA | License #956024
+# Cal Gunite | Bakersfield, CA Pool License #956024
 
 > CSLB license record for Cal Gunite, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Generation Pool Plastering Inc | Pool Contractor in West Sacramento, CA | License #778539
+# Generation Pool Plastering Inc | West Sacramento, CA Pool License #778539
 
 > CSLB license record for Generation Pool Plastering Inc, West Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

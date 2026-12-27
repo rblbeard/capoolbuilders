@@ -1,4 +1,4 @@
-# Aquagreen Constructing | Pool Contractor in Irvine, CA | License #1050594
+# Aquagreen Constructing | Irvine, CA Pool License #1050594
 
 > CSLB license record for Aquagreen Constructing, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

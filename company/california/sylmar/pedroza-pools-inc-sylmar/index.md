@@ -1,4 +1,4 @@
-# Pedroza Pools Inc | Pool Contractor in Sylmar, CA | License #1110209
+# Pedroza Pools Inc | Sylmar, CA Pool License #1110209
 
 > CSLB license record for Pedroza Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

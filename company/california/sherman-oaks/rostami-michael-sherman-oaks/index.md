@@ -1,4 +1,4 @@
-# Rostami Michael | Pool Contractor in Sherman Oaks, CA | License #843930
+# Rostami Michael | Sherman Oaks, CA Pool License #843930
 
 > CSLB license record for Rostami Michael, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

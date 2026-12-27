@@ -1,4 +1,4 @@
-# Palomar Pools | Pool Contractor in Thousand Palms, CA | License #912619
+# Palomar Pools | Thousand Palms, CA Pool License #912619
 
 > CSLB license record for Palomar Pools, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

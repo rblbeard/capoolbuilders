@@ -1,4 +1,4 @@
-# M B Pool Construction Inc | Pool Contractor in Buena Park, CA | License #1100948
+# M B Pool Construction Inc | Buena Park, CA Pool License #1100948
 
 > CSLB license record for M B Pool Construction Inc, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

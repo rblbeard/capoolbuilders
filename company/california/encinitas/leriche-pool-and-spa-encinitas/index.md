@@ -1,4 +1,4 @@
-# Leriche Pool and Spa | Pool Contractor in Encinitas, CA | License #1081112
+# Leriche Pool and Spa | Encinitas, CA Pool License #1081112
 
 > CSLB license record for Leriche Pool and Spa, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

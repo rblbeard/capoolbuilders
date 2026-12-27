@@ -1,4 +1,4 @@
-# Diaz Pools | Pool Contractor in Sylmar, CA | License #1081383
+# Diaz Pools | Sylmar, CA Pool License #1081383
 
 > CSLB license record for Diaz Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Lionelli Masonry Inc | Pool Contractor in Hidden Hills, CA | License #367772
+# Lionelli Masonry Inc | Hidden Hills, CA Pool License #367772
 
 > CSLB license record for Lionelli Masonry Inc, Hidden Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

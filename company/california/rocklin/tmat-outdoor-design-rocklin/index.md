@@ -1,4 +1,4 @@
-# Tmat Outdoor Design | Pool Contractor in Rocklin, CA | License #1104128
+# Tmat Outdoor Design | Rocklin, CA Pool License #1104128
 
 > CSLB license record for Tmat Outdoor Design, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

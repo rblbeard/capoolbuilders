@@ -1,4 +1,4 @@
-# VB Construction | Pool Contractor in Santa Barbara, CA | License #968368
+# VB Construction | Santa Barbara, CA Pool License #968368
 
 > CSLB license record for VB Construction, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

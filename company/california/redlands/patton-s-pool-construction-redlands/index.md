@@ -1,4 +1,4 @@
-# Patton's Pool Construction | Pool Contractor in Redlands, CA | License #1106285
+# Patton's Pool Construction | Redlands, CA Pool License #1106285
 
 > CSLB license record for Patton's Pool Construction, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

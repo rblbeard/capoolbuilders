@@ -1,4 +1,4 @@
-# Defalco George Pool and Spa | Pool Contractor in Agoura Hills, CA | License #713642
+# Defalco George Pool and Spa | Agoura Hills, CA Pool License #713642
 
 > CSLB license record for Defalco George Pool and Spa, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

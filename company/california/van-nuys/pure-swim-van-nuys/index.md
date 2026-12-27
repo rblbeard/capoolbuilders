@@ -1,4 +1,4 @@
-# Pure Swim | Pool Contractor in Van Nuys, CA | License #780205
+# Pure Swim | Van Nuys, CA Pool License #780205
 
 > CSLB license record for Pure Swim, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

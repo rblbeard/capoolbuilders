@@ -1,4 +1,4 @@
-# Outdoor Living Landscape | Pool Contractor in Carlsbad, CA | License #1141187
+# Outdoor Living Landscape | Carlsbad, CA Pool License #1141187
 
 > CSLB license record for Outdoor Living Landscape, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

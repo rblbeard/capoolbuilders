@@ -1,4 +1,4 @@
-# Aj Pool Plumbing Inc | Pool Contractor in Indio, CA | License #1103929
+# Aj Pool Plumbing Inc | Indio, CA Pool License #1103929
 
 > CSLB license record for Aj Pool Plumbing Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

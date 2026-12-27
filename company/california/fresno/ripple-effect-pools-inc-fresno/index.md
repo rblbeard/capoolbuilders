@@ -1,4 +1,4 @@
-# Ripple Effect Pools Inc | Pool Contractor in Fresno, CA | License #1060714
+# Ripple Effect Pools Inc | Fresno, CA Pool License #1060714
 
 > CSLB license record for Ripple Effect Pools Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

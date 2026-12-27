@@ -1,4 +1,4 @@
-# Marquez Pool Plastering | Pool Contractor in Elk Grove, CA | License #1097208
+# Marquez Pool Plastering | Elk Grove, CA Pool License #1097208
 
 > CSLB license record for Marquez Pool Plastering, Elk Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

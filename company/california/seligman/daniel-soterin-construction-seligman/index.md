@@ -1,4 +1,4 @@
-# Daniel Soterin Construction | Pool Contractor in Seligman, AZ | License #745643
+# Daniel Soterin Construction | Seligman, AZ Pool License #745643
 
 > CSLB license record for Daniel Soterin Construction, Seligman: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Water Fountain Guy | Pool Contractor in Palos Verdes Estates, CA | License #983052
+# Water Fountain Guy | Palos Verdes Estates, CA Pool License #983052
 
 > CSLB license record for Water Fountain Guy, Palos Verdes Estates: status, classifications, bond and workers' comp, as of December 8, 2026.
 

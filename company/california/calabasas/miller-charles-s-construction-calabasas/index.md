@@ -1,4 +1,4 @@
-# Miller Charles S Construction | Pool Contractor in Calabasas, CA | License #659197
+# Miller Charles S Construction | Calabasas, CA Pool License #659197
 
 > CSLB license record for Miller Charles S Construction, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

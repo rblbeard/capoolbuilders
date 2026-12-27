@@ -1,4 +1,4 @@
-# Prins Pool Remodeling | Pool Contractor in San Jose, CA | License #768413
+# Prins Pool Remodeling | San Jose, CA Pool License #768413
 
 > CSLB license record for Prins Pool Remodeling, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

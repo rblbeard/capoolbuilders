@@ -1,4 +1,4 @@
-# Mark Allen Construction | Pool Contractor in Fair Oaks, CA | License #627731
+# Mark Allen Construction | Fair Oaks, CA Pool License #627731
 
 > CSLB license record for Mark Allen Construction, Fair Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

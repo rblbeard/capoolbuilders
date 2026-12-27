@@ -1,4 +1,4 @@
-# Amazing Pools | Pool Contractor in Sylmar, CA | License #1019406
+# Amazing Pools | Sylmar, CA Pool License #1019406
 
 > CSLB license record for Amazing Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

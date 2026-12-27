@@ -1,4 +1,4 @@
-# Cat In A Hammock | Pool Contractor in Thousand Oaks, CA | License #1046610
+# Cat In A Hammock | Thousand Oaks, CA Pool License #1046610
 
 > CSLB license record for Cat In A Hammock, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

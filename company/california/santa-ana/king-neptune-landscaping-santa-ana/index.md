@@ -1,4 +1,4 @@
-# King Neptune Landscaping | Pool Contractor in Santa Ana, CA | License #1010744
+# King Neptune Landscaping | Santa Ana, CA Pool License #1010744
 
 > CSLB license record for King Neptune Landscaping, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

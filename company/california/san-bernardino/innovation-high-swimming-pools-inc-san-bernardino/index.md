@@ -1,4 +1,4 @@
-# Innovation High Swimming Pools Inc | Pool Contractor in San Bernardino, CA | License #1146317
+# Innovation High Swimming Pools Inc | San Bernardino, CA Pool License #1146317
 
 > CSLB license record for Innovation High Swimming Pools Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

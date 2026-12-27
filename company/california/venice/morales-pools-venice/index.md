@@ -1,4 +1,4 @@
-# Morales Pools | Pool Contractor in Venice, CA | License #901495
+# Morales Pools | Venice, CA Pool License #901495
 
 > CSLB license record for Morales Pools, Venice: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rainbow Pool & Spa Plaster | Pool Contractor in Walnut, CA | License #919398
+# Rainbow Pool & Spa Plaster | Walnut, CA Pool License #919398
 
 > CSLB license record for Rainbow Pool & Spa Plaster, Walnut: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Mueller Pool Co | Pool Contractor in Blue Jay, CA | License #402699
+# Mueller Pool Co | Blue Jay, CA Pool License #402699
 
 > CSLB license record for Mueller Pool Co, Blue Jay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

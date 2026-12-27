@@ -1,4 +1,4 @@
-# Armstrong Pools | Pool Contractor in Carlsbad, CA | License #1136268
+# Armstrong Pools | Carlsbad, CA Pool License #1136268
 
 > CSLB license record for Armstrong Pools, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

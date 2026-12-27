@@ -1,4 +1,4 @@
-# Mason Nicholas Walter | Pool Contractor in Santa Barbara, CA | License #1019070
+# Mason Nicholas Walter | Santa Barbara, CA Pool License #1019070
 
 > CSLB license record for Mason Nicholas Walter, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

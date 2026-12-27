@@ -1,4 +1,4 @@
-# Majestic Pool Construction | Pool Contractor in Canyon Lake, CA | License #889638
+# Majestic Pool Construction | Canyon Lake, CA Pool License #889638
 
 > CSLB license record for Majestic Pool Construction, Canyon Lake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

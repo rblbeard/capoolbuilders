@@ -1,4 +1,4 @@
-# Oakhorn Pools & Landscape | Pool Contractor in West Hills, CA | License #532429
+# Oakhorn Pools & Landscape | West Hills, CA Pool License #532429
 
 > CSLB license record for Oakhorn Pools & Landscape, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

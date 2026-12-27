@@ -1,4 +1,4 @@
-# Coastline Pool Pros | Pool Contractor in Paso Robles, CA | License #700555
+# Coastline Pool Pros | Paso Robles, CA Pool License #700555
 
 > CSLB license record for Coastline Pool Pros, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

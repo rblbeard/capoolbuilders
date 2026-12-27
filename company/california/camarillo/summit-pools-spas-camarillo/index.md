@@ -1,4 +1,4 @@
-# Summit Pools & Spas | Pool Contractor in Camarillo, CA | License #346032
+# Summit Pools & Spas | Camarillo, CA Pool License #346032
 
 > CSLB license record for Summit Pools & Spas, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

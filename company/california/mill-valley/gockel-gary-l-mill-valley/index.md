@@ -1,4 +1,4 @@
-# Gockel Gary L | Pool Contractor in Mill Valley, CA | License #785971
+# Gockel Gary L | Mill Valley, CA Pool License #785971
 
 > CSLB license record for Gockel Gary L, Mill Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

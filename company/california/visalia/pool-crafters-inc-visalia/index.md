@@ -1,4 +1,4 @@
-# Pool Crafters Inc | Pool Contractor in Visalia, CA | License #1075048
+# Pool Crafters Inc | Visalia, CA Pool License #1075048
 
 > CSLB license record for Pool Crafters Inc, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

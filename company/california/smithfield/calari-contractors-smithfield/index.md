@@ -1,4 +1,4 @@
-# Calari Contractors | Pool Contractor in Smithfield, UT | License #350469
+# Calari Contractors | Smithfield, UT Pool License #350469
 
 > CSLB license record for Calari Contractors, Smithfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

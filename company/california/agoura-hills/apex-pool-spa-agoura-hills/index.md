@@ -1,4 +1,4 @@
-# Apex Pool & Spa | Pool Contractor in Agoura Hills, CA | License #1046612
+# Apex Pool & Spa | Agoura Hills, CA Pool License #1046612
 
 > CSLB license record for Apex Pool & Spa, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

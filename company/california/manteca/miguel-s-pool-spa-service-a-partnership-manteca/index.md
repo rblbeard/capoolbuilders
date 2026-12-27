@@ -1,4 +1,4 @@
-# Miguel's Pool & Spa Service A Partnership | Pool Contractor in Manteca, CA | License #965156
+# Miguel's Pool & Spa Service A Partnership | Manteca, CA Pool License #965156
 
 > CSLB license record for Miguel's Pool & Spa Service A Partnership, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

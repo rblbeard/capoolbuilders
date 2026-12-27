@@ -1,4 +1,4 @@
-# All American Pool & Spas | Pool Contractor in Redlands, CA | License #543627
+# All American Pool & Spas | Redlands, CA Pool License #543627
 
 > CSLB license record for All American Pool & Spas, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

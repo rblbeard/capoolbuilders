@@ -1,4 +1,4 @@
-# Kelly's Pool Service | Pool Contractor in Douglas City, CA | License #445792
+# Kelly's Pool Service | Douglas City, CA Pool License #445792
 
 > CSLB license record for Kelly's Pool Service, Douglas City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

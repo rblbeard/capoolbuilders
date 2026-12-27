@@ -1,4 +1,4 @@
-# Nupools | Pool Contractor in Bakersfield, CA | License #749872
+# Nupools | Bakersfield, CA Pool License #749872
 
 > CSLB license record for Nupools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

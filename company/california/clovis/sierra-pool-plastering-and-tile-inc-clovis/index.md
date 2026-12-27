@@ -1,4 +1,4 @@
-# Sierra Pool Plastering and Tile Inc | Pool Contractor in Clovis, CA | License #978697
+# Sierra Pool Plastering and Tile Inc | Clovis, CA Pool License #978697
 
 > CSLB license record for Sierra Pool Plastering and Tile Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# S M C Pools & General Construction Inc | Pool Contractor in Lancaster, CA | License #1100954
+# S M C Pools & General Construction Inc | Lancaster, CA Pool License #1100954
 
 > CSLB license record for S M C Pools & General Construction Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

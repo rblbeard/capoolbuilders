@@ -1,4 +1,4 @@
-# Socal Pools | Pool Contractor in Redondo Beach, CA | License #850090
+# Socal Pools | Redondo Beach, CA Pool License #850090
 
 > CSLB license record for Socal Pools, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

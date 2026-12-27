@@ -1,4 +1,4 @@
-# Concrete Creations Inc | Pool Contractor in San Marcos, CA | License #859344
+# Concrete Creations Inc | San Marcos, CA Pool License #859344
 
 > CSLB license record for Concrete Creations Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

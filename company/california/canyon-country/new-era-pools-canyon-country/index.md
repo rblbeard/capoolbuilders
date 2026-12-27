@@ -1,4 +1,4 @@
-# New Era Pools | Pool Contractor in Canyon Country, CA | License #1143412
+# New Era Pools | Canyon Country, CA Pool License #1143412
 
 > CSLB license record for New Era Pools, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

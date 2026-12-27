@@ -1,4 +1,4 @@
-# Desert Isles Inc | Pool Contractor in Indio, CA | License #737763
+# Desert Isles Inc | Indio, CA Pool License #737763
 
 > CSLB license record for Desert Isles Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Lopiccolo Pools | Pool Contractor in Yorba Linda, CA | License #1139513
+# Lopiccolo Pools | Yorba Linda, CA Pool License #1139513
 
 > CSLB license record for Lopiccolo Pools, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

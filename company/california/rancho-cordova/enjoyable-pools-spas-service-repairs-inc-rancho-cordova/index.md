@@ -1,4 +1,4 @@
-# Enjoyable Pools & Spas Service & Repairs Inc | Pool Contractor in Rancho Cordova, CA | License #622527
+# Enjoyable Pools & Spas Service & Repairs Inc | Rancho Cordova, CA Pool License #622527
 
 > CSLB license record for Enjoyable Pools & Spas Service & Repairs Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

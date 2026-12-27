@@ -1,4 +1,4 @@
-# Calimingo Pools Inc | Pool Contractor in Newport Beach, CA | License #919876
+# Calimingo Pools Inc | Newport Beach, CA Pool License #919876
 
 > CSLB license record for Calimingo Pools Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

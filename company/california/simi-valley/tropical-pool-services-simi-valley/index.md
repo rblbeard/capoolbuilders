@@ -1,4 +1,4 @@
-# Tropical Pool Services | Pool Contractor in Simi Valley, CA | License #563336
+# Tropical Pool Services | Simi Valley, CA Pool License #563336
 
 > CSLB license record for Tropical Pool Services, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

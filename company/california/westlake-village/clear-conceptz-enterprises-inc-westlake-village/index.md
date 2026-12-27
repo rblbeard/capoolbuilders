@@ -1,4 +1,4 @@
-# Clear Conceptz Enterprises Inc | Pool Contractor in Westlake Village, CA | License #1089430
+# Clear Conceptz Enterprises Inc | Westlake Village, CA Pool License #1089430
 
 > CSLB license record for Clear Conceptz Enterprises Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

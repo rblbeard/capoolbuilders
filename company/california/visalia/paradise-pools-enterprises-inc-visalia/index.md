@@ -1,4 +1,4 @@
-# Paradise Pools Enterprises Inc | Pool Contractor in Visalia, CA | License #642561
+# Paradise Pools Enterprises Inc | Visalia, CA Pool License #642561
 
 > CSLB license record for Paradise Pools Enterprises Inc, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

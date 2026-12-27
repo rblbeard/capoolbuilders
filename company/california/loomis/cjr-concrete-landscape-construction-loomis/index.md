@@ -1,4 +1,4 @@
-# CJR Concrete & Landscape Construction | Pool Contractor in Loomis, CA | License #1082237
+# CJR Concrete & Landscape Construction | Loomis, CA Pool License #1082237
 
 > CSLB license record for CJR Concrete & Landscape Construction, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

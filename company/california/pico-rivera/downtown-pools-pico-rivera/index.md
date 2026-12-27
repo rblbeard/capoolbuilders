@@ -1,4 +1,4 @@
-# Downtown Pools | Pool Contractor in Pico Rivera, CA | License #990127
+# Downtown Pools | Pico Rivera, CA Pool License #990127
 
 > CSLB license record for Downtown Pools, Pico Rivera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

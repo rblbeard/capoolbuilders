@@ -1,4 +1,4 @@
-# Coolwater Pool and Landscape | Pool Contractor in Chino Hills, CA | License #756473
+# Coolwater Pool and Landscape | Chino Hills, CA Pool License #756473
 
 > CSLB license record for Coolwater Pool and Landscape, Chino Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

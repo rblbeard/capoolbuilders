@@ -1,4 +1,4 @@
-# Brite Pool Plastering | Pool Contractor in Sylmar, CA | License #976733
+# Brite Pool Plastering | Sylmar, CA Pool License #976733
 
 > CSLB license record for Brite Pool Plastering, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

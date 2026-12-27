@@ -1,4 +1,4 @@
-# Elite Construction Services | Pool Contractor in Fresno, CA | License #882209
+# Elite Construction Services | Fresno, CA Pool License #882209
 
 > CSLB license record for Elite Construction Services, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

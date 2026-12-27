@@ -1,4 +1,4 @@
-# MC Laughlin Landscape Construction | Pool Contractor in San Juan Capistrano, CA | License #670691
+# MC Laughlin Landscape Construction | San Juan Capistrano, CA Pool License #670691
 
 > CSLB license record for MC Laughlin Landscape Construction, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

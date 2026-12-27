@@ -1,4 +1,4 @@
-# Indigo Pools Inc | Pool Contractor in Milpitas, CA | License #714709
+# Indigo Pools Inc | Milpitas, CA Pool License #714709
 
 > CSLB license record for Indigo Pools Inc, Milpitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

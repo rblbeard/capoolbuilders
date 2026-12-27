@@ -1,4 +1,4 @@
-# Hydrology Design Studio Inc | Pool Contractor in Laguna Beach, CA | License #1117996
+# Hydrology Design Studio Inc | Laguna Beach, CA Pool License #1117996
 
 > CSLB license record for Hydrology Design Studio Inc, Laguna Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

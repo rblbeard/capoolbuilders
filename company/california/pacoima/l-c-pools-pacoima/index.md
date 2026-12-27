@@ -1,4 +1,4 @@
-# L C Pools | Pool Contractor in Pacoima, CA | License #538317
+# L C Pools | Pacoima, CA Pool License #538317
 
 > CSLB license record for L C Pools, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

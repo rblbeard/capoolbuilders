@@ -1,4 +1,4 @@
-# Monarch Home Services | Pool Contractor in Bakersfield, CA | License #925491
+# Monarch Home Services | Bakersfield, CA Pool License #925491
 
 > CSLB license record for Monarch Home Services, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

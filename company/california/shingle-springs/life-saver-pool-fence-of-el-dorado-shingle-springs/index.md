@@ -1,4 +1,4 @@
-# Life Saver Pool Fence of El Dorado | Pool Contractor in Shingle Springs, CA | License #1041315
+# Life Saver Pool Fence of El Dorado | Shingle Springs, CA Pool License #1041315
 
 > CSLB license record for Life Saver Pool Fence of El Dorado, Shingle Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

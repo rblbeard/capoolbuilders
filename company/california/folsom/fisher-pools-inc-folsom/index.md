@@ -1,4 +1,4 @@
-# Fisher Pools Inc | Pool Contractor in Folsom, CA | License #793793
+# Fisher Pools Inc | Folsom, CA Pool License #793793
 
 > CSLB license record for Fisher Pools Inc, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

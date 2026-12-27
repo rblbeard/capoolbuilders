@@ -1,4 +1,4 @@
-# 457 Pool Inc | Pool Contractor in Malibu, CA | License #1100539
+# 457 Pool Inc | Malibu, CA Pool License #1100539
 
 > CSLB license record for 457 Pool Inc, Malibu: status, classifications, bond and workers' comp, as of December 8, 2026.
 

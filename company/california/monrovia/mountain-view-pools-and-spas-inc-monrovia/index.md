@@ -1,4 +1,4 @@
-# Mountain View Pools and Spas Inc | Pool Contractor in Monrovia, CA | License #474455
+# Mountain View Pools and Spas Inc | Monrovia, CA Pool License #474455
 
 > CSLB license record for Mountain View Pools and Spas Inc, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

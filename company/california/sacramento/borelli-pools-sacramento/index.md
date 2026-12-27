@@ -1,4 +1,4 @@
-# Borelli Pools | Pool Contractor in Sacramento, CA | License #899777
+# Borelli Pools | Sacramento, CA Pool License #899777
 
 > CSLB license record for Borelli Pools, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

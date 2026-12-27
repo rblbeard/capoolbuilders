@@ -1,4 +1,4 @@
-# Adams Pool Solutions | Pool Contractor in Pleasanton, CA | License #726779
+# Adams Pool Solutions | Pleasanton, CA Pool License #726779
 
 > CSLB license record for Adams Pool Solutions, Pleasanton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# CPR Pools | Pool Contractor in Sherman Oaks, CA | License #1098868
+# CPR Pools | Sherman Oaks, CA Pool License #1098868
 
 > CSLB license record for CPR Pools, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

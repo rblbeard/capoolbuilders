@@ -1,4 +1,4 @@
-# Lonestar | Pool Contractor in Menifee Valley, CA | License #611524
+# Lonestar | Menifee Valley, CA Pool License #611524
 
 > CSLB license record for Lonestar, Menifee Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

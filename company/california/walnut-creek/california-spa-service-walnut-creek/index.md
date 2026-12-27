@@ -1,4 +1,4 @@
-# California Spa Service | Pool Contractor in Walnut Creek, CA | License #980692
+# California Spa Service | Walnut Creek, CA Pool License #980692
 
 > CSLB license record for California Spa Service, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

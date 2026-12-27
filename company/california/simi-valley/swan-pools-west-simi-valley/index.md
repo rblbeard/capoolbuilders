@@ -1,4 +1,4 @@
-# Swan Pools West | Pool Contractor in Simi Valley, CA | License #642775
+# Swan Pools West | Simi Valley, CA Pool License #642775
 
 > CSLB license record for Swan Pools West, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

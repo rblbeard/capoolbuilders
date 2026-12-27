@@ -1,4 +1,4 @@
-# P D Development Inc | Pool Contractor in Lomita, CA | License #1032570
+# P D Development Inc | Lomita, CA Pool License #1032570
 
 > CSLB license record for P D Development Inc, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

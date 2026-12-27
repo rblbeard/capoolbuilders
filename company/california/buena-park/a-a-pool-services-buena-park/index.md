@@ -1,4 +1,4 @@
-# A & A Pool Services | Pool Contractor in Buena Park, CA | License #971776
+# A & A Pool Services | Buena Park, CA Pool License #971776
 
 > CSLB license record for A & A Pool Services, Buena Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

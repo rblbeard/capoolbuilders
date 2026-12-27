@@ -1,4 +1,4 @@
-# Pool Pros Inc | Pool Contractor in San Jose, CA | License #989097
+# Pool Pros Inc | San Jose, CA Pool License #989097
 
 > CSLB license record for Pool Pros Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

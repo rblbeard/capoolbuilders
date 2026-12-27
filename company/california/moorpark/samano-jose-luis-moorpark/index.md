@@ -1,4 +1,4 @@
-# Samano Jose Luis | Pool Contractor in Moorpark, CA | License #969807
+# Samano Jose Luis | Moorpark, CA Pool License #969807
 
 > CSLB license record for Samano Jose Luis, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

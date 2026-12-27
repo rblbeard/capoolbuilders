@@ -1,4 +1,4 @@
-# Cal - West Pools and Spas Inc | Pool Contractor in Murrieta, CA | License #688893
+# Cal - West Pools and Spas Inc | Murrieta, CA Pool License #688893
 
 > CSLB license record for Cal - West Pools and Spas Inc, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

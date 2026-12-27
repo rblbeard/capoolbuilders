@@ -1,4 +1,4 @@
-# Universal Contractors | Pool Contractor in Redlands, CA | License #553808
+# Universal Contractors | Redlands, CA Pool License #553808
 
 > CSLB license record for Universal Contractors, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

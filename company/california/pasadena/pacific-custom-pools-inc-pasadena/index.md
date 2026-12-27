@@ -1,4 +1,4 @@
-# Pacific Custom Pools Inc | Pool Contractor in Pasadena, CA | License #417294
+# Pacific Custom Pools Inc | Pasadena, CA Pool License #417294
 
 > CSLB license record for Pacific Custom Pools Inc, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

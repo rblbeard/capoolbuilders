@@ -1,4 +1,4 @@
-# Coast Pool Inc | Pool Contractor in Santa Ana, CA | License #1116803
+# Coast Pool Inc | Santa Ana, CA Pool License #1116803
 
 > CSLB license record for Coast Pool Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

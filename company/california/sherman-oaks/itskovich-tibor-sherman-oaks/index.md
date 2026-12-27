@@ -1,4 +1,4 @@
-# Itskovich Tibor | Pool Contractor in Sherman Oaks, CA | License #382175
+# Itskovich Tibor | Sherman Oaks, CA Pool License #382175
 
 > CSLB license record for Itskovich Tibor, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

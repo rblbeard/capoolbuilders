@@ -1,4 +1,4 @@
-# Blue Water Pools & Spas | Pool Contractor in Upland, CA | License #445434
+# Blue Water Pools & Spas | Upland, CA Pool License #445434
 
 > CSLB license record for Blue Water Pools & Spas, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

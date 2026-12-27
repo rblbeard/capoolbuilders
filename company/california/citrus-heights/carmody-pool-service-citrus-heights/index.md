@@ -1,4 +1,4 @@
-# Carmody Pool Service | Pool Contractor in Citrus Heights, CA | License #750793
+# Carmody Pool Service | Citrus Heights, CA Pool License #750793
 
 > CSLB license record for Carmody Pool Service, Citrus Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

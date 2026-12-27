@@ -1,4 +1,4 @@
-# Cali Blue Pools & Repairs | Pool Contractor in Indio, CA | License #1154346
+# Cali Blue Pools & Repairs | Indio, CA Pool License #1154346
 
 > CSLB license record for Cali Blue Pools & Repairs, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

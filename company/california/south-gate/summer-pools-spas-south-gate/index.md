@@ -1,4 +1,4 @@
-# Summer Pools & Spas | Pool Contractor in South Gate, CA | License #1136492
+# Summer Pools & Spas | South Gate, CA Pool License #1136492
 
 > CSLB license record for Summer Pools & Spas, South Gate: status, classifications, bond and workers' comp, as of December 8, 2026.
 

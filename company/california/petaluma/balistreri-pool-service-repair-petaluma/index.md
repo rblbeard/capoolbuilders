@@ -1,4 +1,4 @@
-# Balistreri Pool Service & Repair | Pool Contractor in Petaluma, CA | License #884155
+# Balistreri Pool Service & Repair | Petaluma, CA Pool License #884155
 
 > CSLB license record for Balistreri Pool Service & Repair, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

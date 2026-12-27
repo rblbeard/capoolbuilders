@@ -1,4 +1,4 @@
-# Pacific Edge Pools Inc | Pool Contractor in Patterson, CA | License #1144387
+# Pacific Edge Pools Inc | Patterson, CA Pool License #1144387
 
 > CSLB license record for Pacific Edge Pools Inc, Patterson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

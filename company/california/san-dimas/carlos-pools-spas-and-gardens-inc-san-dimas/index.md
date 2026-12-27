@@ -1,4 +1,4 @@
-# Carlos Pools Spas and Gardens Inc | Pool Contractor in San Dimas, CA | License #1135481
+# Carlos Pools Spas and Gardens Inc | San Dimas, CA Pool License #1135481
 
 > CSLB license record for Carlos Pools Spas and Gardens Inc, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

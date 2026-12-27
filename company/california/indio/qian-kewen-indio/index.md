@@ -1,4 +1,4 @@
-# Qian Kewen | Pool Contractor in Indio, CA | License #1088477
+# Qian Kewen | Indio, CA Pool License #1088477
 
 > CSLB license record for Qian Kewen, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

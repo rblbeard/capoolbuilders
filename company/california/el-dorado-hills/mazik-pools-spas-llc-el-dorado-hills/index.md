@@ -1,4 +1,4 @@
-# Mazik Pools & Spas LLC | Pool Contractor in El Dorado Hills, CA | License #1122905
+# Mazik Pools & Spas LLC | El Dorado Hills, CA Pool License #1122905
 
 > CSLB license record for Mazik Pools & Spas LLC, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

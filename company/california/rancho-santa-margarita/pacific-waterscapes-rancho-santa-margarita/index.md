@@ -1,4 +1,4 @@
-# Pacific Waterscapes | Pool Contractor in Rancho Santa Margarita, CA | License #836541
+# Pacific Waterscapes | Rancho Santa Margarita, CA Pool License #836541
 
 > CSLB license record for Pacific Waterscapes, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Carefree Pools and Spas | Pool Contractor in Avila Beach, CA | License #711098
+# Carefree Pools and Spas | Avila Beach, CA Pool License #711098
 
 > CSLB license record for Carefree Pools and Spas, Avila Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

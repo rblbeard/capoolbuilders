@@ -1,4 +1,4 @@
-# Gary Jenkins Pool Service | Pool Contractor in Carlsbad, CA | License #775074
+# Gary Jenkins Pool Service | Carlsbad, CA Pool License #775074
 
 > CSLB license record for Gary Jenkins Pool Service, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

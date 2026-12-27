@@ -1,4 +1,4 @@
-# Arws Pools | Pool Contractor in Chino, CA | License #1097190
+# Arws Pools | Chino, CA Pool License #1097190
 
 > CSLB license record for Arws Pools, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

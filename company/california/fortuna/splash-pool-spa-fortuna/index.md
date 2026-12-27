@@ -1,4 +1,4 @@
-# Splash Pool & Spa | Pool Contractor in Fortuna, CA | License #776528
+# Splash Pool & Spa | Fortuna, CA Pool License #776528
 
 > CSLB license record for Splash Pool & Spa, Fortuna: status, classifications, bond and workers' comp, as of December 8, 2026.
 

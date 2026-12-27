@@ -1,4 +1,4 @@
-# Oasis Pools | Pool Contractor in Ridgecrest, CA | License #750827
+# Oasis Pools | Ridgecrest, CA Pool License #750827
 
 > CSLB license record for Oasis Pools, Ridgecrest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

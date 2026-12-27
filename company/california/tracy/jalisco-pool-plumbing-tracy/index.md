@@ -1,4 +1,4 @@
-# Jalisco Pool Plumbing | Pool Contractor in Tracy, CA | License #1142851
+# Jalisco Pool Plumbing | Tracy, CA Pool License #1142851
 
 > CSLB license record for Jalisco Pool Plumbing, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

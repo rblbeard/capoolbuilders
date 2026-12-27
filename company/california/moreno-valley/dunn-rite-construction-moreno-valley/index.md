@@ -1,4 +1,4 @@
-# Dunn Rite Construction | Pool Contractor in Moreno Valley, CA | License #962066
+# Dunn Rite Construction | Moreno Valley, CA Pool License #962066
 
 > CSLB license record for Dunn Rite Construction, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

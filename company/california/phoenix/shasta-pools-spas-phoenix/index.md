@@ -1,4 +1,4 @@
-# Shasta Pools & Spas | Pool Contractor in Phoenix, AZ | License #596597
+# Shasta Pools & Spas | Phoenix, AZ Pool License #596597
 
 > CSLB license record for Shasta Pools & Spas, Phoenix: status, classifications, bond and workers' comp, as of December 8, 2026.
 

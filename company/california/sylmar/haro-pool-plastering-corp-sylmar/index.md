@@ -1,4 +1,4 @@
-# Haro Pool Plastering Corp | Pool Contractor in Sylmar, CA | License #991471
+# Haro Pool Plastering Corp | Sylmar, CA Pool License #991471
 
 > CSLB license record for Haro Pool Plastering Corp, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

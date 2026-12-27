@@ -1,4 +1,4 @@
-# Artech Design & Construction Inc | Pool Contractor in Irvine, CA | License #1093577
+# Artech Design & Construction Inc | Irvine, CA Pool License #1093577
 
 > CSLB license record for Artech Design & Construction Inc, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

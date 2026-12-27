@@ -1,4 +1,4 @@
-# Goldin Pools Inc | Pool Contractor in Woodland Hills, CA | License #833013
+# Goldin Pools Inc | Woodland Hills, CA Pool License #833013
 
 > CSLB license record for Goldin Pools Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

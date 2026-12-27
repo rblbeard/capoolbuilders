@@ -1,4 +1,4 @@
-# Lanusa Pools & Landscape Inc | Pool Contractor in Fairfield, CA | License #1125886
+# Lanusa Pools & Landscape Inc | Fairfield, CA Pool License #1125886
 
 > CSLB license record for Lanusa Pools & Landscape Inc, Fairfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

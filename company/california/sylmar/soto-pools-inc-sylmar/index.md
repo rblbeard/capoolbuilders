@@ -1,4 +1,4 @@
-# Soto Pools Inc | Pool Contractor in Sylmar, CA | License #1104149
+# Soto Pools Inc | Sylmar, CA Pool License #1104149
 
 > CSLB license record for Soto Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

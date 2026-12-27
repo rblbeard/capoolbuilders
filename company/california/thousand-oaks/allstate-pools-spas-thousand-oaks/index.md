@@ -1,4 +1,4 @@
-# Allstate Pools & Spas | Pool Contractor in Thousand Oaks, CA | License #377945
+# Allstate Pools & Spas | Thousand Oaks, CA Pool License #377945
 
 > CSLB license record for Allstate Pools & Spas, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

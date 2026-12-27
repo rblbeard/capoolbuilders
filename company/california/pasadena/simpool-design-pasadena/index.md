@@ -1,4 +1,4 @@
-# Simpool Design | Pool Contractor in Pasadena, CA | License #803300
+# Simpool Design | Pasadena, CA Pool License #803300
 
 > CSLB license record for Simpool Design, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# N M Construction | Pool Contractor in Santa Paula, CA | License #944761
+# N M Construction | Santa Paula, CA Pool License #944761
 
 > CSLB license record for N M Construction, Santa Paula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

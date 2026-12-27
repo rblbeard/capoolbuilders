@@ -1,4 +1,4 @@
-# Mauna Custom Pools Inc | Pool Contractor in San Bernardino, CA | License #1001404
+# Mauna Custom Pools Inc | San Bernardino, CA Pool License #1001404
 
 > CSLB license record for Mauna Custom Pools Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

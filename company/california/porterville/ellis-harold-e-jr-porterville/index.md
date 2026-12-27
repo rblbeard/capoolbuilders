@@ -1,4 +1,4 @@
-# Ellis Harold E JR | Pool Contractor in Porterville, CA | License #333041
+# Ellis Harold E JR | Porterville, CA Pool License #333041
 
 > CSLB license record for Ellis Harold E JR, Porterville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

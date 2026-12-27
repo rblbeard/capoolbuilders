@@ -1,4 +1,4 @@
-# D1 Custom Pools N Spa's | Pool Contractor in Fresno, CA | License #1151838
+# D1 Custom Pools N Spa's | Fresno, CA Pool License #1151838
 
 > CSLB license record for D1 Custom Pools N Spa's, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

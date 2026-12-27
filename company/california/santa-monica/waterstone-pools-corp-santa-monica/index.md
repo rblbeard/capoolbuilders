@@ -1,4 +1,4 @@
-# Waterstone Pools Corp | Pool Contractor in Santa Monica, CA | License #1095680
+# Waterstone Pools Corp | Santa Monica, CA Pool License #1095680
 
 > CSLB license record for Waterstone Pools Corp, Santa Monica: status, classifications, bond and workers' comp, as of December 8, 2026.
 

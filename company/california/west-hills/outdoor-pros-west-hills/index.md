@@ -1,4 +1,4 @@
-# Outdoor Pros | Pool Contractor in West Hills, CA | License #1088830
+# Outdoor Pros | West Hills, CA Pool License #1088830
 
 > CSLB license record for Outdoor Pros, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J & S Pool Services | Pool Contractor in Arcadia, CA | License #1139376
+# J & S Pool Services | Arcadia, CA Pool License #1139376
 
 > CSLB license record for J & S Pool Services, Arcadia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

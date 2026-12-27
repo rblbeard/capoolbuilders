@@ -1,4 +1,4 @@
-# Fifth Element Ecco Design Inc | Pool Contractor in Rancho Santa Margarita, CA | License #976587
+# Fifth Element Ecco Design Inc | Rancho Santa Margarita, CA Pool License #976587
 
 > CSLB license record for Fifth Element Ecco Design Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

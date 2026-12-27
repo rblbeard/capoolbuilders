@@ -1,4 +1,4 @@
-# Best Plumbing System Inc | Pool Contractor in Lancaster, CA | License #912071
+# Best Plumbing System Inc | Lancaster, CA Pool License #912071
 
 > CSLB license record for Best Plumbing System Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

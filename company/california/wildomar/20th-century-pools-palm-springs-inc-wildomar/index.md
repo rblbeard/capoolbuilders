@@ -1,4 +1,4 @@
-# 20th Century Pools-palm Springs Inc | Pool Contractor in Wildomar, CA | License #426476
+# 20th Century Pools-palm Springs Inc | Wildomar, CA Pool License #426476
 
 > CSLB license record for 20th Century Pools-palm Springs Inc, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

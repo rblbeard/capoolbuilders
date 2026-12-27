@@ -1,4 +1,4 @@
-# Wilson's Quality Pool Service | Pool Contractor in Yucaipa, CA | License #917544
+# Wilson's Quality Pool Service | Yucaipa, CA Pool License #917544
 
 > CSLB license record for Wilson's Quality Pool Service, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

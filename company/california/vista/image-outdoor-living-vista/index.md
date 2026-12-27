@@ -1,4 +1,4 @@
-# Image Outdoor Living | Pool Contractor in Vista, CA | License #1086017
+# Image Outdoor Living | Vista, CA Pool License #1086017
 
 > CSLB license record for Image Outdoor Living, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

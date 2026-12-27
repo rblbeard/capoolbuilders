@@ -1,4 +1,4 @@
-# Mcdonald Pools Inc | Pool Contractor in Valley Ford, CA | License #1041994
+# Mcdonald Pools Inc | Valley Ford, CA Pool License #1041994
 
 > CSLB license record for Mcdonald Pools Inc, Valley Ford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

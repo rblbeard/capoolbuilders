@@ -1,4 +1,4 @@
-# Clear Water Concepts | Pool Contractor in Simi Valley, CA | License #987206
+# Clear Water Concepts | Simi Valley, CA Pool License #987206
 
 > CSLB license record for Clear Water Concepts, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

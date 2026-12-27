@@ -1,4 +1,4 @@
-# Leese Dave Concrete | Pool Contractor in Rancho Santa Margarita, CA | License #656338
+# Leese Dave Concrete | Rancho Santa Margarita, CA Pool License #656338
 
 > CSLB license record for Leese Dave Concrete, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

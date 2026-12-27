@@ -1,4 +1,4 @@
-# Alcantar Steel Inc | Pool Contractor in San Jose, CA | License #634589
+# Alcantar Steel Inc | San Jose, CA Pool License #634589
 
 > CSLB license record for Alcantar Steel Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

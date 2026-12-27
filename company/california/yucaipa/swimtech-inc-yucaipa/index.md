@@ -1,4 +1,4 @@
-# Swimtech Inc | Pool Contractor in Yucaipa, CA | License #706329
+# Swimtech Inc | Yucaipa, CA Pool License #706329
 
 > CSLB license record for Swimtech Inc, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

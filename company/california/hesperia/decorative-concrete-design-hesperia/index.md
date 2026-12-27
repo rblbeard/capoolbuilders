@@ -1,4 +1,4 @@
-# Decorative Concrete Design | Pool Contractor in Hesperia, CA | License #1033928
+# Decorative Concrete Design | Hesperia, CA Pool License #1033928
 
 > CSLB license record for Decorative Concrete Design, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

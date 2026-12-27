@@ -1,4 +1,4 @@
-# Johnson Pools Inc | Pool Contractor in Windsor, CA | License #602946
+# Johnson Pools Inc | Windsor, CA Pool License #602946
 
 > CSLB license record for Johnson Pools Inc, Windsor: status, classifications, bond and workers' comp, as of December 8, 2026.
 

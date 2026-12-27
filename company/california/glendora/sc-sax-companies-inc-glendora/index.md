@@ -1,4 +1,4 @@
-# SC Sax Companies Inc | Pool Contractor in Glendora, CA | License #862239
+# SC Sax Companies Inc | Glendora, CA Pool License #862239
 
 > CSLB license record for SC Sax Companies Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

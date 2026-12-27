@@ -1,4 +1,4 @@
-# Premier Pools & Spas of Los Angeles | Pool Contractor in Alhambra, CA | License #1059954
+# Premier Pools & Spas of Los Angeles | Alhambra, CA Pool License #1059954
 
 > CSLB license record for Premier Pools & Spas of Los Angeles, Alhambra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

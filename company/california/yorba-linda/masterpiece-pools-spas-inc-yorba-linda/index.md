@@ -1,4 +1,4 @@
-# Masterpiece Pools & Spas Inc | Pool Contractor in Yorba Linda, CA | License #804110
+# Masterpiece Pools & Spas Inc | Yorba Linda, CA Pool License #804110
 
 > CSLB license record for Masterpiece Pools & Spas Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Marmol Radziner An Architectural Corporation | Pool Contractor in Los Angeles, CA | License #734381
+# Marmol Radziner An Architectural Corporation | Los Angeles, CA Pool License #734381
 
 > CSLB license record for Marmol Radziner An Architectural Corporation, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

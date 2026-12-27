@@ -1,4 +1,4 @@
-# SP & S Inc | Pool Contractor in Canyon Country, CA | License #1142238
+# SP & S Inc | Canyon Country, CA Pool License #1142238
 
 > CSLB license record for SP & S Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

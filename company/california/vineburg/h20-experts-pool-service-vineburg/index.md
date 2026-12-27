@@ -1,4 +1,4 @@
-# H20 Experts Pool Service | Pool Contractor in Vineburg, CA | License #891861
+# H20 Experts Pool Service | Vineburg, CA Pool License #891861
 
 > CSLB license record for H20 Experts Pool Service, Vineburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

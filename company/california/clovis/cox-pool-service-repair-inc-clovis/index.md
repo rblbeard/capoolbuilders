@@ -1,4 +1,4 @@
-# Cox Pool Service & Repair Inc | Pool Contractor in Clovis, CA | License #949475
+# Cox Pool Service & Repair Inc | Clovis, CA Pool License #949475
 
 > CSLB license record for Cox Pool Service & Repair Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

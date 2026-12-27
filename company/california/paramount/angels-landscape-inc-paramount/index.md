@@ -1,4 +1,4 @@
-# Angels Landscape Inc | Pool Contractor in Paramount, CA | License #835924
+# Angels Landscape Inc | Paramount, CA Pool License #835924
 
 > CSLB license record for Angels Landscape Inc, Paramount: status, classifications, bond and workers' comp, as of December 8, 2026.
 

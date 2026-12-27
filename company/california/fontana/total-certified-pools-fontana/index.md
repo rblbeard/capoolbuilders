@@ -1,4 +1,4 @@
-# Total Certified Pools | Pool Contractor in Fontana, CA | License #1092789
+# Total Certified Pools | Fontana, CA Pool License #1092789
 
 > CSLB license record for Total Certified Pools, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

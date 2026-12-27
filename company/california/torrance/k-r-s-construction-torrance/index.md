@@ -1,4 +1,4 @@
-# K R S Construction | Pool Contractor in Torrance, CA | License #997115
+# K R S Construction | Torrance, CA Pool License #997115
 
 > CSLB license record for K R S Construction, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

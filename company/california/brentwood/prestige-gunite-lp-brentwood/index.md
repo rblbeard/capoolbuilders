@@ -1,4 +1,4 @@
-# Prestige Gunite LP | Pool Contractor in Brentwood, CA | License #972101
+# Prestige Gunite LP | Brentwood, CA Pool License #972101
 
 > CSLB license record for Prestige Gunite LP, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

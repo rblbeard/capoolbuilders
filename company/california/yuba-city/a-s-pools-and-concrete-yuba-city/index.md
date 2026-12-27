@@ -1,4 +1,4 @@
-# A & S Pools and Concrete | Pool Contractor in Yuba City, CA | License #1138015
+# A & S Pools and Concrete | Yuba City, CA Pool License #1138015
 
 > CSLB license record for A & S Pools and Concrete, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

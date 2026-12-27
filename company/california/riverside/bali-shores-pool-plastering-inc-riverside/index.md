@@ -1,4 +1,4 @@
-# Bali Shores Pool Plastering Inc | Pool Contractor in Riverside, CA | License #972764
+# Bali Shores Pool Plastering Inc | Riverside, CA Pool License #972764
 
 > CSLB license record for Bali Shores Pool Plastering Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

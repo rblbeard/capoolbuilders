@@ -1,4 +1,4 @@
-# M J_the Pool Guy | Pool Contractor in La Mirada, CA | License #1023178
+# M J_the Pool Guy | La Mirada, CA Pool License #1023178
 
 > CSLB license record for M J_the Pool Guy, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sung Pacific Inc | Pool Contractor in Walnut, CA | License #529045
+# Sung Pacific Inc | Walnut, CA Pool License #529045
 
 > CSLB license record for Sung Pacific Inc, Walnut: status, classifications, bond and workers' comp, as of December 8, 2026.
 

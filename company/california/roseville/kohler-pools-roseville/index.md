@@ -1,4 +1,4 @@
-# Kohler Pools | Pool Contractor in Roseville, CA | License #1024105
+# Kohler Pools | Roseville, CA Pool License #1024105
 
 > CSLB license record for Kohler Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

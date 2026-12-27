@@ -1,4 +1,4 @@
-# Picture Build | Pool Contractor in Sylmar, CA | License #990772
+# Picture Build | Sylmar, CA Pool License #990772
 
 > CSLB license record for Picture Build, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

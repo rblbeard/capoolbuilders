@@ -1,4 +1,4 @@
-# Arrowhead Pool Service & Repair Inc | Pool Contractor in Highland, CA | License #969765
+# Arrowhead Pool Service & Repair Inc | Highland, CA Pool License #969765
 
 > CSLB license record for Arrowhead Pool Service & Repair Inc, Highland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

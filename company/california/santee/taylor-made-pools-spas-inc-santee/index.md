@@ -1,4 +1,4 @@
-# Taylor-made Pools & Spas Inc | Pool Contractor in Santee, CA | License #802383
+# Taylor-made Pools & Spas Inc | Santee, CA Pool License #802383
 
 > CSLB license record for Taylor-made Pools & Spas Inc, Santee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# PVG Enterprises Inc | Pool Contractor in Menifee, CA | License #1154097
+# PVG Enterprises Inc | Menifee, CA Pool License #1154097
 
 > CSLB license record for PVG Enterprises Inc, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# The Pool Boss LLC | Pool Contractor in Corona, CA | License #1137174
+# The Pool Boss LLC | Corona, CA Pool License #1137174
 
 > CSLB license record for The Pool Boss LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

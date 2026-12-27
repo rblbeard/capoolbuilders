@@ -1,4 +1,4 @@
-# Bay City Pools Inc | Pool Contractor in Chula Vista, CA | License #1158917
+# Bay City Pools Inc | Chula Vista, CA Pool License #1158917
 
 > CSLB license record for Bay City Pools Inc, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

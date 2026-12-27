@@ -1,4 +1,4 @@
-# Lara Pools and Spas | Pool Contractor in San Jacinto, CA | License #568991
+# Lara Pools and Spas | San Jacinto, CA Pool License #568991
 
 > CSLB license record for Lara Pools and Spas, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

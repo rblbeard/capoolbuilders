@@ -1,4 +1,4 @@
-# Integrity Pool Care | Pool Contractor in Wildomar, CA | License #1148891
+# Integrity Pool Care | Wildomar, CA Pool License #1148891
 
 > CSLB license record for Integrity Pool Care, Wildomar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

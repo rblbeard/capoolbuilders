@@ -1,4 +1,4 @@
-# Nbpi | Pool Contractor in Atascadero, CA | License #1144166
+# Nbpi | Atascadero, CA Pool License #1144166
 
 > CSLB license record for Nbpi, Atascadero: status, classifications, bond and workers' comp, as of December 8, 2026.
 

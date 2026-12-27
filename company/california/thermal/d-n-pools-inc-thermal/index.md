@@ -1,4 +1,4 @@
-# D & N Pools Inc | Pool Contractor in Thermal, CA | License #1099485
+# D & N Pools Inc | Thermal, CA Pool License #1099485
 
 > CSLB license record for D & N Pools Inc, Thermal: status, classifications, bond and workers' comp, as of December 8, 2026.
 

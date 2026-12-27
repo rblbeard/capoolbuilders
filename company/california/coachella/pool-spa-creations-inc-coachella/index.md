@@ -1,4 +1,4 @@
-# Pool & Spa Creations Inc | Pool Contractor in Coachella, CA | License #1151266
+# Pool & Spa Creations Inc | Coachella, CA Pool License #1151266
 
 > CSLB license record for Pool & Spa Creations Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

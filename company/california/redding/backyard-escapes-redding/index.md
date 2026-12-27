@@ -1,4 +1,4 @@
-# Backyard Escapes | Pool Contractor in Redding, CA | License #1006520
+# Backyard Escapes | Redding, CA Pool License #1006520
 
 > CSLB license record for Backyard Escapes, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Val - Aire Pools Inc | Pool Contractor in Encino, CA | License #526117
+# Val - Aire Pools Inc | Encino, CA Pool License #526117
 
 > CSLB license record for Val - Aire Pools Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

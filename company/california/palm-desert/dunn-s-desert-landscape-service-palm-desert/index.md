@@ -1,4 +1,4 @@
-# Dunn's Desert Landscape Service | Pool Contractor in Palm Desert, CA | License #635896
+# Dunn's Desert Landscape Service | Palm Desert, CA Pool License #635896
 
 > CSLB license record for Dunn's Desert Landscape Service, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

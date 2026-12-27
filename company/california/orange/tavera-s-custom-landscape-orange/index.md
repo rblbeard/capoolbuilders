@@ -1,4 +1,4 @@
-# Tavera's Custom Landscape | Pool Contractor in Orange, CA | License #1061502
+# Tavera's Custom Landscape | Orange, CA Pool License #1061502
 
 > CSLB license record for Tavera's Custom Landscape, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

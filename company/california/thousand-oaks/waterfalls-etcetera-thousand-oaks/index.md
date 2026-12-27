@@ -1,4 +1,4 @@
-# Waterfalls Etcetera | Pool Contractor in Thousand Oaks, CA | License #850915
+# Waterfalls Etcetera | Thousand Oaks, CA Pool License #850915
 
 > CSLB license record for Waterfalls Etcetera, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

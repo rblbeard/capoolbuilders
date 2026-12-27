@@ -1,4 +1,4 @@
-# Preciado M Pool Plastering Inc | Pool Contractor in Sylmar, CA | License #373908
+# Preciado M Pool Plastering Inc | Sylmar, CA Pool License #373908
 
 > CSLB license record for Preciado M Pool Plastering Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

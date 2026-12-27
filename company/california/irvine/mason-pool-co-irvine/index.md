@@ -1,4 +1,4 @@
-# Mason Pool Co | Pool Contractor in Irvine, CA | License #1085859
+# Mason Pool Co | Irvine, CA Pool License #1085859
 
 > CSLB license record for Mason Pool Co, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

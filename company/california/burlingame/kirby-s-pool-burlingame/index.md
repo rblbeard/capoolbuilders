@@ -1,4 +1,4 @@
-# Kirby's Pool | Pool Contractor in Burlingame, CA | License #858963
+# Kirby's Pool | Burlingame, CA Pool License #858963
 
 > CSLB license record for Kirby's Pool, Burlingame: status, classifications, bond and workers' comp, as of December 8, 2026.
 

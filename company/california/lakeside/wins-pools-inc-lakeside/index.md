@@ -1,4 +1,4 @@
-# Wins Pools Inc | Pool Contractor in Lakeside, CA | License #744528
+# Wins Pools Inc | Lakeside, CA Pool License #744528
 
 > CSLB license record for Wins Pools Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

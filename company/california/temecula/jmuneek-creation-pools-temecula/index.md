@@ -1,4 +1,4 @@
-# Jmuneek Creation Pools | Pool Contractor in Temecula, CA | License #932872
+# Jmuneek Creation Pools | Temecula, CA Pool License #932872
 
 > CSLB license record for Jmuneek Creation Pools, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

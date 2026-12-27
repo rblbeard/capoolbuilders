@@ -1,4 +1,4 @@
-# Arreola Pools Inc | Pool Contractor in San Jose, CA | License #1040124
+# Arreola Pools Inc | San Jose, CA Pool License #1040124
 
 > CSLB license record for Arreola Pools Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

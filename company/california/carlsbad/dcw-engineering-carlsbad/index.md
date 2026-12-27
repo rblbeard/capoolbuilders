@@ -1,4 +1,4 @@
-# DCW Engineering | Pool Contractor in Carlsbad, CA | License #1039351
+# DCW Engineering | Carlsbad, CA Pool License #1039351
 
 > CSLB license record for DCW Engineering, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

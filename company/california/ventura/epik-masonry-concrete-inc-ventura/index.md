@@ -1,4 +1,4 @@
-# Epik Masonry & Concrete Inc | Pool Contractor in Ventura, CA | License #948281
+# Epik Masonry & Concrete Inc | Ventura, CA Pool License #948281
 
 > CSLB license record for Epik Masonry & Concrete Inc, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

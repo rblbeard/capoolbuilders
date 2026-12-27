@@ -1,4 +1,4 @@
-# Almond Grove Homes | Pool Contractor in Madera, CA | License #1095957
+# Almond Grove Homes | Madera, CA Pool License #1095957
 
 > CSLB license record for Almond Grove Homes, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

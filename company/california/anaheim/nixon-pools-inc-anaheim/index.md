@@ -1,4 +1,4 @@
-# Nixon Pools Inc | Pool Contractor in Anaheim, CA | License #1158921
+# Nixon Pools Inc | Anaheim, CA Pool License #1158921
 
 > CSLB license record for Nixon Pools Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

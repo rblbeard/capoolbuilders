@@ -1,4 +1,4 @@
-# Big Bear Pools & Spas | Pool Contractor in Patton, CA | License #1051617
+# Big Bear Pools & Spas | Patton, CA Pool License #1051617
 
 > CSLB license record for Big Bear Pools & Spas, Patton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Estate Pools | Pool Contractor in Salinas, CA | License #823342
+# Estate Pools | Salinas, CA Pool License #823342
 
 > CSLB license record for Estate Pools, Salinas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

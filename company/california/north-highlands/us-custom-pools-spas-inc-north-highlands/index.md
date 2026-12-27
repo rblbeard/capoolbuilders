@@ -1,4 +1,4 @@
-# Us Custom Pools & Spas Inc | Pool Contractor in North Highlands, CA | License #1153457
+# Us Custom Pools & Spas Inc | North Highlands, CA Pool License #1153457
 
 > CSLB license record for Us Custom Pools & Spas Inc, North Highlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

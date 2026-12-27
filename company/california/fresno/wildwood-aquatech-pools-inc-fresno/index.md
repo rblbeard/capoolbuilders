@@ -1,4 +1,4 @@
-# Wildwood Aquatech Pools Inc | Pool Contractor in Fresno, CA | License #546839
+# Wildwood Aquatech Pools Inc | Fresno, CA Pool License #546839
 
 > CSLB license record for Wildwood Aquatech Pools Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

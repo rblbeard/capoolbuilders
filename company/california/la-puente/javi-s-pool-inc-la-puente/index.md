@@ -1,4 +1,4 @@
-# Javi's Pool Inc | Pool Contractor in La Puente, CA | License #1002554
+# Javi's Pool Inc | La Puente, CA Pool License #1002554
 
 > CSLB license record for Javi's Pool Inc, La Puente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Designer Custom Pools Inc | Pool Contractor in Glendale, CA | License #1086707
+# Designer Custom Pools Inc | Glendale, CA Pool License #1086707
 
 > CSLB license record for Designer Custom Pools Inc, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

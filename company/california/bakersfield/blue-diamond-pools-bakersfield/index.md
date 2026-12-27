@@ -1,4 +1,4 @@
-# Blue Diamond Pools | Pool Contractor in Bakersfield, CA | License #1068690
+# Blue Diamond Pools | Bakersfield, CA Pool License #1068690
 
 > CSLB license record for Blue Diamond Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

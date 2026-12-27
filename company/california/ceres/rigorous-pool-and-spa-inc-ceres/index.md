@@ -1,4 +1,4 @@
-# Rigorous Pool and Spa Inc | Pool Contractor in Ceres, CA | License #1120673
+# Rigorous Pool and Spa Inc | Ceres, CA Pool License #1120673
 
 > CSLB license record for Rigorous Pool and Spa Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

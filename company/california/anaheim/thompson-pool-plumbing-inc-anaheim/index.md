@@ -1,4 +1,4 @@
-# Thompson Pool Plumbing Inc | Pool Contractor in Anaheim, CA | License #289803
+# Thompson Pool Plumbing Inc | Anaheim, CA Pool License #289803
 
 > CSLB license record for Thompson Pool Plumbing Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

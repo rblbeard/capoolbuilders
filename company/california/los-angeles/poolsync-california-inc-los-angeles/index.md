@@ -1,4 +1,4 @@
-# Poolsync California Inc | Pool Contractor in Los Angeles, CA | License #1102891
+# Poolsync California Inc | Los Angeles, CA Pool License #1102891
 
 > CSLB license record for Poolsync California Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

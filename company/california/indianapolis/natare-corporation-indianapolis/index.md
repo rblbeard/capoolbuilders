@@ -1,4 +1,4 @@
-# Natare Corporation | Pool Contractor in Indianapolis, IN | License #817108
+# Natare Corporation | Indianapolis, IN Pool License #817108
 
 > CSLB license record for Natare Corporation, Indianapolis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

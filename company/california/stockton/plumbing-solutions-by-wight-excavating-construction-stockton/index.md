@@ -1,4 +1,4 @@
-# Plumbing Solutions By Wight Excavating & Construction | Pool Contractor in Stockton, CA | License #1081730
+# Plumbing Solutions By Wight Excavating & Construction | Stockton, CA Pool License #1081730
 
 > CSLB license record for Plumbing Solutions By Wight Excavating & Construction, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

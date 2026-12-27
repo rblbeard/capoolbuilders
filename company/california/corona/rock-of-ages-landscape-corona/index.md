@@ -1,4 +1,4 @@
-# Rock of Ages Landscape | Pool Contractor in Corona, CA | License #785277
+# Rock of Ages Landscape | Corona, CA Pool License #785277
 
 > CSLB license record for Rock of Ages Landscape, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

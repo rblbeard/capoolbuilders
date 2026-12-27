@@ -1,4 +1,4 @@
-# Southwest Pool N' Spa Inc | Pool Contractor in Moorpark, CA | License #352008
+# Southwest Pool N' Spa Inc | Moorpark, CA Pool License #352008
 
 > CSLB license record for Southwest Pool N' Spa Inc, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

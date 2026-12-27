@@ -1,4 +1,4 @@
-# Marina Pool Company | Pool Contractor in Bakersfield, CA | License #790453
+# Marina Pool Company | Bakersfield, CA Pool License #790453
 
 > CSLB license record for Marina Pool Company, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

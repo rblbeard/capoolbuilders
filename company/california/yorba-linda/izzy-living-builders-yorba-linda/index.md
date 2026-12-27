@@ -1,4 +1,4 @@
-# Izzy Living Builders | Pool Contractor in Yorba Linda, CA | License #703073
+# Izzy Living Builders | Yorba Linda, CA Pool License #703073
 
 > CSLB license record for Izzy Living Builders, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

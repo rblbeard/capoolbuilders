@@ -1,4 +1,4 @@
-# Poseidon Pools | Pool Contractor in Saugus, CA | License #838031
+# Poseidon Pools | Saugus, CA Pool License #838031
 
 > CSLB license record for Poseidon Pools, Saugus: status, classifications, bond and workers' comp, as of December 8, 2026.
 

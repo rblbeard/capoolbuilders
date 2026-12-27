@@ -1,4 +1,4 @@
-# Aquaterra Landscape Inc | Pool Contractor in Laguna Hills, CA | License #1098622
+# Aquaterra Landscape Inc | Laguna Hills, CA Pool License #1098622
 
 > CSLB license record for Aquaterra Landscape Inc, Laguna Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

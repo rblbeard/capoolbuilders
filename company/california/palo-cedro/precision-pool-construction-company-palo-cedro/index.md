@@ -1,4 +1,4 @@
-# Precision Pool Construction Company | Pool Contractor in Palo Cedro, CA | License #768294
+# Precision Pool Construction Company | Palo Cedro, CA Pool License #768294
 
 > CSLB license record for Precision Pool Construction Company, Palo Cedro: status, classifications, bond and workers' comp, as of December 8, 2026.
 

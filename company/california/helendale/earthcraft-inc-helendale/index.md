@@ -1,4 +1,4 @@
-# Earthcraft Inc | Pool Contractor in Helendale, CA | License #425442
+# Earthcraft Inc | Helendale, CA Pool License #425442
 
 > CSLB license record for Earthcraft Inc, Helendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

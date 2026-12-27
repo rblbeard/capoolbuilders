@@ -1,4 +1,4 @@
-# Island Pools and Spas | Pool Contractor in Rocklin, CA | License #561084
+# Island Pools and Spas | Rocklin, CA Pool License #561084
 
 > CSLB license record for Island Pools and Spas, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

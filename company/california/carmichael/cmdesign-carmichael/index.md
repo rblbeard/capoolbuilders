@@ -1,4 +1,4 @@
-# Cmdesign | Pool Contractor in Carmichael, CA | License #1075604
+# Cmdesign | Carmichael, CA Pool License #1075604
 
 > CSLB license record for Cmdesign, Carmichael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

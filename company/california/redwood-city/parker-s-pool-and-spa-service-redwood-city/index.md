@@ -1,4 +1,4 @@
-# Parker's Pool and Spa Service | Pool Contractor in Redwood City, CA | License #1004619
+# Parker's Pool and Spa Service | Redwood City, CA Pool License #1004619
 
 > CSLB license record for Parker's Pool and Spa Service, Redwood City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

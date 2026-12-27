@@ -1,4 +1,4 @@
-# Schulte Jeff A | Pool Contractor in Encino, CA | License #566080
+# Schulte Jeff A | Encino, CA Pool License #566080
 
 > CSLB license record for Schulte Jeff A, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

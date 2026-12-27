@@ -1,4 +1,4 @@
-# Uv Construction & Development | Pool Contractor in Sherman Oaks, CA | License #1107961
+# Uv Construction & Development | Sherman Oaks, CA Pool License #1107961
 
 > CSLB license record for Uv Construction & Development, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

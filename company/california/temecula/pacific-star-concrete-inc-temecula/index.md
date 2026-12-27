@@ -1,4 +1,4 @@
-# Pacific Star Concrete Inc | Pool Contractor in Temecula, CA | License #1092587
+# Pacific Star Concrete Inc | Temecula, CA Pool License #1092587
 
 > CSLB license record for Pacific Star Concrete Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

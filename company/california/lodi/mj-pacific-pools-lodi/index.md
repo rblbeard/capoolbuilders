@@ -1,4 +1,4 @@
-# MJ Pacific Pools | Pool Contractor in Lodi, CA | License #1124975
+# MJ Pacific Pools | Lodi, CA Pool License #1124975
 
 > CSLB license record for MJ Pacific Pools, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

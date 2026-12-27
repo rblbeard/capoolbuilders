@@ -1,4 +1,4 @@
-# Meridian Pool & Spa | Pool Contractor in Tulare, CA | License #966998
+# Meridian Pool & Spa | Tulare, CA Pool License #966998
 
 > CSLB license record for Meridian Pool & Spa, Tulare: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Allison Jerry Landscaping Inc | Pool Contractor in Watsonville, CA | License #362745
+# Allison Jerry Landscaping Inc | Watsonville, CA Pool License #362745
 
 > CSLB license record for Allison Jerry Landscaping Inc, Watsonville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

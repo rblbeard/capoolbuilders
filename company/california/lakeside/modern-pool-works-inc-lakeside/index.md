@@ -1,4 +1,4 @@
-# Modern Pool Works Inc | Pool Contractor in Lakeside, CA | License #823453
+# Modern Pool Works Inc | Lakeside, CA Pool License #823453
 
 > CSLB license record for Modern Pool Works Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Atlantic Pool and Spas | Pool Contractor in Sacramento, CA | License #902051
+# Atlantic Pool and Spas | Sacramento, CA Pool License #902051
 
 > CSLB license record for Atlantic Pool and Spas, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

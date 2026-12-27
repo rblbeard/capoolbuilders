@@ -1,4 +1,4 @@
-# Rivas Curb 4 Less Landscaping | Pool Contractor in Victorville, CA | License #1018564
+# Rivas Curb 4 Less Landscaping | Victorville, CA Pool License #1018564
 
 > CSLB license record for Rivas Curb 4 Less Landscaping, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

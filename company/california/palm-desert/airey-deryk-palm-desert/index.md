@@ -1,4 +1,4 @@
-# Airey Deryk | Pool Contractor in Palm Desert, CA | License #962128
+# Airey Deryk | Palm Desert, CA Pool License #962128
 
 > CSLB license record for Airey Deryk, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

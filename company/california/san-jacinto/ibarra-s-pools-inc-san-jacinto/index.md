@@ -1,4 +1,4 @@
-# Ibarra's Pools Inc | Pool Contractor in San Jacinto, CA | License #1093096
+# Ibarra's Pools Inc | San Jacinto, CA Pool License #1093096
 
 > CSLB license record for Ibarra's Pools Inc, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

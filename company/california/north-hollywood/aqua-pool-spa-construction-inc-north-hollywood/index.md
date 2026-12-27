@@ -1,4 +1,4 @@
-# Aqua Pool & Spa Construction Inc | Pool Contractor in North Hollywood, CA | License #1046115
+# Aqua Pool & Spa Construction Inc | North Hollywood, CA Pool License #1046115
 
 > CSLB license record for Aqua Pool & Spa Construction Inc, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

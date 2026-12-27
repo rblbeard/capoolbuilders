@@ -1,4 +1,4 @@
-# Razo Pool & Spa Construction Inc | Pool Contractor in La Quinta, CA | License #1065690
+# Razo Pool & Spa Construction Inc | La Quinta, CA Pool License #1065690
 
 > CSLB license record for Razo Pool & Spa Construction Inc, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

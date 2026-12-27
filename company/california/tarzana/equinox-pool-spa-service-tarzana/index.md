@@ -1,4 +1,4 @@
-# Equinox Pool & Spa Service | Pool Contractor in Tarzana, CA | License #1029469
+# Equinox Pool & Spa Service | Tarzana, CA Pool License #1029469
 
 > CSLB license record for Equinox Pool & Spa Service, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

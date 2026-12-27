@@ -1,4 +1,4 @@
-# Mike the Poolman Inc | Pool Contractor in Folsom, CA | License #731809
+# Mike the Poolman Inc | Folsom, CA Pool License #731809
 
 > CSLB license record for Mike the Poolman Inc, Folsom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

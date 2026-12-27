@@ -1,4 +1,4 @@
-# Aaa Pool and Spas Inc | Pool Contractor in Jurupa Valley, CA | License #1152488
+# Aaa Pool and Spas Inc | Jurupa Valley, CA Pool License #1152488
 
 > CSLB license record for Aaa Pool and Spas Inc, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

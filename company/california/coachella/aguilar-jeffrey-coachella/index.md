@@ -1,4 +1,4 @@
-# Aguilar Jeffrey | Pool Contractor in Coachella, CA | License #1076188
+# Aguilar Jeffrey | Coachella, CA Pool License #1076188
 
 > CSLB license record for Aguilar Jeffrey, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

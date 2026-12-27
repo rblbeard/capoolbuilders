@@ -1,4 +1,4 @@
-# Shenk Construction | Pool Contractor in Glendale, CA | License #1134507
+# Shenk Construction | Glendale, CA Pool License #1134507
 
 > CSLB license record for Shenk Construction, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

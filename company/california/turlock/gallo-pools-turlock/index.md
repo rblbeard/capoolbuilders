@@ -1,4 +1,4 @@
-# Gallo Pools | Pool Contractor in Turlock, CA | License #1031261
+# Gallo Pools | Turlock, CA Pool License #1031261
 
 > CSLB license record for Gallo Pools, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

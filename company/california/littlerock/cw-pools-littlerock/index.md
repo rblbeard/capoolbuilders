@@ -1,4 +1,4 @@
-# CW Pools | Pool Contractor in Littlerock, CA | License #1108177
+# CW Pools | Littlerock, CA Pool License #1108177
 
 > CSLB license record for CW Pools, Littlerock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

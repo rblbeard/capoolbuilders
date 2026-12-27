@@ -1,4 +1,4 @@
-# Santa Fe Pool Construction Inc | Pool Contractor in Escondido, CA | License #1126306
+# Santa Fe Pool Construction Inc | Escondido, CA Pool License #1126306
 
 > CSLB license record for Santa Fe Pool Construction Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

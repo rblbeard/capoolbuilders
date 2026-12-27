@@ -1,4 +1,4 @@
-# Rock N Stone Waterfall Pool & Spa | Pool Contractor in San Bernardino, CA | License #990326
+# Rock N Stone Waterfall Pool & Spa | San Bernardino, CA Pool License #990326
 
 > CSLB license record for Rock N Stone Waterfall Pool & Spa, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Y P S Pool Construction Corp | Pool Contractor in Monterey Park, CA | License #1091182
+# Y P S Pool Construction Corp | Monterey Park, CA Pool License #1091182
 
 > CSLB license record for Y P S Pool Construction Corp, Monterey Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

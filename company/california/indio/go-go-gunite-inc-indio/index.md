@@ -1,4 +1,4 @@
-# Go-go Gunite Inc | Pool Contractor in Indio, CA | License #781931
+# Go-go Gunite Inc | Indio, CA Pool License #781931
 
 > CSLB license record for Go-go Gunite Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Geeson Pools | Pool Contractor in La Quinta, CA | License #963116
+# Geeson Pools | La Quinta, CA Pool License #963116
 
 > CSLB license record for Geeson Pools, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

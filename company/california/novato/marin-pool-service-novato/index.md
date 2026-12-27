@@ -1,4 +1,4 @@
-# Marin Pool Service | Pool Contractor in Novato, CA | License #981121
+# Marin Pool Service | Novato, CA Pool License #981121
 
 > CSLB license record for Marin Pool Service, Novato: status, classifications, bond and workers' comp, as of December 8, 2026.
 

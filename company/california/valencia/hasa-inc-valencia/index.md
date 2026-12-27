@@ -1,4 +1,4 @@
-# Hasa Inc | Pool Contractor in Valencia, CA | License #1099878
+# Hasa Inc | Valencia, CA Pool License #1099878
 
 > CSLB license record for Hasa Inc, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

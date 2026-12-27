@@ -1,4 +1,4 @@
-# Home Sweet Home Remodeling Inc | Pool Contractor in Tarzana, CA | License #1073895
+# Home Sweet Home Remodeling Inc | Tarzana, CA Pool License #1073895
 
 > CSLB license record for Home Sweet Home Remodeling Inc, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

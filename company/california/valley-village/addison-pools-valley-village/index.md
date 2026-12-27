@@ -1,4 +1,4 @@
-# Addison Pools | Pool Contractor in Valley Village, CA | License #677299
+# Addison Pools | Valley Village, CA Pool License #677299
 
 > CSLB license record for Addison Pools, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

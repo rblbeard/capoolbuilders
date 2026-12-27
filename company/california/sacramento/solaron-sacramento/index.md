@@ -1,4 +1,4 @@
-# Solaron | Pool Contractor in Sacramento, CA | License #561720
+# Solaron | Sacramento, CA Pool License #561720
 
 > CSLB license record for Solaron, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

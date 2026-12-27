@@ -1,4 +1,4 @@
-# ZZZ Inc | Pool Contractor in Visalia, CA | License #939737
+# ZZZ Inc | Visalia, CA Pool License #939737
 
 > CSLB license record for ZZZ Inc, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

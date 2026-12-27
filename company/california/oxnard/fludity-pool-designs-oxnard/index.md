@@ -1,4 +1,4 @@
-# Fludity Pool Designs | Pool Contractor in Oxnard, CA | License #996542
+# Fludity Pool Designs | Oxnard, CA Pool License #996542
 
 > CSLB license record for Fludity Pool Designs, Oxnard: status, classifications, bond and workers' comp, as of December 8, 2026.
 

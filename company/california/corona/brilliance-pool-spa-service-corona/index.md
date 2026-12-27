@@ -1,4 +1,4 @@
-# Brilliance Pool & Spa Service | Pool Contractor in Corona, CA | License #626568
+# Brilliance Pool & Spa Service | Corona, CA Pool License #626568
 
 > CSLB license record for Brilliance Pool & Spa Service, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

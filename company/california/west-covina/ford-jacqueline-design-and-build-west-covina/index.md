@@ -1,4 +1,4 @@
-# Ford Jacqueline Design and Build | Pool Contractor in West Covina, CA | License #1042736
+# Ford Jacqueline Design and Build | West Covina, CA Pool License #1042736
 
 > CSLB license record for Ford Jacqueline Design and Build, West Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

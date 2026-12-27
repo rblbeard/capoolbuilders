@@ -1,4 +1,4 @@
-# USA Tech Electric | Pool Contractor in Castaic, CA | License #1061065
+# USA Tech Electric | Castaic, CA Pool License #1061065
 
 > CSLB license record for USA Tech Electric, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

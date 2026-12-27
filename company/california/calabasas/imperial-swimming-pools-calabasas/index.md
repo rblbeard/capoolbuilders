@@ -1,4 +1,4 @@
-# Imperial Swimming Pools | Pool Contractor in Calabasas, CA | License #446576
+# Imperial Swimming Pools | Calabasas, CA Pool License #446576
 
 > CSLB license record for Imperial Swimming Pools, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Moe's Pool Service Inc | Pool Contractor in Riverside, CA | License #1042908
+# Moe's Pool Service Inc | Riverside, CA Pool License #1042908
 
 > CSLB license record for Moe's Pool Service Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

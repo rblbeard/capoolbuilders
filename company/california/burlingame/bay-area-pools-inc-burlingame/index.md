@@ -1,4 +1,4 @@
-# Bay Area Pools Inc | Pool Contractor in Burlingame, CA | License #680665
+# Bay Area Pools Inc | Burlingame, CA Pool License #680665
 
 > CSLB license record for Bay Area Pools Inc, Burlingame: status, classifications, bond and workers' comp, as of December 8, 2026.
 

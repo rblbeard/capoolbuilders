@@ -1,4 +1,4 @@
-# Frontier Pools | Pool Contractor in Littlerock, CA | License #292893
+# Frontier Pools | Littlerock, CA Pool License #292893
 
 > CSLB license record for Frontier Pools, Littlerock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

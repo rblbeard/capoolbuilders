@@ -1,4 +1,4 @@
-# Lennon Greg Pools | Pool Contractor in Roseville, CA | License #925382
+# Lennon Greg Pools | Roseville, CA Pool License #925382
 
 > CSLB license record for Lennon Greg Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Unique Pool Innovations | Pool Contractor in El Cajon, CA | License #1038497
+# Unique Pool Innovations | El Cajon, CA Pool License #1038497
 
 > CSLB license record for Unique Pool Innovations, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

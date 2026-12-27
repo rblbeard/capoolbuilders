@@ -1,4 +1,4 @@
-# Craft Custom Pools LLC | Pool Contractor in El Dorado Hills, CA | License #1122904
+# Craft Custom Pools LLC | El Dorado Hills, CA Pool License #1122904
 
 > CSLB license record for Craft Custom Pools LLC, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

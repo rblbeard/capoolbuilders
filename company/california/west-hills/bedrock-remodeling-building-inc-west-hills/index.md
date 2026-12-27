@@ -1,4 +1,4 @@
-# Bedrock Remodeling & Building Inc | Pool Contractor in West Hills, CA | License #1003213
+# Bedrock Remodeling & Building Inc | West Hills, CA Pool License #1003213
 
 > CSLB license record for Bedrock Remodeling & Building Inc, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Schwarz Pools Inc | Pool Contractor in Santa Ana, CA | License #967325
+# Schwarz Pools Inc | Santa Ana, CA Pool License #967325
 
 > CSLB license record for Schwarz Pools Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

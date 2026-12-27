@@ -1,4 +1,4 @@
-# Nelson Pools | Pool Contractor in Loomis, CA | License #829591
+# Nelson Pools | Loomis, CA Pool License #829591
 
 > CSLB license record for Nelson Pools, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

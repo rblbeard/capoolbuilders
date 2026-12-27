@@ -1,4 +1,4 @@
-# All American Pools | Pool Contractor in Canyon Lake, CA | License #919995
+# All American Pools | Canyon Lake, CA Pool License #919995
 
 > CSLB license record for All American Pools, Canyon Lake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

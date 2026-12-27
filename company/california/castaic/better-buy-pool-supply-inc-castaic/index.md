@@ -1,4 +1,4 @@
-# Better Buy Pool Supply Inc | Pool Contractor in Castaic, CA | License #1141966
+# Better Buy Pool Supply Inc | Castaic, CA Pool License #1141966
 
 > CSLB license record for Better Buy Pool Supply Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

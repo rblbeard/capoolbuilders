@@ -1,4 +1,4 @@
-# Los Toritos Pool Excavation Inc | Pool Contractor in Indio, CA | License #1083749
+# Los Toritos Pool Excavation Inc | Indio, CA Pool License #1083749
 
 > CSLB license record for Los Toritos Pool Excavation Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

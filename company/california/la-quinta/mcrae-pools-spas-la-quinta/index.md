@@ -1,4 +1,4 @@
-# Mcrae Pools & Spas | Pool Contractor in La Quinta, CA | License #823017
+# Mcrae Pools & Spas | La Quinta, CA Pool License #823017
 
 > CSLB license record for Mcrae Pools & Spas, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

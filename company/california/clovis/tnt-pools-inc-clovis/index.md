@@ -1,4 +1,4 @@
-# TNT Pools Inc | Pool Contractor in Clovis, CA | License #1116303
+# TNT Pools Inc | Clovis, CA Pool License #1116303
 
 > CSLB license record for TNT Pools Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

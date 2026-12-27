@@ -1,4 +1,4 @@
-# P S I General Contractors | Pool Contractor in Palm Springs, CA | License #890616
+# P S I General Contractors | Palm Springs, CA Pool License #890616
 
 > CSLB license record for P S I General Contractors, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

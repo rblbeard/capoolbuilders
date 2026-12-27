@@ -1,4 +1,4 @@
-# Padilla Pool Remodeling Inc | Pool Contractor in San Jose, CA | License #1152408
+# Padilla Pool Remodeling Inc | San Jose, CA Pool License #1152408
 
 > CSLB license record for Padilla Pool Remodeling Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

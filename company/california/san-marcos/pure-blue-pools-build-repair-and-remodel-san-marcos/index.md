@@ -1,4 +1,4 @@
-# Pure Blue Pools Build Repair and Remodel | Pool Contractor in San Marcos, CA | License #938651
+# Pure Blue Pools Build Repair and Remodel | San Marcos, CA Pool License #938651
 
 > CSLB license record for Pure Blue Pools Build Repair and Remodel, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

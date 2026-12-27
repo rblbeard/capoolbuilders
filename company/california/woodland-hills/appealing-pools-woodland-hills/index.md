@@ -1,4 +1,4 @@
-# Appealing Pools | Pool Contractor in Woodland Hills, CA | License #402998
+# Appealing Pools | Woodland Hills, CA Pool License #402998
 
 > CSLB license record for Appealing Pools, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

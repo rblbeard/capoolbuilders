@@ -1,4 +1,4 @@
-# Toyama's Pool Remodeling | Pool Contractor in Irvine, CA | License #1037279
+# Toyama's Pool Remodeling | Irvine, CA Pool License #1037279
 
 > CSLB license record for Toyama's Pool Remodeling, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

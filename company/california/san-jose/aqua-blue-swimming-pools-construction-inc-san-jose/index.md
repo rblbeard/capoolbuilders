@@ -1,4 +1,4 @@
-# Aqua Blue Swimming Pools Construction Inc | Pool Contractor in San Jose, CA | License #915109
+# Aqua Blue Swimming Pools Construction Inc | San Jose, CA Pool License #915109
 
 > CSLB license record for Aqua Blue Swimming Pools Construction Inc, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

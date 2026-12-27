@@ -1,4 +1,4 @@
-# Mod View Pool Construction | Pool Contractor in Rialto, CA | License #1158733
+# Mod View Pool Construction | Rialto, CA Pool License #1158733
 
 > CSLB license record for Mod View Pool Construction, Rialto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

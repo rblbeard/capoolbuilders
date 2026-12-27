@@ -1,4 +1,4 @@
-# Paradise Pool Fiberglass | Pool Contractor in Walnut Creek, CA | License #1102563
+# Paradise Pool Fiberglass | Walnut Creek, CA Pool License #1102563
 
 > CSLB license record for Paradise Pool Fiberglass, Walnut Creek: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ojai Pool Store | Pool Contractor in Ojai, CA | License #886776
+# Ojai Pool Store | Ojai, CA Pool License #886776
 
 > CSLB license record for Ojai Pool Store, Ojai: status, classifications, bond and workers' comp, as of December 8, 2026.
 

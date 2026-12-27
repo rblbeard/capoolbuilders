@@ -1,4 +1,4 @@
-# C W S Systems Inc | Pool Contractor in Pasadena, CA | License #846110
+# C W S Systems Inc | Pasadena, CA Pool License #846110
 
 > CSLB license record for C W S Systems Inc, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

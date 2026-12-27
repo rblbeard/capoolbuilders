@@ -1,4 +1,4 @@
-# Platinum Waterscapes | Pool Contractor in Glendora, CA | License #1004416
+# Platinum Waterscapes | Glendora, CA Pool License #1004416
 
 > CSLB license record for Platinum Waterscapes, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

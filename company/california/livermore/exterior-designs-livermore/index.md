@@ -1,4 +1,4 @@
-# Exterior Designs | Pool Contractor in Livermore, CA | License #743032
+# Exterior Designs | Livermore, CA Pool License #743032
 
 > CSLB license record for Exterior Designs, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

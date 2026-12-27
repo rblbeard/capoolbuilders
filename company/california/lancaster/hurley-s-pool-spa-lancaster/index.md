@@ -1,4 +1,4 @@
-# Hurley's Pool & Spa | Pool Contractor in Lancaster, CA | License #887260
+# Hurley's Pool & Spa | Lancaster, CA Pool License #887260
 
 > CSLB license record for Hurley's Pool & Spa, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

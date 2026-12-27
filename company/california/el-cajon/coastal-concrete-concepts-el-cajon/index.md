@@ -1,4 +1,4 @@
-# Coastal Concrete Concepts | Pool Contractor in El Cajon, CA | License #957531
+# Coastal Concrete Concepts | El Cajon, CA Pool License #957531
 
 > CSLB license record for Coastal Concrete Concepts, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

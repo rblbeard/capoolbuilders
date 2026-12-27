@@ -1,4 +1,4 @@
-# MD Pool Rescue Inc | Pool Contractor in Redondo Beach, CA | License #1164974
+# MD Pool Rescue Inc | Redondo Beach, CA Pool License #1164974
 
 > CSLB license record for MD Pool Rescue Inc, Redondo Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

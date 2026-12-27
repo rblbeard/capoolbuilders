@@ -1,4 +1,4 @@
-# Sierra Pools Inc | Pool Contractor in Chico, CA | License #1092522
+# Sierra Pools Inc | Chico, CA Pool License #1092522
 
 > CSLB license record for Sierra Pools Inc, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

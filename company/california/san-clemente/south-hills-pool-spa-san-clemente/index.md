@@ -1,4 +1,4 @@
-# South Hills Pool & Spa | Pool Contractor in San Clemente, CA | License #420122
+# South Hills Pool & Spa | San Clemente, CA Pool License #420122
 
 > CSLB license record for South Hills Pool & Spa, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

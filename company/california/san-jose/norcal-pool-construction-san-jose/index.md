@@ -1,4 +1,4 @@
-# Norcal Pool Construction | Pool Contractor in San Jose, CA | License #294213
+# Norcal Pool Construction | San Jose, CA Pool License #294213
 
 > CSLB license record for Norcal Pool Construction, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

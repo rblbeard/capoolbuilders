@@ -1,4 +1,4 @@
-# Pro Pool Restoration | Pool Contractor in Morro Bay, CA | License #1148330
+# Pro Pool Restoration | Morro Bay, CA Pool License #1148330
 
 > CSLB license record for Pro Pool Restoration, Morro Bay: status, classifications, bond and workers' comp, as of December 8, 2026.
 

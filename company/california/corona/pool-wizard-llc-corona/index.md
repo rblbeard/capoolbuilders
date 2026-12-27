@@ -1,4 +1,4 @@
-# Pool Wizard LLC | Pool Contractor in Corona, CA | License #1105778
+# Pool Wizard LLC | Corona, CA Pool License #1105778
 
 > CSLB license record for Pool Wizard LLC, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

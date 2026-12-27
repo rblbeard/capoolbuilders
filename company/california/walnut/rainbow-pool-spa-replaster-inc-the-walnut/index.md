@@ -1,4 +1,4 @@
-# Rainbow Pool & Spa Replaster Inc the | Pool Contractor in Walnut, CA | License #977152
+# Rainbow Pool & Spa Replaster Inc the | Walnut, CA Pool License #977152
 
 > CSLB license record for Rainbow Pool & Spa Replaster Inc the, Walnut: status, classifications, bond and workers' comp, as of December 8, 2026.
 

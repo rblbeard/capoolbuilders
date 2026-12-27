@@ -1,4 +1,4 @@
-# Weil David Pool Service & Repair Inc | Pool Contractor in Simi Valley, CA | License #936380
+# Weil David Pool Service & Repair Inc | Simi Valley, CA Pool License #936380
 
 > CSLB license record for Weil David Pool Service & Repair Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

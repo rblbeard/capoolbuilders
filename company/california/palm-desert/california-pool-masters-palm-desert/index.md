@@ -1,4 +1,4 @@
-# California Pool Masters | Pool Contractor in Palm Desert, CA | License #979450
+# California Pool Masters | Palm Desert, CA Pool License #979450
 
 > CSLB license record for California Pool Masters, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

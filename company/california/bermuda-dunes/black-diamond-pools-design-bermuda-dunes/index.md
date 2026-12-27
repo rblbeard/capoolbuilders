@@ -1,4 +1,4 @@
-# Black Diamond Pools & Design | Pool Contractor in Bermuda Dunes, CA | License #977341
+# Black Diamond Pools & Design | Bermuda Dunes, CA Pool License #977341
 
 > CSLB license record for Black Diamond Pools & Design, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

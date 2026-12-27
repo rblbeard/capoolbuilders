@@ -1,4 +1,4 @@
-# Min Pool | Pool Contractor in Glendale, CA | License #688450
+# Min Pool | Glendale, CA Pool License #688450
 
 > CSLB license record for Min Pool, Glendale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

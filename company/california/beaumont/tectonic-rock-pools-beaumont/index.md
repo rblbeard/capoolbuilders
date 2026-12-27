@@ -1,4 +1,4 @@
-# Tectonic Rock Pools | Pool Contractor in Beaumont, CA | License #1082973
+# Tectonic Rock Pools | Beaumont, CA Pool License #1082973
 
 > CSLB license record for Tectonic Rock Pools, Beaumont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

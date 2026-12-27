@@ -1,4 +1,4 @@
-# Julio's Pool Service LLC | Pool Contractor in Cathedral City, CA | License #1142244
+# Julio's Pool Service LLC | Cathedral City, CA Pool License #1142244
 
 > CSLB license record for Julio's Pool Service LLC, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

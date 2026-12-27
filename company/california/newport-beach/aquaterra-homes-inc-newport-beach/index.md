@@ -1,4 +1,4 @@
-# Aquaterra Homes Inc | Pool Contractor in Newport Beach, CA | License #912070
+# Aquaterra Homes Inc | Newport Beach, CA Pool License #912070
 
 > CSLB license record for Aquaterra Homes Inc, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

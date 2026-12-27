@@ -1,4 +1,4 @@
-# Pierce David Pool Service & Repair | Pool Contractor in Sylmar, CA | License #481066
+# Pierce David Pool Service & Repair | Sylmar, CA Pool License #481066
 
 > CSLB license record for Pierce David Pool Service & Repair, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

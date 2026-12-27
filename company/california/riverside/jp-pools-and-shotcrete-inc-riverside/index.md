@@ -1,4 +1,4 @@
-# JP Pools and Shotcrete Inc | Pool Contractor in Riverside, CA | License #1134022
+# JP Pools and Shotcrete Inc | Riverside, CA Pool License #1134022
 
 > CSLB license record for JP Pools and Shotcrete Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

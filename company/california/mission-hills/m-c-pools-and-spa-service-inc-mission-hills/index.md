@@ -1,4 +1,4 @@
-# M C Pools and Spa Service Inc | Pool Contractor in Mission Hills, CA | License #976944
+# M C Pools and Spa Service Inc | Mission Hills, CA Pool License #976944
 
 > CSLB license record for M C Pools and Spa Service Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

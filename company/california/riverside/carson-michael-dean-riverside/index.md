@@ -1,4 +1,4 @@
-# Carson Michael Dean | Pool Contractor in Riverside, CA | License #1004935
+# Carson Michael Dean | Riverside, CA Pool License #1004935
 
 > CSLB license record for Carson Michael Dean, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

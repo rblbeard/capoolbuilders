@@ -1,4 +1,4 @@
-# Pacific Pool & Spa | Pool Contractor in Tracy, CA | License #651054
+# Pacific Pool & Spa | Tracy, CA Pool License #651054
 
 > CSLB license record for Pacific Pool & Spa, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

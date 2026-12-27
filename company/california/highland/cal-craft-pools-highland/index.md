@@ -1,4 +1,4 @@
-# Cal Craft Pools | Pool Contractor in Highland, CA | License #1136876
+# Cal Craft Pools | Highland, CA Pool License #1136876
 
 > CSLB license record for Cal Craft Pools, Highland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

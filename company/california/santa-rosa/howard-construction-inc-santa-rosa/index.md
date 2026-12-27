@@ -1,4 +1,4 @@
-# Howard Construction Inc | Pool Contractor in Santa Rosa, CA | License #836369
+# Howard Construction Inc | Santa Rosa, CA Pool License #836369
 
 > CSLB license record for Howard Construction Inc, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

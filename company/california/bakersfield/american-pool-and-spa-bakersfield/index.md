@@ -1,4 +1,4 @@
-# American Pool and Spa | Pool Contractor in Bakersfield, CA | License #1033382
+# American Pool and Spa | Bakersfield, CA Pool License #1033382
 
 > CSLB license record for American Pool and Spa, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

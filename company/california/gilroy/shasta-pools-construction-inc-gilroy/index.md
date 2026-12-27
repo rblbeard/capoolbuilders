@@ -1,4 +1,4 @@
-# Shasta Pools Construction Inc | Pool Contractor in Gilroy, CA | License #1105168
+# Shasta Pools Construction Inc | Gilroy, CA Pool License #1105168
 
 > CSLB license record for Shasta Pools Construction Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Diamond Brite Swimming Pools Inc | Pool Contractor in Ceres, CA | License #1076935
+# Diamond Brite Swimming Pools Inc | Ceres, CA Pool License #1076935
 
 > CSLB license record for Diamond Brite Swimming Pools Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# S & S Luxury Pools and Spas Repair | Pool Contractor in Moreno Valley, CA | License #1017752
+# S & S Luxury Pools and Spas Repair | Moreno Valley, CA Pool License #1017752
 
 > CSLB license record for S & S Luxury Pools and Spas Repair, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

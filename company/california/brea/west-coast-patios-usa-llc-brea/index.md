@@ -1,4 +1,4 @@
-# West Coast Patios USA LLC | Pool Contractor in Brea, CA | License #1149706
+# West Coast Patios USA LLC | Brea, CA Pool License #1149706
 
 > CSLB license record for West Coast Patios USA LLC, Brea: status, classifications, bond and workers' comp, as of December 8, 2026.
 

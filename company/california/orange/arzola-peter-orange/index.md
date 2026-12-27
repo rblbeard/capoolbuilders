@@ -1,4 +1,4 @@
-# Arzola Peter | Pool Contractor in Orange, CA | License #1092146
+# Arzola Peter | Orange, CA Pool License #1092146
 
 > CSLB license record for Arzola Peter, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

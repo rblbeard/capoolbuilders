@@ -1,4 +1,4 @@
-# Thor | Pool Contractor in Castaic, CA | License #576113
+# Thor | Castaic, CA Pool License #576113
 
 > CSLB license record for Thor, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# SD Cali Pools | Pool Contractor in El Cajon, CA | License #1078209
+# SD Cali Pools | El Cajon, CA Pool License #1078209
 
 > CSLB license record for SD Cali Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

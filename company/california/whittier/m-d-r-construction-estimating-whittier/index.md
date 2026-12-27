@@ -1,4 +1,4 @@
-# M D R Construction/estimating | Pool Contractor in Whittier, CA | License #909117
+# M D R Construction/estimating | Whittier, CA Pool License #909117
 
 > CSLB license record for M D R Construction/estimating, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

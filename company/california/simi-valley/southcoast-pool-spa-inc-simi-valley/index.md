@@ -1,4 +1,4 @@
-# Southcoast Pool & Spa Inc | Pool Contractor in Simi Valley, CA | License #871220
+# Southcoast Pool & Spa Inc | Simi Valley, CA Pool License #871220
 
 > CSLB license record for Southcoast Pool & Spa Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

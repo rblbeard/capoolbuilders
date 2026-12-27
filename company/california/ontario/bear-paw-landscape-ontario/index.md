@@ -1,4 +1,4 @@
-# Bear Paw Landscape | Pool Contractor in Ontario, CA | License #1037030
+# Bear Paw Landscape | Ontario, CA Pool License #1037030
 
 > CSLB license record for Bear Paw Landscape, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

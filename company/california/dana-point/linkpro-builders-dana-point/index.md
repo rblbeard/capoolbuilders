@@ -1,4 +1,4 @@
-# Linkpro Builders | Pool Contractor in Dana Point, CA | License #1108495
+# Linkpro Builders | Dana Point, CA Pool License #1108495
 
 > CSLB license record for Linkpro Builders, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

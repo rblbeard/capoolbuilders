@@ -1,4 +1,4 @@
-# Williams Pool Specialist | Pool Contractor in Indio, CA | License #1070209
+# Williams Pool Specialist | Indio, CA Pool License #1070209
 
 > CSLB license record for Williams Pool Specialist, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

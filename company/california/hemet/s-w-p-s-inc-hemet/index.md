@@ -1,4 +1,4 @@
-# S W P S Inc | Pool Contractor in Hemet, CA | License #906066
+# S W P S Inc | Hemet, CA Pool License #906066
 
 > CSLB license record for S W P S Inc, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

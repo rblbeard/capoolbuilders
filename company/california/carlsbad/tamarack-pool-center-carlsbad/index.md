@@ -1,4 +1,4 @@
-# Tamarack Pool Center | Pool Contractor in Carlsbad, CA | License #660959
+# Tamarack Pool Center | Carlsbad, CA Pool License #660959
 
 > CSLB license record for Tamarack Pool Center, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

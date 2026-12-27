@@ -1,4 +1,4 @@
-# Mathenia Pools | Pool Contractor in Visalia, CA | License #1108772
+# Mathenia Pools | Visalia, CA Pool License #1108772
 
 > CSLB license record for Mathenia Pools, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

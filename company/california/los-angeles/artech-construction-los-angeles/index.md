@@ -1,4 +1,4 @@
-# Artech Construction | Pool Contractor in Los Angeles, CA | License #848955
+# Artech Construction | Los Angeles, CA Pool License #848955
 
 > CSLB license record for Artech Construction, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

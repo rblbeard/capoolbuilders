@@ -1,4 +1,4 @@
-# Steve's Pool & Spa | Pool Contractor in Stevenson Ranch, CA | License #542596
+# Steve's Pool & Spa | Stevenson Ranch, CA Pool License #542596
 
 > CSLB license record for Steve's Pool & Spa, Stevenson Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

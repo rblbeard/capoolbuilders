@@ -1,4 +1,4 @@
-# Rick Hamm Construction Inc | Pool Contractor in Orange, CA | License #495184
+# Rick Hamm Construction Inc | Orange, CA Pool License #495184
 
 > CSLB license record for Rick Hamm Construction Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

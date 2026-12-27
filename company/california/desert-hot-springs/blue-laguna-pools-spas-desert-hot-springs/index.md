@@ -1,4 +1,4 @@
-# Blue Laguna Pools & Spas | Pool Contractor in Desert Hot Springs, CA | License #1149393
+# Blue Laguna Pools & Spas | Desert Hot Springs, CA Pool License #1149393
 
 > CSLB license record for Blue Laguna Pools & Spas, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

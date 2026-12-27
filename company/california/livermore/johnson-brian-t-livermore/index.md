@@ -1,4 +1,4 @@
-# Johnson Brian T | Pool Contractor in Livermore, CA | License #879869
+# Johnson Brian T | Livermore, CA Pool License #879869
 
 > CSLB license record for Johnson Brian T, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

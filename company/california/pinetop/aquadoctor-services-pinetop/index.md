@@ -1,4 +1,4 @@
-# Aquadoctor Services | Pool Contractor in Pinetop, AZ | License #1081835
+# Aquadoctor Services | Pinetop, AZ Pool License #1081835
 
 > CSLB license record for Aquadoctor Services, Pinetop: status, classifications, bond and workers' comp, as of December 8, 2026.
 

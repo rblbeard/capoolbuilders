@@ -1,4 +1,4 @@
-# NXT Gen Pools Builds and Mods Inc | Pool Contractor in Indio, CA | License #1094102
+# NXT Gen Pools Builds and Mods Inc | Indio, CA Pool License #1094102
 
 > CSLB license record for NXT Gen Pools Builds and Mods Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

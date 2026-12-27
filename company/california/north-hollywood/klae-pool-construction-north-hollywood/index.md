@@ -1,4 +1,4 @@
-# Klae Pool Construction | Pool Contractor in North Hollywood, CA | License #1124675
+# Klae Pool Construction | North Hollywood, CA Pool License #1124675
 
 > CSLB license record for Klae Pool Construction, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

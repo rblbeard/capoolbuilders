@@ -1,4 +1,4 @@
-# Channel Builders Inc | Pool Contractor in Oak View, CA | License #1056935
+# Channel Builders Inc | Oak View, CA Pool License #1056935
 
 > CSLB license record for Channel Builders Inc, Oak View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

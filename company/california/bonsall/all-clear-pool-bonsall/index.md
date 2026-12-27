@@ -1,4 +1,4 @@
-# All Clear Pool | Pool Contractor in Bonsall, CA | License #591602
+# All Clear Pool | Bonsall, CA Pool License #591602
 
 > CSLB license record for All Clear Pool, Bonsall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Bogner Pools | Pool Contractor in Riverside, CA | License #275843
+# Bogner Pools | Riverside, CA Pool License #275843
 
 > CSLB license record for Bogner Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Samp Ventures Inc | Pool Contractor in Castaic, CA | License #1154897
+# Samp Ventures Inc | Castaic, CA Pool License #1154897
 
 > CSLB license record for Samp Ventures Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

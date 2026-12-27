@@ -1,4 +1,4 @@
-# Poulsen Pools | Pool Contractor in Modesto, CA | License #866234
+# Poulsen Pools | Modesto, CA Pool License #866234
 
 > CSLB license record for Poulsen Pools, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Puente David Pools & Spas | Pool Contractor in Thousand Oaks, CA | License #898220
+# Puente David Pools & Spas | Thousand Oaks, CA Pool License #898220
 
 > CSLB license record for Puente David Pools & Spas, Thousand Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

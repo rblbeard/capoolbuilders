@@ -1,4 +1,4 @@
-# Zepol Pools | Pool Contractor in Garden Grove, CA | License #1137176
+# Zepol Pools | Garden Grove, CA Pool License #1137176
 
 > CSLB license record for Zepol Pools, Garden Grove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

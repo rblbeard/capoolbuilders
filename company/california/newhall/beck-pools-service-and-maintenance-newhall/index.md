@@ -1,4 +1,4 @@
-# Beck Pools Service and Maintenance | Pool Contractor in Newhall, CA | License #1041629
+# Beck Pools Service and Maintenance | Newhall, CA Pool License #1041629
 
 > CSLB license record for Beck Pools Service and Maintenance, Newhall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

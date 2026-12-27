@@ -1,4 +1,4 @@
-# Vision Pools | Pool Contractor in Carson City, NV | License #658263
+# Vision Pools | Carson City, NV Pool License #658263
 
 > CSLB license record for Vision Pools, Carson City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

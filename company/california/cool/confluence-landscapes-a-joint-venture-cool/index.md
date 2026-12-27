@@ -1,4 +1,4 @@
-# Confluence Landscapes-a Joint Venture | Pool Contractor in Cool, CA | License #1151520
+# Confluence Landscapes-a Joint Venture | Cool, CA Pool License #1151520
 
 > CSLB license record for Confluence Landscapes-a Joint Venture, Cool: status, classifications, bond and workers' comp, as of December 8, 2026.
 

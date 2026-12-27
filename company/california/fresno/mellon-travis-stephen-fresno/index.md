@@ -1,4 +1,4 @@
-# Mellon Travis Stephen | Pool Contractor in Fresno, CA | License #1132815
+# Mellon Travis Stephen | Fresno, CA Pool License #1132815
 
 > CSLB license record for Mellon Travis Stephen, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

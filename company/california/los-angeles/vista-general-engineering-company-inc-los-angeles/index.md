@@ -1,4 +1,4 @@
-# Vista General Engineering Company Inc | Pool Contractor in Los Angeles, CA | License #901030
+# Vista General Engineering Company Inc | Los Angeles, CA Pool License #901030
 
 > CSLB license record for Vista General Engineering Company Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

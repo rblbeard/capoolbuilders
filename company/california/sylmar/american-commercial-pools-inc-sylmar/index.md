@@ -1,4 +1,4 @@
-# American Commercial Pools Inc | Pool Contractor in Sylmar, CA | License #1046566
+# American Commercial Pools Inc | Sylmar, CA Pool License #1046566
 
 > CSLB license record for American Commercial Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

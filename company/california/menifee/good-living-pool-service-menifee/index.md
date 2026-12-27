@@ -1,4 +1,4 @@
-# Good Living Pool Service | Pool Contractor in Menifee, CA | License #1061641
+# Good Living Pool Service | Menifee, CA Pool License #1061641
 
 > CSLB license record for Good Living Pool Service, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

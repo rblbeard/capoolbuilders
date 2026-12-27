@@ -1,4 +1,4 @@
-# Reyes Pool | Pool Contractor in Bell Gardens, CA | License #938503
+# Reyes Pool | Bell Gardens, CA Pool License #938503
 
 > CSLB license record for Reyes Pool, Bell Gardens: status, classifications, bond and workers' comp, as of December 8, 2026.
 

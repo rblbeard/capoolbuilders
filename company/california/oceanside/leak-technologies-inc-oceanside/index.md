@@ -1,4 +1,4 @@
-# Leak Technologies Inc | Pool Contractor in Oceanside, CA | License #943043
+# Leak Technologies Inc | Oceanside, CA Pool License #943043
 
 > CSLB license record for Leak Technologies Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

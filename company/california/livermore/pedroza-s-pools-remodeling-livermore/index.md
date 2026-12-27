@@ -1,4 +1,4 @@
-# Pedroza's Pools Remodeling | Pool Contractor in Livermore, CA | License #1113164
+# Pedroza's Pools Remodeling | Livermore, CA Pool License #1113164
 
 > CSLB license record for Pedroza's Pools Remodeling, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Reu's Doug Poolworks | Pool Contractor in Simi Valley, CA | License #610398
+# Reu's Doug Poolworks | Simi Valley, CA Pool License #610398
 
 > CSLB license record for Reu's Doug Poolworks, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

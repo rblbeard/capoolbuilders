@@ -1,4 +1,4 @@
-# Tsunami Pool & Spa Inc | Pool Contractor in Los Gatos, CA | License #1128464
+# Tsunami Pool & Spa Inc | Los Gatos, CA Pool License #1128464
 
 > CSLB license record for Tsunami Pool & Spa Inc, Los Gatos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

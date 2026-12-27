@@ -1,4 +1,4 @@
-# All County Pools and Spa Inc | Pool Contractor in Tarzana, CA | License #1067173
+# All County Pools and Spa Inc | Tarzana, CA Pool License #1067173
 
 > CSLB license record for All County Pools and Spa Inc, Tarzana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

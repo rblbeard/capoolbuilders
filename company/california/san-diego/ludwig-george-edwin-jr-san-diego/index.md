@@ -1,4 +1,4 @@
-# Ludwig George Edwin JR | Pool Contractor in San Diego, CA | License #882068
+# Ludwig George Edwin JR | San Diego, CA Pool License #882068
 
 > CSLB license record for Ludwig George Edwin JR, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Leak Inspections | Pool Contractor in North Hills, CA | License #1061521
+# Pool Leak Inspections | North Hills, CA Pool License #1061521
 
 > CSLB license record for Pool Leak Inspections, North Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

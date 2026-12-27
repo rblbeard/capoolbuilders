@@ -1,4 +1,4 @@
-# G B Landscape & Design | Pool Contractor in San Diego, CA | License #940432
+# G B Landscape & Design | San Diego, CA Pool License #940432
 
 > CSLB license record for G B Landscape & Design, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Vacation Pools & Spas Inc | Pool Contractor in Oak Hills, CA | License #878534
+# Vacation Pools & Spas Inc | Oak Hills, CA Pool License #878534
 
 > CSLB license record for Vacation Pools & Spas Inc, Oak Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

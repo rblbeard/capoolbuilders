@@ -1,4 +1,4 @@
-# Blue Haven Pools & Spas | Pool Contractor in Temecula, CA | License #1090306
+# Blue Haven Pools & Spas | Temecula, CA Pool License #1090306
 
 > CSLB license record for Blue Haven Pools & Spas, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

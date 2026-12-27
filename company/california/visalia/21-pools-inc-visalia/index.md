@@ -1,4 +1,4 @@
-# 21 Pools Inc | Pool Contractor in Visalia, CA | License #1070509
+# 21 Pools Inc | Visalia, CA Pool License #1070509
 
 > CSLB license record for 21 Pools Inc, Visalia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

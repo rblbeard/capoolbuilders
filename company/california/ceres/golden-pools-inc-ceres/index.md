@@ -1,4 +1,4 @@
-# Golden Pools Inc | Pool Contractor in Ceres, CA | License #1154183
+# Golden Pools Inc | Ceres, CA Pool License #1154183
 
 > CSLB license record for Golden Pools Inc, Ceres: status, classifications, bond and workers' comp, as of December 8, 2026.
 

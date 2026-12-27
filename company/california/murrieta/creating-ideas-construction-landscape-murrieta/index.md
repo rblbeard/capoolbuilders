@@ -1,4 +1,4 @@
-# Creating Ideas Construction & Landscape | Pool Contractor in Murrieta, CA | License #907637
+# Creating Ideas Construction & Landscape | Murrieta, CA Pool License #907637
 
 > CSLB license record for Creating Ideas Construction & Landscape, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

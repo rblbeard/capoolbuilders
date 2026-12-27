@@ -1,4 +1,4 @@
-# Nuvision Pools | Pool Contractor in Westlake, CA | License #940384
+# Nuvision Pools | Westlake, CA Pool License #940384
 
 > CSLB license record for Nuvision Pools, Westlake: status, classifications, bond and workers' comp, as of December 8, 2026.
 

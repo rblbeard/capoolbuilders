@@ -1,4 +1,4 @@
-# American Leak Detection #0108 | Pool Contractor in Anaheim, CA | License #662920
+# American Leak Detection #0108 | Anaheim, CA Pool License #662920
 
 > CSLB license record for American Leak Detection #0108, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

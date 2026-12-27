@@ -1,4 +1,4 @@
-# Andy's Pools Inc | Pool Contractor in Orange, CA | License #1051781
+# Andy's Pools Inc | Orange, CA Pool License #1051781
 
 > CSLB license record for Andy's Pools Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

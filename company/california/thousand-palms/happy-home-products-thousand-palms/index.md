@@ -1,4 +1,4 @@
-# Happy Home Products | Pool Contractor in Thousand Palms, CA | License #859977
+# Happy Home Products | Thousand Palms, CA Pool License #859977
 
 > CSLB license record for Happy Home Products, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

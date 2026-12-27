@@ -1,4 +1,4 @@
-# DR Pool and Spa LLC | Pool Contractor in Gilroy, CA | License #1099408
+# DR Pool and Spa LLC | Gilroy, CA Pool License #1099408
 
 > CSLB license record for DR Pool and Spa LLC, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

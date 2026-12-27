@@ -1,4 +1,4 @@
-# Pool Specs | Pool Contractor in San Clemente, CA | License #1154370
+# Pool Specs | San Clemente, CA Pool License #1154370
 
 > CSLB license record for Pool Specs, San Clemente: status, classifications, bond and workers' comp, as of December 8, 2026.
 

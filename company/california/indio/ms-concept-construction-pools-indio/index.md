@@ -1,4 +1,4 @@
-# MS Concept Construction Pools | Pool Contractor in Indio, CA | License #1081490
+# MS Concept Construction Pools | Indio, CA Pool License #1081490
 
 > CSLB license record for MS Concept Construction Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Mulholland Pool and Spa Inc | Pool Contractor in Westlake Village, CA | License #872089
+# Mulholland Pool and Spa Inc | Westlake Village, CA Pool License #872089
 
 > CSLB license record for Mulholland Pool and Spa Inc, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

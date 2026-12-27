@@ -1,4 +1,4 @@
-# Summit Pool & Spa | Pool Contractor in Dana Point, CA | License #694317
+# Summit Pool & Spa | Dana Point, CA Pool License #694317
 
 > CSLB license record for Summit Pool & Spa, Dana Point: status, classifications, bond and workers' comp, as of December 8, 2026.
 

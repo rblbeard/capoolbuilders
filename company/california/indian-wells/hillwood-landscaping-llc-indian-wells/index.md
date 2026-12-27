@@ -1,4 +1,4 @@
-# Hillwood Landscaping LLC | Pool Contractor in Indian Wells, CA | License #1145873
+# Hillwood Landscaping LLC | Indian Wells, CA Pool License #1145873
 
 > CSLB license record for Hillwood Landscaping LLC, Indian Wells: status, classifications, bond and workers' comp, as of December 8, 2026.
 

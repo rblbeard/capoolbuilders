@@ -1,4 +1,4 @@
-# Navarro Engineering | Pool Contractor in Thermal, CA | License #946508
+# Navarro Engineering | Thermal, CA Pool License #946508
 
 > CSLB license record for Navarro Engineering, Thermal: status, classifications, bond and workers' comp, as of December 8, 2026.
 

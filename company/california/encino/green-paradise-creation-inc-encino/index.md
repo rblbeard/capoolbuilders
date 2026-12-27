@@ -1,4 +1,4 @@
-# Green Paradise Creation Inc | Pool Contractor in Encino, CA | License #1017683
+# Green Paradise Creation Inc | Encino, CA Pool License #1017683
 
 > CSLB license record for Green Paradise Creation Inc, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

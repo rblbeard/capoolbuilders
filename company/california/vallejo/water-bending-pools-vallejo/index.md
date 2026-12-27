@@ -1,4 +1,4 @@
-# Water Bending Pools | Pool Contractor in Vallejo, CA | License #1142454
+# Water Bending Pools | Vallejo, CA Pool License #1142454
 
 > CSLB license record for Water Bending Pools, Vallejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Bright Eye Pool Service | Pool Contractor in Ontario, CA | License #940135
+# Bright Eye Pool Service | Ontario, CA Pool License #940135
 
 > CSLB license record for Bright Eye Pool Service, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

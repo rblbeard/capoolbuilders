@@ -1,4 +1,4 @@
-# Steel Design Inc | Pool Contractor in Canoga Park, CA | License #1033228
+# Steel Design Inc | Canoga Park, CA Pool License #1033228
 
 > CSLB license record for Steel Design Inc, Canoga Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

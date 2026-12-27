@@ -1,4 +1,4 @@
-# Ipool Plastering Inc | Pool Contractor in Chula Vista, CA | License #991291
+# Ipool Plastering Inc | Chula Vista, CA Pool License #991291
 
 > CSLB license record for Ipool Plastering Inc, Chula Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

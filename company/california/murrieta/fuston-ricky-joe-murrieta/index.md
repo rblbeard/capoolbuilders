@@ -1,4 +1,4 @@
-# Fuston Ricky Joe | Pool Contractor in Murrieta, CA | License #996991
+# Fuston Ricky Joe | Murrieta, CA Pool License #996991
 
 > CSLB license record for Fuston Ricky Joe, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

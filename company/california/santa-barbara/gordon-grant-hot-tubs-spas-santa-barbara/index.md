@@ -1,4 +1,4 @@
-# Gordon & Grant Hot Tubs & Spas | Pool Contractor in Santa Barbara, CA | License #732766
+# Gordon & Grant Hot Tubs & Spas | Santa Barbara, CA Pool License #732766
 
 > CSLB license record for Gordon & Grant Hot Tubs & Spas, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# California Pools of Upland | Pool Contractor in Rancho Cucamonga, CA | License #1043200
+# California Pools of Upland | Rancho Cucamonga, CA Pool License #1043200
 
 > CSLB license record for California Pools of Upland, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

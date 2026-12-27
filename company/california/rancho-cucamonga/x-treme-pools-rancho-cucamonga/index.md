@@ -1,4 +1,4 @@
-# X-treme Pools | Pool Contractor in Rancho Cucamonga, CA | License #1000172
+# X-treme Pools | Rancho Cucamonga, CA Pool License #1000172
 
 > CSLB license record for X-treme Pools, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Ultimate Pools By Fetter | Pool Contractor in Modesto, CA | License #498967
+# Ultimate Pools By Fetter | Modesto, CA Pool License #498967
 
 > CSLB license record for Ultimate Pools By Fetter, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

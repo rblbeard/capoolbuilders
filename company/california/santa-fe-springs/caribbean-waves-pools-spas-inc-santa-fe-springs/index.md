@@ -1,4 +1,4 @@
-# Caribbean Waves Pools & Spas Inc | Pool Contractor in Santa Fe Springs, CA | License #1097085
+# Caribbean Waves Pools & Spas Inc | Santa Fe Springs, CA Pool License #1097085
 
 > CSLB license record for Caribbean Waves Pools & Spas Inc, Santa Fe Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

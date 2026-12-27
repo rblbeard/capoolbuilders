@@ -1,4 +1,4 @@
-# Marco Design Group | Pool Contractor in South Lake Tahoe, CA | License #930840
+# Marco Design Group | South Lake Tahoe, CA Pool License #930840
 
 > CSLB license record for Marco Design Group, South Lake Tahoe: status, classifications, bond and workers' comp, as of December 8, 2026.
 

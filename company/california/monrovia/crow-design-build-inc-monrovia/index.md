@@ -1,4 +1,4 @@
-# Crow Design Build Inc. | Pool Contractor in Monrovia, CA | License #1036107
+# Crow Design Build Inc. | Monrovia, CA Pool License #1036107
 
 > CSLB license record for Crow Design Build Inc., Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

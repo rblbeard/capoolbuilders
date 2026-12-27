@@ -1,4 +1,4 @@
-# Galligar's Pools and Spas | Pool Contractor in Anaheim, CA | License #1032591
+# Galligar's Pools and Spas | Anaheim, CA Pool License #1032591
 
 > CSLB license record for Galligar's Pools and Spas, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

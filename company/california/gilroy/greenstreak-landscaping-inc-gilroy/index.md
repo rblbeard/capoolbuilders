@@ -1,4 +1,4 @@
-# Greenstreak Landscaping Inc | Pool Contractor in Gilroy, CA | License #586628
+# Greenstreak Landscaping Inc | Gilroy, CA Pool License #586628
 
 > CSLB license record for Greenstreak Landscaping Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

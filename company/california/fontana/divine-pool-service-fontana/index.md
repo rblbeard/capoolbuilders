@@ -1,4 +1,4 @@
-# Divine Pool Service | Pool Contractor in Fontana, CA | License #861603
+# Divine Pool Service | Fontana, CA Pool License #861603
 
 > CSLB license record for Divine Pool Service, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

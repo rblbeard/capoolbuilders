@@ -1,4 +1,4 @@
-# Canderle Pools Inc | Pool Contractor in Santa Clara, CA | License #575404
+# Canderle Pools Inc | Santa Clara, CA Pool License #575404
 
 > CSLB license record for Canderle Pools Inc, Santa Clara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

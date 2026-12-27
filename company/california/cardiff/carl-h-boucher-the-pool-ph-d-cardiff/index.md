@@ -1,4 +1,4 @@
-# Carl H Boucher the Pool PH D | Pool Contractor in Cardiff, CA | License #703559
+# Carl H Boucher the Pool PH D | Cardiff, CA Pool License #703559
 
 > CSLB license record for Carl H Boucher the Pool PH D, Cardiff: status, classifications, bond and workers' comp, as of December 8, 2026.
 

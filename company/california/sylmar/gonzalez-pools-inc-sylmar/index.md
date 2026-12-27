@@ -1,4 +1,4 @@
-# Gonzalez Pools Inc | Pool Contractor in Sylmar, CA | License #823980
+# Gonzalez Pools Inc | Sylmar, CA Pool License #823980
 
 > CSLB license record for Gonzalez Pools Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

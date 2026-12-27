@@ -1,4 +1,4 @@
-# Cecil Gunite | Pool Contractor in Stockton, CA | License #403451
+# Cecil Gunite | Stockton, CA Pool License #403451
 
 > CSLB license record for Cecil Gunite, Stockton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

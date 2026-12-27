@@ -1,4 +1,4 @@
-# All Pro Custom Pools | Pool Contractor in Apple Valley, CA | License #889618
+# All Pro Custom Pools | Apple Valley, CA Pool License #889618
 
 > CSLB license record for All Pro Custom Pools, Apple Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

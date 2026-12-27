@@ -1,4 +1,4 @@
-# Bernal Pools Inc | Pool Contractor in Santa Cruz, CA | License #1054835
+# Bernal Pools Inc | Santa Cruz, CA Pool License #1054835
 
 > CSLB license record for Bernal Pools Inc, Santa Cruz: status, classifications, bond and workers' comp, as of December 8, 2026.
 

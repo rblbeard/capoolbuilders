@@ -1,4 +1,4 @@
-# C - III Construction Inc | Pool Contractor in Fresno, CA | License #849123
+# C - III Construction Inc | Fresno, CA Pool License #849123
 
 > CSLB license record for C - III Construction Inc, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

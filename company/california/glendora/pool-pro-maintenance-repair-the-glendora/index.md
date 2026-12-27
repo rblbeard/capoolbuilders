@@ -1,4 +1,4 @@
-# Pool Pro Maintenance & Repair the | Pool Contractor in Glendora, CA | License #763741
+# Pool Pro Maintenance & Repair the | Glendora, CA Pool License #763741
 
 > CSLB license record for Pool Pro Maintenance & Repair the, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

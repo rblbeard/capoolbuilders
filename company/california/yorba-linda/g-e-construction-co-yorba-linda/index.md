@@ -1,4 +1,4 @@
-# G E Construction Co | Pool Contractor in Yorba Linda, CA | License #630149
+# G E Construction Co | Yorba Linda, CA Pool License #630149
 
 > CSLB license record for G E Construction Co, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

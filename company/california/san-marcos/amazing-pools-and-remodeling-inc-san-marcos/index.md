@@ -1,4 +1,4 @@
-# Amazing Pools and Remodeling Inc | Pool Contractor in San Marcos, CA | License #624933
+# Amazing Pools and Remodeling Inc | San Marcos, CA Pool License #624933
 
 > CSLB license record for Amazing Pools and Remodeling Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

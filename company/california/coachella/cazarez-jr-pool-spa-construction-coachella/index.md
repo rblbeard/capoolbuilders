@@ -1,4 +1,4 @@
-# Cazarez JR Pool & Spa Construction | Pool Contractor in Coachella, CA | License #1046879
+# Cazarez JR Pool & Spa Construction | Coachella, CA Pool License #1046879
 
 > CSLB license record for Cazarez JR Pool & Spa Construction, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

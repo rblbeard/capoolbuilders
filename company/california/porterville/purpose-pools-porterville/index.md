@@ -1,4 +1,4 @@
-# Purpose Pools | Pool Contractor in Porterville, CA | License #1129336
+# Purpose Pools | Porterville, CA Pool License #1129336
 
 > CSLB license record for Purpose Pools, Porterville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

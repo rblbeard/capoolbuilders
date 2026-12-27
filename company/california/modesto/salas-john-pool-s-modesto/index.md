@@ -1,4 +1,4 @@
-# Salas John Pool's | Pool Contractor in Modesto, CA | License #1101803
+# Salas John Pool's | Modesto, CA Pool License #1101803
 
 > CSLB license record for Salas John Pool's, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

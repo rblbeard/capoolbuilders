@@ -1,4 +1,4 @@
-# Miranda Al Swimming Pool Exc | Pool Contractor in Reseda, CA | License #289368
+# Miranda Al Swimming Pool Exc | Reseda, CA Pool License #289368
 
 > CSLB license record for Miranda Al Swimming Pool Exc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

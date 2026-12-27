@@ -1,4 +1,4 @@
-# Champion Pools & Spas | Pool Contractor in Cathedral City, CA | License #1124435
+# Champion Pools & Spas | Cathedral City, CA Pool License #1124435
 
 > CSLB license record for Champion Pools & Spas, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

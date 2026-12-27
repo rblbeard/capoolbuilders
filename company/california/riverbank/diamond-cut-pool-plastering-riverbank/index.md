@@ -1,4 +1,4 @@
-# Diamond-cut Pool Plastering | Pool Contractor in Riverbank, CA | License #740038
+# Diamond-cut Pool Plastering | Riverbank, CA Pool License #740038
 
 > CSLB license record for Diamond-cut Pool Plastering, Riverbank: status, classifications, bond and workers' comp, as of December 8, 2026.
 

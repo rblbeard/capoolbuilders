@@ -1,4 +1,4 @@
-# David Foster Foster Enterprises | Pool Contractor in Menifee, CA | License #1049951
+# David Foster Foster Enterprises | Menifee, CA Pool License #1049951
 
 > CSLB license record for David Foster Foster Enterprises, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

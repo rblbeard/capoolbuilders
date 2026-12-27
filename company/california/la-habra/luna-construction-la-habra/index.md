@@ -1,4 +1,4 @@
-# Luna Construction | Pool Contractor in La Habra, CA | License #772332
+# Luna Construction | La Habra, CA Pool License #772332
 
 > CSLB license record for Luna Construction, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

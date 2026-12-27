@@ -1,4 +1,4 @@
-# Yaku Pools Inc | Pool Contractor in Mission Hills, CA | License #1065151
+# Yaku Pools Inc | Mission Hills, CA Pool License #1065151
 
 > CSLB license record for Yaku Pools Inc, Mission Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

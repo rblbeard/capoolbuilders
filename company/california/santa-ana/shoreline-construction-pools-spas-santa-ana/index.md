@@ -1,4 +1,4 @@
-# Shoreline Construction Pools & Spas | Pool Contractor in Santa Ana, CA | License #742331
+# Shoreline Construction Pools & Spas | Santa Ana, CA Pool License #742331
 
 > CSLB license record for Shoreline Construction Pools & Spas, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

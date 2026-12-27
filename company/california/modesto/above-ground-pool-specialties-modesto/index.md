@@ -1,4 +1,4 @@
-# Above Ground Pool Specialties | Pool Contractor in Modesto, CA | License #644804
+# Above Ground Pool Specialties | Modesto, CA Pool License #644804
 
 > CSLB license record for Above Ground Pool Specialties, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

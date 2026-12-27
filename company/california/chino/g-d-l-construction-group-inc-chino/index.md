@@ -1,4 +1,4 @@
-# G D L Construction Group Inc | Pool Contractor in Chino, CA | License #911037
+# G D L Construction Group Inc | Chino, CA Pool License #911037
 
 > CSLB license record for G D L Construction Group Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

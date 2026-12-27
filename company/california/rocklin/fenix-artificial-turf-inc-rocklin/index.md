@@ -1,4 +1,4 @@
-# Fenix Artificial Turf Inc | Pool Contractor in Rocklin, CA | License #1029058
+# Fenix Artificial Turf Inc | Rocklin, CA Pool License #1029058
 
 > CSLB license record for Fenix Artificial Turf Inc, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

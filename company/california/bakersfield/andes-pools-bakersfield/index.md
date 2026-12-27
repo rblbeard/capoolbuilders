@@ -1,4 +1,4 @@
-# Andes Pools | Pool Contractor in Bakersfield, CA | License #952455
+# Andes Pools | Bakersfield, CA Pool License #952455
 
 > CSLB license record for Andes Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

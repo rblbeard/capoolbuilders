@@ -1,4 +1,4 @@
-# Splash Pools Designs | Pool Contractor in La Quinta, CA | License #1134163
+# Splash Pools Designs | La Quinta, CA Pool License #1134163
 
 > CSLB license record for Splash Pools Designs, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

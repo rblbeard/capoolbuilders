@@ -1,4 +1,4 @@
-# Blackard Pool Construction & Remodeling | Pool Contractor in Napa, CA | License #803804
+# Blackard Pool Construction & Remodeling | Napa, CA Pool License #803804
 
 > CSLB license record for Blackard Pool Construction & Remodeling, Napa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

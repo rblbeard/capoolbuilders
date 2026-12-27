@@ -1,4 +1,4 @@
-# Aqualine Pool Service Inc | Pool Contractor in Rancho Santa Margarita, CA | License #515862
+# Aqualine Pool Service Inc | Rancho Santa Margarita, CA Pool License #515862
 
 > CSLB license record for Aqualine Pool Service Inc, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

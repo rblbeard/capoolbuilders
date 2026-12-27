@@ -1,4 +1,4 @@
-# Creative Pools & Design LLC | Pool Contractor in Santa Paula, CA | License #1120724
+# Creative Pools & Design LLC | Santa Paula, CA Pool License #1120724
 
 > CSLB license record for Creative Pools & Design LLC, Santa Paula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

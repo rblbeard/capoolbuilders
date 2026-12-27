@@ -1,4 +1,4 @@
-# Pools By Ricketts | Pool Contractor in Madera, CA | License #445664
+# Pools By Ricketts | Madera, CA Pool License #445664
 
 > CSLB license record for Pools By Ricketts, Madera: status, classifications, bond and workers' comp, as of December 8, 2026.
 

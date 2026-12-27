@@ -1,4 +1,4 @@
-# De Vore Pools & Spas | Pool Contractor in San Juan Capistrano, CA | License #401549
+# De Vore Pools & Spas | San Juan Capistrano, CA Pool License #401549
 
 > CSLB license record for De Vore Pools & Spas, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

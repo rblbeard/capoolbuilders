@@ -1,4 +1,4 @@
-# Bi - County Pools Inc | Pool Contractor in Yuba City, CA | License #1012373
+# Bi - County Pools Inc | Yuba City, CA Pool License #1012373
 
 > CSLB license record for Bi - County Pools Inc, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

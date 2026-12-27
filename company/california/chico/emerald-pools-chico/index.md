@@ -1,4 +1,4 @@
-# Emerald Pools | Pool Contractor in Chico, CA | License #940299
+# Emerald Pools | Chico, CA Pool License #940299
 
 > CSLB license record for Emerald Pools, Chico: status, classifications, bond and workers' comp, as of December 8, 2026.
 

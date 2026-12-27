@@ -1,4 +1,4 @@
-# Pivot Custom Pools LLC | Pool Contractor in Palm Desert, CA | License #1153248
+# Pivot Custom Pools LLC | Palm Desert, CA Pool License #1153248
 
 > CSLB license record for Pivot Custom Pools LLC, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Socal Custom Pools Inc | Pool Contractor in Anaheim, CA | License #1160624
+# Socal Custom Pools Inc | Anaheim, CA Pool License #1160624
 
 > CSLB license record for Socal Custom Pools Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

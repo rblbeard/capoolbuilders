@@ -1,4 +1,4 @@
-# Reyes Waterfall Landscaping | Pool Contractor in El Cajon, CA | License #1025438
+# Reyes Waterfall Landscaping | El Cajon, CA Pool License #1025438
 
 > CSLB license record for Reyes Waterfall Landscaping, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

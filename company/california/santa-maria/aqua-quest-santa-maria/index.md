@@ -1,4 +1,4 @@
-# Aqua Quest | Pool Contractor in Santa Maria, CA | License #316049
+# Aqua Quest | Santa Maria, CA Pool License #316049
 
 > CSLB license record for Aqua Quest, Santa Maria: status, classifications, bond and workers' comp, as of December 8, 2026.
 

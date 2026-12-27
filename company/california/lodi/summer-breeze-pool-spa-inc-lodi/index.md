@@ -1,4 +1,4 @@
-# Summer Breeze Pool & Spa Inc | Pool Contractor in Lodi, CA | License #777905
+# Summer Breeze Pool & Spa Inc | Lodi, CA Pool License #777905
 
 > CSLB license record for Summer Breeze Pool & Spa Inc, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

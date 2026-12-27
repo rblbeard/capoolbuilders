@@ -1,4 +1,4 @@
-# Onsite Concrete Solutions | Pool Contractor in Thousand Palms, CA | License #1063442
+# Onsite Concrete Solutions | Thousand Palms, CA Pool License #1063442
 
 > CSLB license record for Onsite Concrete Solutions, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Roger's Pools | Pool Contractor in Redlands, CA | License #960364
+# Roger's Pools | Redlands, CA Pool License #960364
 
 > CSLB license record for Roger's Pools, Redlands: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Spa Duck Pools | Pool Contractor in Soquel, CA | License #1151900
+# Spa Duck Pools | Soquel, CA Pool License #1151900
 
 > CSLB license record for Spa Duck Pools, Soquel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

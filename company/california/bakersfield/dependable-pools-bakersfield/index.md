@@ -1,4 +1,4 @@
-# Dependable Pools | Pool Contractor in Bakersfield, CA | License #1089671
+# Dependable Pools | Bakersfield, CA Pool License #1089671
 
 > CSLB license record for Dependable Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

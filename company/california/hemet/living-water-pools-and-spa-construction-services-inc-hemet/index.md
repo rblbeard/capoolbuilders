@@ -1,4 +1,4 @@
-# Living Water Pools and Spa Construction Services Inc | Pool Contractor in Hemet, CA | License #1151122
+# Living Water Pools and Spa Construction Services Inc | Hemet, CA Pool License #1151122
 
 > CSLB license record for Living Water Pools and Spa Construction Services Inc, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

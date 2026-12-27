@@ -1,4 +1,4 @@
-# Nimbus Pond Inc | Pool Contractor in El Dorado Hills, CA | License #816141
+# Nimbus Pond Inc | El Dorado Hills, CA Pool License #816141
 
 > CSLB license record for Nimbus Pond Inc, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

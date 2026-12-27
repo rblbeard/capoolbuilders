@@ -1,4 +1,4 @@
-# Ultrascape Construction | Pool Contractor in Jamul, CA | License #523467
+# Ultrascape Construction | Jamul, CA Pool License #523467
 
 > CSLB license record for Ultrascape Construction, Jamul: status, classifications, bond and workers' comp, as of December 8, 2026.
 

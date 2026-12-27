@@ -1,4 +1,4 @@
-# Sheetrit David | Pool Contractor in Encino, CA | License #585195
+# Sheetrit David | Encino, CA Pool License #585195
 
 > CSLB license record for Sheetrit David, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

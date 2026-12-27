@@ -1,4 +1,4 @@
-# Freestyle Pools | Pool Contractor in San Diego, CA | License #454544
+# Freestyle Pools | San Diego, CA Pool License #454544
 
 > CSLB license record for Freestyle Pools, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

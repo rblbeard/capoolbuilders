@@ -1,4 +1,4 @@
-# Performance Pool and Spa Maintenance | Pool Contractor in Oak View, CA | License #1096764
+# Performance Pool and Spa Maintenance | Oak View, CA Pool License #1096764
 
 > CSLB license record for Performance Pool and Spa Maintenance, Oak View: status, classifications, bond and workers' comp, as of December 8, 2026.
 

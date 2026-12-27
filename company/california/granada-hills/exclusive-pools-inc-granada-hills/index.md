@@ -1,4 +1,4 @@
-# Exclusive Pools Inc | Pool Contractor in Granada Hills, CA | License #343762
+# Exclusive Pools Inc | Granada Hills, CA Pool License #343762
 
 > CSLB license record for Exclusive Pools Inc, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

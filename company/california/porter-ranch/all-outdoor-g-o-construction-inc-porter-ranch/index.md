@@ -1,4 +1,4 @@
-# All Outdoor G O Construction Inc | Pool Contractor in Porter Ranch, CA | License #721947
+# All Outdoor G O Construction Inc | Porter Ranch, CA Pool License #721947
 
 > CSLB license record for All Outdoor G O Construction Inc, Porter Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Amazing Pools & Spas Inc | Pool Contractor in Cypress, CA | License #898452
+# Amazing Pools & Spas Inc | Cypress, CA Pool License #898452
 
 > CSLB license record for Amazing Pools & Spas Inc, Cypress: status, classifications, bond and workers' comp, as of December 8, 2026.
 

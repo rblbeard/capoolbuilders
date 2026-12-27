@@ -1,4 +1,4 @@
-# Pacific Blue Pools & Spas | Pool Contractor in Moorpark, CA | License #565996
+# Pacific Blue Pools & Spas | Moorpark, CA Pool License #565996
 
 > CSLB license record for Pacific Blue Pools & Spas, Moorpark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

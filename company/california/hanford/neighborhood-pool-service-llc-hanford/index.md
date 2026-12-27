@@ -1,4 +1,4 @@
-# Neighborhood Pool Service LLC | Pool Contractor in Hanford, CA | License #1139527
+# Neighborhood Pool Service LLC | Hanford, CA Pool License #1139527
 
 > CSLB license record for Neighborhood Pool Service LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

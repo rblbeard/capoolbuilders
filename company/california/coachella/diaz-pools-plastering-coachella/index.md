@@ -1,4 +1,4 @@
-# Diaz Pools Plastering | Pool Contractor in Coachella, CA | License #1110186
+# Diaz Pools Plastering | Coachella, CA Pool License #1110186
 
 > CSLB license record for Diaz Pools Plastering, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

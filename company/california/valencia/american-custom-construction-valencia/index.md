@@ -1,4 +1,4 @@
-# American Custom Construction | Pool Contractor in Valencia, CA | License #563444
+# American Custom Construction | Valencia, CA Pool License #563444
 
 > CSLB license record for American Custom Construction, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

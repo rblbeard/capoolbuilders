@@ -1,4 +1,4 @@
-# Pool King Inc | Pool Contractor in Escondido, CA | License #822275
+# Pool King Inc | Escondido, CA Pool License #822275
 
 > CSLB license record for Pool King Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

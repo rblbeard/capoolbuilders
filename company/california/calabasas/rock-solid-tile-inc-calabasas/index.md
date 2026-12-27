@@ -1,4 +1,4 @@
-# Rock Solid Tile Inc | Pool Contractor in Calabasas, CA | License #592855
+# Rock Solid Tile Inc | Calabasas, CA Pool License #592855
 
 > CSLB license record for Rock Solid Tile Inc, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

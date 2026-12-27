@@ -1,4 +1,4 @@
-# Santa Cruz Pool Construction and Service | Pool Contractor in Santa Rosa, CA | License #907392
+# Santa Cruz Pool Construction and Service | Santa Rosa, CA Pool License #907392
 
 > CSLB license record for Santa Cruz Pool Construction and Service, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

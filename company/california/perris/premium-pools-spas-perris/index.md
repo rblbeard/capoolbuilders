@@ -1,4 +1,4 @@
-# Premium Pools & Spas | Pool Contractor in Perris, CA | License #1078638
+# Premium Pools & Spas | Perris, CA Pool License #1078638
 
 > CSLB license record for Premium Pools & Spas, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

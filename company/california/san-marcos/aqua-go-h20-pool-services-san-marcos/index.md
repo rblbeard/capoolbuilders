@@ -1,4 +1,4 @@
-# Aqua Go H20 Pool Services | Pool Contractor in San Marcos, CA | License #1151129
+# Aqua Go H20 Pool Services | San Marcos, CA Pool License #1151129
 
 > CSLB license record for Aqua Go H20 Pool Services, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

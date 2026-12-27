@@ -1,4 +1,4 @@
-# Pacland Inc | Pool Contractor in Ladera Ranch, CA | License #874128
+# Pacland Inc | Ladera Ranch, CA Pool License #874128
 
 > CSLB license record for Pacland Inc, Ladera Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

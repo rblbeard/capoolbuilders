@@ -1,4 +1,4 @@
-# Casillas Pool and Spa Inc | Pool Contractor in La Habra, CA | License #1098319
+# Casillas Pool and Spa Inc | La Habra, CA Pool License #1098319
 
 > CSLB license record for Casillas Pool and Spa Inc, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

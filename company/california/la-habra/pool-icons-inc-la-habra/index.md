@@ -1,4 +1,4 @@
-# Pool Icons Inc | Pool Contractor in La Habra, CA | License #479446
+# Pool Icons Inc | La Habra, CA Pool License #479446
 
 > CSLB license record for Pool Icons Inc, La Habra: status, classifications, bond and workers' comp, as of December 8, 2026.
 

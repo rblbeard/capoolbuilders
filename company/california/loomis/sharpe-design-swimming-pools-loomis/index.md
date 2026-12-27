@@ -1,4 +1,4 @@
-# Sharpe Design Swimming Pools | Pool Contractor in Loomis, CA | License #1031834
+# Sharpe Design Swimming Pools | Loomis, CA Pool License #1031834
 
 > CSLB license record for Sharpe Design Swimming Pools, Loomis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

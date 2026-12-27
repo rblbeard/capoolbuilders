@@ -1,4 +1,4 @@
-# Ventura Concrete Guy | Pool Contractor in Ventura, CA | License #746751
+# Ventura Concrete Guy | Ventura, CA Pool License #746751
 
 > CSLB license record for Ventura Concrete Guy, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

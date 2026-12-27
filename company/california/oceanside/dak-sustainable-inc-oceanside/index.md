@@ -1,4 +1,4 @@
-# Dak Sustainable Inc | Pool Contractor in Oceanside, CA | License #1016862
+# Dak Sustainable Inc | Oceanside, CA Pool License #1016862
 
 > CSLB license record for Dak Sustainable Inc, Oceanside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

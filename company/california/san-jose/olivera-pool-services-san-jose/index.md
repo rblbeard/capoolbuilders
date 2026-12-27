@@ -1,4 +1,4 @@
-# Olivera Pool Services | Pool Contractor in San Jose, CA | License #1046393
+# Olivera Pool Services | San Jose, CA Pool License #1046393
 
 > CSLB license record for Olivera Pool Services, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

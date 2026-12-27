@@ -1,4 +1,4 @@
-# Boyle David | Pool Contractor in Desert Hot Springs, CA | License #997307
+# Boyle David | Desert Hot Springs, CA Pool License #997307
 
 > CSLB license record for Boyle David, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# RDL Pools | Pool Contractor in Montebello, CA | License #1147759
+# RDL Pools | Montebello, CA Pool License #1147759
 
 > CSLB license record for RDL Pools, Montebello: status, classifications, bond and workers' comp, as of December 8, 2026.
 

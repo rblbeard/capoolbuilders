@@ -1,4 +1,4 @@
-# Rip Concrete | Pool Contractor in Menifee, CA | License #1068268
+# Rip Concrete | Menifee, CA Pool License #1068268
 
 > CSLB license record for Rip Concrete, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

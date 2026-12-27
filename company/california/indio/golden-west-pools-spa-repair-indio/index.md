@@ -1,4 +1,4 @@
-# Golden West Pools & Spa Repair | Pool Contractor in Indio, CA | License #262399
+# Golden West Pools & Spa Repair | Indio, CA Pool License #262399
 
 > CSLB license record for Golden West Pools & Spa Repair, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

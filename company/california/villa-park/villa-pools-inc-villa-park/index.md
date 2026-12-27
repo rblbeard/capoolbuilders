@@ -1,4 +1,4 @@
-# Villa Pools Inc | Pool Contractor in Villa Park, CA | License #1004609
+# Villa Pools Inc | Villa Park, CA Pool License #1004609
 
 > CSLB license record for Villa Pools Inc, Villa Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

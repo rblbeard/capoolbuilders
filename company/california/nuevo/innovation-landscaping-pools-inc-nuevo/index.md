@@ -1,4 +1,4 @@
-# Innovation Landscaping & Pools Inc | Pool Contractor in Nuevo, CA | License #1105262
+# Innovation Landscaping & Pools Inc | Nuevo, CA Pool License #1105262
 
 > CSLB license record for Innovation Landscaping & Pools Inc, Nuevo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Larson Pools Inc | Pool Contractor in Antioch, CA | License #876038
+# Larson Pools Inc | Antioch, CA Pool License #876038
 
 > CSLB license record for Larson Pools Inc, Antioch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

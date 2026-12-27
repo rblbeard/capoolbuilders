@@ -1,4 +1,4 @@
-# Land Mechanics Inc | Pool Contractor in Orange, CA | License #500037
+# Land Mechanics Inc | Orange, CA Pool License #500037
 
 > CSLB license record for Land Mechanics Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

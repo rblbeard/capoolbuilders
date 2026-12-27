@@ -1,4 +1,4 @@
-# Master Pools Plastering | Pool Contractor in Bakersfield, CA | License #1105985
+# Master Pools Plastering | Bakersfield, CA Pool License #1105985
 
 > CSLB license record for Master Pools Plastering, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Picture Perfect Construction Inc | Pool Contractor in Glendora, CA | License #867699
+# Picture Perfect Construction Inc | Glendora, CA Pool License #867699
 
 > CSLB license record for Picture Perfect Construction Inc, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

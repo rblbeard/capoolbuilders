@@ -1,4 +1,4 @@
-# Ace Pool Service Inc | Pool Contractor in Concord, CA | License #874020
+# Ace Pool Service Inc | Concord, CA Pool License #874020
 
 > CSLB license record for Ace Pool Service Inc, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

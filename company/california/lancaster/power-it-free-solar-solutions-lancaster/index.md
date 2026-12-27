@@ -1,4 +1,4 @@
-# Power It Free Solar Solutions | Pool Contractor in Lancaster, CA | License #684430
+# Power It Free Solar Solutions | Lancaster, CA Pool License #684430
 
 > CSLB license record for Power It Free Solar Solutions, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

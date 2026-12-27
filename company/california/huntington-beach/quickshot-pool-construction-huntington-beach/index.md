@@ -1,4 +1,4 @@
-# Quickshot Pool Construction | Pool Contractor in Huntington Beach, CA | License #820869
+# Quickshot Pool Construction | Huntington Beach, CA Pool License #820869
 
 > CSLB license record for Quickshot Pool Construction, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

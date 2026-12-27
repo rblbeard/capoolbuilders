@@ -1,4 +1,4 @@
-# Campbell Landscapes Inc | Pool Contractor in La Verne, CA | License #572044
+# Campbell Landscapes Inc | La Verne, CA Pool License #572044
 
 > CSLB license record for Campbell Landscapes Inc, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

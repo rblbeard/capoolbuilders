@@ -1,4 +1,4 @@
-# Aqua Source LLC | Pool Contractor in Galt, CA | License #940786
+# Aqua Source LLC | Galt, CA Pool License #940786
 
 > CSLB license record for Aqua Source LLC, Galt: status, classifications, bond and workers' comp, as of December 8, 2026.
 

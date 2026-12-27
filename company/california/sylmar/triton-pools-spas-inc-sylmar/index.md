@@ -1,4 +1,4 @@
-# Triton Pools & Spas Inc | Pool Contractor in Sylmar, CA | License #1130616
+# Triton Pools & Spas Inc | Sylmar, CA Pool License #1130616
 
 > CSLB license record for Triton Pools & Spas Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Matthew Watson Pools and Spas | Pool Contractor in Temecula, CA | License #1132667
+# Matthew Watson Pools and Spas | Temecula, CA Pool License #1132667
 
 > CSLB license record for Matthew Watson Pools and Spas, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

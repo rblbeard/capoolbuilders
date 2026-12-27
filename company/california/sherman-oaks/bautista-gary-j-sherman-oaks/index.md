@@ -1,4 +1,4 @@
-# Bautista Gary J | Pool Contractor in Sherman Oaks, CA | License #729178
+# Bautista Gary J | Sherman Oaks, CA Pool License #729178
 
 > CSLB license record for Bautista Gary J, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Abco Vinyl Pool Repair | Pool Contractor in La Mesa, CA | License #591900
+# Abco Vinyl Pool Repair | La Mesa, CA Pool License #591900
 
 > CSLB license record for Abco Vinyl Pool Repair, La Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

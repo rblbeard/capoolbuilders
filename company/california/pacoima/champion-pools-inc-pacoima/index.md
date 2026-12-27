@@ -1,4 +1,4 @@
-# Champion Pools Inc | Pool Contractor in Pacoima, CA | License #1105426
+# Champion Pools Inc | Pacoima, CA Pool License #1105426
 
 > CSLB license record for Champion Pools Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Rowell Enterprises Inc | Pool Contractor in Orangevale, CA | License #1035381
+# Rowell Enterprises Inc | Orangevale, CA Pool License #1035381
 
 > CSLB license record for Rowell Enterprises Inc, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

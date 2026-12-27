@@ -1,4 +1,4 @@
-# FHL General Contractor Inc | Pool Contractor in Gilroy, CA | License #1163789
+# FHL General Contractor Inc | Gilroy, CA Pool License #1163789
 
 > CSLB license record for FHL General Contractor Inc, Gilroy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Steven C Carnes - General Contractor | Pool Contractor in Palm Springs, CA | License #796368
+# Steven C Carnes - General Contractor | Palm Springs, CA Pool License #796368
 
 > CSLB license record for Steven C Carnes - General Contractor, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

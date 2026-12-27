@@ -1,4 +1,4 @@
-# Siqueiros Pools | Pool Contractor in Indio, CA | License #1052374
+# Siqueiros Pools | Indio, CA Pool License #1052374
 
 > CSLB license record for Siqueiros Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

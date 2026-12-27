@@ -1,4 +1,4 @@
-# Nogues Marco A | Pool Contractor in La Quinta, CA | License #1078156
+# Nogues Marco A | La Quinta, CA Pool License #1078156
 
 > CSLB license record for Nogues Marco A, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

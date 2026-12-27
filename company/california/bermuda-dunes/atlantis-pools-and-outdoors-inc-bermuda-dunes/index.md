@@ -1,4 +1,4 @@
-# Atlantis Pools and Outdoors Inc | Pool Contractor in Bermuda Dunes, CA | License #1098611
+# Atlantis Pools and Outdoors Inc | Bermuda Dunes, CA Pool License #1098611
 
 > CSLB license record for Atlantis Pools and Outdoors Inc, Bermuda Dunes: status, classifications, bond and workers' comp, as of December 8, 2026.
 

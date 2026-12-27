@@ -1,4 +1,4 @@
-# Sandoval Pools | Pool Contractor in La Quinta, CA | License #1130640
+# Sandoval Pools | La Quinta, CA Pool License #1130640
 
 > CSLB license record for Sandoval Pools, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

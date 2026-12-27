@@ -1,4 +1,4 @@
-# Jensen Custom Homes | Pool Contractor in Roseville, CA | License #789941
+# Jensen Custom Homes | Roseville, CA Pool License #789941
 
 > CSLB license record for Jensen Custom Homes, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

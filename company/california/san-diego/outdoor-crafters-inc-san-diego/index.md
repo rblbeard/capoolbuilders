@@ -1,4 +1,4 @@
-# Outdoor Crafters Inc | Pool Contractor in San Diego, CA | License #1150846
+# Outdoor Crafters Inc | San Diego, CA Pool License #1150846
 
 > CSLB license record for Outdoor Crafters Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

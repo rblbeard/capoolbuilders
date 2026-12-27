@@ -1,4 +1,4 @@
-# Eco Green Pool and Spa | Pool Contractor in Huntington Beach, CA | License #1059892
+# Eco Green Pool and Spa | Huntington Beach, CA Pool License #1059892
 
 > CSLB license record for Eco Green Pool and Spa, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

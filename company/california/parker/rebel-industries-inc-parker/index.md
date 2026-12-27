@@ -1,4 +1,4 @@
-# Rebel Industries Inc | Pool Contractor in Parker, CO | License #807357
+# Rebel Industries Inc | Parker, CO Pool License #807357
 
 > CSLB license record for Rebel Industries Inc, Parker: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Warrington Bruce | Pool Contractor in San Juan Capistrano, CA | License #515337
+# Warrington Bruce | San Juan Capistrano, CA Pool License #515337
 
 > CSLB license record for Warrington Bruce, San Juan Capistrano: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Becker Studios Construction | Pool Contractor in Santa Barbara, CA | License #713248
+# Becker Studios Construction | Santa Barbara, CA Pool License #713248
 
 > CSLB license record for Becker Studios Construction, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

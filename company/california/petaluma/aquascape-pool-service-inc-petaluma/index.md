@@ -1,4 +1,4 @@
-# Aquascape Pool Service Inc | Pool Contractor in Petaluma, CA | License #970155
+# Aquascape Pool Service Inc | Petaluma, CA Pool License #970155
 
 > CSLB license record for Aquascape Pool Service Inc, Petaluma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

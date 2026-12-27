@@ -1,4 +1,4 @@
-# Gattuso Pool Corporation | Pool Contractor in Palm Springs, CA | License #672850
+# Gattuso Pool Corporation | Palm Springs, CA Pool License #672850
 
 > CSLB license record for Gattuso Pool Corporation, Palm Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

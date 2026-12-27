@@ -1,4 +1,4 @@
-# Luxury Pool Construction and Design | Pool Contractor in La Quinta, CA | License #1062880
+# Luxury Pool Construction and Design | La Quinta, CA Pool License #1062880
 
 > CSLB license record for Luxury Pool Construction and Design, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

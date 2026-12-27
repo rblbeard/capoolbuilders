@@ -1,4 +1,4 @@
-# Npi Concrete | Pool Contractor in Sylmar, CA | License #963509
+# Npi Concrete | Sylmar, CA Pool License #963509
 
 > CSLB license record for Npi Concrete, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

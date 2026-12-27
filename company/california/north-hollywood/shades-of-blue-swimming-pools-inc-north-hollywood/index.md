@@ -1,4 +1,4 @@
-# Shades of Blue Swimming Pools Inc | Pool Contractor in North Hollywood, CA | License #1115793
+# Shades of Blue Swimming Pools Inc | North Hollywood, CA Pool License #1115793
 
 > CSLB license record for Shades of Blue Swimming Pools Inc, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# All American Pool & Spa | Pool Contractor in Hemet, CA | License #1151189
+# All American Pool & Spa | Hemet, CA Pool License #1151189
 
 > CSLB license record for All American Pool & Spa, Hemet: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Sam's Pool Service & Construction | Pool Contractor in Winnetka, CA | License #1041757
+# Sam's Pool Service & Construction | Winnetka, CA Pool License #1041757
 
 > CSLB license record for Sam's Pool Service & Construction, Winnetka: status, classifications, bond and workers' comp, as of December 8, 2026.
 

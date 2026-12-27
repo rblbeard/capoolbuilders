@@ -1,4 +1,4 @@
-# Seashell Swimming Pools | Pool Contractor in Sacramento, CA | License #1113552
+# Seashell Swimming Pools | Sacramento, CA Pool License #1113552
 
 > CSLB license record for Seashell Swimming Pools, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

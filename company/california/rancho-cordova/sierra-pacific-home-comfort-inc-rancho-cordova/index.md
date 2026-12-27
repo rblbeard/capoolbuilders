@@ -1,4 +1,4 @@
-# Sierra Pacific Home & Comfort Inc | Pool Contractor in Rancho Cordova, CA | License #453302
+# Sierra Pacific Home & Comfort Inc | Rancho Cordova, CA Pool License #453302
 
 > CSLB license record for Sierra Pacific Home & Comfort Inc, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

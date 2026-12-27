@@ -1,4 +1,4 @@
-# Pool Institute | Pool Contractor in Roseville, CA | License #937406
+# Pool Institute | Roseville, CA Pool License #937406
 
 > CSLB license record for Pool Institute, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

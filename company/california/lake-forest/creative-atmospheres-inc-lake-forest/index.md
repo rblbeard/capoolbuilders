@@ -1,4 +1,4 @@
-# Creative Atmospheres Inc | Pool Contractor in Lake Forest, CA | License #925248
+# Creative Atmospheres Inc | Lake Forest, CA Pool License #925248
 
 > CSLB license record for Creative Atmospheres Inc, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

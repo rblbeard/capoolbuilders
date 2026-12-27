@@ -1,4 +1,4 @@
-# Mojave Green Construction | Pool Contractor in Yucca Valley, CA | License #971109
+# Mojave Green Construction | Yucca Valley, CA Pool License #971109
 
 > CSLB license record for Mojave Green Construction, Yucca Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

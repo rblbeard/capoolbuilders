@@ -1,4 +1,4 @@
-# Real Plants Inc | Pool Contractor in Ladera Ranch, CA | License #883497
+# Real Plants Inc | Ladera Ranch, CA Pool License #883497
 
 > CSLB license record for Real Plants Inc, Ladera Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

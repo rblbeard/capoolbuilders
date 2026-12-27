@@ -1,4 +1,4 @@
-# Alonzo Eliseo | Pool Contractor in Santa Ana, CA | License #1065225
+# Alonzo Eliseo | Santa Ana, CA Pool License #1065225
 
 > CSLB license record for Alonzo Eliseo, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

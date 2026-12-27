@@ -1,4 +1,4 @@
-# Norcal Pools Inc | Pool Contractor in Turlock, CA | License #1134057
+# Norcal Pools Inc | Turlock, CA Pool License #1134057
 
 > CSLB license record for Norcal Pools Inc, Turlock: status, classifications, bond and workers' comp, as of December 8, 2026.
 

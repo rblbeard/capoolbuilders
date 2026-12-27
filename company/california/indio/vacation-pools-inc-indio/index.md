@@ -1,4 +1,4 @@
-# Vacation Pools Inc | Pool Contractor in Indio, CA | License #856835
+# Vacation Pools Inc | Indio, CA Pool License #856835
 
 > CSLB license record for Vacation Pools Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

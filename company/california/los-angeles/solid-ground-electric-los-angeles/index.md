@@ -1,4 +1,4 @@
-# Solid Ground Electric | Pool Contractor in Los Angeles, CA | License #994585
+# Solid Ground Electric | Los Angeles, CA Pool License #994585
 
 > CSLB license record for Solid Ground Electric, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

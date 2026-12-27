@@ -1,4 +1,4 @@
-# Vazquez Pools Inc | Pool Contractor in Freedom, CA | License #1091541
+# Vazquez Pools Inc | Freedom, CA Pool License #1091541
 
 > CSLB license record for Vazquez Pools Inc, Freedom: status, classifications, bond and workers' comp, as of December 8, 2026.
 

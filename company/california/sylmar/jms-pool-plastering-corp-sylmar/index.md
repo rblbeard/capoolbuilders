@@ -1,4 +1,4 @@
-# JMS Pool Plastering Corp | Pool Contractor in Sylmar, CA | License #1159487
+# JMS Pool Plastering Corp | Sylmar, CA Pool License #1159487
 
 > CSLB license record for JMS Pool Plastering Corp, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

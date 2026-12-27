@@ -1,4 +1,4 @@
-# Luxury Grading Construction Consultant | Pool Contractor in Ripon, CA | License #1106484
+# Luxury Grading Construction Consultant | Ripon, CA Pool License #1106484
 
 > CSLB license record for Luxury Grading Construction Consultant, Ripon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

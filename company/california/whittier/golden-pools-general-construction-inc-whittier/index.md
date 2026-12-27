@@ -1,4 +1,4 @@
-# Golden Pools & General Construction Inc | Pool Contractor in Whittier, CA | License #932345
+# Golden Pools & General Construction Inc | Whittier, CA Pool License #932345
 
 > CSLB license record for Golden Pools & General Construction Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

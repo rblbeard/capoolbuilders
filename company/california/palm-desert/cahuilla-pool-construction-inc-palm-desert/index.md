@@ -1,4 +1,4 @@
-# Cahuilla Pool Construction Inc | Pool Contractor in Palm Desert, CA | License #692059
+# Cahuilla Pool Construction Inc | Palm Desert, CA Pool License #692059
 
 > CSLB license record for Cahuilla Pool Construction Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

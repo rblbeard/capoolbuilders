@@ -1,4 +1,4 @@
-# CB Design and Landscape | Pool Contractor in Healdsburg, CA | License #484996
+# CB Design and Landscape | Healdsburg, CA Pool License #484996
 
 > CSLB license record for CB Design and Landscape, Healdsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

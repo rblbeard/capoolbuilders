@@ -1,4 +1,4 @@
-# Indigo Pool & Spa Inc | Pool Contractor in Laguna Niguel, CA | License #1057307
+# Indigo Pool & Spa Inc | Laguna Niguel, CA Pool License #1057307
 
 > CSLB license record for Indigo Pool & Spa Inc, Laguna Niguel: status, classifications, bond and workers' comp, as of December 8, 2026.
 

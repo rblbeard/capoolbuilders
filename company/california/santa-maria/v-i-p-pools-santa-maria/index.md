@@ -1,4 +1,4 @@
-# V I P Pools | Pool Contractor in Santa Maria, CA | License #539718
+# V I P Pools | Santa Maria, CA Pool License #539718
 
 > CSLB license record for V I P Pools, Santa Maria: status, classifications, bond and workers' comp, as of December 8, 2026.
 

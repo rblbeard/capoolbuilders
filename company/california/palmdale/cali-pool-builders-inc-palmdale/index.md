@@ -1,4 +1,4 @@
-# Cali Pool Builders Inc | Pool Contractor in Palmdale, CA | License #985593
+# Cali Pool Builders Inc | Palmdale, CA Pool License #985593
 
 > CSLB license record for Cali Pool Builders Inc, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

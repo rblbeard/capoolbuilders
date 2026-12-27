@@ -1,4 +1,4 @@
-# Hydra Pools Inc | Pool Contractor in Santa Ana, CA | License #991630
+# Hydra Pools Inc | Santa Ana, CA Pool License #991630
 
 > CSLB license record for Hydra Pools Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

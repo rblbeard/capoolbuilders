@@ -1,4 +1,4 @@
-# CNC Pool Construction LLC | Pool Contractor in Grand Terrace, CA | License #1161992
+# CNC Pool Construction LLC | Grand Terrace, CA Pool License #1161992
 
 > CSLB license record for CNC Pool Construction LLC, Grand Terrace: status, classifications, bond and workers' comp, as of December 8, 2026.
 

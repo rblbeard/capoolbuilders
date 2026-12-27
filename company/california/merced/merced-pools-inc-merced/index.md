@@ -1,4 +1,4 @@
-# Merced Pools Inc | Pool Contractor in Merced, CA | License #826612
+# Merced Pools Inc | Merced, CA Pool License #826612
 
 > CSLB license record for Merced Pools Inc, Merced: status, classifications, bond and workers' comp, as of December 8, 2026.
 

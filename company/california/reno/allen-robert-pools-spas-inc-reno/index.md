@@ -1,4 +1,4 @@
-# Allen Robert Pools & Spas Inc | Pool Contractor in Reno, NV | License #950982
+# Allen Robert Pools & Spas Inc | Reno, NV Pool License #950982
 
 > CSLB license record for Allen Robert Pools & Spas Inc, Reno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

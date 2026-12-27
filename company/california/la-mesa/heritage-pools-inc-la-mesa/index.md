@@ -1,4 +1,4 @@
-# Heritage Pools Inc | Pool Contractor in La Mesa, CA | License #495843
+# Heritage Pools Inc | La Mesa, CA Pool License #495843
 
 > CSLB license record for Heritage Pools Inc, La Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

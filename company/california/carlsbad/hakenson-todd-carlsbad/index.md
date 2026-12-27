@@ -1,4 +1,4 @@
-# Hakenson Todd | Pool Contractor in Carlsbad, CA | License #921381
+# Hakenson Todd | Carlsbad, CA Pool License #921381
 
 > CSLB license record for Hakenson Todd, Carlsbad: status, classifications, bond and workers' comp, as of December 8, 2026.
 

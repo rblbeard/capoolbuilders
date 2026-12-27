@@ -1,4 +1,4 @@
-# Southland Pool Plastering Inc | Pool Contractor in Rancho Cucamonga, CA | License #365272
+# Southland Pool Plastering Inc | Rancho Cucamonga, CA Pool License #365272
 
 > CSLB license record for Southland Pool Plastering Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

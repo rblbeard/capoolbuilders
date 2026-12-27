@@ -1,4 +1,4 @@
-# Legacy Homes | Pool Contractor in Bakersfield, CA | License #797421
+# Legacy Homes | Bakersfield, CA Pool License #797421
 
 > CSLB license record for Legacy Homes, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

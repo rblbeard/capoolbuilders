@@ -1,4 +1,4 @@
-# Drop & Son's Construction Inc | Pool Contractor in Rancho Cucamonga, CA | License #632307
+# Drop & Son's Construction Inc | Rancho Cucamonga, CA Pool License #632307
 
 > CSLB license record for Drop & Son's Construction Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

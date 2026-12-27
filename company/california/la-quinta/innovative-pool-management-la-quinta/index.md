@@ -1,4 +1,4 @@
-# Innovative Pool Management | Pool Contractor in La Quinta, CA | License #1062734
+# Innovative Pool Management | La Quinta, CA Pool License #1062734
 
 > CSLB license record for Innovative Pool Management, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

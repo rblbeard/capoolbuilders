@@ -1,4 +1,4 @@
-# Poolamedics | Pool Contractor in Encino, CA | License #907618
+# Poolamedics | Encino, CA Pool License #907618
 
 > CSLB license record for Poolamedics, Encino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

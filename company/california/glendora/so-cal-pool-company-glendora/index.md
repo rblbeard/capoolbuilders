@@ -1,4 +1,4 @@
-# So Cal Pool Company | Pool Contractor in Glendora, CA | License #845392
+# So Cal Pool Company | Glendora, CA Pool License #845392
 
 > CSLB license record for So Cal Pool Company, Glendora: status, classifications, bond and workers' comp, as of December 8, 2026.
 

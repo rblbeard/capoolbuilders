@@ -1,4 +1,4 @@
-# Crystal Clear Pool & Spa Inc | Pool Contractor in Monrovia, CA | License #805833
+# Crystal Clear Pool & Spa Inc | Monrovia, CA Pool License #805833
 
 > CSLB license record for Crystal Clear Pool & Spa Inc, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

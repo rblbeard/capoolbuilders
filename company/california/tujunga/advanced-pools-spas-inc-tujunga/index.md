@@ -1,4 +1,4 @@
-# Advanced Pools & Spas Inc | Pool Contractor in Tujunga, CA | License #570305
+# Advanced Pools & Spas Inc | Tujunga, CA Pool License #570305
 
 > CSLB license record for Advanced Pools & Spas Inc, Tujunga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

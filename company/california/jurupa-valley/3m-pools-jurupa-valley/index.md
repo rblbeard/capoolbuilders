@@ -1,4 +1,4 @@
-# 3M Pools | Pool Contractor in Jurupa Valley, CA | License #1045078
+# 3M Pools | Jurupa Valley, CA Pool License #1045078
 
 > CSLB license record for 3M Pools, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

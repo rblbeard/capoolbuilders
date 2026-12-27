@@ -1,4 +1,4 @@
-# Estates Pool and Spa Inc | Pool Contractor in Ramona, CA | License #1093411
+# Estates Pool and Spa Inc | Ramona, CA Pool License #1093411
 
 > CSLB license record for Estates Pool and Spa Inc, Ramona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

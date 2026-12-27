@@ -1,4 +1,4 @@
-# M T M Construction | Pool Contractor in Alpine, CA | License #706655
+# M T M Construction | Alpine, CA Pool License #706655
 
 > CSLB license record for M T M Construction, Alpine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

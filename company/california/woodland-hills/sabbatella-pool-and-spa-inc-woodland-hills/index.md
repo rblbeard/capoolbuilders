@@ -1,4 +1,4 @@
-# Sabbatella Pool and Spa, Inc | Pool Contractor in Woodland Hills, CA | License #1160798
+# Sabbatella Pool and Spa, Inc | Woodland Hills, CA Pool License #1160798
 
 > CSLB license record for Sabbatella Pool and Spa, Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

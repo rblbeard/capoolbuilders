@@ -1,4 +1,4 @@
-# Golden Leaf Construction Inc | Pool Contractor in Ontario, CA | License #876099
+# Golden Leaf Construction Inc | Ontario, CA Pool License #876099
 
 > CSLB license record for Golden Leaf Construction Inc, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

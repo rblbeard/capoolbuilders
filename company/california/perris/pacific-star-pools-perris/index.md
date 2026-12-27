@@ -1,4 +1,4 @@
-# Pacific Star Pools | Pool Contractor in Perris, CA | License #1088366
+# Pacific Star Pools | Perris, CA Pool License #1088366
 
 > CSLB license record for Pacific Star Pools, Perris: status, classifications, bond and workers' comp, as of December 8, 2026.
 

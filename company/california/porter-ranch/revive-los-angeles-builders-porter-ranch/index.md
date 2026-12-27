@@ -1,4 +1,4 @@
-# Revive Los Angeles Builders | Pool Contractor in Porter Ranch, CA | License #1067952
+# Revive Los Angeles Builders | Porter Ranch, CA Pool License #1067952
 
 > CSLB license record for Revive Los Angeles Builders, Porter Ranch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

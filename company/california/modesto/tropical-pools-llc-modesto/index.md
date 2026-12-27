@@ -1,4 +1,4 @@
-# Tropical Pools LLC | Pool Contractor in Modesto, CA | License #706168
+# Tropical Pools LLC | Modesto, CA Pool License #706168
 
 > CSLB license record for Tropical Pools LLC, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

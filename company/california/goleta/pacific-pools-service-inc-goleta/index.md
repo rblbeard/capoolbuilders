@@ -1,4 +1,4 @@
-# Pacific Pools Service Inc | Pool Contractor in Goleta, CA | License #991069
+# Pacific Pools Service Inc | Goleta, CA Pool License #991069
 
 > CSLB license record for Pacific Pools Service Inc, Goleta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

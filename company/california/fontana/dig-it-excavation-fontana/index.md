@@ -1,4 +1,4 @@
-# Dig It Excavation | Pool Contractor in Fontana, CA | License #961439
+# Dig It Excavation | Fontana, CA Pool License #961439
 
 > CSLB license record for Dig It Excavation, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

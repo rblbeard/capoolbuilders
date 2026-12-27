@@ -1,4 +1,4 @@
-# Pacific Breeze Building Solutions Inc | Pool Contractor in La Mirada, CA | License #1019675
+# Pacific Breeze Building Solutions Inc | La Mirada, CA Pool License #1019675
 
 > CSLB license record for Pacific Breeze Building Solutions Inc, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

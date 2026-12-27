@@ -1,4 +1,4 @@
-# Delta Pools | Pool Contractor in Avery, CA | License #969646
+# Delta Pools | Avery, CA Pool License #969646
 
 > CSLB license record for Delta Pools, Avery: status, classifications, bond and workers' comp, as of December 8, 2026.
 

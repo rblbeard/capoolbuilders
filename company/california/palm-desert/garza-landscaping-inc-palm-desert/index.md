@@ -1,4 +1,4 @@
-# Garza Landscaping Inc | Pool Contractor in Palm Desert, CA | License #437953
+# Garza Landscaping Inc | Palm Desert, CA Pool License #437953
 
 > CSLB license record for Garza Landscaping Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

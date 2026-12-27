@@ -1,4 +1,4 @@
-# MR Jose Pools and Spa | Pool Contractor in Jurupa Valley, CA | License #1158297
+# MR Jose Pools and Spa | Jurupa Valley, CA Pool License #1158297
 
 > CSLB license record for MR Jose Pools and Spa, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

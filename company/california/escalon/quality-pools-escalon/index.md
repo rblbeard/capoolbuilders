@@ -1,4 +1,4 @@
-# Quality Pools | Pool Contractor in Escalon, CA | License #773289
+# Quality Pools | Escalon, CA Pool License #773289
 
 > CSLB license record for Quality Pools, Escalon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

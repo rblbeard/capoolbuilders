@@ -1,4 +1,4 @@
-# RC Custom Pools | Pool Contractor in Escondido, CA | License #1120208
+# RC Custom Pools | Escondido, CA Pool License #1120208
 
 > CSLB license record for RC Custom Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

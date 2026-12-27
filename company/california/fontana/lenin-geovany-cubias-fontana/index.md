@@ -1,4 +1,4 @@
-# Lenin Geovany Cubias | Pool Contractor in Fontana, CA | License #1143810
+# Lenin Geovany Cubias | Fontana, CA Pool License #1143810
 
 > CSLB license record for Lenin Geovany Cubias, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

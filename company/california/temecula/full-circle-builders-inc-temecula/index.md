@@ -1,4 +1,4 @@
-# Full Circle Builders Inc | Pool Contractor in Temecula, CA | License #1009685
+# Full Circle Builders Inc | Temecula, CA Pool License #1009685
 
 > CSLB license record for Full Circle Builders Inc, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

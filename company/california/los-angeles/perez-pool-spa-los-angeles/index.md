@@ -1,4 +1,4 @@
-# Perez Pool & Spa | Pool Contractor in Los Angeles, CA | License #939968
+# Perez Pool & Spa | Los Angeles, CA Pool License #939968
 
 > CSLB license record for Perez Pool & Spa, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

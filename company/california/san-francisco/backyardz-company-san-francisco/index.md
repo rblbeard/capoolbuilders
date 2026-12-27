@@ -1,4 +1,4 @@
-# Backyardz Company | Pool Contractor in San Francisco, CA | License #1095504
+# Backyardz Company | San Francisco, CA Pool License #1095504
 
 > CSLB license record for Backyardz Company, San Francisco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

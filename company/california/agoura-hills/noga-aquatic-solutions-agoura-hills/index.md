@@ -1,4 +1,4 @@
-# Noga Aquatic Solutions | Pool Contractor in Agoura Hills, CA | License #1165164
+# Noga Aquatic Solutions | Agoura Hills, CA Pool License #1165164
 
 > CSLB license record for Noga Aquatic Solutions, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

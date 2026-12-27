@@ -1,4 +1,4 @@
-# Preferred Pool & Spa Contractors | Pool Contractor in Newhall, CA | License #735431
+# Preferred Pool & Spa Contractors | Newhall, CA Pool License #735431
 
 > CSLB license record for Preferred Pool & Spa Contractors, Newhall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

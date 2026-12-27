@@ -1,4 +1,4 @@
-# All Clear Pools & Spa Maintenance | Pool Contractor in Concord, CA | License #702710
+# All Clear Pools & Spa Maintenance | Concord, CA Pool License #702710
 
 > CSLB license record for All Clear Pools & Spa Maintenance, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

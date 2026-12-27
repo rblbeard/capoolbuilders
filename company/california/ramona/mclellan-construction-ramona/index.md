@@ -1,4 +1,4 @@
-# Mclellan Construction | Pool Contractor in Ramona, CA | License #947803
+# Mclellan Construction | Ramona, CA Pool License #947803
 
 > CSLB license record for Mclellan Construction, Ramona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

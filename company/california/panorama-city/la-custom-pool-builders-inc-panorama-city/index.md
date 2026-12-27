@@ -1,4 +1,4 @@
-# La Custom Pool Builders Inc | Pool Contractor in Panorama City, CA | License #1103651
+# La Custom Pool Builders Inc | Panorama City, CA Pool License #1103651
 
 > CSLB license record for La Custom Pool Builders Inc, Panorama City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

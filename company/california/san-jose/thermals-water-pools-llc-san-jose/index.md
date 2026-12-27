@@ -1,4 +1,4 @@
-# Thermals Water Pools LLC | Pool Contractor in San Jose, CA | License #1150887
+# Thermals Water Pools LLC | San Jose, CA Pool License #1150887
 
 > CSLB license record for Thermals Water Pools LLC, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

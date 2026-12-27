@@ -1,4 +1,4 @@
-# Mile High Pool & Spa | Pool Contractor in Lake Arrowhead, CA | License #521779
+# Mile High Pool & Spa | Lake Arrowhead, CA Pool License #521779
 
 > CSLB license record for Mile High Pool & Spa, Lake Arrowhead: status, classifications, bond and workers' comp, as of December 8, 2026.
 

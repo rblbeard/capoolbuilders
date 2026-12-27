@@ -1,4 +1,4 @@
-# Sal Gallo MSN Pool Services Corp | Pool Contractor in Whittier, CA | License #1046791
+# Sal Gallo MSN Pool Services Corp | Whittier, CA Pool License #1046791
 
 > CSLB license record for Sal Gallo MSN Pool Services Corp, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Melo's Pools LLC | Pool Contractor in Bakersfield, CA | License #1163678
+# Melo's Pools LLC | Bakersfield, CA Pool License #1163678
 
 > CSLB license record for Melo's Pools LLC, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Skypool Construction Inc | Pool Contractor in Los Angeles, CA | License #1146779
+# Skypool Construction Inc | Los Angeles, CA Pool License #1146779
 
 > CSLB license record for Skypool Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

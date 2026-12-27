@@ -1,4 +1,4 @@
-# Wesley D Hawks | Pool Contractor in Abilene, TX | License #994364
+# Wesley D Hawks | Abilene, TX Pool License #994364
 
 > CSLB license record for Wesley D Hawks, Abilene: status, classifications, bond and workers' comp, as of December 8, 2026.
 

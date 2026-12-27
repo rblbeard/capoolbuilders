@@ -1,4 +1,4 @@
-# Poly'a Construction | Pool Contractor in Temecula, CA | License #759408
+# Poly'a Construction | Temecula, CA Pool License #759408
 
 > CSLB license record for Poly'a Construction, Temecula: status, classifications, bond and workers' comp, as of December 8, 2026.
 

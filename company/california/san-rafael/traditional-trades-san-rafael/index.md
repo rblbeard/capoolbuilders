@@ -1,4 +1,4 @@
-# Traditional Trades | Pool Contractor in San Rafael, CA | License #962144
+# Traditional Trades | San Rafael, CA Pool License #962144
 
 > CSLB license record for Traditional Trades, San Rafael: status, classifications, bond and workers' comp, as of December 8, 2026.
 

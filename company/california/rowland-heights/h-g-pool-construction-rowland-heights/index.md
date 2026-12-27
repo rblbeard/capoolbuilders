@@ -1,4 +1,4 @@
-# H G Pool Construction | Pool Contractor in Rowland Heights, CA | License #1043752
+# H G Pool Construction | Rowland Heights, CA Pool License #1043752
 
 > CSLB license record for H G Pool Construction, Rowland Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

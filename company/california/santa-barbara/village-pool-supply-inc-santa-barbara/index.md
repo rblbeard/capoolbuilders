@@ -1,4 +1,4 @@
-# Village Pool Supply Inc | Pool Contractor in Santa Barbara, CA | License #342321
+# Village Pool Supply Inc | Santa Barbara, CA Pool License #342321
 
 > CSLB license record for Village Pool Supply Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

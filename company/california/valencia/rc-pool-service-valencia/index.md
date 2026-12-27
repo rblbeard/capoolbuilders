@@ -1,4 +1,4 @@
-# RC Pool Service | Pool Contractor in Valencia, CA | License #626236
+# RC Pool Service | Valencia, CA Pool License #626236
 
 > CSLB license record for RC Pool Service, Valencia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

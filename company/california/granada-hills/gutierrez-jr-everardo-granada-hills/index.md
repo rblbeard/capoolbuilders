@@ -1,4 +1,4 @@
-# Gutierrez JR Everardo | Pool Contractor in Granada Hills, CA | License #1039460
+# Gutierrez JR Everardo | Granada Hills, CA Pool License #1039460
 
 > CSLB license record for Gutierrez JR Everardo, Granada Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

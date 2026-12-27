@@ -1,4 +1,4 @@
-# World Pools Inc | Pool Contractor in Santee, CA | License #1106211
+# World Pools Inc | Santee, CA Pool License #1106211
 
 > CSLB license record for World Pools Inc, Santee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

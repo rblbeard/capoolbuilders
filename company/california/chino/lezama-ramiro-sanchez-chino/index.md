@@ -1,4 +1,4 @@
-# Lezama Ramiro Sanchez | Pool Contractor in Chino, CA | License #985108
+# Lezama Ramiro Sanchez | Chino, CA Pool License #985108
 
 > CSLB license record for Lezama Ramiro Sanchez, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Vincent Pools Inc | Pool Contractor in Pipersville, PA | License #1129119
+# Vincent Pools Inc | Pipersville, PA Pool License #1129119
 
 > CSLB license record for Vincent Pools Inc, Pipersville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

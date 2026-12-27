@@ -1,4 +1,4 @@
-# Tide Wave Pools Inc | Pool Contractor in Pittsburg, CA | License #1132541
+# Tide Wave Pools Inc | Pittsburg, CA Pool License #1132541
 
 > CSLB license record for Tide Wave Pools Inc, Pittsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

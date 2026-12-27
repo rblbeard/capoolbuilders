@@ -1,4 +1,4 @@
-# Allsite Corporation Landscaping | Pool Contractor in San Jose, CA | License #1128395
+# Allsite Corporation Landscaping | San Jose, CA Pool License #1128395
 
 > CSLB license record for Allsite Corporation Landscaping, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

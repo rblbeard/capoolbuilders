@@ -1,4 +1,4 @@
-# Endless Summer Pools and Design | Pool Contractor in Murrieta, CA | License #1065084
+# Endless Summer Pools and Design | Murrieta, CA Pool License #1065084
 
 > CSLB license record for Endless Summer Pools and Design, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

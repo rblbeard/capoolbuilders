@@ -1,4 +1,4 @@
-# Alvarado's Pools Inc | Pool Contractor in Indio, CA | License #1031847
+# Alvarado's Pools Inc | Indio, CA Pool License #1031847
 
 > CSLB license record for Alvarado's Pools Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

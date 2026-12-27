@@ -1,4 +1,4 @@
-# Erp Group Inc | Pool Contractor in Pacoima, CA | License #1105285
+# Erp Group Inc | Pacoima, CA Pool License #1105285
 
 > CSLB license record for Erp Group Inc, Pacoima: status, classifications, bond and workers' comp, as of December 8, 2026.
 

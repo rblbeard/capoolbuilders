@@ -1,4 +1,4 @@
-# Martinez Piril Marvin Manolo | Pool Contractor in Rancho Santa Margarita, CA | License #1111928
+# Martinez Piril Marvin Manolo | Rancho Santa Margarita, CA Pool License #1111928
 
 > CSLB license record for Martinez Piril Marvin Manolo, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

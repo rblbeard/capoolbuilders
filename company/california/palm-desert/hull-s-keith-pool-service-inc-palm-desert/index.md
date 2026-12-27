@@ -1,4 +1,4 @@
-# Hull's Keith Pool Service Inc | Pool Contractor in Palm Desert, CA | License #753091
+# Hull's Keith Pool Service Inc | Palm Desert, CA Pool License #753091
 
 > CSLB license record for Hull's Keith Pool Service Inc, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

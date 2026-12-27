@@ -1,4 +1,4 @@
-# Geo's Pool Company | Pool Contractor in Concord, CA | License #1121687
+# Geo's Pool Company | Concord, CA Pool License #1121687
 
 > CSLB license record for Geo's Pool Company, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

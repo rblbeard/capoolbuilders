@@ -1,4 +1,4 @@
-# Apex Pools | Pool Contractor in Alpine, CA | License #1130535
+# Apex Pools | Alpine, CA Pool License #1130535
 
 > CSLB license record for Apex Pools, Alpine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

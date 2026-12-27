@@ -1,4 +1,4 @@
-# Ram Pools & Spa Corp | Pool Contractor in Modesto, CA | License #1120411
+# Ram Pools & Spa Corp | Modesto, CA Pool License #1120411
 
 > CSLB license record for Ram Pools & Spa Corp, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

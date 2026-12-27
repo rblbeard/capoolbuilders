@@ -1,4 +1,4 @@
-# Terrascapes Pools and Ponds | Pool Contractor in Lake Worth, FL | License #1134333
+# Terrascapes Pools and Ponds | Lake Worth, FL Pool License #1134333
 
 > CSLB license record for Terrascapes Pools and Ponds, Lake Worth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

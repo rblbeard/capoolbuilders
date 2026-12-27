@@ -1,4 +1,4 @@
-# Valencia Javier Construction | Pool Contractor in South San Francisco, CA | License #811100
+# Valencia Javier Construction | South San Francisco, CA Pool License #811100
 
 > CSLB license record for Valencia Javier Construction, South San Francisco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aqua Pool Construction LLC | Pool Contractor in Concord, CA | License #816824
+# Aqua Pool Construction LLC | Concord, CA Pool License #816824
 
 > CSLB license record for Aqua Pool Construction LLC, Concord: status, classifications, bond and workers' comp, as of December 8, 2026.
 

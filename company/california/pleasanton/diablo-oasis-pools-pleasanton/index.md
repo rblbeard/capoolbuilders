@@ -1,4 +1,4 @@
-# Diablo Oasis Pools | Pool Contractor in Pleasanton, CA | License #874273
+# Diablo Oasis Pools | Pleasanton, CA Pool License #874273
 
 > CSLB license record for Diablo Oasis Pools, Pleasanton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

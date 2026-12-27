@@ -1,4 +1,4 @@
-# Beau's Pool Service | Pool Contractor in Bonsall, CA | License #984105
+# Beau's Pool Service | Bonsall, CA Pool License #984105
 
 > CSLB license record for Beau's Pool Service, Bonsall: status, classifications, bond and workers' comp, as of December 8, 2026.
 

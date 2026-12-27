@@ -1,4 +1,4 @@
-# Waterline Pools and Spas Inc | Pool Contractor in Cardiff, CA | License #957380
+# Waterline Pools and Spas Inc | Cardiff, CA Pool License #957380
 
 > CSLB license record for Waterline Pools and Spas Inc, Cardiff: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Certified Pool Inspections Inc | Pool Contractor in Newbury Park, CA | License #1105851
+# Certified Pool Inspections Inc | Newbury Park, CA Pool License #1105851
 
 > CSLB license record for Certified Pool Inspections Inc, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

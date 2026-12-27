@@ -1,4 +1,4 @@
-# Avilucea Gerardo V | Pool Contractor in Azusa, CA | License #831101
+# Avilucea Gerardo V | Azusa, CA Pool License #831101
 
 > CSLB license record for Avilucea Gerardo V, Azusa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

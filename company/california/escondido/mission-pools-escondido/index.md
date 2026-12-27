@@ -1,4 +1,4 @@
-# Mission Pools | Pool Contractor in Escondido, CA | License #326760
+# Mission Pools | Escondido, CA Pool License #326760
 
 > CSLB license record for Mission Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

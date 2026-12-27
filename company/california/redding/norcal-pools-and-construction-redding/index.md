@@ -1,4 +1,4 @@
-# Norcal Pools and Construction | Pool Contractor in Redding, CA | License #864423
+# Norcal Pools and Construction | Redding, CA Pool License #864423
 
 > CSLB license record for Norcal Pools and Construction, Redding: status, classifications, bond and workers' comp, as of December 8, 2026.
 

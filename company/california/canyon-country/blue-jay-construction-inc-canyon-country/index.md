@@ -1,4 +1,4 @@
-# Blue Jay Construction Inc | Pool Contractor in Canyon Country, CA | License #924191
+# Blue Jay Construction Inc | Canyon Country, CA Pool License #924191
 
 > CSLB license record for Blue Jay Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

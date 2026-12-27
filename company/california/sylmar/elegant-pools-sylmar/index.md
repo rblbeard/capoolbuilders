@@ -1,4 +1,4 @@
-# Elegant Pools | Pool Contractor in Sylmar, CA | License #1115638
+# Elegant Pools | Sylmar, CA Pool License #1115638
 
 > CSLB license record for Elegant Pools, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

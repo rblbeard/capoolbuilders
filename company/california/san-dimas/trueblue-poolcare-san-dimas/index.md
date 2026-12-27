@@ -1,4 +1,4 @@
-# Trueblue Poolcare | Pool Contractor in San Dimas, CA | License #1111489
+# Trueblue Poolcare | San Dimas, CA Pool License #1111489
 
 > CSLB license record for Trueblue Poolcare, San Dimas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

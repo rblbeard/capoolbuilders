@@ -1,4 +1,4 @@
-# Atlas Pool Care Inc | Pool Contractor in Bakersfield, CA | License #936175
+# Atlas Pool Care Inc | Bakersfield, CA Pool License #936175
 
 > CSLB license record for Atlas Pool Care Inc, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Nova Pool Plastering Inc | Pool Contractor in Corona, CA | License #1042006
+# Nova Pool Plastering Inc | Corona, CA Pool License #1042006
 
 > CSLB license record for Nova Pool Plastering Inc, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

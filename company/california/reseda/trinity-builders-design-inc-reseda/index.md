@@ -1,4 +1,4 @@
-# Trinity Builders & Design Inc | Pool Contractor in Reseda, CA | License #988119
+# Trinity Builders & Design Inc | Reseda, CA Pool License #988119
 
 > CSLB license record for Trinity Builders & Design Inc, Reseda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,6 +1,6 @@
 # Free California Pool Bid Kit (PDF): Checklist and Bid Comparison Sheet | CA Pool Builders
 
-> Free PDF from a licensed California pool contractor: every line item a complete pool bid should list, a 3-builder comparison sheet, 25 questions to ask, and contract must-haves under California law.
+> Free PDF from a licensed California pool contractor: every line item a complete pool bid should list, a 3-builder comparison sheet and 25 questions to ask.
 
 Source: https://capoolbuilders.com/free-pool-bid-kit/
 

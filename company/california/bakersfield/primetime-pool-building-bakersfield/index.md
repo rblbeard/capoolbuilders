@@ -1,4 +1,4 @@
-# Primetime Pool Building | Pool Contractor in Bakersfield, CA | License #1165233
+# Primetime Pool Building | Bakersfield, CA Pool License #1165233
 
 > CSLB license record for Primetime Pool Building, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

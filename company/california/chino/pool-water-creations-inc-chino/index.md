@@ -1,4 +1,4 @@
-# Pool Water Creations Inc | Pool Contractor in Chino, CA | License #1034940
+# Pool Water Creations Inc | Chino, CA Pool License #1034940
 
 > CSLB license record for Pool Water Creations Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

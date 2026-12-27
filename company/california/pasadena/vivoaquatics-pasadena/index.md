@@ -1,4 +1,4 @@
-# Vivoaquatics | Pool Contractor in Pasadena, CA | License #949660
+# Vivoaquatics | Pasadena, CA Pool License #949660
 
 > CSLB license record for Vivoaquatics, Pasadena: status, classifications, bond and workers' comp, as of December 8, 2026.
 

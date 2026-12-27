@@ -1,4 +1,4 @@
-# Griffin Pools and Spas | Pool Contractor in San Diego, CA | License #935947
+# Griffin Pools and Spas | San Diego, CA Pool License #935947
 
 > CSLB license record for Griffin Pools and Spas, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

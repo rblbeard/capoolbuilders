@@ -1,4 +1,4 @@
-# Abstract Pool Designs | Pool Contractor in Upland, CA | License #670830
+# Abstract Pool Designs | Upland, CA Pool License #670830
 
 > CSLB license record for Abstract Pool Designs, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

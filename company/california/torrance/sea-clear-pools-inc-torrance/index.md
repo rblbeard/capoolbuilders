@@ -1,4 +1,4 @@
-# Sea-clear Pools Inc | Pool Contractor in Torrance, CA | License #637724
+# Sea-clear Pools Inc | Torrance, CA Pool License #637724
 
 > CSLB license record for Sea-clear Pools Inc, Torrance: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Fits Pools LLC | Pool Contractor in Orangevale, CA | License #1153849
+# Fits Pools LLC | Orangevale, CA Pool License #1153849
 
 > CSLB license record for Fits Pools LLC, Orangevale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

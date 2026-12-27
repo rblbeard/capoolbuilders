@@ -1,4 +1,4 @@
-# Aquapro Pool & Chemical Inc | Pool Contractor in Clayton, CA | License #671549
+# Aquapro Pool & Chemical Inc | Clayton, CA Pool License #671549
 
 > CSLB license record for Aquapro Pool & Chemical Inc, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

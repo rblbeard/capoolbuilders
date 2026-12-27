@@ -1,4 +1,4 @@
-# Ace Pool Repair & Replaster | Pool Contractor in Brea, CA | License #1075061
+# Ace Pool Repair & Replaster | Brea, CA Pool License #1075061
 
 > CSLB license record for Ace Pool Repair & Replaster, Brea: status, classifications, bond and workers' comp, as of December 8, 2026.
 

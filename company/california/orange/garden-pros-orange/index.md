@@ -1,4 +1,4 @@
-# Garden Pros | Pool Contractor in Orange, CA | License #997386
+# Garden Pros | Orange, CA Pool License #997386
 
 > CSLB license record for Garden Pros, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

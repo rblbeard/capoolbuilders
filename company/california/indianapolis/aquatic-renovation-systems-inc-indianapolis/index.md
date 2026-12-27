@@ -1,4 +1,4 @@
-# Aquatic Renovation Systems Inc | Pool Contractor in Indianapolis, IN | License #868053
+# Aquatic Renovation Systems Inc | Indianapolis, IN Pool License #868053
 
 > CSLB license record for Aquatic Renovation Systems Inc, Indianapolis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

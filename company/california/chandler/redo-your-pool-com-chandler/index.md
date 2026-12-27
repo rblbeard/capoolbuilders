@@ -1,4 +1,4 @@
-# Redo Your Pool.com | Pool Contractor in Chandler, AZ | License #963512
+# Redo Your Pool.com | Chandler, AZ Pool License #963512
 
 > CSLB license record for Redo Your Pool.com, Chandler: status, classifications, bond and workers' comp, as of December 8, 2026.
 

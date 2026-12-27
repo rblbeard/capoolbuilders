@@ -1,4 +1,4 @@
-# El Dorado Pool & Spa | Pool Contractor in Waterford, CA | License #444183
+# El Dorado Pool & Spa | Waterford, CA Pool License #444183
 
 > CSLB license record for El Dorado Pool & Spa, Waterford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

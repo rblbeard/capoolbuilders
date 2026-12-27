@@ -1,4 +1,4 @@
-# Chambers Pools Inc | Pool Contractor in Winters, CA | License #974691
+# Chambers Pools Inc | Winters, CA Pool License #974691
 
 > CSLB license record for Chambers Pools Inc, Winters: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aj Pools | Pool Contractor in Woodland, CA | License #1160923
+# Aj Pools | Woodland, CA Pool License #1160923
 
 > CSLB license record for Aj Pools, Woodland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# H2o Pool and Spa Service Inc | Pool Contractor in Escondido, CA | License #1100946
+# H2o Pool and Spa Service Inc | Escondido, CA Pool License #1100946
 
 > CSLB license record for H2o Pool and Spa Service Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

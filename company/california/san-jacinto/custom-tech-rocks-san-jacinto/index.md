@@ -1,4 +1,4 @@
-# Custom Tech Rocks | Pool Contractor in San Jacinto, CA | License #833254
+# Custom Tech Rocks | San Jacinto, CA Pool License #833254
 
 > CSLB license record for Custom Tech Rocks, San Jacinto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

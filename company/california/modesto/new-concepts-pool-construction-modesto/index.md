@@ -1,4 +1,4 @@
-# New Concepts Pool Construction | Pool Contractor in Modesto, CA | License #418402
+# New Concepts Pool Construction | Modesto, CA Pool License #418402
 
 > CSLB license record for New Concepts Pool Construction, Modesto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

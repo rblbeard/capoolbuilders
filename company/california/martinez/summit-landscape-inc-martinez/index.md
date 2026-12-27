@@ -1,4 +1,4 @@
-# Summit Landscape Inc | Pool Contractor in Martinez, CA | License #1148130
+# Summit Landscape Inc | Martinez, CA Pool License #1148130
 
 > CSLB license record for Summit Landscape Inc, Martinez: status, classifications, bond and workers' comp, as of December 8, 2026.
 

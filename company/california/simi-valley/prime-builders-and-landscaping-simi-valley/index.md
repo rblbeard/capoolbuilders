@@ -1,4 +1,4 @@
-# Prime Builders and Landscaping | Pool Contractor in Simi Valley, CA | License #756813
+# Prime Builders and Landscaping | Simi Valley, CA Pool License #756813
 
 > CSLB license record for Prime Builders and Landscaping, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

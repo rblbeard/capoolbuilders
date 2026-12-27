@@ -1,4 +1,4 @@
-# USA Pools of California | Pool Contractor in Cumming, GA | License #1015575
+# USA Pools of California | Cumming, GA Pool License #1015575
 
 > CSLB license record for USA Pools of California, Cumming: status, classifications, bond and workers' comp, as of December 8, 2026.
 

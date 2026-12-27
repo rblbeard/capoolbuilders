@@ -1,4 +1,4 @@
-# Pool Company the | Pool Contractor in Clayton, CA | License #547312
+# Pool Company the | Clayton, CA Pool License #547312
 
 > CSLB license record for Pool Company the, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

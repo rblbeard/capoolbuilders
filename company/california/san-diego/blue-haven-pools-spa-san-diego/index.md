@@ -1,4 +1,4 @@
-# Blue Haven Pools & Spa | Pool Contractor in San Diego, CA | License #1011748
+# Blue Haven Pools & Spa | San Diego, CA Pool License #1011748
 
 > CSLB license record for Blue Haven Pools & Spa, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

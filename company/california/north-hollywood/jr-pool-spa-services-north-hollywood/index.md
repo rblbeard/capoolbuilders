@@ -1,4 +1,4 @@
-# JR Pool & Spa Services | Pool Contractor in North Hollywood, CA | License #771197
+# JR Pool & Spa Services | North Hollywood, CA Pool License #771197
 
 > CSLB license record for JR Pool & Spa Services, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

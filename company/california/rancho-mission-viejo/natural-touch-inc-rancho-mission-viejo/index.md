@@ -1,4 +1,4 @@
-# Natural Touch Inc | Pool Contractor in Rancho Mission Viejo, CA | License #813324
+# Natural Touch Inc | Rancho Mission Viejo, CA Pool License #813324
 
 > CSLB license record for Natural Touch Inc, Rancho Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

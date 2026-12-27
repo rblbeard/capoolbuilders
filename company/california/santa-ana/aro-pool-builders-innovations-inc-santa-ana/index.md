@@ -1,4 +1,4 @@
-# Aro Pool Builders Innovations Inc | Pool Contractor in Santa Ana, CA | License #1049164
+# Aro Pool Builders Innovations Inc | Santa Ana, CA Pool License #1049164
 
 > CSLB license record for Aro Pool Builders Innovations Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

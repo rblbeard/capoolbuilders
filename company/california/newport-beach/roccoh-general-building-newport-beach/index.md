@@ -1,4 +1,4 @@
-# Roccoh General Building | Pool Contractor in Newport Beach, CA | License #1068851
+# Roccoh General Building | Newport Beach, CA Pool License #1068851
 
 > CSLB license record for Roccoh General Building, Newport Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Outside the Lines Inc | Pool Contractor in Anaheim, CA | License #899893
+# Outside the Lines Inc | Anaheim, CA Pool License #899893
 
 > CSLB license record for Outside the Lines Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

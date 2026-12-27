@@ -1,4 +1,4 @@
-# Giordano Pool Construction | Pool Contractor in Fallbrook, CA | License #1159101
+# Giordano Pool Construction | Fallbrook, CA Pool License #1159101
 
 > CSLB license record for Giordano Pool Construction, Fallbrook: status, classifications, bond and workers' comp, as of December 8, 2026.
 

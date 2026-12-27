@@ -1,4 +1,4 @@
-# Atg Poolscapes | Pool Contractor in Orange, CA | License #1103741
+# Atg Poolscapes | Orange, CA Pool License #1103741
 
 > CSLB license record for Atg Poolscapes, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

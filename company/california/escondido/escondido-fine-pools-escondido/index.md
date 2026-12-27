@@ -1,4 +1,4 @@
-# Escondido Fine Pools | Pool Contractor in Escondido, CA | License #1145783
+# Escondido Fine Pools | Escondido, CA Pool License #1145783
 
 > CSLB license record for Escondido Fine Pools, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

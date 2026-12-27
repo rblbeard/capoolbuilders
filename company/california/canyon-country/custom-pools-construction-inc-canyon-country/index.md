@@ -1,4 +1,4 @@
-# Custom Pools Construction Inc | Pool Contractor in Canyon Country, CA | License #981213
+# Custom Pools Construction Inc | Canyon Country, CA Pool License #981213
 
 > CSLB license record for Custom Pools Construction Inc, Canyon Country: status, classifications, bond and workers' comp, as of December 8, 2026.
 

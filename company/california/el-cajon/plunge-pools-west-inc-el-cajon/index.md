@@ -1,4 +1,4 @@
-# Plunge Pools West Inc | Pool Contractor in El Cajon, CA | License #1163050
+# Plunge Pools West Inc | El Cajon, CA Pool License #1163050
 
 > CSLB license record for Plunge Pools West Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

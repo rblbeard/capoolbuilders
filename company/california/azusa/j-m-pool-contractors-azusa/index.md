@@ -1,4 +1,4 @@
-# J & M Pool Contractors | Pool Contractor in Azusa, CA | License #737666
+# J & M Pool Contractors | Azusa, CA Pool License #737666
 
 > CSLB license record for J & M Pool Contractors, Azusa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

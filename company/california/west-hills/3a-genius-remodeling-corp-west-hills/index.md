@@ -1,4 +1,4 @@
-# 3a Genius Remodeling Corp | Pool Contractor in West Hills, CA | License #1005832
+# 3a Genius Remodeling Corp | West Hills, CA Pool License #1005832
 
 > CSLB license record for 3a Genius Remodeling Corp, West Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

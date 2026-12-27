@@ -1,4 +1,4 @@
-# Earth & Structural Development LLC | Pool Contractor in Ontario, CA | License #1159724
+# Earth & Structural Development LLC | Ontario, CA Pool License #1159724
 
 > CSLB license record for Earth & Structural Development LLC, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

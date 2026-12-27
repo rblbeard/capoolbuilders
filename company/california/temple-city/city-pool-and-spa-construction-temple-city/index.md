@@ -1,4 +1,4 @@
-# City Pool and Spa Construction | Pool Contractor in Temple City, CA | License #1009743
+# City Pool and Spa Construction | Temple City, CA Pool License #1009743
 
 > CSLB license record for City Pool and Spa Construction, Temple City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

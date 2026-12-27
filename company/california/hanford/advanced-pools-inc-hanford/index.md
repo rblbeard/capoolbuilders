@@ -1,4 +1,4 @@
-# Advanced Pools Inc | Pool Contractor in Hanford, CA | License #793334
+# Advanced Pools Inc | Hanford, CA Pool License #793334
 
 > CSLB license record for Advanced Pools Inc, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

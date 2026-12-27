@@ -1,4 +1,4 @@
-# Wright Brett Swimming Pools | Pool Contractor in Westlake Village, CA | License #788308
+# Wright Brett Swimming Pools | Westlake Village, CA Pool License #788308
 
 > CSLB license record for Wright Brett Swimming Pools, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

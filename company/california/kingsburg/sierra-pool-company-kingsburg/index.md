@@ -1,4 +1,4 @@
-# Sierra Pool Company | Pool Contractor in Kingsburg, CA | License #1076888
+# Sierra Pool Company | Kingsburg, CA Pool License #1076888
 
 > CSLB license record for Sierra Pool Company, Kingsburg: status, classifications, bond and workers' comp, as of December 8, 2026.
 

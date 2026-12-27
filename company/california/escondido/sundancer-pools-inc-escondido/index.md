@@ -1,4 +1,4 @@
-# Sundancer Pools Inc | Pool Contractor in Escondido, CA | License #995967
+# Sundancer Pools Inc | Escondido, CA Pool License #995967
 
 > CSLB license record for Sundancer Pools Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Silva Joshua | Pool Contractor in Long Beach, CA | License #875251
+# Silva Joshua | Long Beach, CA Pool License #875251
 
 > CSLB license record for Silva Joshua, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

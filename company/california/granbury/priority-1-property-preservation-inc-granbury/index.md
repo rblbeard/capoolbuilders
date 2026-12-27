@@ -1,4 +1,4 @@
-# Priority 1 Property Preservation Inc | Pool Contractor in Granbury, TX | License #971719
+# Priority 1 Property Preservation Inc | Granbury, TX Pool License #971719
 
 > CSLB license record for Priority 1 Property Preservation Inc, Granbury: status, classifications, bond and workers' comp, as of December 8, 2026.
 

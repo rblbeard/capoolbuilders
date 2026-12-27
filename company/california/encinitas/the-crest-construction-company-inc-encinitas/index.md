@@ -1,4 +1,4 @@
-# The Crest Construction Company, Inc | Pool Contractor in Encinitas, CA | License #790691
+# The Crest Construction Company, Inc | Encinitas, CA Pool License #790691
 
 > CSLB license record for The Crest Construction Company, Inc, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

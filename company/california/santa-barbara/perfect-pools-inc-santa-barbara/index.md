@@ -1,4 +1,4 @@
-# Perfect Pools Inc | Pool Contractor in Santa Barbara, CA | License #933765
+# Perfect Pools Inc | Santa Barbara, CA Pool License #933765
 
 > CSLB license record for Perfect Pools Inc, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pool Brigade | Pool Contractor in Riverside, CA | License #721659
+# Pool Brigade | Riverside, CA Pool License #721659
 
 > CSLB license record for Pool Brigade, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

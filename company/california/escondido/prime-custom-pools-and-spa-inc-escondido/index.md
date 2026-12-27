@@ -1,4 +1,4 @@
-# Prime Custom Pools and Spa Inc | Pool Contractor in Escondido, CA | License #1077584
+# Prime Custom Pools and Spa Inc | Escondido, CA Pool License #1077584
 
 > CSLB license record for Prime Custom Pools and Spa Inc, Escondido: status, classifications, bond and workers' comp, as of December 8, 2026.
 

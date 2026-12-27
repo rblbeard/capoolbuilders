@@ -1,4 +1,4 @@
-# S C V Pools-spas & Masonry | Pool Contractor in Kailua Kona, HI | License #487345
+# S C V Pools-spas & Masonry | Kailua Kona, HI Pool License #487345
 
 > CSLB license record for S C V Pools-spas & Masonry, Kailua Kona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

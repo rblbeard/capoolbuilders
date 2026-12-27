@@ -1,4 +1,4 @@
-# G H Pool Construction | Pool Contractor in Cathedral City, CA | License #275796
+# G H Pool Construction | Cathedral City, CA Pool License #275796
 
 > CSLB license record for G H Pool Construction, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

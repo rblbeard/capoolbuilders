@@ -1,4 +1,4 @@
-# Vineyard Pools Inc | Pool Contractor in Clovis, CA | License #700665
+# Vineyard Pools Inc | Clovis, CA Pool License #700665
 
 > CSLB license record for Vineyard Pools Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

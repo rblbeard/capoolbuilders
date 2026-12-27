@@ -1,4 +1,4 @@
-# J J Pools | Pool Contractor in Manteca, CA | License #1093758
+# J J Pools | Manteca, CA Pool License #1093758
 
 > CSLB license record for J J Pools, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

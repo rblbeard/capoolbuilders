@@ -1,4 +1,4 @@
-# R & D Pool Service A Partnership | Pool Contractor in Desert Hot Springs, CA | License #1116116
+# R & D Pool Service A Partnership | Desert Hot Springs, CA Pool License #1116116
 
 > CSLB license record for R & D Pool Service A Partnership, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

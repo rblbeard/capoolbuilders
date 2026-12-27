@@ -1,4 +1,4 @@
-# Vagi Development Inc | Pool Contractor in Mission Viejo, CA | License #712113
+# Vagi Development Inc | Mission Viejo, CA Pool License #712113
 
 > CSLB license record for Vagi Development Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

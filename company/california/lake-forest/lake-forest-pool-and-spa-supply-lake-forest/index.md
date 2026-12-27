@@ -1,4 +1,4 @@
-# Lake Forest Pool and Spa Supply | Pool Contractor in Lake Forest, CA | License #831942
+# Lake Forest Pool and Spa Supply | Lake Forest, CA Pool License #831942
 
 > CSLB license record for Lake Forest Pool and Spa Supply, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

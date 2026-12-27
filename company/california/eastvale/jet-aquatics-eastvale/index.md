@@ -1,4 +1,4 @@
-# Jet Aquatics | Pool Contractor in Eastvale, CA | License #1132464
+# Jet Aquatics | Eastvale, CA Pool License #1132464
 
 > CSLB license record for Jet Aquatics, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

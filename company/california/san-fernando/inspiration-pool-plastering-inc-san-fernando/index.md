@@ -1,4 +1,4 @@
-# Inspiration Pool Plastering, Inc | Pool Contractor in San Fernando, CA | License #993791
+# Inspiration Pool Plastering, Inc | San Fernando, CA Pool License #993791
 
 > CSLB license record for Inspiration Pool Plastering, Inc, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

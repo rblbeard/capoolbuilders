@@ -1,4 +1,4 @@
-# Castle Rock Designs Inc | Pool Contractor in Beverly Hills, CA | License #925052
+# Castle Rock Designs Inc | Beverly Hills, CA Pool License #925052
 
 > CSLB license record for Castle Rock Designs Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

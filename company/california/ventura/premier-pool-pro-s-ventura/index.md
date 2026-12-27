@@ -1,4 +1,4 @@
-# Premier Pool Pro's | Pool Contractor in Ventura, CA | License #968487
+# Premier Pool Pro's | Ventura, CA Pool License #968487
 
 > CSLB license record for Premier Pool Pro's, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

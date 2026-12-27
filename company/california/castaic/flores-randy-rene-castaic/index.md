@@ -1,4 +1,4 @@
-# Flores Randy Rene | Pool Contractor in Castaic, CA | License #1131189
+# Flores Randy Rene | Castaic, CA Pool License #1131189
 
 > CSLB license record for Flores Randy Rene, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

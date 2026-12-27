@@ -1,4 +1,4 @@
-# Aquatic Balance Inc | Pool Contractor in Santa Ana, CA | License #731136
+# Aquatic Balance Inc | Santa Ana, CA Pool License #731136
 
 > CSLB license record for Aquatic Balance Inc, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

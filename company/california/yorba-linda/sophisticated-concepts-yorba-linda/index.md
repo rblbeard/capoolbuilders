@@ -1,4 +1,4 @@
-# Sophisticated Concepts | Pool Contractor in Yorba Linda, CA | License #674216
+# Sophisticated Concepts | Yorba Linda, CA Pool License #674216
 
 > CSLB license record for Sophisticated Concepts, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

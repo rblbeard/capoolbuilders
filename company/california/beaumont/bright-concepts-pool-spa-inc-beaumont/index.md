@@ -1,4 +1,4 @@
-# Bright Concepts Pool & Spa Inc | Pool Contractor in Beaumont, CA | License #985643
+# Bright Concepts Pool & Spa Inc | Beaumont, CA Pool License #985643
 
 > CSLB license record for Bright Concepts Pool & Spa Inc, Beaumont: status, classifications, bond and workers' comp, as of December 8, 2026.
 

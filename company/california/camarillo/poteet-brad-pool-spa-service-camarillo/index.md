@@ -1,4 +1,4 @@
-# Poteet Brad Pool & Spa Service | Pool Contractor in Camarillo, CA | License #1005462
+# Poteet Brad Pool & Spa Service | Camarillo, CA Pool License #1005462
 
 > CSLB license record for Poteet Brad Pool & Spa Service, Camarillo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

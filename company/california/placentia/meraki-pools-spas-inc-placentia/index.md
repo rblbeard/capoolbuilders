@@ -1,4 +1,4 @@
-# Meraki Pools & Spas Inc | Pool Contractor in Placentia, CA | License #1143368
+# Meraki Pools & Spas Inc | Placentia, CA Pool License #1143368
 
 > CSLB license record for Meraki Pools & Spas Inc, Placentia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

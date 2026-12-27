@@ -1,4 +1,4 @@
-# Rosales Pool & Spa Construction | Pool Contractor in Eastvale, CA | License #1037946
+# Rosales Pool & Spa Construction | Eastvale, CA Pool License #1037946
 
 > CSLB license record for Rosales Pool & Spa Construction, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

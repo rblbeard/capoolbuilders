@@ -1,4 +1,4 @@
-# Martinez & Son Pools & Spa Inc | Pool Contractor in San Martin, CA | License #1082428
+# Martinez & Son Pools & Spa Inc | San Martin, CA Pool License #1082428
 
 > CSLB license record for Martinez & Son Pools & Spa Inc, San Martin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Keegan H2o | Pool Contractor in Roseville, CA | License #1075938
+# Keegan H2o | Roseville, CA Pool License #1075938
 
 > CSLB license record for Keegan H2o, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

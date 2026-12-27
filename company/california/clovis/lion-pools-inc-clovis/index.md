@@ -1,4 +1,4 @@
-# Lion Pools Inc | Pool Contractor in Clovis, CA | License #692120
+# Lion Pools Inc | Clovis, CA Pool License #692120
 
 > CSLB license record for Lion Pools Inc, Clovis: status, classifications, bond and workers' comp, as of December 8, 2026.
 

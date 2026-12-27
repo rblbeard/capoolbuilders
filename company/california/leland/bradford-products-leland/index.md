@@ -1,4 +1,4 @@
-# Bradford Products | Pool Contractor in Leland, NC | License #990797
+# Bradford Products | Leland, NC Pool License #990797
 
 > CSLB license record for Bradford Products, Leland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

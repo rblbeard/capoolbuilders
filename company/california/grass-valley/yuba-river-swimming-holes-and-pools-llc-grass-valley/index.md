@@ -1,4 +1,4 @@
-# Yuba River Swimming Holes and Pools LLC | Pool Contractor in Grass Valley, CA | License #917173
+# Yuba River Swimming Holes and Pools LLC | Grass Valley, CA Pool License #917173
 
 > CSLB license record for Yuba River Swimming Holes and Pools LLC, Grass Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

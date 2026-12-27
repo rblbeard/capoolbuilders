@@ -1,4 +1,4 @@
-# Pinhas Shmuel | Pool Contractor in Westlake Village, CA | License #1064769
+# Pinhas Shmuel | Westlake Village, CA Pool License #1064769
 
 > CSLB license record for Pinhas Shmuel, Westlake Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Kickfire Construction L P | Pool Contractor in Brentwood, CA | License #979725
+# Kickfire Construction L P | Brentwood, CA Pool License #979725
 
 > CSLB license record for Kickfire Construction L P, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

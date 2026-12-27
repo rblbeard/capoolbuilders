@@ -1,4 +1,4 @@
-# Conscious Environments Inc | Pool Contractor in Yorba Linda, CA | License #902395
+# Conscious Environments Inc | Yorba Linda, CA Pool License #902395
 
 > CSLB license record for Conscious Environments Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

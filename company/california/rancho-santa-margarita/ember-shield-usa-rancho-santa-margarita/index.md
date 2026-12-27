@@ -1,4 +1,4 @@
-# Ember Shield USA | Pool Contractor in Rancho Santa Margarita, CA | License #1114925
+# Ember Shield USA | Rancho Santa Margarita, CA Pool License #1114925
 
 > CSLB license record for Ember Shield USA, Rancho Santa Margarita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

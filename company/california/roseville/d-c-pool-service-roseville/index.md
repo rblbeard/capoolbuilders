@@ -1,4 +1,4 @@
-# D C Pool Service | Pool Contractor in Roseville, CA | License #864557
+# D C Pool Service | Roseville, CA Pool License #864557
 
 > CSLB license record for D C Pool Service, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

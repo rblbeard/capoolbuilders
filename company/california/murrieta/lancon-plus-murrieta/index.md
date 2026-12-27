@@ -1,4 +1,4 @@
-# Lancon Plus | Pool Contractor in Murrieta, CA | License #886118
+# Lancon Plus | Murrieta, CA Pool License #886118
 
 > CSLB license record for Lancon Plus, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

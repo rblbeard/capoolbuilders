@@ -1,4 +1,4 @@
-# OC Pool Plastering | Pool Contractor in Irvine, CA | License #907817
+# OC Pool Plastering | Irvine, CA Pool License #907817
 
 > CSLB license record for OC Pool Plastering, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

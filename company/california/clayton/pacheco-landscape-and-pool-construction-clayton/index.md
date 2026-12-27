@@ -1,4 +1,4 @@
-# Pacheco Landscape and Pool Construction | Pool Contractor in Clayton, CA | License #987689
+# Pacheco Landscape and Pool Construction | Clayton, CA Pool License #987689
 
 > CSLB license record for Pacheco Landscape and Pool Construction, Clayton: status, classifications, bond and workers' comp, as of December 8, 2026.
 

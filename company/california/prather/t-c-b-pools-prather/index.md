@@ -1,4 +1,4 @@
-# T C B Pools | Pool Contractor in Prather, CA | License #1106314
+# T C B Pools | Prather, CA Pool License #1106314
 
 > CSLB license record for T C B Pools, Prather: status, classifications, bond and workers' comp, as of December 8, 2026.
 

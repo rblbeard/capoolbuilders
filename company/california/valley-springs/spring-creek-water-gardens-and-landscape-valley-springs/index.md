@@ -1,4 +1,4 @@
-# Spring Creek Water Gardens and Landscape | Pool Contractor in Valley Springs, CA | License #1001731
+# Spring Creek Water Gardens and Landscape | Valley Springs, CA Pool License #1001731
 
 > CSLB license record for Spring Creek Water Gardens and Landscape, Valley Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

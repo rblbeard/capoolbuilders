@@ -1,4 +1,4 @@
-# Ramos Pool & Spa Construction Inc | Pool Contractor in Lakeside, CA | License #1019611
+# Ramos Pool & Spa Construction Inc | Lakeside, CA Pool License #1019611
 
 > CSLB license record for Ramos Pool & Spa Construction Inc, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

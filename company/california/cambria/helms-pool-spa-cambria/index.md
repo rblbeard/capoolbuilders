@@ -1,4 +1,4 @@
-# Helms Pool & Spa | Pool Contractor in Cambria, CA | License #495248
+# Helms Pool & Spa | Cambria, CA Pool License #495248
 
 > CSLB license record for Helms Pool & Spa, Cambria: status, classifications, bond and workers' comp, as of December 8, 2026.
 

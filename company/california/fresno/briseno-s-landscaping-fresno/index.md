@@ -1,4 +1,4 @@
-# Briseno's Landscaping | Pool Contractor in Fresno, CA | License #927777
+# Briseno's Landscaping | Fresno, CA Pool License #927777
 
 > CSLB license record for Briseno's Landscaping, Fresno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

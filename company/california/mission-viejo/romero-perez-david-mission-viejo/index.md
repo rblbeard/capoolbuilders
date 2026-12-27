@@ -1,4 +1,4 @@
-# Romero Perez David | Pool Contractor in Mission Viejo, CA | License #1076585
+# Romero Perez David | Mission Viejo, CA Pool License #1076585
 
 > CSLB license record for Romero Perez David, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Americas Finest Pools | Pool Contractor in Lakeside, CA | License #890752
+# Americas Finest Pools | Lakeside, CA Pool License #890752
 
 > CSLB license record for Americas Finest Pools, Lakeside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

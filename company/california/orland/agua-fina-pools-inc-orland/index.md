@@ -1,4 +1,4 @@
-# Agua Fina Pools Inc | Pool Contractor in Orland, CA | License #942647
+# Agua Fina Pools Inc | Orland, CA Pool License #942647
 
 > CSLB license record for Agua Fina Pools Inc, Orland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

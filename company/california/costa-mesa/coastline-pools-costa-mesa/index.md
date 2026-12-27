@@ -1,4 +1,4 @@
-# Coastline Pools | Pool Contractor in Costa Mesa, CA | License #1082075
+# Coastline Pools | Costa Mesa, CA Pool License #1082075
 
 > CSLB license record for Coastline Pools, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Roddick Pool Products Inc | Pool Contractor in Santa Cruz, CA | License #1060206
+# Roddick Pool Products Inc | Santa Cruz, CA Pool License #1060206
 
 > CSLB license record for Roddick Pool Products Inc, Santa Cruz: status, classifications, bond and workers' comp, as of December 8, 2026.
 

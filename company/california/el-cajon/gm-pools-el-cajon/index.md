@@ -1,4 +1,4 @@
-# GM Pools | Pool Contractor in El Cajon, CA | License #1035577
+# GM Pools | El Cajon, CA Pool License #1035577
 
 > CSLB license record for GM Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

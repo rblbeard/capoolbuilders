@@ -1,4 +1,4 @@
-# Glenridge Pool Supplies Inc | Pool Contractor in Monrovia, CA | License #1128365
+# Glenridge Pool Supplies Inc | Monrovia, CA Pool License #1128365
 
 > CSLB license record for Glenridge Pool Supplies Inc, Monrovia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

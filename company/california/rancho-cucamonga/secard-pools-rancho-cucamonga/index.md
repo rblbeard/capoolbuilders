@@ -1,4 +1,4 @@
-# Secard Pools | Pool Contractor in Rancho Cucamonga, CA | License #233403
+# Secard Pools | Rancho Cucamonga, CA Pool License #233403
 
 > CSLB license record for Secard Pools, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

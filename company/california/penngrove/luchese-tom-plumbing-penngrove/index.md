@@ -1,4 +1,4 @@
-# Luchese Tom Plumbing | Pool Contractor in Penngrove, CA | License #776451
+# Luchese Tom Plumbing | Penngrove, CA Pool License #776451
 
 > CSLB license record for Luchese Tom Plumbing, Penngrove: status, classifications, bond and workers' comp, as of December 8, 2026.
 

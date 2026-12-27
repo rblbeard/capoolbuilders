@@ -1,4 +1,4 @@
-# Energy Renovation Center Inc | Pool Contractor in Arlington, TX | License #1009326
+# Energy Renovation Center Inc | Arlington, TX Pool License #1009326
 
 > CSLB license record for Energy Renovation Center Inc, Arlington: status, classifications, bond and workers' comp, as of December 8, 2026.
 

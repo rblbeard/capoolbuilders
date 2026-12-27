@@ -1,4 +1,4 @@
-# Titan Pool and Spa Construction Inc | Pool Contractor in Northridge, CA | License #1060370
+# Titan Pool and Spa Construction Inc | Northridge, CA Pool License #1060370
 
 > CSLB license record for Titan Pool and Spa Construction Inc, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

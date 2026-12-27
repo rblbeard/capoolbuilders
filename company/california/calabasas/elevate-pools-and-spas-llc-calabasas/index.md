@@ -1,4 +1,4 @@
-# Elevate Pools and Spas LLC | Pool Contractor in Calabasas, CA | License #1163936
+# Elevate Pools and Spas LLC | Calabasas, CA Pool License #1163936
 
 > CSLB license record for Elevate Pools and Spas LLC, Calabasas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

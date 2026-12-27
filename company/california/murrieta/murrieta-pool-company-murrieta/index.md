@@ -1,4 +1,4 @@
-# Murrieta Pool Company | Pool Contractor in Murrieta, CA | License #1102475
+# Murrieta Pool Company | Murrieta, CA Pool License #1102475
 
 > CSLB license record for Murrieta Pool Company, Murrieta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

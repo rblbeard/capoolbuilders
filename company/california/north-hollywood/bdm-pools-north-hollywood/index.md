@@ -1,4 +1,4 @@
-# BDM Pools | Pool Contractor in North Hollywood, CA | License #1108766
+# BDM Pools | North Hollywood, CA Pool License #1108766
 
 > CSLB license record for BDM Pools, North Hollywood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

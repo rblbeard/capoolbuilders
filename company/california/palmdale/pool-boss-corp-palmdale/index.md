@@ -1,4 +1,4 @@
-# Pool Boss Corp | Pool Contractor in Palmdale, CA | License #1061221
+# Pool Boss Corp | Palmdale, CA Pool License #1061221
 
 > CSLB license record for Pool Boss Corp, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

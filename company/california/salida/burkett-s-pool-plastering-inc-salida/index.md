@@ -1,4 +1,4 @@
-# Burkett's Pool Plastering Inc | Pool Contractor in Salida, CA | License #608182
+# Burkett's Pool Plastering Inc | Salida, CA Pool License #608182
 
 > CSLB license record for Burkett's Pool Plastering Inc, Salida: status, classifications, bond and workers' comp, as of December 8, 2026.
 

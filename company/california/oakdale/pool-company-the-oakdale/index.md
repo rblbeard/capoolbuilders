@@ -1,4 +1,4 @@
-# Pool Company the | Pool Contractor in Oakdale, CA | License #520717
+# Pool Company the | Oakdale, CA Pool License #520717
 
 > CSLB license record for Pool Company the, Oakdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

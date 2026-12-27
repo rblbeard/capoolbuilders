@@ -1,4 +1,4 @@
-# Paradise Pool Supplies & Repairs | Pool Contractor in Ontario, CA | License #994024
+# Paradise Pool Supplies & Repairs | Ontario, CA Pool License #994024
 
 > CSLB license record for Paradise Pool Supplies & Repairs, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

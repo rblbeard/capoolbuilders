@@ -1,4 +1,4 @@
-# Common Ground Swimming Pools | Pool Contractor in Rancho Mirage, CA | License #745278
+# Common Ground Swimming Pools | Rancho Mirage, CA Pool License #745278
 
 > CSLB license record for Common Ground Swimming Pools, Rancho Mirage: status, classifications, bond and workers' comp, as of December 8, 2026.
 

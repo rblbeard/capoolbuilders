@@ -1,4 +1,4 @@
-# Bennett Pool & Spa Inc | Pool Contractor in Castaic, CA | License #703462
+# Bennett Pool & Spa Inc | Castaic, CA Pool License #703462
 
 > CSLB license record for Bennett Pool & Spa Inc, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Woodland David D | Pool Contractor in Washington, UT | License #790345
+# Woodland David D | Washington, UT Pool License #790345
 
 > CSLB license record for Woodland David D, Washington: status, classifications, bond and workers' comp, as of December 8, 2026.
 

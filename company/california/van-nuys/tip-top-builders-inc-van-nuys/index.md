@@ -1,4 +1,4 @@
-# Tip Top Builders Inc | Pool Contractor in Van Nuys, CA | License #899887
+# Tip Top Builders Inc | Van Nuys, CA Pool License #899887
 
 > CSLB license record for Tip Top Builders Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

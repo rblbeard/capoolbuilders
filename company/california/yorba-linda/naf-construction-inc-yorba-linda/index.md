@@ -1,4 +1,4 @@
-# Naf Construction Inc | Pool Contractor in Yorba Linda, CA | License #1132854
+# Naf Construction Inc | Yorba Linda, CA Pool License #1132854
 
 > CSLB license record for Naf Construction Inc, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

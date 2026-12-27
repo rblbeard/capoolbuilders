@@ -1,4 +1,4 @@
-# Marino Pool and Spa | Pool Contractor in Agoura Hills, CA | License #528696
+# Marino Pool and Spa | Agoura Hills, CA Pool License #528696
 
 > CSLB license record for Marino Pool and Spa, Agoura Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Salas Pool Construction | Pool Contractor in Fontana, CA | License #1005668
+# Salas Pool Construction | Fontana, CA Pool License #1005668
 
 > CSLB license record for Salas Pool Construction, Fontana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

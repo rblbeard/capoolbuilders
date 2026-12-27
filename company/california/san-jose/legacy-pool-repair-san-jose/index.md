@@ -1,4 +1,4 @@
-# Legacy Pool Repair | Pool Contractor in San Jose, CA | License #1139135
+# Legacy Pool Repair | San Jose, CA Pool License #1139135
 
 > CSLB license record for Legacy Pool Repair, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

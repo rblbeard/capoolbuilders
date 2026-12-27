@@ -1,4 +1,4 @@
-# Lizarraga Chimney Pool and Masonry Inc | Pool Contractor in Yuba City, CA | License #935115
+# Lizarraga Chimney Pool and Masonry Inc | Yuba City, CA Pool License #935115
 
 > CSLB license record for Lizarraga Chimney Pool and Masonry Inc, Yuba City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

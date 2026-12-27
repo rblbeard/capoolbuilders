@@ -1,4 +1,4 @@
-# Sunset Outdoor Remodels | Pool Contractor in Corona, CA | License #1015422
+# Sunset Outdoor Remodels | Corona, CA Pool License #1015422
 
 > CSLB license record for Sunset Outdoor Remodels, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

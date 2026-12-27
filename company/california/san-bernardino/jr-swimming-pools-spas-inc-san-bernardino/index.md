@@ -1,4 +1,4 @@
-# JR. Swimming Pools & Spas Inc | Pool Contractor in San Bernardino, CA | License #1115258
+# JR. Swimming Pools & Spas Inc | San Bernardino, CA Pool License #1115258
 
 > CSLB license record for JR. Swimming Pools & Spas Inc, San Bernardino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

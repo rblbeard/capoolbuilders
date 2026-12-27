@@ -1,4 +1,4 @@
-# Lago Del Sol LLC | Pool Contractor in Hanford, CA | License #1159894
+# Lago Del Sol LLC | Hanford, CA Pool License #1159894
 
 > CSLB license record for Lago Del Sol LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

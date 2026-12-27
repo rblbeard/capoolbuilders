@@ -1,4 +1,4 @@
-# Headwaters Pool Company | Pool Contractor in Santa Barbara, CA | License #989140
+# Headwaters Pool Company | Santa Barbara, CA Pool License #989140
 
 > CSLB license record for Headwaters Pool Company, Santa Barbara: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Kohler Pool Service and Supply | Pool Contractor in Encinitas, CA | License #991024
+# Kohler Pool Service and Supply | Encinitas, CA Pool License #991024
 
 > CSLB license record for Kohler Pool Service and Supply, Encinitas: status, classifications, bond and workers' comp, as of December 8, 2026.
 

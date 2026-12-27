@@ -1,4 +1,4 @@
-# Liquid Renovations Pool Remodeling | Pool Contractor in Lake Elsinore, CA | License #1061887
+# Liquid Renovations Pool Remodeling | Lake Elsinore, CA Pool License #1061887
 
 > CSLB license record for Liquid Renovations Pool Remodeling, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

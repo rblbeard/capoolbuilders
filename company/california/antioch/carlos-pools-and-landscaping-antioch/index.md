@@ -1,4 +1,4 @@
-# Carlos Pools and Landscaping | Pool Contractor in Antioch, CA | License #827170
+# Carlos Pools and Landscaping | Antioch, CA Pool License #827170
 
 > CSLB license record for Carlos Pools and Landscaping, Antioch: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# M J Builders Pool & Spa | Pool Contractor in San Marcos, CA | License #878304
+# M J Builders Pool & Spa | San Marcos, CA Pool License #878304
 
 > CSLB license record for M J Builders Pool & Spa, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Trinity Pools | Pool Contractor in El Cajon, CA | License #1064309
+# Trinity Pools | El Cajon, CA Pool License #1064309
 
 > CSLB license record for Trinity Pools, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

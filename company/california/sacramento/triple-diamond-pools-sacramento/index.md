@@ -1,4 +1,4 @@
-# Triple Diamond Pools | Pool Contractor in Sacramento, CA | License #1037542
+# Triple Diamond Pools | Sacramento, CA Pool License #1037542
 
 > CSLB license record for Triple Diamond Pools, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

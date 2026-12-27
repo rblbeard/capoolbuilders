@@ -1,4 +1,4 @@
-# Elite Poolscapes Inc | Pool Contractor in Indio, CA | License #1145074
+# Elite Poolscapes Inc | Indio, CA Pool License #1145074
 
 > CSLB license record for Elite Poolscapes Inc, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

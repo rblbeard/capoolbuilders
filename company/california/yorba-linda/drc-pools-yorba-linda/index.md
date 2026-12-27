@@ -1,4 +1,4 @@
-# DRC Pools | Pool Contractor in Yorba Linda, CA | License #899423
+# DRC Pools | Yorba Linda, CA Pool License #899423
 
 > CSLB license record for DRC Pools, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

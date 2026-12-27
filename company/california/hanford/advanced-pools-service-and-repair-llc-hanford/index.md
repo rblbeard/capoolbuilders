@@ -1,4 +1,4 @@
-# Advanced Pools Service and Repair LLC | Pool Contractor in Hanford, CA | License #1146929
+# Advanced Pools Service and Repair LLC | Hanford, CA Pool License #1146929
 
 > CSLB license record for Advanced Pools Service and Repair LLC, Hanford: status, classifications, bond and workers' comp, as of December 8, 2026.
 

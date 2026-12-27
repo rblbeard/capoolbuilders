@@ -1,4 +1,4 @@
-# Professional Landscape | Pool Contractor in Brentwood, CA | License #866210
+# Professional Landscape | Brentwood, CA Pool License #866210
 
 > CSLB license record for Professional Landscape, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

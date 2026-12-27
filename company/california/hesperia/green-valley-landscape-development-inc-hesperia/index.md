@@ -1,4 +1,4 @@
-# Green Valley Landscape Development Inc | Pool Contractor in Hesperia, CA | License #875223
+# Green Valley Landscape Development Inc | Hesperia, CA Pool License #875223
 
 > CSLB license record for Green Valley Landscape Development Inc, Hesperia: status, classifications, bond and workers' comp, as of December 8, 2026.
 

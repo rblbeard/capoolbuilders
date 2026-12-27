@@ -1,4 +1,4 @@
-# Watanabe-reed Amy | Pool Contractor in Riverside, CA | License #991130
+# Watanabe-reed Amy | Riverside, CA Pool License #991130
 
 > CSLB license record for Watanabe-reed Amy, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

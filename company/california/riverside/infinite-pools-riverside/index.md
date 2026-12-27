@@ -1,4 +1,4 @@
-# Infinite Pools | Pool Contractor in Riverside, CA | License #858505
+# Infinite Pools | Riverside, CA Pool License #858505
 
 > CSLB license record for Infinite Pools, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

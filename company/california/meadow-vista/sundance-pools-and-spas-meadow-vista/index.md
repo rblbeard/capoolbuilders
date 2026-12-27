@@ -1,4 +1,4 @@
-# Sundance Pools and Spas | Pool Contractor in Meadow Vista, CA | License #558555
+# Sundance Pools and Spas | Meadow Vista, CA Pool License #558555
 
 > CSLB license record for Sundance Pools and Spas, Meadow Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

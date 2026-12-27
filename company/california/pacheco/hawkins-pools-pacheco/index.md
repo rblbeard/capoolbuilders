@@ -1,4 +1,4 @@
-# Hawkins Pools | Pool Contractor in Pacheco, CA | License #454213
+# Hawkins Pools | Pacheco, CA Pool License #454213
 
 > CSLB license record for Hawkins Pools, Pacheco: status, classifications, bond and workers' comp, as of December 8, 2026.
 

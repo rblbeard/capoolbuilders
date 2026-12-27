@@ -1,4 +1,4 @@
-# Black Sheep Pools | Pool Contractor in Bakersfield, CA | License #1091505
+# Black Sheep Pools | Bakersfield, CA Pool License #1091505
 
 > CSLB license record for Black Sheep Pools, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

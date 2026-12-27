@@ -1,4 +1,4 @@
-# Jenkins Michael D | Pool Contractor in Corona, CA | License #398480
+# Jenkins Michael D | Corona, CA Pool License #398480
 
 > CSLB license record for Jenkins Michael D, Corona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

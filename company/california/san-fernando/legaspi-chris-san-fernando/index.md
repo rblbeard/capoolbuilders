@@ -1,4 +1,4 @@
-# Legaspi Chris | Pool Contractor in San Fernando, CA | License #1058355
+# Legaspi Chris | San Fernando, CA Pool License #1058355
 
 > CSLB license record for Legaspi Chris, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

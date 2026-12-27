@@ -1,4 +1,4 @@
-# Custom Pools & Landscaping | Pool Contractor in El Cajon, CA | License #756254
+# Custom Pools & Landscaping | El Cajon, CA Pool License #756254
 
 > CSLB license record for Custom Pools & Landscaping, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

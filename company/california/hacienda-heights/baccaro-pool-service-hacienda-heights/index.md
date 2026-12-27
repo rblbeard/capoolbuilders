@@ -1,4 +1,4 @@
-# Baccaro Pool Service | Pool Contractor in Hacienda Heights, CA | License #478840
+# Baccaro Pool Service | Hacienda Heights, CA Pool License #478840
 
 > CSLB license record for Baccaro Pool Service, Hacienda Heights: status, classifications, bond and workers' comp, as of December 8, 2026.
 

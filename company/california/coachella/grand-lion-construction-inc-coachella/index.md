@@ -1,4 +1,4 @@
-# Grand Lion Construction Inc | Pool Contractor in Coachella, CA | License #1112119
+# Grand Lion Construction Inc | Coachella, CA Pool License #1112119
 
 > CSLB license record for Grand Lion Construction Inc, Coachella: status, classifications, bond and workers' comp, as of December 8, 2026.
 

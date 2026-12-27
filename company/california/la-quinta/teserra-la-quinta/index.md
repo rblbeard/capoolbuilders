@@ -1,4 +1,4 @@
-# Teserra | Pool Contractor in La Quinta, CA | License #656128
+# Teserra | La Quinta, CA Pool License #656128
 
 > CSLB license record for Teserra, La Quinta: status, classifications, bond and workers' comp, as of December 8, 2026.
 

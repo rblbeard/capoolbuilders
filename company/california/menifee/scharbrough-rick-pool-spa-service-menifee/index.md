@@ -1,4 +1,4 @@
-# Scharbrough Rick Pool & Spa Service | Pool Contractor in Menifee, CA | License #563314
+# Scharbrough Rick Pool & Spa Service | Menifee, CA Pool License #563314
 
 > CSLB license record for Scharbrough Rick Pool & Spa Service, Menifee: status, classifications, bond and workers' comp, as of December 8, 2026.
 

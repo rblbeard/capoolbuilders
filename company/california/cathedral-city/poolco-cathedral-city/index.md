@@ -1,4 +1,4 @@
-# Poolco | Pool Contractor in Cathedral City, CA | License #1126915
+# Poolco | Cathedral City, CA Pool License #1126915
 
 > CSLB license record for Poolco, Cathedral City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

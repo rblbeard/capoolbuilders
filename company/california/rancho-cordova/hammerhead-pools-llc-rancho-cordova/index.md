@@ -1,4 +1,4 @@
-# Hammerhead Pools LLC | Pool Contractor in Rancho Cordova, CA | License #932283
+# Hammerhead Pools LLC | Rancho Cordova, CA Pool License #932283
 
 > CSLB license record for Hammerhead Pools LLC, Rancho Cordova: status, classifications, bond and workers' comp, as of December 8, 2026.
 

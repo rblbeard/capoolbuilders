@@ -1,4 +1,4 @@
-# California Landscape & Design Inc | Pool Contractor in Upland, CA | License #597267
+# California Landscape & Design Inc | Upland, CA Pool License #597267
 
 > CSLB license record for California Landscape & Design Inc, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

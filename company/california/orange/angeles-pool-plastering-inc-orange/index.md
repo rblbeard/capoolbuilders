@@ -1,4 +1,4 @@
-# Angeles Pool Plastering Inc | Pool Contractor in Orange, CA | License #918877
+# Angeles Pool Plastering Inc | Orange, CA Pool License #918877
 
 > CSLB license record for Angeles Pool Plastering Inc, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

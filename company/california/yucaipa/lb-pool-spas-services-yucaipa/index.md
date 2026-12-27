@@ -1,4 +1,4 @@
-# LB Pool & Spas Services | Pool Contractor in Yucaipa, CA | License #1041807
+# LB Pool & Spas Services | Yucaipa, CA Pool License #1041807
 
 > CSLB license record for LB Pool & Spas Services, Yucaipa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Schuster Jarrod | Pool Contractor in Yorba Linda, CA | License #996915
+# Schuster Jarrod | Yorba Linda, CA Pool License #996915
 
 > CSLB license record for Schuster Jarrod, Yorba Linda: status, classifications, bond and workers' comp, as of December 8, 2026.
 

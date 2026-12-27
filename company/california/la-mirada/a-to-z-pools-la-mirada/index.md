@@ -1,4 +1,4 @@
-# A To Z Pools | Pool Contractor in La Mirada, CA | License #1067185
+# A To Z Pools | La Mirada, CA Pool License #1067185
 
 > CSLB license record for A To Z Pools, La Mirada: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Geoscape Landscape Construction Inc | Pool Contractor in Costa Mesa, CA | License #632334
+# Geoscape Landscape Construction Inc | Costa Mesa, CA Pool License #632334
 
 > CSLB license record for Geoscape Landscape Construction Inc, Costa Mesa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

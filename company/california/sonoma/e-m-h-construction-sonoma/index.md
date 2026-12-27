@@ -1,4 +1,4 @@
-# E M H Construction | Pool Contractor in Sonoma, CA | License #1005239
+# E M H Construction | Sonoma, CA Pool License #1005239
 
 > CSLB license record for E M H Construction, Sonoma: status, classifications, bond and workers' comp, as of December 8, 2026.
 

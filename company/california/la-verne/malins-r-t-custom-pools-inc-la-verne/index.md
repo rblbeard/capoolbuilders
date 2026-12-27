@@ -1,4 +1,4 @@
-# Malins R T Custom Pools Inc | Pool Contractor in La Verne, CA | License #893883
+# Malins R T Custom Pools Inc | La Verne, CA Pool License #893883
 
 > CSLB license record for Malins R T Custom Pools Inc, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

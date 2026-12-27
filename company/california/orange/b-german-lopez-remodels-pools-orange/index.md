@@ -1,4 +1,4 @@
-# B German Lopez Remodels Pools | Pool Contractor in Orange, CA | License #992335
+# B German Lopez Remodels Pools | Orange, CA Pool License #992335
 
 > CSLB license record for B German Lopez Remodels Pools, Orange: status, classifications, bond and workers' comp, as of December 8, 2026.
 

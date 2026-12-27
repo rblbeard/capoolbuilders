@@ -1,4 +1,4 @@
-# Brenner Pools | Pool Contractor in Placerville, CA | License #1087156
+# Brenner Pools | Placerville, CA Pool License #1087156
 
 > CSLB license record for Brenner Pools, Placerville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

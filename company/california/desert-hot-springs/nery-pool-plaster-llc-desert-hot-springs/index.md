@@ -1,4 +1,4 @@
-# Nery Pool Plaster LLC | Pool Contractor in Desert Hot Springs, CA | License #1144432
+# Nery Pool Plaster LLC | Desert Hot Springs, CA Pool License #1144432
 
 > CSLB license record for Nery Pool Plaster LLC, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Allsite Corp Goods/services Construction | Pool Contractor in San Jose, CA | License #987522
+# Allsite Corp Goods/services Construction | San Jose, CA Pool License #987522
 
 > CSLB license record for Allsite Corp Goods/services Construction, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

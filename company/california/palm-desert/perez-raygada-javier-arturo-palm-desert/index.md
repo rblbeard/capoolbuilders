@@ -1,4 +1,4 @@
-# Perez Raygada Javier Arturo | Pool Contractor in Palm Desert, CA | License #940021
+# Perez Raygada Javier Arturo | Palm Desert, CA Pool License #940021
 
 > CSLB license record for Perez Raygada Javier Arturo, Palm Desert: status, classifications, bond and workers' comp, as of December 8, 2026.
 

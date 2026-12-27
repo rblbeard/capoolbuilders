@@ -1,4 +1,4 @@
-# Peace of Mind Pool & Spa | Pool Contractor in Oakley, CA | License #1080802
+# Peace of Mind Pool & Spa | Oakley, CA Pool License #1080802
 
 > CSLB license record for Peace of Mind Pool & Spa, Oakley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

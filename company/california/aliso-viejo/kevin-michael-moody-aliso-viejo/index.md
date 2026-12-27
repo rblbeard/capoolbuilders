@@ -1,4 +1,4 @@
-# Kevin Michael Moody | Pool Contractor in Aliso Viejo, CA | License #1003655
+# Kevin Michael Moody | Aliso Viejo, CA Pool License #1003655
 
 > CSLB license record for Kevin Michael Moody, Aliso Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Aquatic Pool and Spa Inc | Pool Contractor in Manteca, CA | License #872889
+# Aquatic Pool and Spa Inc | Manteca, CA Pool License #872889
 
 > CSLB license record for Aquatic Pool and Spa Inc, Manteca: status, classifications, bond and workers' comp, as of December 8, 2026.
 

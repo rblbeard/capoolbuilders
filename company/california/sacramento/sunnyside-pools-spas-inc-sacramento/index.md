@@ -1,4 +1,4 @@
-# Sunnyside Pools & Spas Inc | Pool Contractor in Sacramento, CA | License #776416
+# Sunnyside Pools & Spas Inc | Sacramento, CA Pool License #776416
 
 > CSLB license record for Sunnyside Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

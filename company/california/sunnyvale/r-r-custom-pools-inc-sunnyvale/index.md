@@ -1,4 +1,4 @@
-# R & R Custom Pools Inc | Pool Contractor in Sunnyvale, CA | License #1093857
+# R & R Custom Pools Inc | Sunnyvale, CA Pool License #1093857
 
 > CSLB license record for R & R Custom Pools Inc, Sunnyvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

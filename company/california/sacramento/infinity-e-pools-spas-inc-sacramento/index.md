@@ -1,4 +1,4 @@
-# Infinity E Pools & Spas Inc | Pool Contractor in Sacramento, CA | License #1111464
+# Infinity E Pools & Spas Inc | Sacramento, CA Pool License #1111464
 
 > CSLB license record for Infinity E Pools & Spas Inc, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

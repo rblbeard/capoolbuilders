@@ -1,4 +1,4 @@
-# Aquamarine Pool Construction | Pool Contractor in Oak Hills, CA | License #922370
+# Aquamarine Pool Construction | Oak Hills, CA Pool License #922370
 
 > CSLB license record for Aquamarine Pool Construction, Oak Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

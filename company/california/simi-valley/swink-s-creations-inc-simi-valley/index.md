@@ -1,4 +1,4 @@
-# Swink's Creations Inc | Pool Contractor in Simi Valley, CA | License #487997
+# Swink's Creations Inc | Simi Valley, CA Pool License #487997
 
 > CSLB license record for Swink's Creations Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

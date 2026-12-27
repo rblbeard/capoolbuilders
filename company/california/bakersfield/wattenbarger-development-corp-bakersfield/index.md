@@ -1,4 +1,4 @@
-# Wattenbarger Development Corp | Pool Contractor in Bakersfield, CA | License #888727
+# Wattenbarger Development Corp | Bakersfield, CA Pool License #888727
 
 > CSLB license record for Wattenbarger Development Corp, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

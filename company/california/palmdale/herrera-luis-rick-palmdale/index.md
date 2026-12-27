@@ -1,4 +1,4 @@
-# Herrera Luis Rick | Pool Contractor in Palmdale, CA | License #892348
+# Herrera Luis Rick | Palmdale, CA Pool License #892348
 
 > CSLB license record for Herrera Luis Rick, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

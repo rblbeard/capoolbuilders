@@ -1,4 +1,4 @@
-# Gardner Outdoor and Pool Remodeling | Pool Contractor in El Cajon, CA | License #896061
+# Gardner Outdoor and Pool Remodeling | El Cajon, CA Pool License #896061
 
 > CSLB license record for Gardner Outdoor and Pool Remodeling, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

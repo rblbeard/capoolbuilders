@@ -1,4 +1,4 @@
-# Hansen Pool Construction Inc | Pool Contractor in Eastvale, CA | License #991006
+# Hansen Pool Construction Inc | Eastvale, CA Pool License #991006
 
 > CSLB license record for Hansen Pool Construction Inc, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Clearly Different Inc | Pool Contractor in Danville, CA | License #764135
+# Clearly Different Inc | Danville, CA Pool License #764135
 
 > CSLB license record for Clearly Different Inc, Danville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

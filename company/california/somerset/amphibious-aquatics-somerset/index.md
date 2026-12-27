@@ -1,4 +1,4 @@
-# Amphibious Aquatics | Pool Contractor in Somerset, CA | License #1068563
+# Amphibious Aquatics | Somerset, CA Pool License #1068563
 
 > CSLB license record for Amphibious Aquatics, Somerset: status, classifications, bond and workers' comp, as of December 8, 2026.
 

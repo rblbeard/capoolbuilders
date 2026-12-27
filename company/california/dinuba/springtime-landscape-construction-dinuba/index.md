@@ -1,4 +1,4 @@
-# Springtime Landscape Construction | Pool Contractor in Dinuba, CA | License #1060416
+# Springtime Landscape Construction | Dinuba, CA Pool License #1060416
 
 > CSLB license record for Springtime Landscape Construction, Dinuba: status, classifications, bond and workers' comp, as of December 8, 2026.
 

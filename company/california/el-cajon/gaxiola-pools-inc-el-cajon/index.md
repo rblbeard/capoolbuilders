@@ -1,4 +1,4 @@
-# Gaxiola Pools Inc | Pool Contractor in El Cajon, CA | License #1147658
+# Gaxiola Pools Inc | El Cajon, CA Pool License #1147658
 
 > CSLB license record for Gaxiola Pools Inc, El Cajon: status, classifications, bond and workers' comp, as of December 8, 2026.
 

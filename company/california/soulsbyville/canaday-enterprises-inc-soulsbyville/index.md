@@ -1,4 +1,4 @@
-# Canaday Enterprises Inc | Pool Contractor in Soulsbyville, CA | License #795590
+# Canaday Enterprises Inc | Soulsbyville, CA Pool License #795590
 
 > CSLB license record for Canaday Enterprises Inc, Soulsbyville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

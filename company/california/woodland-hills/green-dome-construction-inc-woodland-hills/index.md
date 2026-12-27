@@ -1,4 +1,4 @@
-# Green Dome Construction Inc | Pool Contractor in Woodland Hills, CA | License #1073073
+# Green Dome Construction Inc | Woodland Hills, CA Pool License #1073073
 
 > CSLB license record for Green Dome Construction Inc, Woodland Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

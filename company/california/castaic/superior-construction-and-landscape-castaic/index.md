@@ -1,4 +1,4 @@
-# Superior Construction and Landscape | Pool Contractor in Castaic, CA | License #799849
+# Superior Construction and Landscape | Castaic, CA Pool License #799849
 
 > CSLB license record for Superior Construction and Landscape, Castaic: status, classifications, bond and workers' comp, as of December 8, 2026.
 

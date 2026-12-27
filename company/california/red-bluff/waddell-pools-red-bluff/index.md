@@ -1,4 +1,4 @@
-# Waddell Pools | Pool Contractor in Red Bluff, CA | License #719707
+# Waddell Pools | Red Bluff, CA Pool License #719707
 
 > CSLB license record for Waddell Pools, Red Bluff: status, classifications, bond and workers' comp, as of December 8, 2026.
 

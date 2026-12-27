@@ -1,4 +1,4 @@
-# J R Steel Reinforcing Inc | Pool Contractor in Anaheim, CA | License #986070
+# J R Steel Reinforcing Inc | Anaheim, CA Pool License #986070
 
 > CSLB license record for J R Steel Reinforcing Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

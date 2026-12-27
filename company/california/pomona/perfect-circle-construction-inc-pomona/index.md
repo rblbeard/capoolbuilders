@@ -1,4 +1,4 @@
-# Perfect Circle Construction Inc | Pool Contractor in Pomona, CA | License #899858
+# Perfect Circle Construction Inc | Pomona, CA Pool License #899858
 
 > CSLB license record for Perfect Circle Construction Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

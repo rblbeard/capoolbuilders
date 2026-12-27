@@ -1,4 +1,4 @@
-# Aquatic Pools Sonoma County | Pool Contractor in Rohnert Park, CA | License #450752
+# Aquatic Pools Sonoma County | Rohnert Park, CA Pool License #450752
 
 > CSLB license record for Aquatic Pools Sonoma County, Rohnert Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

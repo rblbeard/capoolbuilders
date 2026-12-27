@@ -1,4 +1,4 @@
-# Advantage Pools Bay Area Inc | Pool Contractor in Brentwood, CA | License #1118637
+# Advantage Pools Bay Area Inc | Brentwood, CA Pool License #1118637
 
 > CSLB license record for Advantage Pools Bay Area Inc, Brentwood: status, classifications, bond and workers' comp, as of December 8, 2026.
 

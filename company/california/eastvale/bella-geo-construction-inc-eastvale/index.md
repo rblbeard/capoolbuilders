@@ -1,4 +1,4 @@
-# Bella Geo Construction Inc | Pool Contractor in Eastvale, CA | License #1090836
+# Bella Geo Construction Inc | Eastvale, CA Pool License #1090836
 
 > CSLB license record for Bella Geo Construction Inc, Eastvale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

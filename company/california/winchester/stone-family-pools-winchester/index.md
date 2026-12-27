@@ -1,4 +1,4 @@
-# Stone Family Pools | Pool Contractor in Winchester, CA | License #1105061
+# Stone Family Pools | Winchester, CA Pool License #1105061
 
 > CSLB license record for Stone Family Pools, Winchester: status, classifications, bond and workers' comp, as of December 8, 2026.
 

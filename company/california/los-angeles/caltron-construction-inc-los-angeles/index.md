@@ -1,4 +1,4 @@
-# Caltron Construction Inc | Pool Contractor in Los Angeles, CA | License #725052
+# Caltron Construction Inc | Los Angeles, CA Pool License #725052
 
 > CSLB license record for Caltron Construction Inc, Los Angeles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

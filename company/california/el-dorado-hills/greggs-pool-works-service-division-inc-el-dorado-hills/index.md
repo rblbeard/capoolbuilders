@@ -1,4 +1,4 @@
-# Greggs Pool Works Service Division Inc | Pool Contractor in El Dorado Hills, CA | License #1131194
+# Greggs Pool Works Service Division Inc | El Dorado Hills, CA Pool License #1131194
 
 > CSLB license record for Greggs Pool Works Service Division Inc, El Dorado Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

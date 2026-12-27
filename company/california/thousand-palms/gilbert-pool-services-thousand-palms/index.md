@@ -1,4 +1,4 @@
-# Gilbert Pool Services | Pool Contractor in Thousand Palms, CA | License #786288
+# Gilbert Pool Services | Thousand Palms, CA Pool License #786288
 
 > CSLB license record for Gilbert Pool Services, Thousand Palms: status, classifications, bond and workers' comp, as of December 8, 2026.
 

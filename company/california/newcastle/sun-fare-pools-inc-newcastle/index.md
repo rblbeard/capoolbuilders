@@ -1,4 +1,4 @@
-# Sun Fare Pools Inc | Pool Contractor in Newcastle, CA | License #633803
+# Sun Fare Pools Inc | Newcastle, CA Pool License #633803
 
 > CSLB license record for Sun Fare Pools Inc, Newcastle: status, classifications, bond and workers' comp, as of December 8, 2026.
 

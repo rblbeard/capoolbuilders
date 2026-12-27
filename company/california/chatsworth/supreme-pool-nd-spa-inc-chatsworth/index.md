@@ -1,4 +1,4 @@
-# Supreme Pool ND Spa Inc | Pool Contractor in Chatsworth, CA | License #1158660
+# Supreme Pool ND Spa Inc | Chatsworth, CA Pool License #1158660
 
 > CSLB license record for Supreme Pool ND Spa Inc, Chatsworth: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# American Pool Plastering | Pool Contractor in San Fernando, CA | License #927262
+# American Pool Plastering | San Fernando, CA Pool License #927262
 
 > CSLB license record for American Pool Plastering, San Fernando: status, classifications, bond and workers' comp, as of December 8, 2026.
 

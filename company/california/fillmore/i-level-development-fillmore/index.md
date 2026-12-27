@@ -1,4 +1,4 @@
-# I-level Development | Pool Contractor in Fillmore, CA | License #548301
+# I-level Development | Fillmore, CA Pool License #548301
 
 > CSLB license record for I-level Development, Fillmore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

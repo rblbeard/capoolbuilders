@@ -1,4 +1,4 @@
-# Tonys Landscape | Pool Contractor in Rialto, CA | License #1011255
+# Tonys Landscape | Rialto, CA Pool License #1011255
 
 > CSLB license record for Tonys Landscape, Rialto: status, classifications, bond and workers' comp, as of December 8, 2026.
 

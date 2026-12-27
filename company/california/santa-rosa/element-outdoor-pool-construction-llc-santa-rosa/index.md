@@ -1,4 +1,4 @@
-# Element Outdoor Pool Construction LLC | Pool Contractor in Santa Rosa, CA | License #1006164
+# Element Outdoor Pool Construction LLC | Santa Rosa, CA Pool License #1006164
 
 > CSLB license record for Element Outdoor Pool Construction LLC, Santa Rosa: status, classifications, bond and workers' comp, as of December 8, 2026.
 

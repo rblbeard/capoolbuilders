@@ -1,4 +1,4 @@
-# Diamond In the Rough Construction - SCV Pools | Pool Contractor in Simi Valley, CA | License #1018100
+# Diamond In the Rough Construction - SCV Pools | Simi Valley, CA Pool License #1018100
 
 > CSLB license record for Diamond In the Rough Construction - SCV Pools, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

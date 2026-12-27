@@ -1,4 +1,4 @@
-# J P Builders Group | Pool Contractor in Victorville, CA | License #1056611
+# J P Builders Group | Victorville, CA Pool License #1056611
 
 > CSLB license record for J P Builders Group, Victorville: status, classifications, bond and workers' comp, as of December 8, 2026.
 

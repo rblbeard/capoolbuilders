@@ -1,4 +1,4 @@
-# B & B Discount Pool and Spa Supply Inc | Pool Contractor in Lomita, CA | License #817494
+# B & B Discount Pool and Spa Supply Inc | Lomita, CA Pool License #817494
 
 > CSLB license record for B & B Discount Pool and Spa Supply Inc, Lomita: status, classifications, bond and workers' comp, as of December 8, 2026.
 

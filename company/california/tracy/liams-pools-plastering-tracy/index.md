@@ -1,4 +1,4 @@
-# Liams Pools Plastering | Pool Contractor in Tracy, CA | License #1158230
+# Liams Pools Plastering | Tracy, CA Pool License #1158230
 
 > CSLB license record for Liams Pools Plastering, Tracy: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Phenomenal Pool & Landscape | Pool Contractor in Rocklin, CA | License #1109912
+# Phenomenal Pool & Landscape | Rocklin, CA Pool License #1109912
 
 > CSLB license record for Phenomenal Pool & Landscape, Rocklin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

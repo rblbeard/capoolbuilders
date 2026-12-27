@@ -1,4 +1,4 @@
-# Andy's Pool Service | Pool Contractor in Los Altos, CA | License #779840
+# Andy's Pool Service | Los Altos, CA Pool License #779840
 
 > CSLB license record for Andy's Pool Service, Los Altos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

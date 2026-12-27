@@ -1,4 +1,4 @@
-# Blue Whale Pool & Spa Remodeling | Pool Contractor in Ontario, CA | License #1106320
+# Blue Whale Pool & Spa Remodeling | Ontario, CA Pool License #1106320
 
 > CSLB license record for Blue Whale Pool & Spa Remodeling, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

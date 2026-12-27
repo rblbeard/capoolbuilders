@@ -1,4 +1,4 @@
-# Landmark Creative | Pool Contractor in Irvine, CA | License #1032732
+# Landmark Creative | Irvine, CA Pool License #1032732
 
 > CSLB license record for Landmark Creative, Irvine: status, classifications, bond and workers' comp, as of December 8, 2026.
 

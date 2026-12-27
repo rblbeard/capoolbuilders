@@ -1,4 +1,4 @@
-# Williams Construction | Pool Contractor in Reno, NV | License #915179
+# Williams Construction | Reno, NV Pool License #915179
 
 > CSLB license record for Williams Construction, Reno: status, classifications, bond and workers' comp, as of December 8, 2026.
 

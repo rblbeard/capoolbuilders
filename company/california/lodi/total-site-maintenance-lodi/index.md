@@ -1,4 +1,4 @@
-# Total Site Maintenance | Pool Contractor in Lodi, CA | License #843101
+# Total Site Maintenance | Lodi, CA Pool License #843101
 
 > CSLB license record for Total Site Maintenance, Lodi: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Vallarta Construction | Pool Contractor in San Jose, CA | License #671282
+# Vallarta Construction | San Jose, CA Pool License #671282
 
 > CSLB license record for Vallarta Construction, San Jose: status, classifications, bond and workers' comp, as of December 8, 2026.
 

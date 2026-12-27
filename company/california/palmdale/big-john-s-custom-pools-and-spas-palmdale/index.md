@@ -1,4 +1,4 @@
-# Big John's Custom Pools and Spas | Pool Contractor in Palmdale, CA | License #304333
+# Big John's Custom Pools and Spas | Palmdale, CA Pool License #304333
 
 > CSLB license record for Big John's Custom Pools and Spas, Palmdale: status, classifications, bond and workers' comp, as of December 8, 2026.
 

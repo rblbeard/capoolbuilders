@@ -1,4 +1,4 @@
-# Guaranteed Pool Plastering | Pool Contractor in National City, CA | License #803368
+# Guaranteed Pool Plastering | National City, CA Pool License #803368
 
 > CSLB license record for Guaranteed Pool Plastering, National City: status, classifications, bond and workers' comp, as of December 8, 2026.
 

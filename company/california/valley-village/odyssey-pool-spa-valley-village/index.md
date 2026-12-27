@@ -1,4 +1,4 @@
-# Odyssey Pool & Spa | Pool Contractor in Valley Village, CA | License #1087988
+# Odyssey Pool & Spa | Valley Village, CA Pool License #1087988
 
 > CSLB license record for Odyssey Pool & Spa, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# RG Pools and Spa | Pool Contractor in Ventura, CA | License #1124685
+# RG Pools and Spa | Ventura, CA Pool License #1124685
 
 > CSLB license record for RG Pools and Spa, Ventura: status, classifications, bond and workers' comp, as of December 8, 2026.
 

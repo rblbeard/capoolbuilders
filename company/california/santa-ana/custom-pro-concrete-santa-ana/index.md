@@ -1,4 +1,4 @@
-# Custom Pro Concrete | Pool Contractor in Santa Ana, CA | License #1043206
+# Custom Pro Concrete | Santa Ana, CA Pool License #1043206
 
 > CSLB license record for Custom Pro Concrete, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

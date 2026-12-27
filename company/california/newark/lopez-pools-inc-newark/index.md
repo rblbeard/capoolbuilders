@@ -1,4 +1,4 @@
-# Lopez Pools Inc | Pool Contractor in Newark, CA | License #982750
+# Lopez Pools Inc | Newark, CA Pool License #982750
 
 > CSLB license record for Lopez Pools Inc, Newark: status, classifications, bond and workers' comp, as of December 8, 2026.
 

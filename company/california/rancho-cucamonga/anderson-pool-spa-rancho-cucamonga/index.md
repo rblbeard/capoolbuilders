@@ -1,4 +1,4 @@
-# Anderson Pool & Spa | Pool Contractor in Rancho Cucamonga, CA | License #796500
+# Anderson Pool & Spa | Rancho Cucamonga, CA Pool License #796500
 
 > CSLB license record for Anderson Pool & Spa, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

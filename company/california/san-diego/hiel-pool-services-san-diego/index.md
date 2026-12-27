@@ -1,4 +1,4 @@
-# Hiel Pool Services | Pool Contractor in San Diego, CA | License #829541
+# Hiel Pool Services | San Diego, CA Pool License #829541
 
 > CSLB license record for Hiel Pool Services, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

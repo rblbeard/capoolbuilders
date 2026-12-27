@@ -1,4 +1,4 @@
-# Snow Terry L | Pool Contractor in Upland, CA | License #438007
+# Snow Terry L | Upland, CA Pool License #438007
 
 > CSLB license record for Snow Terry L, Upland: status, classifications, bond and workers' comp, as of December 8, 2026.
 

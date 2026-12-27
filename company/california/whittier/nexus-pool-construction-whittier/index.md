@@ -1,4 +1,4 @@
-# Nexus Pool Construction | Pool Contractor in Whittier, CA | License #1036765
+# Nexus Pool Construction | Whittier, CA Pool License #1036765
 
 > CSLB license record for Nexus Pool Construction, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

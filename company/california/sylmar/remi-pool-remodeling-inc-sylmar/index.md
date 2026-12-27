@@ -1,4 +1,4 @@
-# Remi Pool Remodeling Inc | Pool Contractor in Sylmar, CA | License #1081926
+# Remi Pool Remodeling Inc | Sylmar, CA Pool License #1081926
 
 > CSLB license record for Remi Pool Remodeling Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

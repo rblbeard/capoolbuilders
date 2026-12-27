@@ -1,4 +1,4 @@
-# Regalado Victor Pools | Pool Contractor in Indio, CA | License #1094939
+# Regalado Victor Pools | Indio, CA Pool License #1094939
 
 > CSLB license record for Regalado Victor Pools, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

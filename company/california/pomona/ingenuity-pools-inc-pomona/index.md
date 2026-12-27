@@ -1,4 +1,4 @@
-# Ingenuity Pools Inc | Pool Contractor in Pomona, CA | License #1151293
+# Ingenuity Pools Inc | Pomona, CA Pool License #1151293
 
 > CSLB license record for Ingenuity Pools Inc, Pomona: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Advantage Pool and Spa Services | Pool Contractor in Lake Elsinore, CA | License #1135807
+# Advantage Pool and Spa Services | Lake Elsinore, CA Pool License #1135807
 
 > CSLB license record for Advantage Pool and Spa Services, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

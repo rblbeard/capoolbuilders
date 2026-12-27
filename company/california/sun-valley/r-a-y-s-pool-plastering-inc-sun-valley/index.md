@@ -1,4 +1,4 @@
-# R A Y ' S Pool Plastering Inc | Pool Contractor in Sun Valley, CA | License #916889
+# R A Y ' S Pool Plastering Inc | Sun Valley, CA Pool License #916889
 
 > CSLB license record for R A Y ' S Pool Plastering Inc, Sun Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

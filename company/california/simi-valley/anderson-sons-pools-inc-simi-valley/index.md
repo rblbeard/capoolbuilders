@@ -1,4 +1,4 @@
-# Anderson & Sons Pools Inc | Pool Contractor in Simi Valley, CA | License #524861
+# Anderson & Sons Pools Inc | Simi Valley, CA Pool License #524861
 
 > CSLB license record for Anderson & Sons Pools Inc, Simi Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

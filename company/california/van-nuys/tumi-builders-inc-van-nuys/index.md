@@ -1,4 +1,4 @@
-# Tumi Builders Inc | Pool Contractor in Van Nuys, CA | License #1073805
+# Tumi Builders Inc | Van Nuys, CA Pool License #1073805
 
 > CSLB license record for Tumi Builders Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

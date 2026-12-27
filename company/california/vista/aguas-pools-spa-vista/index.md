@@ -1,4 +1,4 @@
-# Aguas Pools & Spa | Pool Contractor in Vista, CA | License #1125024
+# Aguas Pools & Spa | Vista, CA Pool License #1125024
 
 > CSLB license record for Aguas Pools & Spa, Vista: status, classifications, bond and workers' comp, as of December 8, 2026.
 

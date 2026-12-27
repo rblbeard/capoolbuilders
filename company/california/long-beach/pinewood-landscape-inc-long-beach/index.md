@@ -1,4 +1,4 @@
-# Pinewood Landscape Inc | Pool Contractor in Long Beach, CA | License #1081615
+# Pinewood Landscape Inc | Long Beach, CA Pool License #1081615
 
 > CSLB license record for Pinewood Landscape Inc, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

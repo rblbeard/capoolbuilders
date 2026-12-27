@@ -1,4 +1,4 @@
-# Smart Pools Inc | Pool Contractor in Long Beach, CA | License #1121930
+# Smart Pools Inc | Long Beach, CA Pool License #1121930
 
 > CSLB license record for Smart Pools Inc, Long Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

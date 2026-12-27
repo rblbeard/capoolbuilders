@@ -1,4 +1,4 @@
-# Sunsplash Pool Builders | Pool Contractor in Northridge, CA | License #1120725
+# Sunsplash Pool Builders | Northridge, CA Pool License #1120725
 
 > CSLB license record for Sunsplash Pool Builders, Northridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

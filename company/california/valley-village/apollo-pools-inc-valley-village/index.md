@@ -1,4 +1,4 @@
-# Apollo Pools Inc | Pool Contractor in Valley Village, CA | License #984973
+# Apollo Pools Inc | Valley Village, CA Pool License #984973
 
 > CSLB license record for Apollo Pools Inc, Valley Village: status, classifications, bond and workers' comp, as of December 8, 2026.
 

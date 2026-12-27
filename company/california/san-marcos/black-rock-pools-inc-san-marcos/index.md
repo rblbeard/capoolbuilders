@@ -1,4 +1,4 @@
-# Black Rock Pools Inc | Pool Contractor in San Marcos, CA | License #938676
+# Black Rock Pools Inc | San Marcos, CA Pool License #938676
 
 > CSLB license record for Black Rock Pools Inc, San Marcos: status, classifications, bond and workers' comp, as of December 8, 2026.
 

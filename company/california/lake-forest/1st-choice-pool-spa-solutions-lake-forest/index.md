@@ -1,4 +1,4 @@
-# 1ST Choice Pool & Spa Solutions | Pool Contractor in Lake Forest, CA | License #1031530
+# 1ST Choice Pool & Spa Solutions | Lake Forest, CA Pool License #1031530
 
 > CSLB license record for 1ST Choice Pool & Spa Solutions, Lake Forest: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# J Designs Pool & Spa Inc | Pool Contractor in Van Nuys, CA | License #938120
+# J Designs Pool & Spa Inc | Van Nuys, CA Pool License #938120
 
 > CSLB license record for J Designs Pool & Spa Inc, Van Nuys: status, classifications, bond and workers' comp, as of December 8, 2026.
 

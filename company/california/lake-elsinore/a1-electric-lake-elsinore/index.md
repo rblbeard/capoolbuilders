@@ -1,4 +1,4 @@
-# A1 - Electric | Pool Contractor in Lake Elsinore, CA | License #935463
+# A1 - Electric | Lake Elsinore, CA Pool License #935463
 
 > CSLB license record for A1 - Electric, Lake Elsinore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

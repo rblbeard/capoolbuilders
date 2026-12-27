@@ -1,4 +1,4 @@
-# Bayrich Construction Inc | Pool Contractor in Anaheim, CA | License #430347
+# Bayrich Construction Inc | Anaheim, CA Pool License #430347
 
 > CSLB license record for Bayrich Construction Inc, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

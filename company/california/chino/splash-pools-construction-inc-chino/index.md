@@ -1,4 +1,4 @@
-# Splash Pools & Construction Inc | Pool Contractor in Chino, CA | License #784292
+# Splash Pools & Construction Inc | Chino, CA Pool License #784292
 
 > CSLB license record for Splash Pools & Construction Inc, Chino: status, classifications, bond and workers' comp, as of December 8, 2026.
 

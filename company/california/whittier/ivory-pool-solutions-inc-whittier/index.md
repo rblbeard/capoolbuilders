@@ -1,4 +1,4 @@
-# Ivory Pool Solutions Inc | Pool Contractor in Whittier, CA | License #1089820
+# Ivory Pool Solutions Inc | Whittier, CA Pool License #1089820
 
 > CSLB license record for Ivory Pool Solutions Inc, Whittier: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Tad's Construction | Pool Contractor in Jurupa Valley, CA | License #1143857
+# Tad's Construction | Jurupa Valley, CA Pool License #1143857
 
 > CSLB license record for Tad's Construction, Jurupa Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

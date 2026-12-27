@@ -1,4 +1,4 @@
-# Oasis Pools and Spas | Pool Contractor in Cypress, CA | License #1061234
+# Oasis Pools and Spas | Cypress, CA Pool License #1061234
 
 > CSLB license record for Oasis Pools and Spas, Cypress: status, classifications, bond and workers' comp, as of December 8, 2026.
 

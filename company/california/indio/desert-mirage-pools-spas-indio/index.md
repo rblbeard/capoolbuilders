@@ -1,4 +1,4 @@
-# Desert Mirage Pools & Spas | Pool Contractor in Indio, CA | License #999928
+# Desert Mirage Pools & Spas | Indio, CA Pool License #999928
 
 > CSLB license record for Desert Mirage Pools & Spas, Indio: status, classifications, bond and workers' comp, as of December 8, 2026.
 

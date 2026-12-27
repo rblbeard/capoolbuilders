@@ -1,4 +1,4 @@
-# Proscapes Design Pool Landscape | Pool Contractor in Sacramento, CA | License #852590
+# Proscapes Design Pool Landscape | Sacramento, CA Pool License #852590
 
 > CSLB license record for Proscapes Design Pool Landscape, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

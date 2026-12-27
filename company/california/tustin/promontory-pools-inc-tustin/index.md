@@ -1,4 +1,4 @@
-# Promontory Pools Inc | Pool Contractor in Tustin, CA | License #404194
+# Promontory Pools Inc | Tustin, CA Pool License #404194
 
 > CSLB license record for Promontory Pools Inc, Tustin: status, classifications, bond and workers' comp, as of December 8, 2026.
 

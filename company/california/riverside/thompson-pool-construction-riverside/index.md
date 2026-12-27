@@ -1,4 +1,4 @@
-# Thompson Pool Construction | Pool Contractor in Riverside, CA | License #1034480
+# Thompson Pool Construction | Riverside, CA Pool License #1034480
 
 > CSLB license record for Thompson Pool Construction, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

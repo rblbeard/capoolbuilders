@@ -1,4 +1,4 @@
-# Blue Haven Pools | Pool Contractor in Ontario, CA | License #816057
+# Blue Haven Pools | Ontario, CA Pool License #816057
 
 > CSLB license record for Blue Haven Pools, Ontario: status, classifications, bond and workers' comp, as of December 8, 2026.
 

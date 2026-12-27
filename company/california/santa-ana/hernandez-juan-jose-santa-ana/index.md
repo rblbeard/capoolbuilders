@@ -1,4 +1,4 @@
-# Hernandez Juan Jose | Pool Contractor in Santa Ana, CA | License #1081849
+# Hernandez Juan Jose | Santa Ana, CA Pool License #1081849
 
 > CSLB license record for Hernandez Juan Jose, Santa Ana: status, classifications, bond and workers' comp, as of December 8, 2026.
 

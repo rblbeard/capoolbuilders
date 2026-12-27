@@ -1,4 +1,4 @@
-# Leahy's Pool Service | Pool Contractor in Cypress, CA | License #782788
+# Leahy's Pool Service | Cypress, CA Pool License #782788
 
 > CSLB license record for Leahy's Pool Service, Cypress: status, classifications, bond and workers' comp, as of December 8, 2026.
 

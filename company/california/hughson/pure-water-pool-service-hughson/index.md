@@ -1,4 +1,4 @@
-# Pure Water Pool Service | Pool Contractor in Hughson, CA | License #772125
+# Pure Water Pool Service | Hughson, CA Pool License #772125
 
 > CSLB license record for Pure Water Pool Service, Hughson: status, classifications, bond and workers' comp, as of December 8, 2026.
 

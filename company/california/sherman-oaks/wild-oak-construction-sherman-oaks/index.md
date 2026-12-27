@@ -1,4 +1,4 @@
-# Wild Oak Construction | Pool Contractor in Sherman Oaks, CA | License #1146494
+# Wild Oak Construction | Sherman Oaks, CA Pool License #1146494
 
 > CSLB license record for Wild Oak Construction, Sherman Oaks: status, classifications, bond and workers' comp, as of December 8, 2026.
 

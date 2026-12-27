@@ -1,4 +1,4 @@
-# Swimtime Pool & Spa Incorporated | Pool Contractor in Newbury Park, CA | License #786638
+# Swimtime Pool & Spa Incorporated | Newbury Park, CA Pool License #786638
 
 > CSLB license record for Swimtime Pool & Spa Incorporated, Newbury Park: status, classifications, bond and workers' comp, as of December 8, 2026.
 

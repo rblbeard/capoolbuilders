@@ -1,4 +1,4 @@
-# Goca Pools and Spa | Pool Contractor in Moreno Valley, CA | License #1049347
+# Goca Pools and Spa | Moreno Valley, CA Pool License #1049347
 
 > CSLB license record for Goca Pools and Spa, Moreno Valley: status, classifications, bond and workers' comp, as of December 8, 2026.
 

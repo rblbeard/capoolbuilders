@@ -1,4 +1,4 @@
-# Modern Pool Concepts Inc | Pool Contractor in San Diego, CA | License #1118139
+# Modern Pool Concepts Inc | San Diego, CA Pool License #1118139
 
 > CSLB license record for Modern Pool Concepts Inc, San Diego: status, classifications, bond and workers' comp, as of December 8, 2026.
 

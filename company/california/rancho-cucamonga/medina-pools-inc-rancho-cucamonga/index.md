@@ -1,4 +1,4 @@
-# Medina Pools Inc | Pool Contractor in Rancho Cucamonga, CA | License #1001269
+# Medina Pools Inc | Rancho Cucamonga, CA Pool License #1001269
 
 > CSLB license record for Medina Pools Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

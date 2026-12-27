@@ -1,4 +1,4 @@
-# Dolphin Pools and Spas | Pool Contractor in Sacramento, CA | License #1026560
+# Dolphin Pools and Spas | Sacramento, CA Pool License #1026560
 
 > CSLB license record for Dolphin Pools and Spas, Sacramento: status, classifications, bond and workers' comp, as of December 8, 2026.
 

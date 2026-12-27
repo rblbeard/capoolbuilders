@@ -1,4 +1,4 @@
-# Innovative Coatings Central Coast Inc | Pool Contractor in Paso Robles, CA | License #1083978
+# Innovative Coatings Central Coast Inc | Paso Robles, CA Pool License #1083978
 
 > CSLB license record for Innovative Coatings Central Coast Inc, Paso Robles: status, classifications, bond and workers' comp, as of December 8, 2026.
 

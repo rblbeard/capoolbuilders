@@ -1,4 +1,4 @@
-# Pool Concepts of California Inc | Pool Contractor in La Verne, CA | License #763003
+# Pool Concepts of California Inc | La Verne, CA Pool License #763003
 
 > CSLB license record for Pool Concepts of California Inc, La Verne: status, classifications, bond and workers' comp, as of December 8, 2026.
 

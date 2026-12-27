@@ -1,4 +1,4 @@
-# Sunset Built Inc | Pool Contractor in Beverly Hills, CA | License #1005054
+# Sunset Built Inc | Beverly Hills, CA Pool License #1005054
 
 > CSLB license record for Sunset Built Inc, Beverly Hills: status, classifications, bond and workers' comp, as of December 8, 2026.
 

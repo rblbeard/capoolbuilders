@@ -1,4 +1,4 @@
-# Oscar's Pool Service Inc | Pool Contractor in Lancaster, CA | License #1121339
+# Oscar's Pool Service Inc | Lancaster, CA Pool License #1121339
 
 > CSLB license record for Oscar's Pool Service Inc, Lancaster: status, classifications, bond and workers' comp, as of December 8, 2026.
 

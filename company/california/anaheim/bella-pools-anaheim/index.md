@@ -1,4 +1,4 @@
-# Bella Pools | Pool Contractor in Anaheim, CA | License #1128752
+# Bella Pools | Anaheim, CA Pool License #1128752
 
 > CSLB license record for Bella Pools, Anaheim: status, classifications, bond and workers' comp, as of December 8, 2026.
 

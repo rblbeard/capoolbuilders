@@ -1,4 +1,4 @@
-# Stellar Builds Inc | Pool Contractor in Rancho Cucamonga, CA | License #1087843
+# Stellar Builds Inc | Rancho Cucamonga, CA Pool License #1087843
 
 > CSLB license record for Stellar Builds Inc, Rancho Cucamonga: status, classifications, bond and workers' comp, as of December 8, 2026.
 

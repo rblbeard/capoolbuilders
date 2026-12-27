@@ -1,4 +1,4 @@
-# R & R Pools | Pool Contractor in Covina, CA | License #1141027
+# R & R Pools | Covina, CA Pool License #1141027
 
 > CSLB license record for R & R Pools, Covina: status, classifications, bond and workers' comp, as of December 8, 2026.
 

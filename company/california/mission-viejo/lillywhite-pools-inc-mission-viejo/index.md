@@ -1,4 +1,4 @@
-# Lillywhite Pools Inc | Pool Contractor in Mission Viejo, CA | License #621490
+# Lillywhite Pools Inc | Mission Viejo, CA Pool License #621490
 
 > CSLB license record for Lillywhite Pools Inc, Mission Viejo: status, classifications, bond and workers' comp, as of December 8, 2026.
 

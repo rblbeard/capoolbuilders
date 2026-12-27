@@ -1,4 +1,4 @@
-# Triune Pools Inc | Pool Contractor in Huntington Beach, CA | License #949808
+# Triune Pools Inc | Huntington Beach, CA Pool License #949808
 
 > CSLB license record for Triune Pools Inc, Huntington Beach: status, classifications, bond and workers' comp, as of December 8, 2026.
 

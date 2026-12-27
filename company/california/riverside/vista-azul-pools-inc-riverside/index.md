@@ -1,4 +1,4 @@
-# Vista Azul Pools Inc | Pool Contractor in Riverside, CA | License #1157523
+# Vista Azul Pools Inc | Riverside, CA Pool License #1157523
 
 > CSLB license record for Vista Azul Pools Inc, Riverside: status, classifications, bond and workers' comp, as of December 8, 2026.
 

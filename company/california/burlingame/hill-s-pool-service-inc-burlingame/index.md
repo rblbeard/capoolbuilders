@@ -1,4 +1,4 @@
-# Hill's Pool Service Inc | Pool Contractor in Burlingame, CA | License #387590
+# Hill's Pool Service Inc | Burlingame, CA Pool License #387590
 
 > CSLB license record for Hill's Pool Service Inc, Burlingame: status, classifications, bond and workers' comp, as of December 8, 2026.
 

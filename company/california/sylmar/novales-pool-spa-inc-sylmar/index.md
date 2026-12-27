@@ -1,4 +1,4 @@
-# Novales Pool & Spa Inc | Pool Contractor in Sylmar, CA | License #945233
+# Novales Pool & Spa Inc | Sylmar, CA Pool License #945233
 
 > CSLB license record for Novales Pool & Spa Inc, Sylmar: status, classifications, bond and workers' comp, as of December 8, 2026.
 

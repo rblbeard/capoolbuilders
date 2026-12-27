@@ -1,4 +1,4 @@
-# Leli Construction Inc | Pool Contractor in La Canada Flintridge, CA | License #1067323
+# Leli Construction Inc | La Canada Flintridge, CA Pool License #1067323
 
 > CSLB license record for Leli Construction Inc, La Canada Flintridge: status, classifications, bond and workers' comp, as of December 8, 2026.
 

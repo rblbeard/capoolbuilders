@@ -1,4 +1,4 @@
-# Elite Gunite and Shotcrete LLC | Pool Contractor in Bakersfield, CA | License #1026311
+# Elite Gunite and Shotcrete LLC | Bakersfield, CA Pool License #1026311
 
 > CSLB license record for Elite Gunite and Shotcrete LLC, Bakersfield: status, classifications, bond and workers' comp, as of December 8, 2026.
 

@@ -1,4 +1,4 @@
-# Pacific Line Pool Service Inc | Pool Contractor in Desert Hot Springs, CA | License #1103607
+# Pacific Line Pool Service Inc | Desert Hot Springs, CA Pool License #1103607
 
 > CSLB license record for Pacific Line Pool Service Inc, Desert Hot Springs: status, classifications, bond and workers' comp, as of December 8, 2026.
 

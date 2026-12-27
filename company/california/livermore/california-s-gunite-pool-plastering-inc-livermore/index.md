@@ -1,4 +1,4 @@
-# California's Gunite & Pool Plastering Inc | Pool Contractor in Livermore, CA | License #724827
+# California's Gunite & Pool Plastering Inc | Livermore, CA Pool License #724827
 
 > CSLB license record for California's Gunite & Pool Plastering Inc, Livermore: status, classifications, bond and workers' comp, as of December 8, 2026.
 

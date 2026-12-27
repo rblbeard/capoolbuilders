@@ -1,4 +1,4 @@
-# Captivate Pools | Pool Contractor in Roseville, CA | License #1133189
+# Captivate Pools | Roseville, CA Pool License #1133189
 
 > CSLB license record for Captivate Pools, Roseville: status, classifications, bond and workers' comp, as of December 8, 2026.
 
